@@ -21,3 +21,11 @@ This is a bound-state calculation, not spontaneous atom formation or a fundament
 - Visualize radial and angular probability distributions.
 - Time-dependent wavefunction and photon interactions.
 - Extend to multi-electron atoms, explicitly accounting for electron interactions.
+
+## Interactive Hydrogen Laboratory v0.2
+
+On Windows run `lab.bat` or `py -3 lab_server.py`. Open http://127.0.0.1:8766 if the browser does not open automatically. Requires Julia on PATH and Python 3. No additional packages. Stop the server with Ctrl+C.
+
+Change the six physical constant multipliers and click Run experiment. The Julia solver derives length and energy scales from the modified constants and solves the dimensionless radial eigenproblem. The browser samples the numerical radial probability density and the analytical angular factors for s and p (m=0) states. Drag to rotate and scroll to zoom. Grid convergence diagnostic compares full and half resolution at fixed domain; it is not a rigorous error bound. Spectrum displays candidate dipole transitions between computed s and p levels without intensities or emission dynamics. CPU threads and system RAM are hardware snapshots, not process utilization. Source count includes both Julia files, not Python/HTML or runtime libraries. Natural constant benchmark is disabled when constants are changed.
+
+The original v0.1 tests remain available via `julia runtests.jl`. The lab integration requires local runtime validation.
