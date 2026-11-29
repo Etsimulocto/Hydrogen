@@ -1,8 +1,9 @@
-# Spiral Field Map — standalone scientific wireframe prototype v0.2
+# Spiral Field Map — standalone scientific wireframe prototype v0.3
 # Historical coordinates are visualization constraints, not physical positions.
 using GLMakie, LinearAlgebra, Random, Printf, Dates
 
 const ROOT = @__DIR__
+include(joinpath(ROOT,"bond_geometry.jl"))
 const RECORDS = [split(line, ','; limit=5, keepempty=true) for line in readlines(joinpath(ROOT,"reynolds.csv"))[2:end]]
 const SYMBOLS = String[r[1] for r in RECORDS]
 const MASS = [parse(Float64,r[2]) for r in RECORDS]
@@ -122,7 +123,7 @@ function geometry_benchmark(n)
 end
 function main()
     fig=Figure(size=(1500,940),backgroundcolor=:black)
-    ax=Axis3(fig[1:10,1],aspect=:data,backgroundcolor=:black,perspectiveness=0.0,
+    ax=Axis3(fig[1:7,1],aspect=:data,backgroundcolor=:black,perspectiveness=0.0,
         title="SPIRAL FIELD MAP | coordinate experiment",
         titlecolor=:white,xlabel="X",ylabel="Y",zlabel="Z",
         xlabelcolor=:white,ylabelcolor=:white,zlabelcolor=:white,
@@ -244,6 +245,58 @@ function main()
         points(l[1][:,[INDEX[s],INDEX[t]]])
     end
     linesegments!(ax,thirdline,color=:gray70,linewidth=1.5)
+    # True-angle inset: project the two model vectors into their common plane.
+    # Unit-length rays keep angular display independent of view stretch.
+    anglepanel=GridLayout(fig[8:10,1])
+    Label(anglepanel[1,1:2],"BOND ANGLE VALIDATION | model vs reference",color=:white,fontsize=15)
+    angleax=Axis(anglepanel[2:3,1],aspect=DataAspect(),backgroundcolor=:black)
+    hidedecorations!(angleax);hidespines!(angleax)
+    limits!(angleax,-1.25,1.25,-0.18,1.25)
+    refmenu=Menu(anglepanel[2,2],options=vcat(["Auto match"],[ref[1] for ref in BOND_REFERENCES]),default="Auto match",width=220)
+    angleinfo=Label(anglepanel[3,2],"",color=:white,fontsize=12,tellwidth=false,halign=:left)
+    measured=lift(layout,a.selection,b.selection,third.selection,refmenu.selection) do l,s,t,u,choice
+        triple=(s,t,u)
+        (map_measure(l[1],INDEX,triple),reference_for(triple,choice),triple)
+    end
+    raypoints=lift(measured) do v
+        theta=v[1].theta
+        ismissing(theta) ? [Point2f(NaN,NaN),Point2f(0,0),Point2f(NaN,NaN)] :
+            [Point2f(1,0),Point2f(0,0),Point2f(cosd(theta),sind(theta))]
+    end
+    refpoints=lift(measured) do v
+        ref=v[2]
+        isnothing(ref) ? [Point2f(NaN,NaN),Point2f(NaN,NaN)] :
+            [Point2f(0,0),Point2f(cosd(ref[3]),sind(ref[3]))]
+    end
+    arcpoints=lift(measured) do v
+        theta=v[1].theta
+        ismissing(theta) ? Point2f[Point2f(NaN,NaN)] :
+            [Point2f(0.35*cosd(t),0.35*sind(t)) for t in range(0,theta;length=41)]
+    end
+    lines!(angleax,raypoints,color=:gold,linewidth=2.5)
+    lines!(angleax,refpoints,color=:cyan,linewidth=2,linestyle=:dash)
+    lines!(angleax,arcpoints,color=:gold,linewidth=1.5)
+    scatter!(angleax,raypoints,color=:gold,markersize=7)
+    anglelabels=lift(v->[v[3][1],v[3][2],v[3][3]],measured)
+    text!(angleax,raypoints,text=anglelabels,color=:white,fontsize=12,offset=(5,5))
+    function angle_report(v)
+        m,ref,triple=v
+        fmt=ismissing(m.theta) ? "undefined" : @sprintf("%.2f°",m.theta)
+        msg=join(triple," – ")*" | Map angle: "*fmt*
+            "\nAB: "*@sprintf("%.5f",m.ab)*"  BC: "*@sprintf("%.5f",m.bc)*" map units"
+        if isnothing(ref)
+            msg*="\nReference: no matching context\nDelta: n/a"
+        else
+            msg*="\n"*ref[1]*": "*@sprintf("%.2f°",ref[3])*" | "*ref[4]
+            if !m.distinct || ismissing(m.theta)
+                msg*="\nDelta: n/a (need distinct atom sites)"
+            else
+                msg*="\nDelta (map − ref): "*@sprintf("%+.2f°",m.theta-ref[3])
+            end
+        end
+        angleinfo.text[]=msg*"\nGold: map | Cyan: reference | Unit rays"
+    end
+    on(angle_report,measured);angle_report(measured[])
     function report()
         s,t,u=a.selection[],b.selection[],third.selection[]
         p=layout[][1];i,j=INDEX[s],INDEX[t]
