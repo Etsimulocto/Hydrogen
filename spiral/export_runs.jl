@@ -24,5 +24,6 @@ function new_export_run(root)
 end
 function export_path(run,name)
     stem,ext=splitext(name)
-    joinpath(run.dir,stem*"_"*@sprintf("%06d",run.id)*ext)
+    suffix=@sprintf("%06d",run.id)
+    joinpath(run.dir,stem*"_"*suffix*ext)
 end
