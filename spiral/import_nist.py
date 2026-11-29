@@ -74,6 +74,19 @@ def split_triples(records):
     for r in records: r["split"]="test" if triple_key(r) in hold else "train"
     return hold
 
+def new_export_run():
+    base=ROOT/"exports"
+    base.mkdir(exist_ok=True)
+    ids=[int(m.group(1)) for p in base.iterdir() if (m:=re.fullmatch(r"run_(\d+)",p.name))]
+    number=max(ids,default=0)+1
+    while True:
+        folder=base/f"run_{number:06d}"
+        try:
+            folder.mkdir()
+            return number,folder
+        except FileExistsError:
+            number+=1
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--limit",type=int,default=25,help="Maximum distinct angle pages this run; 0 means all")
@@ -140,9 +153,22 @@ def main():
     with tmp.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=["a","b","c","angle_deg","molecule","split","source"]);w.writeheader()
         w.writerows(usable)
+    # Keep the stable input alias for --imported but archive its previous contents
+    # before replacing it, including data from older unnumbered importer versions.
+    if out.exists():
+        old_id,old_folder=new_export_run()
+        (old_folder/f"angle_imported_{old_id:06d}.csv").write_bytes(out.read_bytes())
+        old_audit=ROOT/"angle_import_audit.json"
+        if old_audit.exists():
+            (old_folder/f"angle_import_audit_{old_id:06d}.json").write_bytes(old_audit.read_bytes())
+    number,folder=new_export_run()
+    (folder/f"angle_imported_{number:06d}.csv").write_bytes(tmp.read_bytes())
     tmp.replace(out)
     report=dict(pages_attempted=attempted,stopped_early=stopped,failures=failures,records=audit,heldout_triples=sorted(hold))
-    (ROOT/"angle_import_audit.json").write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
+    audit_text=json.dumps(report,indent=2,ensure_ascii=False)
+    (folder/f"angle_import_audit_{number:06d}.json").write_text(audit_text,encoding="utf-8")
+    (ROOT/"angle_import_audit.json").write_text(audit_text,encoding="utf-8")
+    print("Numbered import archive:",folder)
     print(f"Saved {len(usable)} eligible rows; {len(hold)} held-out triple types; {len(failures)} failed pages.")
     print(out)
     print("Review angle_import_audit.json before interpreting results. Source comments excluded conservatively.")
