@@ -242,7 +242,7 @@ function palette_main()
     on(diagbtn.clicks) do _
         try
             path=export_diagnostics(model[],filtered[],mode.selection[])
-            status.text[]="Saved "*basename(path)*" and palette_close_pairs.csv"
+            status.text[]="Saved both diagnostic files in "*basename(dirname(path))
         catch e
             status.text[]="Diagnostic export failed: "*sprint(showerror,e)
         end
@@ -257,7 +257,7 @@ function palette_main()
                     status.text[]="Dimension $(d) / 8 | seed $(s) / $(n)"
                     yield()
                 end)
-                status.text[]="Saved palette_dimension_scores.csv | 2–8D, $(n) seeds per dimension. Compare held-out MAE."
+                status.text[]="Saved "*basename(scores.path)*" | 2–8D, $(n) seeds per dimension."
             catch e
                 status.text[]="Dimension experiment failed: "*sprint(showerror,e)
             finally
@@ -266,7 +266,7 @@ function palette_main()
         end
     end
     on(exportbtn.clicks) do _
-        r=result[];path=joinpath(ROOT,"palette_layout.csv")
+        r=result[];run=new_export_run(ROOT);path=export_path(run,"palette_layout.csv")
         try
             open(path,"w") do io
                 println(io,"symbol,x,y,z,seed,status,dataset")
@@ -285,7 +285,8 @@ function palette_main()
     end
     on(folderbtn.clicks) do _
         try
-            Sys.iswindows() ? run(`explorer.exe $ROOT`;wait=false) : (status.text[]=ROOT)
+            folder=joinpath(ROOT,"exports");mkpath(folder)
+            Sys.iswindows() ? Base.run(`explorer.exe $folder`;wait=false) : (status.text[]=folder)
         catch e
             status.text[]=ROOT
         end
