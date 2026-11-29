@@ -2,3 +2,9 @@ output/
 spiral/coordinates.csv
 spiral/diagnostics.csv
 spiral/angle_fit.csv
+spiral/nist_cache/
+spiral/angle_imported.csv
+spiral/angle_import_audit.json
+spiral/angle_seed_scores.csv
+spiral/angle_pair_stability.csv
+spiral/__pycache__/
