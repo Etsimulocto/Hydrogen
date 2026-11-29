@@ -8,3 +8,4 @@ spiral/angle_import_audit.json
 spiral/angle_seed_scores.csv
 spiral/angle_pair_stability.csv
 spiral/__pycache__/
+spiral/palette_layout.csv
