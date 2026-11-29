@@ -244,7 +244,8 @@ function main()
     thirdline=lift(displaylayout,b.selection,third.selection) do l,s,t
         points(l[1][:,[INDEX[s],INDEX[t]]])
     end
-    linesegments!(ax,thirdline,color=:gray70,linewidth=1.5)
+    linesegments!(ax,thirdline,color=:cyan,linewidth=2.5)
+    scatter!(ax,thirdline,color=:cyan,markersize=9)
     # True-angle inset: project the two model vectors into their common plane.
     # Unit-length rays keep angular display independent of view stretch.
     anglepanel=GridLayout(fig[8:10,1])
