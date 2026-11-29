@@ -21,3 +21,11 @@ Reference sources: NIST CCCBDB experimental angles: https://cccbdb.nist.gov/expa
 Pure geometry tests: from repository root run `julia spiral/test_bond_geometry.jl`. These tests do not require GLMakie. Runtime tests still needed.
 
 Automatic full-table layout is a future experiment: normalize independent elemental descriptors, use reproducible feature embeddings/constraint optimization, separate training and held-out molecular geometries, compare with periodic and shuffled baselines. The current free graph uses composition links only and is not a validated physical layout. A single elemental coordinate cannot reproduce molecular-context-dependent bond angles; distinct atom sites and local environment are required for that task.
+
+## Angle-only inverse geometry experiment
+
+Run `angle.bat` (Windows) separately from the original viewer. The original 118 element IDs and XYZ coordinates are transcribed from ELEMENTS6.xlsm Sheet1 A2:B119 and G2:I119, not replaced; the workbook remains unchanged. Some original XYZ coordinates coincide. The angle solver does not consume these coordinates or other element properties during fitting.
+
+The seed constraints CSV has 16 NIST CCCBDB entries: 13 training and 3 held-out molecular contexts, 7 distinct triples, 9 constrained elements. Source URLs per row. Held-out examples share triples with training, so this tests context variation, not generalization to entirely new triples. The loss is mean squared cosine error; displayed scores are mean absolute angular errors in degrees. Solver uses random starts, normalized coordinates (translation and scale gauge), analytic gradient and backtracking. Eight-seed selection uses training loss only. No spiral, mass, group or prescribed radial ordering. A unique embedding is not identifiable from this sparse seed; directions, lengths and unconstrained coordinates are not measured. Repeated-element angles cannot be fit by a single elemental point and are excluded. Unconstrained elements are omitted from the fit and exported with blank coordinates. Full 118-element placement is not scientifically justified by the current angle dataset. 
+
+The angle CSV can be extended with independently sourced rows using the same schema (no commas inside fields). Run local Windows runtime test before relying on the UI. Generated angle_fit.csv is not scientific evidence by itself.
