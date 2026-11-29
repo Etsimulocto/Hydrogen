@@ -1,0 +1,68 @@
+symbol,mass,class,dashed,note
+H,1,-1,0,
+Li,7,1,0,
+Be,9.1,2,0,
+B,11,3,0,
+C,12,4,0,
+N,14,3,0,
+O,16,2,0,
+F,19,1,0,
+Na,23,-1,0,
+Mg,24,-2,0,
+Al,27,-3,0,
+Si,28.3,-4,0,
+P,31,-3,0,
+S,32,-2,0,
+Cl,35.5,-1,0,
+K,39,1,0,
+Ca,40,2,0,
+Sc,44,3,0,
+Ti,48,4,0,
+V,51,3,0,
+Cr,52.5,2,0,Weight reading approximate
+Mn,55,1,0,
+Fe,56,0,0,
+Co,58.6,0,0,Weight reading approximate
+Ni,58.8,0,0,Weight reading approximate
+Cu,63.5,-1,0,
+Zn,65,-2,0,
+Ga,70,-3,0,
+Ge,72,-4,0,
+As,75,-3,0,
+Se,79,-2,0,
+Br,80,-1,0,
+Rb,85,1,0,
+Sr,87.5,2,0,
+Y,90,3,0,
+Zr,90,4,0,Weight reading approximate; crowded chart label
+Nb,94,3,0,Historical label Niobium
+Mo,96,2,0,
+Ru,104.4,0,1,Weight reading approximate
+Rh,104.3,0,1,Weight reading approximate
+Pd,106,0,1,
+Ag,108,-1,0,
+Cd,112,-2,0,
+In,113,-3,0,
+Sn,118,-4,0,
+Sb,120,-3,0,
+Te,125,-2,0,
+I,127,-1,0,
+Cs,133,1,0,
+Ba,137,2,0,
+La,138,3,0,
+Ce,140,4,0,Crowded chart label; position/weight approximate
+Di,144,3,1,Didymium: historical mixture; weight reading approximate
+Er,162,-3,1,
+Yb,173,-4,0,
+Ta,182,3,1,
+W,184,2,0,
+Os,191.3,0,1,
+Ir,193,0,1,Weight reading approximate
+Pt,194,0,1,
+Au,196,-1,0,
+Hg,200,-2,0,
+Tl,204,-3,0,
+Pb,206,-4,0,
+Bi,209,-3,0,Weight reading approximate
+Th,232,4,1,
+U,240,2,1,
