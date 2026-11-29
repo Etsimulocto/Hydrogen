@@ -3,6 +3,7 @@
 using GLMakie, LinearAlgebra, Random, Printf, Dates
 
 const ROOT = @__DIR__
+include(joinpath(ROOT,"export_runs.jl"))
 include(joinpath(ROOT,"bond_geometry.jl"))
 const RECORDS = [split(line, ','; limit=5, keepempty=true) for line in readlines(joinpath(ROOT,"reynolds.csv"))[2:end]]
 const SYMBOLS = String[r[1] for r in RECORDS]
@@ -309,7 +310,8 @@ function main()
     on(_->report(),layout);on(_->report(),a.selection);on(_->report(),b.selection);on(_->report(),third.selection);report()
     on(savebtn.clicks) do _
         p,q=layout[]
-        path=joinpath(ROOT,"coordinates.csv")
+        run=new_export_run(ROOT)
+        path=export_path(run,"coordinates.csv")
         open(path,"w") do io
             println(io,"kind,label,x,y,z,layout")
             for (kind,names,arr) in [("element",SYMBOLS,p),("compound",first.(COMPOUNDS),q)]
@@ -322,13 +324,14 @@ function main()
     end
     on(logbtn.clicks) do _
         s=process_stats()
-        path=joinpath(ROOT,"diagnostics.csv")
+        run=new_export_run(ROOT)
+        path=export_path(run,"diagnostics.csv")
         header=!isfile(path)||filesize(path)==0
         open(path,"a") do io
             header && println(io,"timestamp,layout,working_set_bytes,peak_rss_bytes,julia_gc_live_bytes,system_free_bytes,element_count,visible_compounds")
             println(io,join([string(now()),mode.selection[],s.rss,s.peak,s.heap,Sys.free_memory(),N,showc.active[] ? length(subset[]) : 0],","))
         end
-        benchtext.text[]="Diagnostics appended to diagnostics.csv"
+        benchtext.text[]="Saved "*basename(path)
     end
     screen=display(fig)
     @async begin
