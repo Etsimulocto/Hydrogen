@@ -49,8 +49,9 @@ function score(p,rows)
     end
     mean(err)
 end
-function solve(seed;steps=1500)
-    p=normalize!(randn(MersenneTwister(seed),3,length(ACTIVE)))
+function solve(seed;steps=1500,dimensions=3)
+    dimensions>=2||throw(ArgumentError("At least two embedding dimensions required"))
+    p=normalize!(randn(MersenneTwister(seed),dimensions,length(ACTIVE)))
     start=copy(p)
     cost,g=lossgrad(p,FIT)
     for k in 1:steps
