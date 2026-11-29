@@ -1,3 +1,4 @@
 output/
 spiral/coordinates.csv
 spiral/diagnostics.csv
+spiral/angle_fit.csv
