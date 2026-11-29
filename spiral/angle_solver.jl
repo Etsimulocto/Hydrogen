@@ -89,10 +89,15 @@ function main()
             (r.p,SYMBOLS[ACTIVE])
         end
     end
-    positions=lift(d->pts(d[1]),dataset)
-    labels=lift(d->d[2],dataset)
-    scatter!(ax,positions,color=:white,markersize=11)
-    text!(ax,positions,text=labels,color=:white,fontsize=14,offset=(5,5))
+    originalvisible=lift(m->m=="Original 118 chart",mode.selection)
+    fittedvisible=lift(!,originalvisible)
+    positions=lift(result,mode.selection) do r,m
+        pts(m=="Random start" ? r.start : r.p)
+    end
+    scatter!(ax,positions,color=:white,markersize=11,visible=fittedvisible)
+    text!(ax,positions,text=SYMBOLS[ACTIVE],color=:white,fontsize=14,offset=(5,5),visible=fittedvisible)
+    scatter!(ax,pts(ORIGINAL),color=:white,markersize=7,visible=originalvisible)
+    text!(ax,pts(ORIGINAL),text=SYMBOLS,color=:white,fontsize=11,offset=(4,4),visible=originalvisible)
     edges=unique([minmax(i,j) for (a,b,c,_) in FIT for (i,j) in ((a,b),(b,c))])
     segments=lift(result,mode.selection) do r,m
         p=m=="Original 118 chart" ? ORIGINAL[:,ACTIVE] : m=="Random start" ? r.start : r.p
