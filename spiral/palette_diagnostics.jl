@@ -62,7 +62,8 @@ function write_csv_row(io,row)
     println(io,join(csvcell.(row),","))
 end
 function export_diagnostics(p,rows,mode)
-    path=joinpath(ROOT,"palette_constraint_errors.csv")
+    run=new_export_run(ROOT)
+    path=export_path(run,"palette_constraint_errors.csv")
     open(path,"w") do io
         write_csv_row(io,["a","b","c","molecule","split","reference_deg","map_deg","absolute_error_deg","model","source"])
         for r in rows
@@ -71,7 +72,7 @@ function export_diagnostics(p,rows,mode)
         end
     end
     near=proximity(p)
-    open(joinpath(ROOT,"palette_close_pairs.csv"),"w") do io
+    open(export_path(run,"palette_close_pairs.csv"),"w") do io
         write_csv_row(io,["a","b","distance_over_mean","threshold","model"])
         for (i,j,d) in near.close
             write_csv_row(io,[SYMBOLS[i],SYMBOLS[j],d,CLOSE_RATIO,mode])
@@ -90,12 +91,13 @@ function dimension_study(n;progress=(d,s)->nothing)
         best=candidates[argmin([r.cost for r in candidates])]
         push!(output,(d,n,best.seed,best.cost,score(best.p,FIT),score(best.p,HOLD),score(best.start,FIT),score(best.start,HOLD)))
     end
-    path=joinpath(ROOT,"palette_dimension_scores.csv")
+    run=new_export_run(ROOT)
+    path=export_path(run,"palette_dimension_scores.csv")
     open(path,"w") do io
         println(io,"dimensions,seeds,best_seed,cosine_loss,train_mae_deg,holdout_mae_deg,random_train_mae_deg,random_holdout_mae_deg")
         for row in output
             write_csv_row(io,collect(row))
         end
     end
-    output
+    (;scores=output,path)
 end
