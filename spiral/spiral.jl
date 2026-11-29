@@ -249,8 +249,8 @@ function main()
         p=layout[][1];i,j=INDEX[s],INDEX[t]
         products=[name for (name,parts) in COMPOUNDS if s!=t && all(x->x in first.(parts),(s,t))]
         v1=p[:,i]-p[:,j];v2=p[:,INDEX[u]]-p[:,j]
-        angle=norm(v1)*norm(v2)>1e-12 ? @sprintf("%.2f°",rad2deg(acos(clamp(dot(v1,v2)/(norm(v1)*norm(v2)),-1,1)))) : "undefined"
-        info.text[]="Pair: $s / $t\nMap distance: "*string(round(norm(v1),digits=5))*"\nMap angle $s–$t–$u: "*angle*"\nShared: "*join(products,", ")*"\nMap units, not physical bond geometry."
+        angle=norm(v1)*norm(v2)>1e-12 ? (@sprintf("%.2f°",rad2deg(acos(clamp(dot(v1,v2)/(norm(v1)*norm(v2)),-1,1))))) : "undefined"
+        info.text[]="Pair: $s / $t\nMap distance: "*string(round(norm(v1),digits=5))*"\nMap angle $(s)–$(t)–$(u): "*angle*"\nShared: "*join(products,", ")*"\nMap units, not physical bond geometry."
     end
     on(_->report(),layout);on(_->report(),a.selection);on(_->report(),b.selection);on(_->report(),third.selection);report()
     on(savebtn.clicks) do _
