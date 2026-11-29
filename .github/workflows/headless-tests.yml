@@ -1,0 +1,35 @@
+# Headless tests: everything that runs without GLMakie or a display.
+# GUI scripts (palette.jl, angle_solver.jl, spiral.jl) still need local runtime checks.
+name: headless-tests
+on:
+  push:
+  pull_request:
+jobs:
+  julia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.10'
+      - name: AngleCore
+        run: julia --startup-file=no spiral/test_core.jl
+      - name: Numbered export archive
+        run: julia --startup-file=no spiral/test_export_runs.jl
+      - name: Bond geometry
+        working-directory: spiral
+        run: julia --startup-file=no test_bond_geometry.jl
+      - name: Hydrogen radial solver
+        run: julia --startup-file=no runtests.jl
+      - name: Headless dimension study smoke run (seed table, frozen split)
+        run: julia --startup-file=no spiral/run_core.jl --dims 2,3 --seeds 2 --steps 50 --split spiral/splits/holdout_v1.csv
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: NIST importer parser
+        working-directory: spiral
+        run: python test_import_nist.py
