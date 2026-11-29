@@ -201,4 +201,6 @@ function main()
     end
     screen=display(fig);wait(screen)
 end
-main()
+if abspath(PROGRAM_FILE) == abspath(@__FILE__)
+    main()
+end
