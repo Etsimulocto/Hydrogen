@@ -2,6 +2,7 @@
 # Original ELEMENTS6 chart stays intact; no historical or mass coordinates in fitting.
 using GLMakie, LinearAlgebra, Random, Printf, Statistics
 const ROOT=@__DIR__
+include(joinpath(ROOT,"export_runs.jl"))
 const TABLE=[split(l,',') for l in readlines(joinpath(ROOT,"elements6_xyz.csv"))[2:end]]
 const SYMBOLS=String[r[2] for r in TABLE]
 const ORIGINAL=hcat([parse.(Float64,r[3:5]) for r in TABLE]...)
@@ -166,27 +167,29 @@ function main()
             try
                 e=ensemble(32)
                 result[]=e.best
-                open(joinpath(ROOT,"angle_seed_scores.csv"),"w") do io
+                run=new_export_run(ROOT)
+                open(export_path(run,"angle_seed_scores.csv"),"w") do io
                     println(io,"seed,cosine_loss,train_mae_deg,test_mae_deg,near_best")
                     for r in e.runs
                         println(io,join([r.seed,r.cost,score(r.p,FIT),score(r.p,HOLD),r.seed in [q.seed for q in e.near]],","))
                     end
                 end
-                open(joinpath(ROOT,"angle_pair_stability.csv"),"w") do io
+                open(export_path(run,"angle_pair_stability.csv"),"w") do io
                     println(io,"a,b,min_normalized_distance,max_normalized_distance,spread,near_best_runs")
                     for (i,(a,b)) in enumerate(e.pairs)
                         println(io,join([a,b,minimum(e.signatures[i,:]),maximum(e.signatures[i,:]),e.spreads[i],length(e.near)],","))
                     end
                 end
                 status.text[]=@sprintf("%d/32 near-best seeds | median pair-distance spread %.3f | %s",
-                    length(e.near),median(e.spreads),length(e.near)<2 ? "insufficient comparable runs" : "see angle_pair_stability.csv")
+                    length(e.near),median(e.spreads),length(e.near)<2 ? "insufficient comparable runs" : "see "*basename(run.dir))
             catch err
                 status.text[]="Ensemble error: "*sprint(showerror,err)
             end
         end
     end
     on(savebtn.clicks) do _
-        path=joinpath(ROOT,"angle_fit.csv")
+        run=new_export_run(ROOT)
+        path=export_path(run,"angle_fit.csv")
         open(path,"w") do io
             println(io,"symbol,x,y,z,seed,status")
             for (i,s) in enumerate(SYMBOLS)
