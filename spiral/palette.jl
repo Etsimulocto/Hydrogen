@@ -1,4 +1,4 @@
-# GOD'S PALETTE | shared construction environment | GUI prototype v0.1
+# GOD'S PALETTE | shared construction environment | GUI prototype v0.2
 # One model, multiple observation modes. No prescribed geometry.
 # Existing angle solver is shared; pending physics modules are explicitly unavailable.
 include(joinpath(@__DIR__,"angle_solver.jl"))
@@ -10,8 +10,9 @@ const BG=RGBf(0.045,0.055,0.075)
 const PANEL=RGBf(0.075,0.09,0.12)
 const ACTIVESET=Set(ACTIVE)
 const EDGE_IDS=unique([minmax(IDX[r[1]],IDX[r[2]]) for r in TRAIN] ∪ [minmax(IDX[r[2]],IDX[r[3]]) for r in TRAIN])
-const CHOICES=[join(r[1:3],"–")*" | "*r[5]*" ["*r[6]*"]" for r in VALID]
+const CHOICES=[string(i)*". "*join(r[1:3],"–")*" | "*r[5]*" ["*r[6]*"]" for (i,r) in enumerate(VALID)]
 const INSPECT_ROWS=Dict(zip(CHOICES,VALID))
+include(joinpath(@__DIR__,"palette_diagnostics.jl"))
 
 function whole_model(r,mode)
     if mode=="Original chart"
@@ -35,25 +36,29 @@ function palette_main()
     header=GridLayout(fig[1,1:3])
     Label(header[1,1],"GOD'S PALETTE",color=ACCENT,fontsize=24,halign=:left,tellwidth=false)
     Label(header[2,1],"SPIRAL FIELD MAP  /  SHARED CONSTRUCTION ENVIRONMENT",color=DIM,fontsize=11,halign=:left,tellwidth=false)
-    Label(header[1:2,2],"PROTOTYPE 0.1  |  "*basename(INPUT),color=INK,fontsize=13,halign=:right)
+    Label(header[1:2,2],"PROTOTYPE 0.2  |  "*basename(INPUT),color=INK,fontsize=13,halign=:right)
     left=GridLayout(fig[2,1])
     right=GridLayout(fig[2,3])
     Label(left[1,1],"01  /  MODEL & VIEWS",color=ACCENT,halign=:left)
     mode=Menu(left[2,1],options=["Angle fit","Random start","Original chart"],default="Angle fit",width=225)
-    lens=Menu(left[3,1],options=["Construction","Bonding","Data coverage"],default="Construction",width=225)
+    lens=Menu(left[3,1],options=["Construction","Bonding","Data coverage","Constraint heatmap","Relationship density","Close pairs"],default="Construction",width=225)
     camera=Menu(left[4,1],options=["Oblique","Top XY","Front XZ","Side YZ"],default="Oblique",width=225)
-    showlabels=Toggle(left[5,1],active=true,tellwidth=false)
-    Label(left[6,1],"Element labels",color=INK)
+    labelrow=GridLayout(left[5,1])
+    showlabels=Toggle(labelrow[1,1],active=true)
+    Label(labelrow[1,2],"Element labels",color=INK)
+    splitmenu=Menu(left[6,1],options=["All observations","train","test"],default="All observations",width=225)
     fitbtn=Button(left[7,1],label="Fit camera")
     Label(left[8,1],"02  /  CONSTRAINTS",color=ACCENT,halign=:left)
     Label(left[9,1],"● Angles: active solver input",color=INK,halign=:left)
-    Label(left[10,1],"○ Bond lengths: pending data\n○ Bond energies: pending data\n○ Charge / orbital states: pending\n○ Temperature / pressure: pending",color=DIM,halign=:left,fontsize=12)
+    focusmenu=Menu(left[10,1],options=["All elements","Selected element"],default="All elements",width=225)
     Label(left[11,1],"03  /  EXPERIMENT",color=ACCENT,halign=:left)
     runs=Menu(left[12,1],options=["1","8","32"],default="1",width=225)
     solvebtn=Button(left[13,1],label="SOLVE LAYOUT")
     exportbtn=Button(left[14,1],label="Export current fit")
     folderbtn=Button(left[15,1],label="Open data folder")
-    Label(left[16,1],"No spiral objective.\nViews do not alter coordinates.",color=DIM,fontsize=11,halign=:left)
+    dimbtn=Button(left[16,1],label="Compare dimensions 2–8")
+    diagbtn=Button(left[17,1],label="Export view diagnostics")
+    Label(left[18,1],"Filters affect views, not fitting.",color=DIM,fontsize=11,halign=:left)
     ax=Axis3(fig[2,2],title="CONSTRUCTION SPACE",titlecolor=INK,
         backgroundcolor=BG,aspect=:data,perspectiveness=0.0,
         xlabel="X",ylabel="Y",zlabel="Z",xlabelcolor=DIM,ylabelcolor=DIM,zlabelcolor=DIM,
@@ -68,9 +73,9 @@ function palette_main()
     hidedecorations!(angleax);hidespines!(angleax);limits!(angleax,-1.2,1.2,-0.2,1.2)
     rowsize!(right,7,Fixed(135))
     Label(right[8,1],"Gold: map angle  |  Cyan: reference",color=DIM,fontsize=11)
-    Label(right[9,1],"06  /  STATE ENVIRONMENT",color=ACCENT,halign=:left)
-    Label(right[10,1],"Temperature (K): not modeled\nPressure (Pa): not modeled\nCharge / phase: not modeled\n0 K reference: proposed hypothesis",color=DIM,fontsize=12,halign=:left)
-    Label(right[11,1],"State controls activate only when\ncondition-dependent data or a\nvalidated physical model exists.",color=DIM,fontsize=11,halign=:left)
+    Label(right[9,1],"06  /  GEOMETRY DIAGNOSTICS",color=ACCENT,halign=:left)
+    dinfo=Label(right[10,1],"",color=INK,fontsize=12,halign=:left,tellwidth=false)
+    Label(right[11,1],"Pending: lengths, energy, charge,\nthermal / pressure state models.",color=DIM,fontsize=11,halign=:left)
     footer=GridLayout(fig[3,1:3])
     # GridLayoutBase requires rows and columns to exist before sizing them.
     colsize!(fig.layout,1,Fixed(240))
@@ -82,19 +87,67 @@ function palette_main()
     result=Observable(solve(1))
     model=lift(whole_model,result,mode.selection)
     coords=lift(pts,model)
-    nodecolors=lift(lens.selection) do v
-        [v=="Data coverage" ? (i in ACTIVESET ? :cyan : :gray50) : :white for i in eachindex(SYMBOLS)]
+    filtered=lift(diagnostic_rows,splitmenu.selection,focusmenu.selection,element.selection)
+    prox=lift(proximity,model)
+    density=lift(filtered) do rows
+        [count(r->s in r[1:3],rows) for s in SYMBOLS]
     end
-    scatter!(ax,coords,color=nodecolors,markersize=8)
+    nodecolors=lift(lens.selection,prox,density) do v,n,counts
+        near=Set(k for (i,j,_) in n.close for k in (i,j))
+        [v=="Data coverage" ? (i in ACTIVESET ? :cyan : :gray50) :
+         v=="Close pairs" ? (i in near ? :red : :gray70) :
+         v=="Relationship density" ? (counts[i]>0 ? :cyan : :gray50) : :white for i in eachindex(SYMBOLS)]
+    end
+    nodesizes=lift(lens.selection,density) do v,counts
+        m=max(maximum(counts),1)
+        Float32[v=="Relationship density" ? 6+16*sqrt(x/m) : 8 for x in counts]
+    end
+    scatter!(ax,coords,color=nodecolors,markersize=nodesizes)
     labels=lift(mode.selection) do m
         [m=="Original chart" || i in ACTIVESET ? s : "" for (i,s) in enumerate(SYMBOLS)]
     end
     text!(ax,coords,text=labels,color=INK,fontsize=11,offset=(5,5),visible=showlabels.active)
     edgepts=lift(model) do p
-        Point3f[Point3f(p[:,k]...) for (i,j) in EDGE_IDS for k in (i,j)]
+        Point3f[Point3f(p[:,k]...) for (i,j) in ALL_EDGE_IDS for k in (i,j)]
     end
-    edgevis=lift(v->v!="Data coverage",lens.selection)
-    linesegments!(ax,edgepts,color=(:cyan,0.35),linewidth=1.2,visible=edgevis)
+    edgecolors=lift(model,filtered,lens.selection) do p,rows,v
+        errors=edge_errors(p,rows)
+        colors=RGBAf[]
+        for e in ALL_EDGE_IDS
+            col=if !haskey(errors,e) || v in ("Data coverage","Close pairs")
+                RGBAf(0,0,0,0)
+            elseif v=="Constraint heatmap"
+                x=errors[e]
+                !isfinite(x) ? RGBAf(.5,.5,.5,.8) : x<=HEAT_LOW ? RGBAf(.15,.9,.35,.9) :
+                    x<=HEAT_HIGH ? RGBAf(1,.72,.1,.9) : RGBAf(1,.2,.2,.9)
+            else
+                RGBAf(0,.85,.9,.32)
+            end
+            push!(colors,col,col)
+        end
+        colors
+    end
+    linesegments!(ax,edgepts,color=edgecolors,linewidth=2)
+    closepts=lift(model,prox) do p,n
+        Point3f[Point3f(p[:,k]...) for (i,j,_) in n.close for k in (i,j)]
+    end
+    closevis=lift(v->v=="Close pairs",lens.selection)
+    linesegments!(ax,closepts,color=:red,linewidth=3,visible=closevis)
+    function diagnose()
+        n=prox[];rows=filtered[];summary=context_summary(rows)
+        nearest=isnothing(n.nearest) ? "n/a" : begin
+            i,j,d=n.nearest
+            SYMBOLS[i]*"–"*SYMBOLS[j]*"  "*formatnum(d*100)*"% of mean"
+        end
+        dinfo.text[]="Visible observations: "*string(length(rows))*
+            "\nClosest: "*nearest*
+            "\nClose pairs (≤5% mean): "*string(length(n.close))*
+            "\nContext MAE floor: "*formatnum(summary.floor)*"°"*
+            "\nHeat: ≤5° green / ≤20° gold / >20° red"*
+            "\nWorst finite error per edge; gray = n/a."*
+            "\nDensity: marker size = observation count."
+    end
+    on(_->diagnose(),prox);on(_->diagnose(),filtered);diagnose()
     selected=lift(model,element.selection) do p,s
         Point3f[Point3f(p[:,IDX[s]]...)]
     end
@@ -181,6 +234,32 @@ function palette_main()
                 end
             catch e
                 status.text[]="Solve failed: "*sprint(showerror,e)
+            finally
+                busy[]=false
+            end
+        end
+    end
+    on(diagbtn.clicks) do _
+        try
+            path=export_diagnostics(model[],filtered[],mode.selection[])
+            status.text[]="Saved "*basename(path)*" and palette_close_pairs.csv"
+        catch e
+            status.text[]="Diagnostic export failed: "*sprint(showerror,e)
+        end
+    end
+    on(dimbtn.clicks) do _
+        busy[]&&return
+        busy[]=true
+        n=parse(Int,runs.selection[])
+        @async begin
+            try
+                scores=dimension_study(n;progress=(d,s)->begin
+                    status.text[]="Dimension $(d) / 8 | seed $(s) / $(n)"
+                    yield()
+                end)
+                status.text[]="Saved palette_dimension_scores.csv | 2–8D, $(n) seeds per dimension. Compare held-out MAE."
+            catch e
+                status.text[]="Dimension experiment failed: "*sprint(showerror,e)
             finally
                 busy[]=false
             end
