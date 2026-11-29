@@ -4,6 +4,7 @@ conservative request rate. Never overwrite the seed table. Keep source HTML,
 formula, descriptor, comments, and rejected rows for audit.
 """
 import argparse, csv, hashlib, json, re, time
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
@@ -31,16 +32,29 @@ class Tables(HTMLParser):
 def rows(html):
     parser=Tables(); parser.feed(html); return parser.rows
 
+class RateLimitStop(Exception): pass
+
 def fetch(url,key,delay,offline):
     CACHE.mkdir(exist_ok=True)
     path=CACHE/(key+".html")
     if path.exists(): return path.read_text(encoding="utf-8")
     if offline: raise FileNotFoundError(path)
-    time.sleep(delay)
-    with urlopen(Request(url,headers={"User-Agent":"SpiralFieldMapResearch/0.1 (public NIST geometry import)"}),timeout=30) as f:
-        html=f.read().decode(f.headers.get_content_charset() or "utf-8",errors="replace")
-    path.write_text(html,encoding="utf-8")
-    return html
+    for attempt in range(3):
+        time.sleep(delay)
+        try:
+            with urlopen(Request(url,headers={"User-Agent":"SpiralFieldMapResearch/0.2 (public NIST geometry import)"}),timeout=30) as f:
+                html=f.read().decode(f.headers.get_content_charset() or "utf-8",errors="replace")
+            path.write_text(html,encoding="utf-8")
+            return html
+        except HTTPError as e:
+            if e.code==429:
+                raise RateLimitStop("HTTP 429: stopping; respect Retry-After: "+str(e.headers.get("Retry-After","not supplied; wait before resuming"))) from e
+            if e.code not in (500,502,503,504) or attempt==2: raise
+            if e.headers.get("Retry-After"): raise RateLimitStop("Server requested pause: "+e.headers["Retry-After"]) from e
+            time.sleep(10*2**attempt)
+        except (URLError,TimeoutError):
+            if attempt==2: raise
+            time.sleep(10*2**attempt)
 
 def clean(s): return s.replace(",",";").replace("\n"," ").strip()
 def triple_key(r): return (min(r["a"],r["c"]),r["b"],max(r["a"],r["c"]))
@@ -63,10 +77,10 @@ def split_triples(records):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--limit",type=int,default=25,help="Maximum distinct angle pages this run; 0 means all")
-    ap.add_argument("--delay",type=float,default=1.5)
+    ap.add_argument("--delay",type=float,default=5.0)
     ap.add_argument("--offline",action="store_true")
     args=ap.parse_args()
-    if args.limit<0 or args.delay<1: ap.error("limit >= 0 and delay >= 1 second required")
+    if args.limit<0 or args.delay<5: ap.error("limit >= 0 and delay >= 5 seconds required")
     with (ROOT/"elements6_xyz.csv").open(encoding="utf-8",newline="") as f:
         elements={r["symbol"] for r in csv.DictReader(f)}
     index=fetch(BASE+"expangle1x.asp","index",args.delay,args.offline)
@@ -76,13 +90,22 @@ def main():
     # Prioritize distinct symbols, since repeated atoms cannot be represented by this model.
     keys.sort(key=lambda k:(len(set(DESC.fullmatch(k).groups()))!=3,k))
     if args.limit: keys=keys[:args.limit]
-    audit=[]; usable=[]; failures=[]; seen=set()
+    audit=[]; usable=[]; failures=[]; seen=set(); stopped=False; attempted=0; consecutive_failures=0
     for j,key in enumerate(keys,1):
+        attempted+=1
         url=BASE+"expangle2x.asp?"+urlencode({"all":0,"descript":key})
         try:
             table=rows(fetch(url,key,args.delay,args.offline))
+        except RateLimitStop as e:
+            failures.append({"descriptor":key,"error":str(e)}); print(e); stopped=True; break
         except Exception as e:
-            failures.append({"descriptor":key,"error":str(e)}); print(key,e); continue
+            failures.append({"descriptor":key,"error":str(e)}); print(key,e)
+            consecutive_failures+=1
+            if consecutive_failures>=3:
+                print("Three consecutive failed pages; stopping.")
+                stopped=True; break
+            continue
+        consecutive_failures=0
         a,b,c=DESC.fullmatch(key).groups()
         found=0
         for row in table:
@@ -100,6 +123,16 @@ def main():
             if not reason and name: usable.append(item)
         if not found: failures.append({"descriptor":key,"error":"No matching numeric rows"})
         print(f"{j}/{len(keys)} {key}: {found} records",flush=True)
+    # Preserve previously successful rows across partial runs.
+    out=ROOT/"angle_imported.csv"
+    prior=[]
+    if out.exists():
+        with out.open(encoding="utf-8-sig",newline="") as f: prior=list(csv.DictReader(f))
+    merged={}
+    for r in prior+usable:
+        key=(r["a"],r["b"],r["c"],float(r["angle_deg"]),r["molecule"],r["source"])
+        merged[key]=r
+    usable=list(merged.values())
     if not usable: raise RuntimeError("No usable distinct-element angles; previous import preserved")
     hold=split_triples(usable)
     out=ROOT/"angle_imported.csv"
@@ -108,7 +141,7 @@ def main():
         w=csv.DictWriter(f,fieldnames=["a","b","c","angle_deg","molecule","split","source"]);w.writeheader()
         w.writerows(usable)
     tmp.replace(out)
-    report=dict(pages_attempted=len(keys),failures=failures,records=audit,heldout_triples=sorted(hold))
+    report=dict(pages_attempted=attempted,stopped_early=stopped,failures=failures,records=audit,heldout_triples=sorted(hold))
     (ROOT/"angle_import_audit.json").write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     print(f"Saved {len(usable)} eligible rows; {len(hold)} held-out triple types; {len(failures)} failed pages.")
     print(out)
