@@ -1,0 +1,7 @@
+check,share
+random crystals farther than 10% from any other random batch,0.03
+random crystals farther than 10% from any real one,0.149
+real crystals farther than 10% from any random one,0.355
+map cells random batch 1 fills that batch 2 misses,0.341
+map cells random fills that real crystals miss,0.472
+map cells real crystals fill that random misses,0.694

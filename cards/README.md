@@ -134,6 +134,8 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Known families it finds:** corundum with hematite, eskolaite, karelianite and ilmenite; halite with bunsenite, alabandite and altaite; quartz with berlinite.
 - **Paths** (`data/structure_paths.csv`): 95 series where one paper measured one mineral at four or more heats or pressures. Median move is 0.13 on a map about 18 across; the big moves are changes of structure. Six are shown. Some large ones in the file come from disorder or a neighbor crossing the distance cut-off, so check before using.
 - **Bonding** (`bond_paths.py`): BF3 + NH3 and CO2 + OH-, relaxed with GFN2-xTB at fixed distances, angles weighted by bond order.
+- **Spiral check** (`structure_checks.py`, `data/structure_blur_test.csv`): between 60 and 130 degrees the single-angle curve is close to a growth spiral, but its growth per quarter turn moves between 1.33 and 1.48 as the blur goes from 3 to 22 degrees, with no trend toward 1.62. It is a product of the method. The placement of crystals holds up better: neighbors share symmetry 24% to 28% of the time at every blur.
+- **Space check** (`data/structure_space_test.csv`): 1,653 made-up crystals with real neighbor counts and minimum gaps but random directions. 36% of real crystals sit more than 10% of the map away from any random one; two random batches miss each other 3% of the time. 15% of the random ones land far from anything real. Random means geometry only: no energy or chemistry.
 - The curve of single angles is a product of the method. Which parts are crowded is data.
 
 ## Heat on the map
