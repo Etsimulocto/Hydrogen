@@ -193,8 +193,8 @@ for i in items:
         elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]
     elif i["kind"] == "m": k, what = INF[j][2], "comes apart"
     else: k, what = snaps(SMI[i["name"]]), "comes apart"
-    HW[j] = [None if w is None else round(w, 3), None if k is None else round(k), what, None if boil is None else round(boil)]
-for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11] and round(q[11]), "melts", q[12] and round(q[12])]
+    HW[j] = [None if w is None else round(w, 3), k, what, boil]
+for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11], "melts", q[12]]
 print("heat everything:", {l: (sum(N_[j]["layer"] == l for j in HW), sum(N_[j]["layer"] == l and v[1] is not None for j, v in HW.items())) for l in (3, 5, 6)}, "(all, limit known) | measured wobble:", sum(v[0] is not None for v in HW.values()))
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
 js = json.dumps(dict(I=INF, W=HW, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
