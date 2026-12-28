@@ -179,8 +179,9 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 Heat & squeeze opens on **Heat everything**: all elements, corners, molecules and crystals, or your own picks.
 
 - **Wobble:** `heat_all.py` reads the measured atom displacements in each crystal's own study (1,155 of 1,653 have them). It grows with the square root of temperature, and lighter things shake faster.
-- **Letting go:** elements at their melting and boiling points; crystals from `data/crystal_heat.csv` (rounded, typed in from general knowledge, not individually sourced; add a line to add one); molecules when the weakest bond would snap (a rough upper guess).
-- **Unknown:** 1,454 crystals have no melting point here. They stay gray and only shake.
+- **Letting go:** `data/melting.csv`, written by `build_melting.py` from the open `chemicals` package (CRC Handbook, Bradley open melting point set, NIST WebBook and others; every row names its source). Crystals match by recipe, so forms of one recipe share a number. `data/crystal_heat.csv` holds the ones that break down first, plus a few typed melting points; those are rounded and from general knowledge. Elements use their own points. A molecule also comes apart when its weakest bond would snap (a rough upper guess).
+- **Left out:** estimated values, boiling points from lists that mix in vacuum values, plastics (we only draw a short piece), and melting points that clash with the boiling point.
+- **Unknown:** crystals with no number stay gray and only shake.
 - **Tried and dropped:** the Lindemann rule (melts when wobble is about a tenth of the neighbor distance). On 57 crystals with known melting points it landed within 25% for 26% of them; guessing the middle value every time got 46%.
 
 ## Snap Lab: self-assembly

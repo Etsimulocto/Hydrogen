@@ -184,17 +184,22 @@ print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: su
 for b, t in BLD.items(): INF[at[b]] = [t]
 # ---- heat everything: [wobble in Å, lets go at K, what happens, boils at K]
 from heat_all import wobble, LIMIT, snaps
-SMI = {q.split("|")[0]: q.split("|")[1] for q in open(os.path.join(HERE, "data", "famous_list.txt"), encoding="utf-8").read().splitlines() if q and q[0] != "#"}; HW = {}
+SMI = {q.split("|")[0]: q.split("|")[1] for q in open(os.path.join(HERE, "data", "famous_list.txt"), encoding="utf-8").read().splitlines() if q and q[0] != "#"}; HW = {}; MP = rd("melting.csv").set_index("card_id"); HS_ = {"OPEN_NTBKM": "Bradley open melting point set", "CRC_ORG": "CRC Handbook", "CRC_INORG": "CRC Handbook", "WEBBOOK": "NIST WebBook", "COMMON_CHEMISTRY": "CAS Common Chemistry", "WIKIDATA": "Wikidata", "HEOS": "CoolProp equations of state", "YAWS": "Yaws handbook"}
 for i in items:
-    j = at[i["id"]]; w = None; k, what, boil = None, "", None
+    j = at[i["id"]]; w = snap = None; src = ""; k, what, boil = None, "", None; mp = MP.loc[i["id"]] if i["id"] in MP.index else None
     if i["kind"] == "c":
         w = wobble(db, int(i["id"][2:])); one = re.fullmatch(r"([A-Z][a-z]?)[\d.]*", i["f"].strip())
-        if i["name"] in LIMIT: k, what = LIMIT[i["name"]]
-        elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]
-    elif i["kind"] == "m": k, what = INF[j][2], "comes apart"
-    else: k, what = snaps(SMI[i["name"]]), "comes apart"
-    HW[j] = [None if w is None else round(w, 3), k, what, boil]
-for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11], "melts", q[12]]
+        if i["name"] in LIMIT: k, what = LIMIT[i["name"]]; src = "hand"
+        elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]; src = "element"
+        if mp is not None and what in ("", "melts") and src != "element": k, what, src = float(mp.melts_K), "melts", HS_[mp.melt_source]
+    else:
+        snap = INF[j][2] if i["kind"] == "m" else snaps(SMI[i["name"]])
+        if mp is not None:
+            k = float(mp.melts_K) if mp.melts_K not in ("", None) else None; boil = float(mp.boils_K) if mp.boils_K not in ("", None) else None; src = " and ".join(dict.fromkeys(HS_[q] for q in (mp.melt_source, mp.boil_source) if q)); what = "melts"
+            if k is None: k, boil, what = boil, None, "boils"
+        else: k, what = snap, "comes apart"
+    HW[j] = [None if w is None else round(w, 3), k, what, boil, None if snap is None else round(snap), src]
+for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11], "melts", q[12], None, "element"]
 print("heat everything:", {l: (sum(N_[j]["layer"] == l for j in HW), sum(N_[j]["layer"] == l and v[1] is not None for j, v in HW.items())) for l in (3, 5, 6)}, "(all, limit known) | measured wobble:", sum(v[0] is not None for v in HW.values()))
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
 js = json.dumps(dict(I=INF, W=HW, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
