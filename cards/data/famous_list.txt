@@ -62,7 +62,7 @@ Styrene|C=Cc1ccccc1|C8H8|stuff|The single link that Styrofoam is made from.
 Mothball crystal (camphor)|CC1(C)C2CCC1(C)C(=O)C2|C10H16O|stuff|Strong smell from the camphor tree, used in chest rubs.
 Pine smell (pinene)|CC1=CCC2CC1C2(C)C|C10H16|stuff|The smell of a pine forest.
 Cut grass smell|CC/C=C\CC=O|C6H10O|stuff|The smell of a fresh-mown lawn: a plant's injury signal.
-Rain smell (geosmin)|C[C@H]1CCC[C@@]2(C)CCCC[C@]12O|C12H22O|stuff|The smell of dirt after rain. Your nose can catch a few parts in a trillion.
+Rain smell (geosmin)|C[C@H]1CCC[C@@]2(C)CCCC[C@]12O|C12H22O|stuff|The smell of dirt after rain, and the heart of petrichor. Soil bacteria make it. Your nose can catch a few parts in a trillion.
 Rose smell (geraniol)|CC(C)=CCC/C(C)=C/CO|C10H18O|stuff|One of the main smells of roses.
 Lavender (linalool)|CC(C)=CCCC(C)(O)C=C|C10H18O|stuff|One of the main smells of lavender.
 Skunk spray|C/C=C/CS|C4H8S|stuff|One of the main stinks in skunk spray. Sulfur does it.
@@ -82,3 +82,7 @@ Kevlar|CC(=O)Nc1ccc(NC(=O)c2ccc(cc2)C(=O)NC)cc1|C17H17N3O3|plastic|A short piece
 Plexiglass (acrylic)|CC(C)(C(=O)OC)CC(C)(C)C(=O)OC|C11H20O4|plastic|A short piece of the chain.
 Rubber (isoprene chain)|C/C=C(C)\CC/C=C(C)\CC/C=C(C)\C|C15H26|plastic|A short piece of the chain. The bends let it curl up and spring back.
 Buckyball|c12c3c4c5c1c1c6c7c2c2c8c3c3c9c4c4c%10c5c5c1c1c6c6c%11c7c2c2c7c8c3c3c8c9c4c4c9c%10c5c5c1c1c6c6c%11c2c2c7c3c3c8c4c4c9c5c1c1c6c2c3c41|C60|stuff|Sixty carbons in the shape of a soccer ball.
+Plant oil (palmitic acid)|CCCCCCCCCCCCCCCC(=O)O|C16H32O2|stuff|A common oil in plants, and in palm oil and butter. Part of petrichor.
+Plant wax oil (stearic acid)|CCCCCCCCCCCCCCCCCC(=O)O|C18H36O2|stuff|A common oil in plants, also used in candles and soap. Part of petrichor.
+Musty earth smell (2-methylisoborneol)|CC1(C)C2CCC1(C)C(C)(O)C2|C11H20O|stuff|Soil bacteria make this one too. It can make tap water taste like dirt.
+Fresh soil smell (IPMP)|CC(C)c1nccnc1OC|C8H12N2O|stuff|Earthy, like raw potatoes and green peas. Your nose is very good at catching it.

@@ -123,7 +123,7 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 ## Famous molecules and the tour
 
-`python cards/build_famous.py --solve` (needs `pip install rdkit tblite ase`, about 3 minutes) makes 83 cards such as caffeine, aspirin and nylon.
+`python cards/build_famous.py --solve` (needs `pip install rdkit tblite ase`, about 3 minutes) makes 87 cards such as caffeine, aspirin and nylon.
 
 - **Told:** which atom joins which (`data/famous_list.txt`, typed by hand). Each recipe has to match a separately typed formula or it is left out. Left- and right-handed centers in the sugars, steroids, vitamins and drugs were checked against their standard names.
 - **Not told:** any angle or length. RDKit makes a rough start; GFN2-xTB, an approximate electron-wave method, relaxes it.
@@ -162,6 +162,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Heat & squeeze:** 36 heated and 42 squeezed crystals, one published series each, moved by one slider. Straight lines between measurements; where the space group changes, the jump is drawn halfway because the exact point was not measured. Twelve series are left out: the neighbor count changed without a symmetry change (our distance cut-off, or half-filled spots). 28 of the 78 turn less than 1 degree over their whole range. The "10 times bigger" switch changes only the view.
 - **Watch it move:** any one or two of 80 paths (36 heated, 42 squeezed, 2 calculated bonds). Two of the same kind share the real temperature or pressure; a dot waits, gray, where it was not measured. Dashed parts are changes of structure. "Degrees apart" is the angle between the two directions on the map.
 - **Info sheets:** every dot. Elements: bulk, electrons, corners, lab angles, core, where it shows up. Corners: angle range, bond lengths, partners. Crystals: weight mix, corners with bond lengths, shape family, box, density, conditions, paper. Molecules: weight mix, angles, weakest bond, source. Missing values are listed as missing.
+- **Mixes** (`data/blends.csv`): things made of several molecules, such as petrichor. They have no angles of their own, so the dot sits at the average direction of its parts and links to each one. Add a line to add a mix.
 - **3D pieces:** crystals show 30 to 46 atoms or fewer, walked outward along bonds from one atom at its measured positions (no hydrogen). Corners show one real example. Famous molecules show the calculated shape. The 525 lab molecules have angles only, so no model.
 - **Filters:** elements, number of neighbors, kind, and main angle (read from the 4 degree bars).
 

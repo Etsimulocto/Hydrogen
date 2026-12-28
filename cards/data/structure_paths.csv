@@ -1,8 +1,8 @@
 name,changes,low,high,steps,moved,straightness,corner,corner_from,corner_to,same_neighbors,source
-Miersite,pressure_GPa,0.0,11.1,6,12.15,1.0,,,,False,Physical Review B59 (1999) 750
-Nantokite,pressure_GPa,0.0,10.49,4,12.15,0.87,,,,False,Physical Review B50 (1994) 5868
+Miersite,pressure_GPa,0.0,11.1,6,12.16,1.0,,,,False,Physical Review B59 (1999) 750
+Nantokite,pressure_GPa,0.0,10.49,4,12.16,0.87,,,,False,Physical Review B50 (1994) 5868
 Cristobalite,temperature_K,301.15,583.15,10,7.17,0.85,O-2-Si,146.4,148.8,False,Zeitschrift fur Kristallographie 138 (1973) 274
-Barioperovskite,temperature_K,190.0,270.0,5,4.25,0.96,Ti-6-O,90.1,90.0,False,Journal of Physical Chemistry 97 (1993) 2368
+Barioperovskite,temperature_K,190.0,270.0,5,4.26,0.96,Ti-6-O,90.1,90.0,False,Journal of Physical Chemistry 97 (1993) 2368
 Ulvospinel,pressure_GPa,5.58,50.0,4,5.82,0.64,O-4-Fe/Ti,108.3,97.1,False,American Mineralogist 98 (2013) 736
 Wairakite,temperature_K,443.15,873.15,4,2.99,0.98,Al-4-O,112.8,112.2,False,European Journal of Mineralogy 15 (2003) 475
 Potassium,pressure_GPa,0.0,16.8,20,2.91,1.0,,,,False,Journal of Physics and Chemistry of Solids 47 (1986) 1067
@@ -11,7 +11,7 @@ Quartz,pressure_GPa,0.0,12.5,6,3.13,0.81,O-2-Si,143.6,124.2,True,Solid State Com
 Nitratine,temperature_K,293.15,563.15,7,3.49,0.7,O-3-N/Na,122.5,124.1,False,"Acta Crystallographica, Section B 28 (1972) 2700"
 Selenium,pressure_GPa,66.0,150.0,12,2.54,0.93,,,,False,Japanese Journal of Applied Physics 31 (1992) 1621
 Marshite,pressure_GPa,0.0,8.39,5,6.23,0.36,Cu-4-I,109.5,114.0,False,Physical Review B50 (1994) 5868
-Cristobalite,pressure_GPa,0.2,9.1,6,3.11,0.66,O-2-Si,145.0,127.7,True,Physics and Chemistry of Minerals 38 (2011) 517
+Cristobalite,pressure_GPa,0.2,9.1,6,3.12,0.66,O-2-Si,145.0,127.7,True,Physics and Chemistry of Minerals 38 (2011) 517
 Cristobalite II,pressure_GPa,3.5,10.1,4,1.96,0.98,O-2-Si,135.7,129.2,True,Physics and Chemistry of Minerals 38 (2011) 517
 Chlormayenite,temperature_K,293.0,1323.0,4,1.83,0.98,Ca-7-O,87.9,89.0,False,"Acta Crystallographica, Section B 63 (2007) 675"
 Alarsite,pressure_GPa,0.0,4.87,4,1.53,0.98,O-2-Al/As,135.2,127.7,True,Zeitschrift fur Kristallographie 194 (1991) 291
@@ -19,7 +19,7 @@ Cobalt,temperature_K,568.15,1460.15,8,1.43,1.0,Co-12-Co,90.0,90.0,True,Physical 
 Plattnerite,pressure_GPa,23.5,140.0,9,3.29,0.37,,,,False,American Mineralogist 99 (2014) 170
 Pyrope,temperature_K,96.7,972.9,20,0.86,0.89,Mg-8-O,93.6,93.1,False,American Mineralogist 96 (2011) 1593
 Fayalite,pressure_GPa,0.0,14.0,6,1.2,0.56,O-4-Fe/Si,106.6,107.6,False,Physica B 140 (1986) 333
-Selenium,pressure_GPa,2.58,8.64,6,1.04,0.56,Se-2-Se,104.8,106.5,True,Physical Review B16 (1977) 4404
+Selenium,pressure_GPa,2.58,8.64,6,1.05,0.56,Se-2-Se,104.8,106.5,True,Physical Review B16 (1977) 4404
 Eskolaite,pressure_GPa,0.0,70.4,13,0.57,0.99,O-4-Cr,107.2,109.0,True,American Mineralogist 97 (2012) 1764
 Calaverite,pressure_GPa,0.0,5.13,9,0.5,1.0,Te-3-Au,96.6,94.6,True,"Acta Crystallographica, Section B 49 (1993) 6"
 Rhodocrosite,pressure_GPa,0.0,46.79,39,2.81,0.18,O-3-C/Mn,120.4,107.1,False,American Mineralogist 100 (2015) 2625
@@ -29,7 +29,7 @@ Berthierite,pressure_GPa,0.0,7.41,7,0.42,0.8,Sb-3-S,96.8,94.1,True,The Canadian 
 Kosmochlor,pressure_GPa,2.1,40.2,5,0.37,0.79,O-4-Na/Si,108.4,103.8,True,Physics and Chemistry of Minerals 41 (2014) 695
 Bohmite,temperature_K,296.15,513.15,7,0.74,0.33,O-2-Al,103.9,97.7,True,Journal of Solid State Chemistry 159 (2001) 32
 Wulfingite,temperature_K,5.0,298.0,4,0.23,1.0,O-2-Zn,120.5,121.1,True,Zeitschrift fur Anorganische und Allgemeine Chemie 631 (2005) 1247
-Jadeite,pressure_GPa,1.9,21.5,6,0.24,0.88,O-3-Al/Na/Si,94.5,97.3,True,Physics and Chemistry of Minerals 41 (2014) 695
+Jadeite,pressure_GPa,1.9,21.5,6,0.25,0.88,O-3-Al/Na/Si,94.5,97.3,True,Physics and Chemistry of Minerals 41 (2014) 695
 Arsenoflorencite-(La),pressure_GPa,1.6,7.4,4,0.24,0.87,O-3-Al/La,93.6,91.6,True,Mineralogical Magazine 76 (2012) 975
 Powellite,pressure_GPa,0.0,5.71,7,0.26,0.65,Ca-8-O,88.6,90.1,True,Journal of Physics and Chemistry of Solids 46 (1985) 253
 Carbonate-fluorapatite,temperature_K,299.15,1473.15,4,0.16,0.99,Ca-9-O,88.9,90.7,True,Materials Science Forum 79 (1991) 809

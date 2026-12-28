@@ -62,7 +62,7 @@ Styrene,C8H8,stuff,1.4,16,"calculated, GFN2-xTB",C=Cc1ccccc1,The single link tha
 Mothball crystal (camphor),C10H16O,stuff,3.12,27,"calculated, GFN2-xTB",CC1(C)C2CCC1(C)C(=O)C2,"Strong smell from the camphor tree, used in chest rubs."
 Pine smell (pinene),C10H16,stuff,1.86,26,"calculated, GFN2-xTB",CC1=CCC2CC1C2(C)C,The smell of a pine forest.
 Cut grass smell,C6H10O,stuff,2.29,17,"calculated, GFN2-xTB",CC/C=C\CC=O,The smell of a fresh-mown lawn: a plant's injury signal.
-Rain smell (geosmin),C12H22O,stuff,1.16,35,"calculated, GFN2-xTB",C[C@H]1CCC[C@@]2(C)CCCC[C@]12O,The smell of dirt after rain. Your nose can catch a few parts in a trillion.
+Rain smell (geosmin),C12H22O,stuff,1.16,35,"calculated, GFN2-xTB",C[C@H]1CCC[C@@]2(C)CCCC[C@]12O,"The smell of dirt after rain, and the heart of petrichor. Soil bacteria make it. Your nose can catch a few parts in a trillion."
 Rose smell (geraniol),C10H18O,stuff,1.94,29,"calculated, GFN2-xTB",CC(C)=CCC/C(C)=C/CO,One of the main smells of roses.
 Lavender (linalool),C10H18O,stuff,1.7,29,"calculated, GFN2-xTB",CC(C)=CCCC(C)(O)C=C,One of the main smells of lavender.
 Skunk spray,C4H8S,stuff,2.31,13,"calculated, GFN2-xTB",C/C=C/CS,One of the main stinks in skunk spray. Sulfur does it.
@@ -82,3 +82,7 @@ Kevlar,C17H17N3O3,plastic,1.75,40,"calculated, GFN2-xTB",CC(=O)Nc1ccc(NC(=O)c2cc
 Plexiglass (acrylic),C11H20O4,plastic,1.55,35,"calculated, GFN2-xTB",CC(C)(C(=O)OC)CC(C)(C)C(=O)OC,A short piece of the chain.
 Rubber (isoprene chain),C15H26,plastic,1.85,41,"calculated, GFN2-xTB",C/C=C(C)\CC/C=C(C)\CC/C=C(C)\C,A short piece of the chain. The bends let it curl up and spring back.
 Buckyball,C60,stuff,0.51,60,"calculated, GFN2-xTB",c12c3c4c5c1c1c6c7c2c2c8c3c3c9c4c4c%10c5c5c1c1c6c6c%11c7c2c2c7c8c3c3c8c9c4c4c9c%10c5c5c1c1c6c6c%11c2c2c7c3c3c8c4c4c9c5c1c1c6c2c3c41,Sixty carbons in the shape of a soccer ball.
+Plant oil (palmitic acid),C16H32O2,stuff,1.24,50,"calculated, GFN2-xTB",CCCCCCCCCCCCCCCC(=O)O,"A common oil in plants, and in palm oil and butter. Part of petrichor."
+Plant wax oil (stearic acid),C18H36O2,stuff,1.3,56,"calculated, GFN2-xTB",CCCCCCCCCCCCCCCCCC(=O)O,"A common oil in plants, also used in candles and soap. Part of petrichor."
+Musty earth smell (2-methylisoborneol),C11H20O,stuff,2.72,32,"calculated, GFN2-xTB",CC1(C)C2CCC1(C)C(C)(O)C2,Soil bacteria make this one too. It can make tap water taste like dirt.
+Fresh soil smell (IPMP),C8H12N2O,stuff,1.37,23,"calculated, GFN2-xTB",CC(C)c1nccnc1OC,"Earthy, like raw potatoes and green peas. Your nose is very good at catching it."

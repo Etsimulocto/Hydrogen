@@ -56,6 +56,10 @@ for k, i in enumerate(items):
     P_ = composition(i["f"]); have = {i2[0] for i2 in i["sh"]}; par += [at["E-"+e] for e in P_ if e not in have and "E-"+e in at]
     lay = 6 if i["kind"] == "c" else 5; r = LR[6]+.42*(min(8, len(P_))-1) if lay == 6 else LR[5]+.22*math.log2(max(2, sum(P_.values())))
     x = L[k]; add(i["id"], i["name"], i["f"], lay, jitter(aim(X[k]), i["id"]), r, Y[k], x[6], par, x[9], x[10], x[11], x[3], x[12], [base+j for j in x[7]], [base+j for j in x[8]])
+# blends: things that are a mix of molecules. No angles of their own, so they sit at the average direction of their parts.
+BLD = {}
+for b in rd("blends.csv").itertuples():
+    q = [at[next(i["id"] for i in items if i["name"] == x)] for x in b.parts.split(";")]; add(b.id, b.name, "", 5, unit(sum(unit(N_[j]["p"]) for j in q)), 9.3, None, "", q, note=b.note, kind=4, also=b.also, sib=q); BLD[b.id] = b.story
 # haze: room for it, but random
 rng = np.random.default_rng(1)
 def rand(n, m):
@@ -177,7 +181,8 @@ sh_ = rd("shapes.csv"); sh_ = sh_[sh_.source.str.contains("CCCBDB")]; nn_ = lamb
 for x in E.itertuples():
     INF[at["E-"+x.symbol]] = [int(x.z), x.wave_shape, int(x.solved_closes), x.electrons, nn_(x.first_ionization_eV), nn_(x.electronegativity), nn_(x.electron_affinity_eV), x.charges, nn_(x.bond_radius_pm), nn_(x.outer_radius_pm), x.state, nn_(x.melts_K), nn_(x.boils_K), nn_(x.density_g_cm3), nn_(x.weight), nn_(x.commonest_mass_number), x.stable_forms, x.longest_half_life, str(x.found), [[q.bonds, float(q.typical_angle_deg), float(q.lowest_deg), float(q.highest_deg), int(float(q.measurements))] for q in sh_[sh_.symbol == x.symbol].itertuples()]]
 print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: sum(1 for n in N_ if n["layer"] == 6 and INF[at[n["id"]]][0] == k) for k in ("cubic", "hexagonal", "trigonal", "tetragonal", "orthorhombic", "monoclinic", "triclinic")})
+for b, t in BLD.items(): INF[at[b]] = [t]
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
-js = json.dumps(dict(I=INF, B=B_, S=HS, Q={i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
+js = json.dumps(dict(I=INF, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")
