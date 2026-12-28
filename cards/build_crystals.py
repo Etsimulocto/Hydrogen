@@ -54,8 +54,8 @@ def operation(t):
     return R, s
 SHIFT = np.array([(i, j, k) for i in (-1, 0, 1) for j in (-1, 0, 1) for k in (-1, 0, 1)])
 
-def corners(row, parts):
-    """Every distinct atom's bonded neighbours: (element, neighbour elements, angles)."""
+def corners(row, parts, linkers=False):
+    """Every distinct atom's bonded neighbours: (element, neighbour elements, count, angles, nearest). linkers=True adds the bends at oxygen-like atoms, using the same bonds."""
     names = json.loads(row["atoms_sites"]); n = len(names); E = [element(x, parts) for x in names]
     if None in E: return None, "atom label not understood"
     xyz = np.stack([numbers(row["atoms_"+q], n) for q in "xyz"], 1) if n else None
@@ -77,7 +77,7 @@ def corners(row, parts):
     if len(P) > 900: return None, "cell too large"
     P = np.array(P); allP = (P[None]+SHIFT[:, None]).reshape(-1, 3)@L; allE = np.array([E[i] for i in W]*27)
     head = [e for e in parts if e in PULL]; pull = PULL if head else {**PULL2}
-    res = []
+    res, reach, done = [], {}, set()
     for i in keep:
         e = E[i]; d = np.linalg.norm(allP-(xyz[i] % 1)@L, axis=1)
         ok = np.array([(x in pull and pull[x] < pull.get(e, 99)) for x in allE]); metal = not any(x in pull for x in parts) or len(set(E)-{"H"}) == 1
@@ -86,12 +86,21 @@ def corners(row, parts):
         ok &= d > .3
         lim = np.array([1.35*(RAD.get(e, 1.5)+RAD.get(x, 1.5)) for x in allE]); ok &= d < lim
         if ok.sum() < 2: continue
-        near = d[ok].min(); ok &= d <= near*(1.12 if metal else 1.2)
+        near = d[ok].min(); ok &= d <= near*(1.12 if metal else 1.2); reach[i] = d[ok].max()+1e-6; bondto = set(allE[ok]) if not metal else set()
+        reach[i, 'to'] = bondto
         v = allP[ok]-(xyz[i] % 1)@L
         if len(v) < 2 or len(v) > 16: continue
         u = v/np.linalg.norm(v, axis=1)[:, None]; g = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]
         if g.min() < 38: continue                   # half-filled spots too close together to both be real
-        res.append((e, sorted(set(allE[ok]), key=lambda x: pull.get(x, 99)), len(v), g, near))
+        res.append((e, sorted(set(map(str, allE[ok])), key=lambda x: (pull.get(x, 99), x)), len(v), g, near)); done.add(i)
+    if linkers:
+        S = np.array(W*27)
+        for i in keep:
+            if i in done: continue
+            d = np.linalg.norm(allP-(xyz[i] % 1)@L, axis=1); ok = np.array([j in reach and E[i] in reach[j, "to"] for j in S]) & (d > .3) & (d <= np.array([reach.get(j, 0) for j in S]))
+            if not 2 <= ok.sum() <= 16: continue
+            v = allP[ok]-(xyz[i] % 1)@L; u = v/np.linalg.norm(v, axis=1)[:, None]; g = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]
+            if g.min() >= 38: res.append((E[i], sorted(set(map(str, allE[ok]))), len(v), g, d[ok].min()))
     return res, ""
 
 def family(n, g):

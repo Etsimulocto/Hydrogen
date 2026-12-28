@@ -124,6 +124,18 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 
+## Structure map (test page)
+
+`python cards/build_angles.py` writes `angles/index.html`: 2,261 crystals and molecules placed by bonding angles alone.
+
+- **Blueprint:** each corner's angles become a smooth curve (9 degree smear), averaged over the corners. Crystals include bends at oxygen-like atoms. Elements, lengths and recipes are not used.
+- **Map:** PCA on the square roots of the blueprints; three axes keep 79% of the differences. A fixed formula, so new things drop in without moving old ones.
+- **Test** (`data/structure_test.csv`): share of a crystal's five nearest neighbors with the same space group, which was not used to build it. Angle map 27%, full blueprint 32%, live recipe map 10%, chance 2%. Symmetry limits which angles are possible, so the two are related; this shows the map is organized, not that angles cause symmetry.
+- **Known families it finds:** corundum with hematite, eskolaite, karelianite and ilmenite; halite with bunsenite, alabandite and altaite; quartz with berlinite.
+- **Paths** (`data/structure_paths.csv`): 95 series where one paper measured one mineral at four or more heats or pressures. Median move is 0.13 on a map about 18 across; the big moves are changes of structure. Six are shown. Some large ones in the file come from disorder or a neighbor crossing the distance cut-off, so check before using.
+- **Bonding** (`bond_paths.py`): BF3 + NH3 and CO2 + OH-, relaxed with GFN2-xTB at fixed distances, angles weighted by bond order.
+- The curve of single angles is a product of the method. Which parts are crowded is data.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
