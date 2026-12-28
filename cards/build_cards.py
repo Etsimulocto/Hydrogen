@@ -70,12 +70,7 @@ def atoms(f):
         elif c and len(stack) > 1:
             for k, v in stack.pop().items(): stack[-1][k] += v*int(m or 1)
     return dict(stack[0])
-# Average bond energies, kJ/mol, rounded textbook values: single, double, triple, aromatic
-BE = {k: dict(zip(("single", "double", "triple", "aromatic"), v)) for k, v in {
- "C-H": (413,), "H-N": (391,), "H-O": (463,), "H-S": (363,), "H-P": (322,), "H-Si": (318,), "B-H": (389,), "Ge-H": (288,), "C-C": (347, 614, 839, 518), "C-N": (305, 615, 891, 460), "C-O": (358, 745, 1072, 460),
- "C-F": (485,), "C-Cl": (339,), "Br-C": (276,), "C-I": (240,), "C-S": (272, 573, None, 420), "C-Si": (301,), "C-P": (264,), "B-C": (356,), "N-N": (163, 418, 945, 350), "N-O": (201, 607, None, 350), "F-N": (272,), "Cl-N": (200,),
- "O-O": (146, 498), "F-O": (190,), "Cl-O": (203,), "O-Si": (452,), "O-P": (335, 544), "O-S": (265, 523), "B-O": (536,), "F-S": (327,), "F-P": (490,), "F-Si": (565,), "B-F": (613,), "Cl-S": (253,), "Cl-P": (326,), "Cl-Si": (381,),
- "B-Cl": (456,), "S-S": (266,), "F-Xe": (130,), "F-Kr": (50,), "Cl-F": (253,), "Br-P": (264,), "B-B": (293,), "Si-Si": (222,), "Cl-Ge": (349,), "B-Br": (377,), "Br-Si": (310,), "Br-F": (237,)}.items()}
+from heat_all import BE
 def weakest(g):
     """Weakest bond in the listed angles, or None if any bond type is not in the table."""
     e = [BE.get("-".join(sorted((x, y))), {}).get(o) for q in g.itertuples() for x, y, o in ((q.a, q.b, q.bond_ab), (q.b, q.c, q.bond_bc))]

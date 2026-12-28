@@ -174,6 +174,15 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Small molecules:** `comes_apart_K_rough` in `molecules.csv` is the heat where the weakest listed bond would break about once a second, `k = 1e13 exp(-D/RT)`, with rounded average bond energies. Rough: many molecules have easier ways to break. 57 have a bond type with no energy in the table and stay faint.
 - **Big structures, cells and whole things:** `data/heat.csv`, rounded limits entered by hand and not individually sourced yet. Edit that file to change them.
 
+## Heat everything (layered map)
+
+Heat & squeeze opens on **Heat everything**: all elements, corners, molecules and crystals, or your own picks.
+
+- **Wobble:** `heat_all.py` reads the measured atom displacements in each crystal's own study (1,155 of 1,653 have them). It grows with the square root of temperature, and lighter things shake faster.
+- **Letting go:** elements at their melting and boiling points; crystals from `data/crystal_heat.csv` (rounded, typed in from general knowledge, not individually sourced; add a line to add one); molecules when the weakest bond would snap (a rough upper guess).
+- **Unknown:** 1,454 crystals have no melting point here. They stay gray and only shake.
+- **Tried and dropped:** the Lindemann rule (melts when wobble is about a tenth of the neighbor distance). On 57 crystals with known melting points it landed within 25% for 26% of them; guessing the middle value every time got 46%.
+
 ## Snap Lab: self-assembly
 
 Open `snap/index.html`. Loose C, H, N and O atoms drift, meet and bond. `snap/snap.js` is the engine.

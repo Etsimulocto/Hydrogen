@@ -182,7 +182,21 @@ for x in E.itertuples():
     INF[at["E-"+x.symbol]] = [int(x.z), x.wave_shape, int(x.solved_closes), x.electrons, nn_(x.first_ionization_eV), nn_(x.electronegativity), nn_(x.electron_affinity_eV), x.charges, nn_(x.bond_radius_pm), nn_(x.outer_radius_pm), x.state, nn_(x.melts_K), nn_(x.boils_K), nn_(x.density_g_cm3), nn_(x.weight), nn_(x.commonest_mass_number), x.stable_forms, x.longest_half_life, str(x.found), [[q.bonds, float(q.typical_angle_deg), float(q.lowest_deg), float(q.highest_deg), int(float(q.measurements))] for q in sh_[sh_.symbol == x.symbol].itertuples()]]
 print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: sum(1 for n in N_ if n["layer"] == 6 and INF[at[n["id"]]][0] == k) for k in ("cubic", "hexagonal", "trigonal", "tetragonal", "orthorhombic", "monoclinic", "triclinic")})
 for b, t in BLD.items(): INF[at[b]] = [t]
+# ---- heat everything: [wobble in Å, lets go at K, what happens, boils at K]
+from heat_all import wobble, LIMIT, snaps
+SMI = {q.split("|")[0]: q.split("|")[1] for q in open(os.path.join(HERE, "data", "famous_list.txt"), encoding="utf-8").read().splitlines() if q and q[0] != "#"}; HW = {}
+for i in items:
+    j = at[i["id"]]; w = None; k, what, boil = None, "", None
+    if i["kind"] == "c":
+        w = wobble(db, int(i["id"][2:])); one = re.fullmatch(r"([A-Z][a-z]?)[\d.]*", i["f"].strip())
+        if i["name"] in LIMIT: k, what = LIMIT[i["name"]]
+        elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]
+    elif i["kind"] == "m": k, what = INF[j][2], "comes apart"
+    else: k, what = snaps(SMI[i["name"]]), "comes apart"
+    HW[j] = [None if w is None else round(w, 3), None if k is None else round(k), what, None if boil is None else round(boil)]
+for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11] and round(q[11]), "melts", q[12] and round(q[12])]
+print("heat everything:", {l: (sum(N_[j]["layer"] == l for j in HW), sum(N_[j]["layer"] == l and v[1] is not None for j, v in HW.items())) for l in (3, 5, 6)}, "(all, limit known) | measured wobble:", sum(v[0] is not None for v in HW.values()))
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
-js = json.dumps(dict(I=INF, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
+js = json.dumps(dict(I=INF, W=HW, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")
