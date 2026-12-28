@@ -1,0 +1,76 @@
+"""The layered structure map: distance from the center is the layer, direction is the blueprint.
+
+  python cards/build_layers.py [amcsd_cif1.db]
+
+Uses everything build_angles.py makes. Direction = the 3D angle map seen from its middle (medians removed, axes evened): one fixed formula.
+Corners point along the average of all their measured angles, elements along the average of their corners.
+Haze = made-up crystals with real neighbor counts and gaps but random directions. Writes data/layer_map.csv and layers/index.html.
+"""
+from build_angles import *
+import hashlib
+MED, STD = np.median(Y, 0), Y.std(0); unit = lambda v: v/np.linalg.norm(v); aim = lambda b: unit((place(b)-MED)/STD)
+LR = [0, 1.2, 2.1, 3.6, 6.0, 8.2, 11.0]; N_ = []; at = {}; PER = lambda z: next(i for i, v in enumerate([2, 10, 18, 36, 54, 86, 118]) if v >= z)
+def add(id, name, f, layer, d, r, cloud, z="", par=(), cr=(), src="", note="", kind=3, also="", nn=(), sib=()):
+    at[id] = len(N_); N_.append(dict(id=id, name=name, f=f, layer=layer, p=np.asarray(d, float)*r, cloud=cloud, z=z, par=list(par), cr=list(cr), src=src, note=note, kind=kind, also=also, nn=list(nn), sib=list(sib)))
+def spread(D, gap, it=300):
+    """Push overlapping neighbors apart on the sphere, just enough to see them."""
+    H, D = D.copy(), D.copy()
+    for _ in range(it):
+        v = D[:, None]-D[None]; l = np.linalg.norm(v, axis=2)+1e-6; w = np.clip(gap-l, 0, None)/l; np.fill_diagonal(w, 0); D = D+.3*(v*w[..., None]).sum(1)+.04*(H-D); D /= np.linalg.norm(D, axis=1)[:, None]
+    return D
+hsh = lambda s, k: int(hashlib.md5(f"{s}{k}".encode()).hexdigest()[:8], 16)/2**32
+def jitter(d, s):                                  # exact twins would hide each other: a fixed nudge of up to one degree, from the name
+    a = unit(np.cross(d, [.3, 1, .2])); b = np.cross(d, a); t, r = 2*math.pi*hsh(s, 1), .018*math.sqrt(hsh(s, 2)); return unit(d+r*(math.cos(t)*a+math.sin(t)*b))
+# corners seen in crystals and calculated molecules
+C = defaultdict(list)
+for i in items:
+    for e, n, nb, g in i["sh"]:
+        if n: C[e, n].append((g, nb))
+C = {k: v for k, v in C.items() if len(v) > 1}; cb = {k: np.sqrt(np.mean([curve(g) for g, _ in v], 0)) for k, v in C.items()}
+E = rd("elements.csv"); EB = {}
+for s in E.symbol:
+    ks = [k for k in cb if k[0] == s]; one = [curve(q) for i in items for e, n, nb, q in i["sh"] if e == s and (e, n) not in cb]
+    w = [(len(C[k]), cb[k]**2) for k in ks]+[(1, q) for q in one]
+    if w: EB[s] = np.sqrt(sum(a*b for a, b in w)/sum(a for a, _ in w))
+eD = dict(zip(EB, spread(np.array([aim(b) for b in EB.values()]), .3))); cK = list(cb); cD = dict(zip(cK, spread(np.array([aim(cb[k]) for k in cK]), .085)))
+O = np.zeros(3); none = [s for s in E.symbol if s not in EB]
+add("ZERO", "Zero point", "", 0, O, 0, None, note="Everything on this map grows out of here.")
+for k, (i, n) in enumerate((("u", "Up quark"), ("d", "Down quark"), ("e", "Electron"))): add(i, n, "", 1, unit([math.cos(k*2.094), .2, math.sin(k*2.094)]), LR[1], None, par=[0], note="No angles down here. Placed evenly, by hand.")
+for k, (i, n) in enumerate((("p", "Proton"), ("n", "Neutron"))): add("N-"+i, n, "", 2, unit([math.cos(k*3.14+.5), -.2, math.sin(k*3.14+.5)]), LR[2], None, par=[at["u"], at["d"]], note="No angles down here. Placed evenly, by hand.")
+for r in E.itertuples():
+    s, z = r.symbol, int(r.z); par = [at["N-p"], at["e"]]+([at["N-n"]] if z > 1 else [])
+    if s in EB: add("E-"+s, r.name if isinstance(r.name, str) else s, s, 3, eD[s], LR[3]+.17*PER(z), place(EB[s]), code(EB[s]), par, note="Points along the average of every corner it makes here.")
+    else: k = none.index(s); a = 2*math.pi*k/len(none); add("E-"+s, r.name if isinstance(r.name, str) else s, s, 3, unit([.42*math.cos(a), -1, .42*math.sin(a)]), LR[3]+.17*PER(z), None, "", par, note="No angles for this one in our data, so it waits in a ring at the bottom.")
+nm = dict(zip(E.symbol, E.name))
+for k in cK:
+    e, n = k; q = np.concatenate([g for g, _ in C[k]]); q = q[q < 135] if n == 6 and (q < 135).any() else q
+    add(f"K-{e}-{n}", f"{nm[e]}, {n} neighbors", "", 4, cD[k], LR[4]+.05*min(n, 12), place(cb[k]), code(cb[k]), [at["E-"+e]], note=f"Seen in {len(C[k])} things on this map. Typical angle {np.median(q):.1f}°.", src="Average of its measured and calculated corners")
+base = len(N_)
+for k, i in enumerate(items):
+    par, seen = [], {}
+    for e, n, nb, g in i["sh"]:
+        j = at.get(f"K-{e}-{n}")
+        if j is None:
+            o = [q for q in cK if q[0] == e]; j = at[f"K-{e}-{min(o, key=lambda q: np.linalg.norm(cb[q]**2-curve(g)))[1]}"] if o and not n else at["E-"+e]
+        if j not in par: par.append(j)
+    P_ = composition(i["f"]); have = {i2[0] for i2 in i["sh"]}; par += [at["E-"+e] for e in P_ if e not in have and "E-"+e in at]
+    lay = 6 if i["kind"] == "c" else 5; r = LR[6]+.42*(min(8, len(P_))-1) if lay == 6 else LR[5]+.22*math.log2(max(2, sum(P_.values())))
+    x = L[k]; add(i["id"], i["name"], i["f"], lay, jitter(aim(X[k]), i["id"]), r, Y[k], x[6], par, x[9], x[10], x[11], x[3], x[12], [base+j for j in x[7]], [base+j for j in x[8]])
+# haze: room for it, but random
+rng = np.random.default_rng(1)
+def rand(n, m):
+    while True:
+        m *= .995; P = []
+        for _ in range(4000):
+            v = rng.normal(size=3); v /= np.linalg.norm(v)
+            if all(np.degrees(np.arccos(np.clip(v@u, -1, 1))) >= m for u in P): P.append(v)
+            if len(P) == n: P = np.array(P); return np.degrees(np.arccos(np.clip(P@P.T, -1, 1)))[np.triu_indices(n, 1)]
+hz = []
+for t in range(2):
+    for i in items:
+        if i["kind"] == "c": hz.append(aim(blueprint([rand(s[1], min(60 if s[1] < 9 else 45, float(np.min(s[3])))) for s in i["sh"]]))*(LR[6]+.42*(min(8, len(composition(i["f"])))-1)))
+D6 = np.array([unit(n["p"]) for n in N_ if n["layer"] == 6]); s3 = share(D6); print("neighbors sharing symmetry with layers:", round(s3, 3), "|", {l: sum(n["layer"] == l for n in N_) for l in range(7)}, "| no angle data:", " ".join(none))
+fam = lambda q: rnd(aim(np.sqrt(curve([q])))); PP = [{**p, "s": [[s[0], *rnd(unit((np.array(s[1:4])-MED)/STD)), s[4], s[5], *s[1:4]] for s in p["s"]]} for p in J]
+js = json.dumps(dict(L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=PP, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
+pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
+page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")

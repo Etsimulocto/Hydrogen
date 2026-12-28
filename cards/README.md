@@ -138,6 +138,16 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Space check** (`data/structure_space_test.csv`): 1,653 made-up crystals with real neighbor counts and minimum gaps but random directions. 36% of real crystals sit more than 10% of the map away from any random one; two random batches miss each other 3% of the time. 15% of the random ones land far from anything real. Random means geometry only: no energy or chemistry.
 - The curve of single angles is a product of the method. Which parts are crowded is data.
 
+## Layered structure map (test page)
+
+`python cards/build_layers.py` writes `layers/index.html`. Distance from the center is the layer (zero point, quarks and electrons, nucleons, elements, corners, molecules, crystals); direction is the blueprint from the angle map above.
+
+- **Aim:** a corner (an element with a set number of neighbors) points along the average of every time it was seen; an element points along the average of its corners. 35 elements have no angles in the data and wait in a ring at the bottom. Quarks, electron and nucleons are placed by hand.
+- **Cost of the layers:** neighbors sharing symmetry drops from 27% (cloud) to 23%; chance is 2%.
+- **Haze:** 3,306 made-up crystals with real neighbor counts and gaps but random directions. Room only; stability not checked.
+- **Adjustments for seeing:** elements and corners are pushed apart where they overlap; molecules and crystals get a fixed nudge of up to 1 degree.
+- Stops at layer 6: there are no measured angles for cells or whole things.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
