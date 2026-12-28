@@ -33,6 +33,14 @@ Everything grows out of one zero point. Distance is the layer, direction is the 
 4. Report what a moving thing passes on the way.
 5. Rerun every test with one button.
 
+## Controls (agreed 28 December)
+
+- Every slider says what it is: measured, calculated, or just the view.
+- Built in the test page, to carry over: corner builder, filters, free camera.
+- Next: one heat or pressure slider for everything that has measurements; the rest stays gray, never guessed.
+- Math knobs such as the blur go in a separate lab drawer. Anything that vanishes when they turn was not nature.
+- Reactions as paths: run many real and fake ones and see if real ones share stops.
+
 ## Build order
 
 1. Database and frozen formula, checked against this Python version dot for dot.

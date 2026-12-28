@@ -70,7 +70,23 @@ for t in range(2):
     for i in items:
         if i["kind"] == "c": hz.append(aim(blueprint([rand(s[1], min(60 if s[1] < 9 else 45, float(np.min(s[3])))) for s in i["sh"]]))*(LR[6]+.42*(min(8, len(composition(i["f"])))-1)))
 D6 = np.array([unit(n["p"]) for n in N_ if n["layer"] == 6]); s3 = share(D6); print("neighbors sharing symmetry with layers:", round(s3, 3), "|", {l: sum(n["layer"] == l for n in N_) for l in range(7)}, "| no angle data:", " ".join(none))
+# ---- for the corner builder: the placing formula, finer blueprints, and every distinct real corner
+C36 = "0123456789abcdefghijklmnopqrstuvwxyz"
+def fine(b): v = np.sqrt((b**2)[::2]/(b**2)[::2].sum()); return v
+def code2(v): return "".join(C36[q//36]+C36[q % 36] for q in np.minimum(1295, np.round(v/.7*1295)).astype(int))
+reps, rv, rn, rmin = [], np.zeros((0, 36)), np.zeros(0, int), []
+for k, i in sorted(enumerate(items), key=lambda q: (not q[1]["note"], q[1]["kind"] != "c", q[0])):      # things people know stand for their look-alikes
+    for e, n, nb, g in i["sh"]:
+        if not n: continue
+        v = fine(np.sqrt(curve(g))); same_n = rv[rn == n]; rmin.append((n, float(np.min(g))))
+        if len(same_n) and np.linalg.norm(same_n-v, axis=1).min() < .03: continue
+        rv = np.vstack([rv, v]); rn = np.append(rn, n); reps.append([base+k, e, int(n), code2(v)])
+FX = np.array([fine(x) for x in X]); sig = lambda a: [float(f"{x:.5g}") for x in np.ravel(a)]
+B_ = dict(m=sig(pca.mean_), c=[sig(q*SC) for q in pca.components_], med=sig(MED), std=sig(STD), z=[code2(v) for v in FX], k=reps)
+# how close is close? the usual gap from a random corner to its nearest real one
+rr = np.random.default_rng(5); gaps = {n: np.percentile([np.linalg.norm(rv[rn == n]-fine(np.sqrt(curve(rand(n, 60 if n < 9 else 50)))), axis=1).min() for _ in range(200)], [10, 25, 50]).round(3).tolist() for n in (3, 4, 5, 6, 8)} if "--look" in sys.argv else None
+if gaps: print("distinct corners", len(reps), {int(n): int((rn == n).sum()) for n in sorted(set(rn))}, "| random corner to nearest real one, 10/25/50%:", gaps, "| smallest real gap between neighbors, 1% and 5%:", np.percentile([q for _, q in rmin], [1, 5]).round(1))
 fam = lambda q: rnd(aim(np.sqrt(curve([q])))); PP = [{**p, "s": [[s[0], *rnd(unit((np.array(s[1:4])-MED)/STD)), s[4], s[5], *s[1:4]] for s in p["s"]]} for p in J]
-js = json.dumps(dict(L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=PP, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
+js = json.dumps(dict(B=B_, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=PP, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")

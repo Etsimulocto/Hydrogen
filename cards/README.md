@@ -155,6 +155,9 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Haze:** 3,306 made-up crystals with real neighbor counts and gaps but random directions. Room only; stability not checked.
 - **Adjustments for seeing:** elements and corners are pushed apart where they overlap; molecules and crystals get a fixed nudge of up to 1 degree.
 - Stops at layer 6: there are no measured angles for cells or whole things.
+- **Getting around:** zoom goes to the pointer, right-drag or two fingers slide, W A S D Q E fly, tapping a picked dot flies to it.
+- **Build a corner:** runs the same placing formula in the page (checked against this Python version to 0.006 on a unit sphere). A corner is compared with 2,558 distinct real corners that have the same number of neighbors; with a bend added, it is compared with whole things. Under 0.05 reads "real", under 0.1 "close". Random four-neighbor corners pass 0.1 about one time in ten, but random eight-neighbor ones do more than half the time, so "close" means little when there are many neighbors. Angles only, no stability.
+- **Filters:** elements, number of neighbors, kind, and main angle (read from the 4 degree bars).
 
 **What a path passes** (`path_neighbors.py`): as hydroxide joins carbon dioxide, the carbon's angle mix passes tungstite (163 degrees), cristobalite (147), then berlinite and quartz (143, bond 53% formed), and ends by flat three-way molecules such as nitryl chloride. Gap to quartz 0.05, against 0.57 for two random things. This is a match of angle mixes, not of chemistry: quartz gets its mix from two kinds of corner, silicon and oxygen, while here one carbon has all of it. It has not been tested against chance yet.
 
