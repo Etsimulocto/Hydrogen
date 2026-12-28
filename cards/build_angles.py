@@ -91,7 +91,7 @@ for (k, w), l in G.items():
     V = sorted(pts); B = np.array([blueprint([x[3] for x in pts[v][1]]) for v in V]); q = np.array([place(b) for b in B]); st = np.linalg.norm(np.diff(q, axis=0), axis=1); go = np.linalg.norm(q[-1]-q[0])
     # the corner that changes most, among corners present all the way through
     best = None; key = lambda x: (x[0], x[2], "/".join(x[1]))
-    for c in {key(x) for x in pts[V[0]][1]}:
+    for c in sorted({key(x) for x in pts[V[0]][1]}):
         m = [[np.median(np.concatenate([x[3][x[3] < 135] if x[2] == 6 and (x[3] < 135).any() else x[3] for x in pts[v][1] if key(x) == c])) if any(key(x) == c for x in pts[v][1]) else None for v in V]][0]
         if None not in m and (best is None or abs(m[-1]-m[0]) > abs(best[1][-1]-best[1][0])): best = (c, [round(float(x), 1) for x in m])
     paths.append(dict(name=k[0], kind=w, source=f"{k[1]} {k[2]} ({k[3]}) {k[4]}", V=V, q=q, B=B, cs=[pts[v][1] for v in V], moved=go, straight=go/max(st.sum(), 1e-9), corner=best, same=len({tuple(sorted(key(x) for x in pts[v][1])) for v in V}) == 1, sg=[pts[v][0]["hm_notation"].split("%")[0].strip() for v in V]))
