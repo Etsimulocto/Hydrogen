@@ -3,7 +3,7 @@
    (median of the measured angles in cards/data/shapes.csv), and average bond energies (textbook).
    Not told: any molecule, ring size or formula.
    Toy limits: all atoms weigh the same, reaction barriers are ignored, no charges or hydrogen bonds. */
-(function (root) {
+const factory = function (root) {
 const EL = { H: { slots: 1, r: .31 }, C: { slots: 4, r: .73 }, N: { slots: 3, r: .71 }, O: { slots: 2, r: .66 } };
 const ANG = { C: { ss: 110.3, ds: 122.5, dd: 179.75, st: 180 }, N: { ss: 111, ds: 112.94, dd: 180, st: 180 }, O: { ss: 108.5, ds: 118, dd: 180, st: 180 } };
 // average bond energies, kJ/mol, for single, double, triple
@@ -77,4 +77,7 @@ function lab(opt) {
   return L;
 }
 root.Snap = { lab, EL, ANG };
-})(typeof module !== 'undefined' ? module.exports : window);
+};
+const place = typeof module !== 'undefined' ? module.exports : window;
+factory(place);
+place.Snap.source = factory.toString();   // lets a page run the engine in a background worker

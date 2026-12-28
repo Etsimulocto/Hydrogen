@@ -45,34 +45,46 @@ const NAME={H2O:'Water',H2:'Hydrogen gas',O2:'Oxygen gas',N2:'Nitrogen gas',CO2:
 const KITS={'Four of life':{C:22,H:56,N:10,O:20},'Water':{H:80,O:40},'Rings':{C:60,H:60},'Ammonia':{N:26,H:78},'Fire':{C:14,H:56,O:56}};
 const RULE={'Real':0,'All 90°':90,'All 140°':140};
 const COL={H:[243,247,255],C:[122,132,153],N:[77,163,255],O:[255,90,90]},RC={3:'#FFD93D',4:'#FFD93D',5:'#00F6D6',6:'#00F6D6'};
-let kit='Four of life',rule='Real',L,run=!calm,sel=null,yaw=.4,tilt=.25,zm=1,seed=(Date.now()%99991)+1;
+let kit='Four of life',rule='Real',run=!calm,sel=null,yaw=.4,tilt=.25,zm=1,seed=(Date.now()%99991)+1,job=0,S0=null,born=0;
+// The engine runs in a background worker, so heavy math cannot freeze the page.
+const bg=`(${Snap.source})(self);let L=null,run=false,job=0,cen=0;
+const info=()=>{const mol=L.molecules().map(m=>({m,f:L.formula(m),o:m.reduce((s,i)=>{let u=0;for(const w of L.nb[i].values())u+=w;return s+Snap.EL[L.A[i]].slots-u},0)}));return{mol,rings:L.rings()}};
+const send=full=>{const B=[];for(let i=0;i<L.n;i++)for(const[j,o]of L.nb[i])if(j>i)B.push(i,j,o);postMessage({job,A:L.A,size:L.size,P:Float32Array.from(L.P),B,...(full?info():{})})};
+const loop=()=>{if(run&&L){const e=performance.now()+16;let k=0;do L.step();while(++k<60&&performance.now()<e);const now=performance.now(),f=now-cen>500;if(f)cen=now;send(f)}setTimeout(loop,24)};loop();
+onmessage=({data:d})=>{if(d.opt){L=Snap.lab(d.opt);job=d.job;for(let i=0;i<(d.pre||0);i++)L.step();send(true)}if('run'in d)run=d.run;if(d.T&&L)L.T=d.T}`;
+const wk=new Worker(URL.createObjectURL(new Blob([bg],{type:'text/javascript'})));
+wk.onerror=()=>{$('sum').textContent='The simulator could not start in this browser.'};
+wk.onmessage=({data:d})=>{if(d.job!=job)return;S0={...S0,...d};if(d.mol)count();dirty=1};
+let dirty=1;
+const setRun=v=>{run=v;born=performance.now();$('play').textContent=v?'Pause':'Play';wk.postMessage({run:v})};
 const spr={};for(const e in COL){const s=document.createElement('canvas');s.width=s.height=64;const x=s.getContext('2d'),[r,g,b]=COL[e],G=x.createRadialGradient(24,22,3,32,32,31);G.addColorStop(0,'#fff');G.addColorStop(.25,`rgb(${r},${g},${b})`);G.addColorStop(1,`rgb(${r*.32|0},${g*.32|0},${b*.36|0})`);x.fillStyle=G;x.beginPath();x.arc(32,32,31,0,7);x.fill();spr[e]=s}
-const reset=()=>{seed=seed*48271%2147483647;L=Snap.lab({mix:KITS[kit],seed,T:+$('heat').value,angle:RULE[rule]});sel=null;if(!run)for(let i=0;i<25000;i++)L.step();count()};
+const reset=()=>{seed=seed*48271%2147483647;sel=null;S0=null;job++;born=performance.now();wk.postMessage({job,run,pre:run?0:25000,opt:{mix:KITS[kit],seed,T:+$('heat').value,angle:RULE[rule]}})};
 const sub=f=>f.replace(/\d+/g,'<sub>$&</sub>');
-const count=()=>{const m=new Map();let loose=0;for(const q of L.molecules()){if(q.length==1){loose++;continue}const f=L.formula(q),o=q.reduce((s,i)=>{let u=0;for(const w of L.nb[i].values())u+=w;return s+Snap.EL[L.A[i]].slots-u},0),k=f+(o?'*':'');const e=m.get(k)||{f,o,n:0};e.n++;m.set(k,e)}
-const A=[...m].sort((a,b)=>!!a[1].o-!!b[1].o||b[1].n-a[1].n||a[1].f.length-b[1].f.length),done=A.filter(a=>!a[1].o),r=L.rings();
+const count=()=>{if(!S0||!S0.mol)return;const m=new Map();let loose=0;for(const{m:q,f,o}of S0.mol){if(q.length==1){loose++;continue}const k=f+(o?'*':'');const e=m.get(k)||{f,o,n:0};e.n++;m.set(k,e)}
+const A=[...m].sort((a,b)=>!!a[1].o-!!b[1].o||b[1].n-a[1].n||a[1].f.length-b[1].f.length),done=A.filter(a=>!a[1].o),r=S0.rings;
 $('sum').textContent=`${done.reduce((s,a)=>s+a[1].n,0)} finished molecules of ${done.length} kinds, ${loose} loose atoms, ${r.length} ring${r.length==1?'':'s'}.`;
 $('list').innerHTML=A.slice(0,14).map(([k,e])=>{const kn=KNOWN[e.f],nm=e.o?'Still building':NAME[e.f]||(kn?(kn[1]>1?'Same formula as '+kn[0]+' and '+(kn[1]-1)+' more':'Same formula as '+kn[0]):'Not on the map');return`<button data-k="${k}" aria-pressed="${sel==k}"><span>${NAME[e.f]&&!e.o?nm:sub(e.f)}<small>${NAME[e.f]&&!e.o?sub(e.f):nm}</small></span><b>${e.n}</b></button>`}).join('')};
 const cv=$('c'),x=cv.getContext('2d');let W=1,H=1;
-const size=()=>{const d=Math.min(2,devicePixelRatio);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)};
-const draw=()=>{x.clearRect(0,0,W,H);const cy=Math.cos(yaw),sy=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt),R=L.size,k=Math.min(W,(H-50))*.47/R*zm,cx=W/2,c0=H/2+(H>420?28:18),S=[],P=L.P;
-let lit=null;if(sel){lit=new Set();for(const m of L.molecules()){const f=L.formula(m),o=m.some(i=>{let u=0;for(const w of L.nb[i].values())u+=w;return u<Snap.EL[L.A[i]].slots});if(f+(o?'*':'')==sel)m.forEach(i=>lit.add(i))}}
-for(let i=0;i<L.n;i++){const a=P[3*i],b=P[3*i+1],c=P[3*i+2],X=a*cy+c*sy,Z=-a*sy+c*cy,Y=b*ct-Z*st,D=b*st+Z*ct,p=1/(1-D/R*.22);S.push({X:cx+X*k*p,Y:c0-Y*k*p,D,p,i,e:L.A[i],a:(lit&&!lit.has(i)?.16:1)*Math.max(.35,.72+D/R*.3)})}
-for(const r of L.rings()){const q=r.map(i=>S[i]);x.globalAlpha=.3*Math.min(...q.map(s=>s.a));x.fillStyle=RC[r.length]||'#FF4BCB';x.beginPath();q.forEach((s,i)=>i?x.lineTo(s.X,s.Y):x.moveTo(s.X,s.Y));x.fill()}
-const O=[...S];for(let i=0;i<L.n;i++)for(const[j,o]of L.nb[i])if(j>i)O.push({D:(S[i].D+S[j].D)/2-.02,u:S[i],v:S[j],o});O.sort((a,b)=>a.D-b.D);
+const size=()=>{const d=Math.min(1.5,devicePixelRatio);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)};
+const draw=()=>{x.clearRect(0,0,W,H);if(!S0)return;const L=S0;const cy=Math.cos(yaw),sy=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt),R=L.size,k=Math.min(W,(H-50))*.47/R*zm,cx=W/2,c0=H/2+(H>420?28:18),S=[],P=L.P;
+let lit=null;if(sel){lit=new Set();for(const{m,f,o}of L.mol)if(f+(o?'*':'')==sel)m.forEach(i=>lit.add(i))}
+for(let i=0;i<L.A.length;i++){const a=P[3*i],b=P[3*i+1],c=P[3*i+2],X=a*cy+c*sy,Z=-a*sy+c*cy,Y=b*ct-Z*st,D=b*st+Z*ct,p=1/(1-D/R*.22);S.push({X:cx+X*k*p,Y:c0-Y*k*p,D,p,i,e:L.A[i],a:(lit&&!lit.has(i)?.16:1)*Math.max(.35,.72+D/R*.3)})}
+for(const r of L.rings||[]){const q=r.map(i=>S[i]);x.globalAlpha=.3*Math.min(...q.map(s=>s.a));x.fillStyle=RC[r.length]||'#FF4BCB';x.beginPath();q.forEach((s,i)=>i?x.lineTo(s.X,s.Y):x.moveTo(s.X,s.Y));x.fill()}
+const O=[...S];for(let q=0;q<L.B.length;q+=3){const u=S[L.B[q]],v=S[L.B[q+1]];O.push({D:(u.D+v.D)/2-.02,u,v,o:L.B[q+2]})}O.sort((a,b)=>a.D-b.D);
 for(const s of O){if(s.u){const{u,v,o}=s,dx=v.X-u.X,dy=v.Y-u.Y,l=Math.hypot(dx,dy)||1,w=k*.13*u.p;x.globalAlpha=Math.min(u.a,v.a);x.strokeStyle='#b9c2d4';x.lineWidth=Math.max(1,o>1?w*.75:w*1.25);for(let q=0;q<o;q++){const f=(q-(o-1)/2)*w*1.5,ox=-dy/l*f,oy=dx/l*f;x.beginPath();x.moveTo(u.X+ox,u.Y+oy);x.lineTo(v.X+ox,v.Y+oy);x.stroke()}continue}
 const r=k*s.p*(s.e=='H'?.3:.45);x.globalAlpha=s.a;x.drawImage(spr[s.e],s.X-r,s.Y-r,2*r,2*r)}x.globalAlpha=1};
-let last=0,cnt=0;const tick=t=>{if(run){const e=performance.now()+9;let k=0;do L.step();while(++k<30&&performance.now()<e);if(t-cnt>500){cnt=t;count()}if(!pt.size)yaw+=Math.min(50,t-last)*.00012}last=t;draw();requestAnimationFrame(tick)};
-const pt=new Map();let pn=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);pn=0};cv.onpointermove=e=>{const o=pt.get(e.pointerId);if(!o)return;pt.set(e.pointerId,[e.clientX,e.clientY]);if(pt.size>1){const[a,b]=[...pt.values()],l=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pn)zm=Math.max(.5,Math.min(5,zm*l/pn));pn=l}else{yaw+=(e.clientX-o[0])*.008;tilt=Math.max(-1.5,Math.min(1.5,tilt+(e.clientY-o[1])*.008))}};cv.onpointerup=cv.onpointercancel=e=>{pt.delete(e.pointerId);pn=0};
-cv.addEventListener('wheel',e=>{e.preventDefault();zm=Math.max(.5,Math.min(5,zm*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.002)))},{passive:false});
+let last=0;const tick=t=>{requestAnimationFrame(tick);if(document.hidden||t-last<30)return;if(run&&t-born>240000)setRun(false);if(run&&!pt.size)yaw+=Math.min(60,t-last)*.00012;last=t;if(dirty||run){dirty=0;draw()}};
+document.addEventListener('visibilitychange',()=>wk.postMessage({run:run&&!document.hidden}));
+const pt=new Map();let pn=0;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);pn=0};cv.onpointermove=e=>{const o=pt.get(e.pointerId);if(!o)return;dirty=1;pt.set(e.pointerId,[e.clientX,e.clientY]);if(pt.size>1){const[a,b]=[...pt.values()],l=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pn)zm=Math.max(.5,Math.min(5,zm*l/pn));pn=l}else{yaw+=(e.clientX-o[0])*.008;tilt=Math.max(-1.5,Math.min(1.5,tilt+(e.clientY-o[1])*.008))}};cv.onpointerup=cv.onpointercancel=e=>{pt.delete(e.pointerId);pn=0};
+cv.addEventListener('wheel',e=>{e.preventDefault();dirty=1;zm=Math.max(.5,Math.min(5,zm*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.002)))},{passive:false});
 const btns=(id,o,cur,fn)=>{const g=$(id),s=g.firstElementChild;g.replaceChildren(s,...Object.keys(o).map(k=>{const b=document.createElement('button');b.textContent=k;b.id=id+'-'+Object.keys(o).indexOf(k);b.setAttribute('aria-pressed',k==cur());b.onclick=()=>{fn(k);[...g.querySelectorAll('button')].forEach(q=>q.setAttribute('aria-pressed',q.textContent==cur()));reset()};return b}))};
 btns('kits',KITS,()=>kit,k=>kit=k);btns('rules',RULE,()=>rule,k=>rule=k);
-$('heat').oninput=e=>L.T=+e.target.value;$('play').onclick=()=>{run=!run;$('play').textContent=run?'Pause':'Play'};$('play').textContent=run?'Pause':'Play';$('again').onclick=reset;
-$('list').onclick=e=>{const b=e.target.closest('button');if(b){sel=sel==b.dataset.k?null:b.dataset.k;count()}};
+$('heat').oninput=e=>wk.postMessage({T:+e.target.value});$('play').onclick=()=>setRun(!run);$('play').textContent=run?'Pause':'Play';$('again').onclick=reset;
+$('list').onclick=e=>{const b=e.target.closest('button');if(b){sel=sel==b.dataset.k?null:b.dataset.k;dirty=1;count()}};
 // totals of cards/snap/ring_test.csv
 const T=/*RINGS*/[["Real angles",[0,20,74,54,13,3]],["All 90°",[20,255,11,0,0,0]],["All 140°",[0,0,1,4,1,2]]]/*END*/,rc=['#FFD93D','#ff9a4d','#00F6D6','#4DA3FF','#c79bff','#FF4BCB'];
 $('test').innerHTML=T.map(([n,v])=>{const s=v.reduce((a,b)=>a+b,0);return`<div class="bl"><b>${n}</b>: ${s} rings</div><div class="bar" style="width:${Math.max(18,s/286*100)}%">${v.map((c,i)=>c?`<i style="width:${c/s*100}%;background:${rc[i]}">${c/s>.09?(i+3+(i==5?'+':'')):''}</i>`:'').join('')}</div>`}).join('');
-addEventListener('resize',size);size();reset();
+addEventListener('resize',()=>{size();dirty=1});size();reset();
 window.claude?.hot?.snapshot(()=>({kit,rule,heat:$('heat').value}));
 window.claude?.hot?.ready?.(d=>{if(d&&KITS[d.kit]&&d.rule in RULE){kit=d.kit;rule=d.rule;$('heat').value=d.heat;document.querySelectorAll('#kits button,#rules button').forEach(b=>b.setAttribute('aria-pressed',b.textContent==kit||b.textContent==rule));reset()}});
 requestAnimationFrame(tick);

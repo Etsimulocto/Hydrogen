@@ -52,6 +52,16 @@ This is known physics (Herman-Skillman type atoms), reproduced here, not a new d
 
 The first line is a quick test on light atoms. Both compare themselves with the Python result.
 
+## How the map places things
+
+**Elements.** Electrons fill wave sets of 2, 6, 10 and 14 seats (s, p, d, f), lowest n+l first, then lowest n. Each set gets a ring on the sphere. Giving every seat equal area puts ring `l` between cap areas `l^2/16` and `(l+1)^2/16`, so 2 + 6 + 10 + 14 = 32 seats cover the sphere exactly. Longitude is the seat number. Distance from the centre is the period.
+
+What follows without being set separately: the columns of the periodic table line up along single directions, and seats across a ring share a wave shape with opposite spin. Helium lands with beryllium and magnesium, because it ends on an s wave.
+
+**Everything built from atoms.** Direction = the average of its atoms' directions, weighted by atom count. Molecule distance grows with the log of the number of atoms. Points with nearly the same make-up are nudged apart (typically about 3 degrees for small molecules, more for the large labelled items).
+
+**Choices, not physics:** one ring per wave set, equal area per seat, the starting longitude of each ring, and the distance scale. About 20 elements have ground states that bend the standard filling order. Make-up of living things and rocks is rounded.
+
 ## Snap Lab: self-assembly
 
 Open `snap/index.html`. Loose C, H, N and O atoms drift, meet and bond. `snap/snap.js` is the engine.
