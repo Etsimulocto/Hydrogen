@@ -1,6 +1,6 @@
 # God's Palette: plan for the Julia app
 
-Status, 28 December 2026: planning. No app code yet. The layered structure map (`layers/index.html`) is the design to build on. It is not on spiralside.com; that site still runs the older recipe map with the tour.
+Status, 28 December 2026: planning. No app code yet. The layered structure map (`layers/index.html`) is the design to build on. It is also live at spiralside.com/gods-palette/ (since 28 December), in place of the older recipe map and its tour.
 
 ## The idea
 

@@ -1,6 +1,6 @@
 # God's Palette: indexed info cards
 
-**Where things stand:** three maps share these files. `layers/index.html` is the newest: layers by distance, bonding angles by direction. It is the base for the Julia app; see [JULIA_PLAN.md](JULIA_PLAN.md). `angles/index.html` is the same without layers. `map/index.html` is the older recipe map with the tour, and the one on spiralside.com.
+**Where things stand:** three maps share these files. `layers/index.html` is the newest: layers by distance, bonding angles by direction. It is live at spiralside.com/gods-palette/ and is the base for the Julia app; see [JULIA_PLAN.md](JULIA_PLAN.md). `angles/index.html` is the same without layers. `map/index.html` is the older recipe map with the tour.
 
 One card per thing, one file per kind, one index over all of it. The map draws what is in the files.
 
