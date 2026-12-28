@@ -1,0 +1,275 @@
+card_id,name,field,issue
+E109,Mt,first_ionization_eV,missing
+E110,Ds,first_ionization_eV,missing
+E111,Rg,first_ionization_eV,missing
+E112,Cn,first_ionization_eV,missing
+E113,Nh,first_ionization_eV,missing
+E114,Fl,first_ionization_eV,missing
+E115,Mc,first_ionization_eV,missing
+E116,Lv,first_ionization_eV,missing
+E117,Ts,first_ionization_eV,missing
+E118,Og,first_ionization_eV,missing
+E002,He,electronegativity,missing
+E010,Ne,electronegativity,missing
+E018,Ar,electronegativity,missing
+E061,Pm,electronegativity,missing
+E063,Eu,electronegativity,missing
+E065,Tb,electronegativity,missing
+E070,Yb,electronegativity,missing
+E086,Rn,electronegativity,missing
+E104,Rf,electronegativity,missing
+E105,Db,electronegativity,missing
+E106,Sg,electronegativity,missing
+E107,Bh,electronegativity,missing
+E108,Hs,electronegativity,missing
+E109,Mt,electronegativity,missing
+E110,Ds,electronegativity,missing
+E111,Rg,electronegativity,missing
+E112,Cn,electronegativity,missing
+E113,Nh,electronegativity,missing
+E114,Fl,electronegativity,missing
+E115,Mc,electronegativity,missing
+E116,Lv,electronegativity,missing
+E117,Ts,electronegativity,missing
+E118,Og,electronegativity,missing
+E002,He,electron_affinity_eV,missing
+E004,Be,electron_affinity_eV,missing
+E007,N,electron_affinity_eV,missing
+E010,Ne,electron_affinity_eV,missing
+E012,Mg,electron_affinity_eV,missing
+E018,Ar,electron_affinity_eV,missing
+E020,Ca,electron_affinity_eV,missing
+E025,Mn,electron_affinity_eV,missing
+E030,Zn,electron_affinity_eV,missing
+E036,Kr,electron_affinity_eV,missing
+E038,Sr,electron_affinity_eV,missing
+E048,Cd,electron_affinity_eV,missing
+E054,Xe,electron_affinity_eV,missing
+E056,Ba,electron_affinity_eV,missing
+E059,Pr,electron_affinity_eV,missing
+E060,Nd,electron_affinity_eV,missing
+E061,Pm,electron_affinity_eV,missing
+E062,Sm,electron_affinity_eV,missing
+E063,Eu,electron_affinity_eV,missing
+E064,Gd,electron_affinity_eV,missing
+E065,Tb,electron_affinity_eV,missing
+E066,Dy,electron_affinity_eV,missing
+E067,Ho,electron_affinity_eV,missing
+E068,Er,electron_affinity_eV,missing
+E069,Tm,electron_affinity_eV,missing
+E070,Yb,electron_affinity_eV,missing
+E071,Lu,electron_affinity_eV,missing
+E072,Hf,electron_affinity_eV,missing
+E080,Hg,electron_affinity_eV,missing
+E086,Rn,electron_affinity_eV,missing
+E088,Ra,electron_affinity_eV,missing
+E089,Ac,electron_affinity_eV,missing
+E090,Th,electron_affinity_eV,missing
+E091,Pa,electron_affinity_eV,missing
+E092,U,electron_affinity_eV,missing
+E093,Np,electron_affinity_eV,missing
+E094,Pu,electron_affinity_eV,missing
+E095,Am,electron_affinity_eV,missing
+E096,Cm,electron_affinity_eV,missing
+E097,Bk,electron_affinity_eV,missing
+E098,Cf,electron_affinity_eV,missing
+E099,Es,electron_affinity_eV,missing
+E100,Fm,electron_affinity_eV,missing
+E101,Md,electron_affinity_eV,missing
+E102,No,electron_affinity_eV,missing
+E103,Lr,electron_affinity_eV,missing
+E104,Rf,electron_affinity_eV,missing
+E105,Db,electron_affinity_eV,missing
+E106,Sg,electron_affinity_eV,missing
+E107,Bh,electron_affinity_eV,missing
+E108,Hs,electron_affinity_eV,missing
+E109,Mt,electron_affinity_eV,missing
+E110,Ds,electron_affinity_eV,missing
+E111,Rg,electron_affinity_eV,missing
+E112,Cn,electron_affinity_eV,missing
+E113,Nh,electron_affinity_eV,missing
+E114,Fl,electron_affinity_eV,missing
+E115,Mc,electron_affinity_eV,missing
+E116,Lv,electron_affinity_eV,missing
+E117,Ts,electron_affinity_eV,missing
+E118,Og,electron_affinity_eV,missing
+E097,Bk,bond_radius_pm,missing
+E098,Cf,bond_radius_pm,missing
+E099,Es,bond_radius_pm,missing
+E100,Fm,bond_radius_pm,missing
+E101,Md,bond_radius_pm,missing
+E102,No,bond_radius_pm,missing
+E103,Lr,bond_radius_pm,missing
+E104,Rf,bond_radius_pm,missing
+E105,Db,bond_radius_pm,missing
+E106,Sg,bond_radius_pm,missing
+E107,Bh,bond_radius_pm,missing
+E108,Hs,bond_radius_pm,missing
+E109,Mt,bond_radius_pm,missing
+E110,Ds,bond_radius_pm,missing
+E111,Rg,bond_radius_pm,missing
+E112,Cn,bond_radius_pm,missing
+E113,Nh,bond_radius_pm,missing
+E114,Fl,bond_radius_pm,missing
+E115,Mc,bond_radius_pm,missing
+E116,Lv,bond_radius_pm,missing
+E117,Ts,bond_radius_pm,missing
+E118,Og,bond_radius_pm,missing
+E100,Fm,outer_radius_pm,missing
+E101,Md,outer_radius_pm,missing
+E102,No,outer_radius_pm,missing
+E103,Lr,outer_radius_pm,missing
+E104,Rf,outer_radius_pm,missing
+E105,Db,outer_radius_pm,missing
+E106,Sg,outer_radius_pm,missing
+E107,Bh,outer_radius_pm,missing
+E108,Hs,outer_radius_pm,missing
+E109,Mt,outer_radius_pm,missing
+E110,Ds,outer_radius_pm,missing
+E111,Rg,outer_radius_pm,missing
+E112,Cn,outer_radius_pm,missing
+E113,Nh,outer_radius_pm,missing
+E114,Fl,outer_radius_pm,missing
+E115,Mc,outer_radius_pm,missing
+E116,Lv,outer_radius_pm,missing
+E117,Ts,outer_radius_pm,missing
+E118,Og,outer_radius_pm,missing
+E061,Pm,crystal,missing
+E085,At,crystal,missing
+E088,Ra,crystal,missing
+E095,Am,crystal,missing
+E096,Cm,crystal,missing
+E097,Bk,crystal,missing
+E098,Cf,crystal,missing
+E099,Es,crystal,missing
+E100,Fm,crystal,missing
+E101,Md,crystal,missing
+E102,No,crystal,missing
+E103,Lr,crystal,missing
+E104,Rf,crystal,missing
+E105,Db,crystal,missing
+E106,Sg,crystal,missing
+E107,Bh,crystal,missing
+E108,Hs,crystal,missing
+E109,Mt,crystal,missing
+E110,Ds,crystal,missing
+E111,Rg,crystal,missing
+E112,Cn,crystal,missing
+E113,Nh,crystal,missing
+E114,Fl,crystal,missing
+E115,Mc,crystal,missing
+E116,Lv,crystal,missing
+E117,Ts,crystal,missing
+E118,Og,crystal,missing
+E104,Rf,melts_K,missing
+E105,Db,melts_K,missing
+E106,Sg,melts_K,missing
+E107,Bh,melts_K,missing
+E108,Hs,melts_K,missing
+E109,Mt,melts_K,missing
+E110,Ds,melts_K,missing
+E111,Rg,melts_K,missing
+E112,Cn,melts_K,missing
+E113,Nh,melts_K,missing
+E114,Fl,melts_K,missing
+E115,Mc,melts_K,missing
+E116,Lv,melts_K,missing
+E117,Ts,melts_K,missing
+E118,Og,melts_K,missing
+E085,At,boils_K,missing
+E087,Fr,boils_K,missing
+E091,Pa,boils_K,missing
+E097,Bk,boils_K,missing
+E098,Cf,boils_K,missing
+E099,Es,boils_K,missing
+E100,Fm,boils_K,missing
+E101,Md,boils_K,missing
+E102,No,boils_K,missing
+E103,Lr,boils_K,missing
+E104,Rf,boils_K,missing
+E105,Db,boils_K,missing
+E106,Sg,boils_K,missing
+E107,Bh,boils_K,missing
+E108,Hs,boils_K,missing
+E109,Mt,boils_K,missing
+E110,Ds,boils_K,missing
+E111,Rg,boils_K,missing
+E112,Cn,boils_K,missing
+E113,Nh,boils_K,missing
+E114,Fl,boils_K,missing
+E115,Mc,boils_K,missing
+E116,Lv,boils_K,missing
+E117,Ts,boils_K,missing
+E118,Og,boils_K,missing
+E087,Fr,density_g_cm3,missing
+E098,Cf,density_g_cm3,missing
+E099,Es,density_g_cm3,missing
+E100,Fm,density_g_cm3,missing
+E101,Md,density_g_cm3,missing
+E102,No,density_g_cm3,missing
+E103,Lr,density_g_cm3,missing
+E104,Rf,density_g_cm3,missing
+E105,Db,density_g_cm3,missing
+E106,Sg,density_g_cm3,missing
+E107,Bh,density_g_cm3,missing
+E108,Hs,density_g_cm3,missing
+E109,Mt,density_g_cm3,missing
+E110,Ds,density_g_cm3,missing
+E111,Rg,density_g_cm3,missing
+E112,Cn,density_g_cm3,missing
+E113,Nh,density_g_cm3,missing
+E114,Fl,density_g_cm3,missing
+E115,Mc,density_g_cm3,missing
+E116,Lv,density_g_cm3,missing
+E117,Ts,density_g_cm3,missing
+E118,Og,density_g_cm3,missing
+E113,Nh,charges,missing
+E002,He,shapes,no bonding angle yet
+E010,Ne,shapes,no bonding angle yet
+E018,Ar,shapes,no bonding angle yet
+E025,Mn,shapes,no bonding angle yet
+E031,Ga,shapes,no bonding angle yet
+E049,In,shapes,no bonding angle yet
+E050,Sn,shapes,no bonding angle yet
+E053,I,shapes,no bonding angle yet
+E061,Pm,shapes,no bonding angle yet
+E062,Sm,shapes,no bonding angle yet
+E080,Hg,shapes,no bonding angle yet
+E083,Bi,shapes,no bonding angle yet
+E084,Po,shapes,no bonding angle yet
+E085,At,shapes,no bonding angle yet
+E086,Rn,shapes,no bonding angle yet
+E088,Ra,shapes,no bonding angle yet
+E091,Pa,shapes,no bonding angle yet
+E092,U,shapes,no bonding angle yet
+E093,Np,shapes,no bonding angle yet
+E094,Pu,shapes,no bonding angle yet
+E095,Am,shapes,no bonding angle yet
+E096,Cm,shapes,no bonding angle yet
+E097,Bk,shapes,no bonding angle yet
+E098,Cf,shapes,no bonding angle yet
+E099,Es,shapes,no bonding angle yet
+E100,Fm,shapes,no bonding angle yet
+E101,Md,shapes,no bonding angle yet
+E102,No,shapes,no bonding angle yet
+E103,Lr,shapes,no bonding angle yet
+E104,Rf,shapes,no bonding angle yet
+E105,Db,shapes,no bonding angle yet
+E106,Sg,shapes,no bonding angle yet
+E107,Bh,shapes,no bonding angle yet
+E108,Hs,shapes,no bonding angle yet
+E109,Mt,shapes,no bonding angle yet
+E110,Ds,shapes,no bonding angle yet
+E111,Rg,shapes,no bonding angle yet
+E112,Cn,shapes,no bonding angle yet
+E113,Nh,shapes,no bonding angle yet
+E114,Fl,shapes,no bonding angle yet
+E115,Mc,shapes,no bonding angle yet
+E116,Lv,shapes,no bonding angle yet
+E117,Ts,shapes,no bonding angle yet
+E118,Og,shapes,no bonding angle yet
+E026,Fe,magnetic_original,"listed as Paramagnetic, but ferromagnetic at or near room temperature"
+E027,Co,magnetic_original,"listed as Paramagnetic, but ferromagnetic at or near room temperature"
+E028,Ni,magnetic_original,"listed as Paramagnetic, but ferromagnetic at or near room temperature"
+E064,Gd,magnetic_original,"listed as Paramagnetic, but ferromagnetic at or near room temperature"
+M-30664121,Hydrogen fluoride dimer,angle,"H-F-F 10.0: suspiciously small, check source"

@@ -1,0 +1,751 @@
+card_id,band,kind,name,file
+ZERO,0,zero,Zero point,
+P-u,1,particle,Up quark,
+P-d,1,particle,Down quark,
+P-e,1,particle,Electron,
+N-p,2,nucleon,Proton,
+N-n,2,nucleon,Neutron,
+E001,3,element,Hydrogen,elements.csv
+E002,3,element,Helium,elements.csv
+E003,3,element,Lithium,elements.csv
+E004,3,element,Beryllium,elements.csv
+E005,3,element,Boron,elements.csv
+E006,3,element,Carbon,elements.csv
+E007,3,element,Nitrogen,elements.csv
+E008,3,element,Oxygen,elements.csv
+E009,3,element,Fluorine,elements.csv
+E010,3,element,Neon,elements.csv
+E011,3,element,Sodium,elements.csv
+E012,3,element,Magnesium,elements.csv
+E013,3,element,Aluminum,elements.csv
+E014,3,element,Silicon,elements.csv
+E015,3,element,Phosphorus,elements.csv
+E016,3,element,Sulfur,elements.csv
+E017,3,element,Chlorine,elements.csv
+E018,3,element,Argon,elements.csv
+E019,3,element,Potassium,elements.csv
+E020,3,element,Calcium,elements.csv
+E021,3,element,Scandium,elements.csv
+E022,3,element,Titanium,elements.csv
+E023,3,element,Vanadium,elements.csv
+E024,3,element,Chromium,elements.csv
+E025,3,element,Manganese,elements.csv
+E026,3,element,Iron,elements.csv
+E027,3,element,Cobalt,elements.csv
+E028,3,element,Nickel,elements.csv
+E029,3,element,Copper,elements.csv
+E030,3,element,Zinc,elements.csv
+E031,3,element,Gallium,elements.csv
+E032,3,element,Germanium,elements.csv
+E033,3,element,Arsenic,elements.csv
+E034,3,element,Selenium,elements.csv
+E035,3,element,Bromine,elements.csv
+E036,3,element,Krypton,elements.csv
+E037,3,element,Rubidium,elements.csv
+E038,3,element,Strontium,elements.csv
+E039,3,element,Yttrium,elements.csv
+E040,3,element,Zirconium,elements.csv
+E041,3,element,Niobium,elements.csv
+E042,3,element,Molybdenum,elements.csv
+E043,3,element,Technetium,elements.csv
+E044,3,element,Ruthenium,elements.csv
+E045,3,element,Rhodium,elements.csv
+E046,3,element,Palladium,elements.csv
+E047,3,element,Silver,elements.csv
+E048,3,element,Cadmium,elements.csv
+E049,3,element,Indium,elements.csv
+E050,3,element,Tin,elements.csv
+E051,3,element,Antimony,elements.csv
+E052,3,element,Tellurium,elements.csv
+E053,3,element,Iodine,elements.csv
+E054,3,element,Xenon,elements.csv
+E055,3,element,Cesium,elements.csv
+E056,3,element,Barium,elements.csv
+E057,3,element,Lanthanum,elements.csv
+E058,3,element,Cerium,elements.csv
+E059,3,element,Praseodymium,elements.csv
+E060,3,element,Neodymium,elements.csv
+E061,3,element,Promethium,elements.csv
+E062,3,element,Samarium,elements.csv
+E063,3,element,Europium,elements.csv
+E064,3,element,Gadolinium,elements.csv
+E065,3,element,Terbium,elements.csv
+E066,3,element,Dysprosium,elements.csv
+E067,3,element,Holmium,elements.csv
+E068,3,element,Erbium,elements.csv
+E069,3,element,Thulium,elements.csv
+E070,3,element,Ytterbium,elements.csv
+E071,3,element,Lutetium,elements.csv
+E072,3,element,Hafnium,elements.csv
+E073,3,element,Tantalum,elements.csv
+E074,3,element,Tungsten,elements.csv
+E075,3,element,Rhenium,elements.csv
+E076,3,element,Osmium,elements.csv
+E077,3,element,Iridium,elements.csv
+E078,3,element,Platinum,elements.csv
+E079,3,element,Gold,elements.csv
+E080,3,element,Mercury,elements.csv
+E081,3,element,Thallium,elements.csv
+E082,3,element,Lead,elements.csv
+E083,3,element,Bismuth,elements.csv
+E084,3,element,Polonium,elements.csv
+E085,3,element,Astatine,elements.csv
+E086,3,element,Radon,elements.csv
+E087,3,element,Francium,elements.csv
+E088,3,element,Radium,elements.csv
+E089,3,element,Actinium,elements.csv
+E090,3,element,Thorium,elements.csv
+E091,3,element,Protactinium,elements.csv
+E092,3,element,Uranium,elements.csv
+E093,3,element,Neptunium,elements.csv
+E094,3,element,Plutonium,elements.csv
+E095,3,element,Americium,elements.csv
+E096,3,element,Curium,elements.csv
+E097,3,element,Berkelium,elements.csv
+E098,3,element,Californium,elements.csv
+E099,3,element,Einsteinium,elements.csv
+E100,3,element,Fermium,elements.csv
+E101,3,element,Mendelevium,elements.csv
+E102,3,element,Nobelium,elements.csv
+E103,3,element,Lawrencium,elements.csv
+E104,3,element,Rutherfordium,elements.csv
+E105,3,element,Dubnium,elements.csv
+E106,3,element,Seaborgium,elements.csv
+E107,3,element,Bohrium,elements.csv
+E108,3,element,Hassium,elements.csv
+E109,3,element,Meitnerium,elements.csv
+E110,3,element,Darmstadtium,elements.csv
+E111,3,element,Roentgenium,elements.csv
+E112,3,element,Copernicium,elements.csv
+E113,3,element,Nihonium,elements.csv
+E114,3,element,Flerovium,elements.csv
+E115,3,element,Moscovium,elements.csv
+E116,3,element,Livermorium,elements.csv
+E117,3,element,Tennessine,elements.csv
+E118,3,element,Oganesson,elements.csv
+S-Al-single-single,4,shape,Al single-single,shapes.csv
+S-As-single-single,4,shape,As single-single,shapes.csv
+S-B-double-double,4,shape,B double-double,shapes.csv
+S-B-double-single,4,shape,B double-single,shapes.csv
+S-B-single-single,4,shape,B single-single,shapes.csv
+S-Be-single-single,4,shape,Be single-single,shapes.csv
+S-Br-single-single,4,shape,Br single-single,shapes.csv
+S-C-aromatic-aromatic,4,shape,C aromatic-aromatic,shapes.csv
+S-C-aromatic-single,4,shape,C aromatic-single,shapes.csv
+S-C-double-double,4,shape,C double-double,shapes.csv
+S-C-double-single,4,shape,C double-single,shapes.csv
+S-C-single-single,4,shape,C single-single,shapes.csv
+S-C-single-triple,4,shape,C single-triple,shapes.csv
+S-Ca-single-single,4,shape,Ca single-single,shapes.csv
+S-Cl-double-double,4,shape,Cl double-double,shapes.csv
+S-Cl-double-single,4,shape,Cl double-single,shapes.csv
+S-Cl-single-single,4,shape,Cl single-single,shapes.csv
+S-F-single-single,4,shape,F single-single,shapes.csv
+S-Ge-single-single,4,shape,Ge single-single,shapes.csv
+S-H-single-single,4,shape,H single-single,shapes.csv
+S-Kr-single-single,4,shape,Kr single-single,shapes.csv
+S-Li-single-single,4,shape,Li single-single,shapes.csv
+S-N-aromatic-aromatic,4,shape,N aromatic-aromatic,shapes.csv
+S-N-double-double,4,shape,N double-double,shapes.csv
+S-N-double-single,4,shape,N double-single,shapes.csv
+S-N-single-single,4,shape,N single-single,shapes.csv
+S-N-single-triple,4,shape,N single-triple,shapes.csv
+S-Na-single-single,4,shape,Na single-single,shapes.csv
+S-O-double-single,4,shape,O double-single,shapes.csv
+S-O-single-single,4,shape,O single-single,shapes.csv
+S-P-double-single,4,shape,P double-single,shapes.csv
+S-P-single-single,4,shape,P single-single,shapes.csv
+S-S-double-double,4,shape,S double-double,shapes.csv
+S-S-double-single,4,shape,S double-single,shapes.csv
+S-S-single-single,4,shape,S single-single,shapes.csv
+S-S-single-triple,4,shape,S single-triple,shapes.csv
+S-Sb-single-single,4,shape,Sb single-single,shapes.csv
+S-Se-single-single,4,shape,Se single-single,shapes.csv
+S-Si-single-single,4,shape,Si single-single,shapes.csv
+S-Te-double-double,4,shape,Te double-double,shapes.csv
+S-Te-single-single,4,shape,Te single-single,shapes.csv
+S-Xe-single-single,4,shape,Xe single-single,shapes.csv
+S-Li-crystal,4,shape,"Li crystal, BCC",shapes.csv
+S-Be-crystal,4,shape,"Be crystal, HEX",shapes.csv
+S-C-crystal,4,shape,"C crystal, DIA",shapes.csv
+S-Na-crystal,4,shape,"Na crystal, BCC",shapes.csv
+S-Mg-crystal,4,shape,"Mg crystal, HEX",shapes.csv
+S-Al-crystal,4,shape,"Al crystal, FCC",shapes.csv
+S-Si-crystal,4,shape,"Si crystal, DIA",shapes.csv
+S-K-crystal,4,shape,"K crystal, BCC",shapes.csv
+S-Ca-crystal,4,shape,"Ca crystal, FCC",shapes.csv
+S-Sc-crystal,4,shape,"Sc crystal, HEX",shapes.csv
+S-Ti-crystal,4,shape,"Ti crystal, HEX",shapes.csv
+S-V-crystal,4,shape,"V crystal, BCC",shapes.csv
+S-Cr-crystal,4,shape,"Cr crystal, BCC",shapes.csv
+S-Fe-crystal,4,shape,"Fe crystal, BCC",shapes.csv
+S-Co-crystal,4,shape,"Co crystal, HEX",shapes.csv
+S-Ni-crystal,4,shape,"Ni crystal, FCC",shapes.csv
+S-Cu-crystal,4,shape,"Cu crystal, FCC",shapes.csv
+S-Zn-crystal,4,shape,"Zn crystal, HEX",shapes.csv
+S-Ge-crystal,4,shape,"Ge crystal, DIA",shapes.csv
+S-Rb-crystal,4,shape,"Rb crystal, BCC",shapes.csv
+S-Sr-crystal,4,shape,"Sr crystal, FCC",shapes.csv
+S-Y-crystal,4,shape,"Y crystal, HEX",shapes.csv
+S-Zr-crystal,4,shape,"Zr crystal, HEX",shapes.csv
+S-Nb-crystal,4,shape,"Nb crystal, BCC",shapes.csv
+S-Mo-crystal,4,shape,"Mo crystal, BCC",shapes.csv
+S-Tc-crystal,4,shape,"Tc crystal, HEX",shapes.csv
+S-Ru-crystal,4,shape,"Ru crystal, HEX",shapes.csv
+S-Rh-crystal,4,shape,"Rh crystal, FCC",shapes.csv
+S-Pd-crystal,4,shape,"Pd crystal, FCC",shapes.csv
+S-Ag-crystal,4,shape,"Ag crystal, FCC",shapes.csv
+S-Cd-crystal,4,shape,"Cd crystal, HEX",shapes.csv
+S-Cs-crystal,4,shape,"Cs crystal, BCC",shapes.csv
+S-Ba-crystal,4,shape,"Ba crystal, BCC",shapes.csv
+S-La-crystal,4,shape,"La crystal, HEX",shapes.csv
+S-Ce-crystal,4,shape,"Ce crystal, FCC",shapes.csv
+S-Pr-crystal,4,shape,"Pr crystal, HEX",shapes.csv
+S-Nd-crystal,4,shape,"Nd crystal, HEX",shapes.csv
+S-Eu-crystal,4,shape,"Eu crystal, BCC",shapes.csv
+S-Gd-crystal,4,shape,"Gd crystal, HEX",shapes.csv
+S-Tb-crystal,4,shape,"Tb crystal, HEX",shapes.csv
+S-Dy-crystal,4,shape,"Dy crystal, HEX",shapes.csv
+S-Ho-crystal,4,shape,"Ho crystal, HEX",shapes.csv
+S-Er-crystal,4,shape,"Er crystal, HEX",shapes.csv
+S-Tm-crystal,4,shape,"Tm crystal, HEX",shapes.csv
+S-Yb-crystal,4,shape,"Yb crystal, FCC",shapes.csv
+S-Lu-crystal,4,shape,"Lu crystal, HEX",shapes.csv
+S-Hf-crystal,4,shape,"Hf crystal, HEX",shapes.csv
+S-Ta-crystal,4,shape,"Ta crystal, BCC",shapes.csv
+S-W-crystal,4,shape,"W crystal, BCC",shapes.csv
+S-Re-crystal,4,shape,"Re crystal, HEX",shapes.csv
+S-Os-crystal,4,shape,"Os crystal, HEX",shapes.csv
+S-Ir-crystal,4,shape,"Ir crystal, FCC",shapes.csv
+S-Pt-crystal,4,shape,"Pt crystal, FCC",shapes.csv
+S-Au-crystal,4,shape,"Au crystal, FCC",shapes.csv
+S-Tl-crystal,4,shape,"Tl crystal, HEX",shapes.csv
+S-Pb-crystal,4,shape,"Pb crystal, FCC",shapes.csv
+S-Fr-crystal,4,shape,"Fr crystal, BCC",shapes.csv
+S-Ac-crystal,4,shape,"Ac crystal, FCC",shapes.csv
+S-Th-crystal,4,shape,"Th crystal, FCC",shapes.csv
+M-204,5,molecule,Methane selenol,molecules.csv
+M-50000,5,molecule,Formaldehyde,molecules.csv
+M-56235,5,molecule,Carbon tetrachloride,molecules.csv
+M-56406,5,molecule,Glycine,molecules.csv
+M-56417,5,molecule,Alanine,molecules.csv
+M-57136,5,molecule,Urea,molecules.csv
+M-57556,5,molecule,Propylene glycol,molecules.csv
+M-60297,5,molecule,Ethoxy ethane,molecules.csv
+M-60355,5,molecule,Acetamide,molecules.csv
+M-62533,5,molecule,aniline,molecules.csv
+M-62555,5,molecule,Ethanethioamide,molecules.csv
+M-64175,5,molecule,Ethanol,molecules.csv
+M-64186,5,molecule,Formic acid,molecules.csv
+M-64197,5,molecule,Acetic acid,molecules.csv
+M-66228,5,molecule,Uracil,molecules.csv
+M-66251,5,molecule,hexanal,molecules.csv
+M-67561,5,molecule,Methyl alcohol,molecules.csv
+M-67641,5,molecule,Acetone,molecules.csv
+M-67663,5,molecule,Chloroform,molecules.csv
+M-67685,5,molecule,Dimethyl sulfoxide,molecules.csv
+M-67710,5,molecule,Dimethyl sulfone,molecules.csv
+M-68122,5,molecule,dimethylformamide,molecules.csv
+M-71432,5,molecule,Benzene,molecules.csv
+M-71556,5,molecule,Ethane; 1;1;1-trichloro-,molecules.csv
+M-74828,5,molecule,Methane,molecules.csv
+M-74839,5,molecule,methyl bromide,molecules.csv
+M-74840,5,molecule,Ethane,molecules.csv
+M-74851,5,molecule,Ethylene,molecules.csv
+M-74862,5,molecule,Acetylene,molecules.csv
+M-74873,5,molecule,Methyl chloride,molecules.csv
+M-74884,5,molecule,methyl iodide,molecules.csv
+M-74895,5,molecule,methyl amine,molecules.csv
+M-74908,5,molecule,Hydrogen cyanide,molecules.csv
+M-74931,5,molecule,Methanethiol,molecules.csv
+M-74953,5,molecule,dibromomethane,molecules.csv
+M-74964,5,molecule,Ethyl bromide,molecules.csv
+M-74975,5,molecule,Methane; bromochloro-,molecules.csv
+M-74986,5,molecule,Propane,molecules.csv
+M-74997,5,molecule,propyne,molecules.csv
+M-75003,5,molecule,Ethyl chloride,molecules.csv
+M-75014,5,molecule,Ethene; chloro-,molecules.csv
+M-75025,5,molecule,Ethene; fluoro-,molecules.csv
+M-75036,5,molecule,Ethyl iodide,molecules.csv
+M-75047,5,molecule,Ethylamine,molecules.csv
+M-75058,5,molecule,Acetonitrile,molecules.csv
+M-75070,5,molecule,Acetaldehyde,molecules.csv
+M-75081,5,molecule,ethanethiol,molecules.csv
+M-75092,5,molecule,Methylene chloride,molecules.csv
+M-75105,5,molecule,Methane; difluoro-,molecules.csv
+M-75116,5,molecule,Diiodomethane,molecules.csv
+M-75127,5,molecule,formamide,molecules.csv
+M-75138,5,molecule,Isocyanic acid,molecules.csv
+M-75150,5,molecule,Carbon disulfide,molecules.csv
+M-75172,5,molecule,formaldoxime,molecules.csv
+M-75183,5,molecule,Dimethyl sulfide,molecules.csv
+M-75194,5,molecule,Cyclopropane,molecules.csv
+M-75218,5,molecule,Ethylene oxide,molecules.csv
+M-75252,5,molecule,bromoform,molecules.csv
+M-75285,5,molecule,Isobutane,molecules.csv
+M-75296,5,molecule,Propane; 2-chloro-,molecules.csv
+M-75332,5,molecule,2-Propanethiol,molecules.csv
+M-75343,5,molecule,Ethane; 1;1-dichloro-,molecules.csv
+M-75354,5,molecule,Ethene; 1;1-dichloro-,molecules.csv
+M-75365,5,molecule,Acetyl Chloride,molecules.csv
+M-75376,5,molecule,Ethane; 1;1-difluoro-,molecules.csv
+M-75387,5,molecule,Ethene; 1;1-difluoro-,molecules.csv
+M-75445,5,molecule,Phosgene,molecules.csv
+M-75456,5,molecule,difluorochloromethane,molecules.csv
+M-75467,5,molecule,Methane; trifluoro-,molecules.csv
+M-75503,5,molecule,Trimethylamine,molecules.csv
+M-75525,5,molecule,Methane; nitro-,molecules.csv
+M-75627,5,molecule,Methane; bromotrichloro-,molecules.csv
+M-75638,5,molecule,Bromotrifluoromethane,molecules.csv
+M-75649,5,molecule,2-Propanamine; 2-methyl-,molecules.csv
+M-75650,5,molecule,Ethanol; 1;1-dimethyl-,molecules.csv
+M-75694,5,molecule,Trichloromonofluoromethane,molecules.csv
+M-75718,5,molecule,difluorodichloromethane,molecules.csv
+M-75729,5,molecule,Methane; chlorotrifluoro-,molecules.csv
+M-75730,5,molecule,Carbon tetrafluoride,molecules.csv
+M-75763,5,molecule,tetramethylsilane,molecules.csv
+M-75796,5,molecule,methyltrichlorosilane,molecules.csv
+M-76051,5,molecule,trifluoroacetic acid,molecules.csv
+M-76164,5,molecule,hexafluoroethane,molecules.csv
+M-76197,5,molecule,perfluoropropane,molecules.csv
+M-78795,5,molecule,1;3-Butadiene; 2-methyl-,molecules.csv
+M-78808,5,molecule,1-Buten-3-yne; 2-methyl-,molecules.csv
+M-78842,5,molecule,Propanal; 2-methyl-,molecules.csv
+M-78864,5,molecule,Butane; 2-chloro-,molecules.csv
+M-78875,5,molecule,Propane; 1;2-dichloro-,molecules.csv
+M-78933,5,molecule,2-Butanone,molecules.csv
+M-78999,5,molecule,1;1-dichloropropane,molecules.csv
+M-79005,5,molecule,1;1;2-trichloroethane,molecules.csv
+M-79016,5,molecule,Trichloroethylene,molecules.csv
+M-79141,5,molecule,Hydroxyacetic acid,molecules.csv
+M-79356,5,molecule,difluorodichloroethylene,molecules.csv
+M-79378,5,molecule,Oxalyl chloride,molecules.csv
+M-91203,5,molecule,naphthalene,molecules.csv
+M-96184,5,molecule,Propane; 1;2;3-trichloro-,molecules.csv
+M-98953,5,molecule,Nitrobenzene,molecules.csv
+M-100414,5,molecule,Ethylbenzene,molecules.csv
+M-100470,5,molecule,phenyl cyanide,molecules.csv
+M-100663,5,molecule,Anisole,molecules.csv
+M-106467,5,molecule,1;4-dichlorobenzene,molecules.csv
+M-106898,5,molecule,Oxirane; (chloromethyl)-,molecules.csv
+M-106978,5,molecule,Butane,molecules.csv
+M-106989,5,molecule,1-Butene,molecules.csv
+M-106990,5,molecule,1;3-Butadiene,molecules.csv
+M-107006,5,molecule,1-Butyne,molecules.csv
+M-107028,5,molecule,Acrolein,molecules.csv
+M-107039,5,molecule,1-Propanethiol,molecules.csv
+M-107062,5,molecule,Ethane; 1;2-dichloro-,molecules.csv
+M-107120,5,molecule,ethyl cyanide,molecules.csv
+M-107131,5,molecule,acrylonitrile,molecules.csv
+M-107153,5,molecule,Ethylenediamine,molecules.csv
+M-107186,5,molecule,2-Propen-1-ol,molecules.csv
+M-107200,5,molecule,chloroacetaldehyde,molecules.csv
+M-107222,5,molecule,Ethanedial,molecules.csv
+M-107313,5,molecule,methyl formate,molecules.csv
+M-108316,5,molecule,Maleic Anhydride,molecules.csv
+M-108861,5,molecule,bromobenzene,molecules.csv
+M-108883,5,molecule,toluene,molecules.csv
+M-108907,5,molecule,chlorobenzene,molecules.csv
+M-108941,5,molecule,cyclohexanone,molecules.csv
+M-108952,5,molecule,phenol,molecules.csv
+M-109660,5,molecule,Pentane,molecules.csv
+M-109693,5,molecule,Butane; 1-chloro-,molecules.csv
+M-109773,5,molecule,Malononitrile,molecules.csv
+M-109875,5,molecule,Methane; dimethoxy-,molecules.csv
+M-109933,5,molecule,Vinyl ether,molecules.csv
+M-109977,5,molecule,Pyrrole,molecules.csv
+M-110009,5,molecule,Furan,molecules.csv
+M-110010,5,molecule,Thiophene; tetrahydro-,molecules.csv
+M-110021,5,molecule,Thiophene,molecules.csv
+M-110543,5,molecule,Hexane,molecules.csv
+M-110598,5,molecule,Pentanenitrile,molecules.csv
+M-110612,5,molecule,Succinonitrile,molecules.csv
+M-110714,5,molecule,Ethane; 1;2-dimethoxy-,molecules.csv
+M-110827,5,molecule,Cyclohexane,molecules.csv
+M-110838,5,molecule,cyclohexene,molecules.csv
+M-110861,5,molecule,Pyridine,molecules.csv
+M-110883,5,molecule,1;3;5-Trioxane,molecules.csv
+M-110894,5,molecule,Piperidine,molecules.csv
+M-115071,5,molecule,Propene,molecules.csv
+M-115082,5,molecule,thioformamide,molecules.csv
+M-115106,5,molecule,Dimethyl ether,molecules.csv
+M-115117,5,molecule,1-Propene; 2-methyl-,molecules.csv
+M-116110,5,molecule,1-Propene; 2-methoxy-,molecules.csv
+M-116143,5,molecule,Tetrafluoroethylene,molecules.csv
+M-116154,5,molecule,hexafluoropropene,molecules.csv
+M-120923,5,molecule,Cyclopentanone,molecules.csv
+M-121460,5,molecule,Norbornadiene,molecules.csv
+M-123386,5,molecule,Propanal,molecules.csv
+M-123397,5,molecule,N-methylformamide,molecules.csv
+M-123751,5,molecule,Pyrrolidine,molecules.csv
+M-124389,5,molecule,Carbon dioxide,molecules.csv
+M-124403,5,molecule,Dimethylamine,molecules.csv
+M-126998,5,molecule,1;3-Butadiene; 2-chloro-,molecules.csv
+M-127184,5,molecule,Tetrachloroethylene,molecules.csv
+M-141786,5,molecule,Ethyl acetate,molecules.csv
+M-142290,5,molecule,Cyclopentene,molecules.csv
+M-142687,5,molecule,2H-Pyran; tetrahydro-,molecules.csv
+M-142825,5,molecule,heptane,molecules.csv
+M-144627,5,molecule,Oxalic Acid,molecules.csv
+M-151519,5,molecule,diiminomethane,molecules.csv
+M-151564,5,molecule,Aziridine,molecules.csv
+M-156592,5,molecule,Ethene; 1;2-dichloro-; (Z)-,molecules.csv
+M-156605,5,molecule,Ethene; 1;2-dichloro-; (E)-,molecules.csv
+M-157222,5,molecule,diazirine,molecules.csv
+M-157266,5,molecule,Dioxirane,molecules.csv
+M-157335,5,molecule,Bicyclo[1.1.0]butane,molecules.csv
+M-157404,5,molecule,Spiropentane,molecules.csv
+M-259790,5,molecule,biphenylene,molecules.csv
+M-275514,5,molecule,Azulene,molecules.csv
+M-277101,5,molecule,cubane,molecules.csv
+M-279232,5,molecule,Norbornane,molecules.csv
+M-285585,5,molecule,Bicyclo[3.1.0]hexane,molecules.csv
+M-287230,5,molecule,cyclobutane,molecules.csv
+M-287274,5,molecule,Thietane,molecules.csv
+M-287923,5,molecule,Cyclopentane,molecules.csv
+M-288051,5,molecule,selenophene,molecules.csv
+M-288131,5,molecule,1H-Pyrazole,molecules.csv
+M-288142,5,molecule,Isoxazole,molecules.csv
+M-288324,5,molecule,1H-Imidazole,molecules.csv
+M-288379,5,molecule,Furazan,molecules.csv
+M-288426,5,molecule,Oxazole,molecules.csv
+M-288880,5,molecule,1H-1;2;4-Triazole,molecules.csv
+M-289065,5,molecule,1;3;4-Thiadiazole,molecules.csv
+M-289805,5,molecule,Pyridazine,molecules.csv
+M-289952,5,molecule,1;3-Diazine,molecules.csv
+M-290379,5,molecule,Pyrazine,molecules.csv
+M-291214,5,molecule,1;3;5-Trithiane,molecules.csv
+M-302012,5,molecule,Hydrazine,molecules.csv
+M-311751,5,molecule,Bicyclo[1.1.1]pentane,molecules.csv
+M-334883,5,molecule,diazomethane,molecules.csv
+M-353366,5,molecule,fluoroethane,molecules.csv
+M-353504,5,molecule,Carbonic difluoride,molecules.csv
+M-353593,5,molecule,Methane; bromochlorodifluoro-,molecules.csv
+M-353855,5,molecule,Acetonitrile; trifluoro-,molecules.csv
+M-354585,5,molecule,1;1;1-trifluoro-2;2;2-trichloroethane,molecules.csv
+M-359115,5,molecule,Trifluoroethylene,molecules.csv
+M-359353,5,molecule,1;1;2;2-tetrafluoroethane,molecules.csv
+M-373524,5,molecule,Methane; bromofluoro-,molecules.csv
+M-373535,5,molecule,fluoroiodomethane,molecules.csv
+M-373911,5,molecule,Trifluoromethylhypofluorite,molecules.csv
+M-392563,5,molecule,hexafluorobenzene,molecules.csv
+M-420042,5,molecule,cyanamide,molecules.csv
+M-420122,5,molecule,Thiirane,molecules.csv
+M-420268,5,molecule,2-Fluoropropane,molecules.csv
+M-420462,5,molecule,Ethane; 1;1;1-trifluoro-,molecules.csv
+M-431038,5,molecule,2;3-Butanedione,molecules.csv
+M-454502,5,molecule,tricyanomethane,molecules.csv
+M-460139,5,molecule,1-Fluoropropane,molecules.csv
+M-460195,5,molecule,Cyanogen,molecules.csv
+M-461687,5,molecule,tetrafluoroallene,molecules.csv
+M-462066,5,molecule,Fluorobenzene,molecules.csv
+M-463490,5,molecule,allene,molecules.csv
+M-463514,5,molecule,Ketene,molecules.csv
+M-463581,5,molecule,Carbonyl sulfide,molecules.csv
+M-463821,5,molecule,Propane; 2;2-dimethyl-,molecules.csv
+M-497201,5,molecule,Fulvene,molecules.csv
+M-497267,5,molecule,1;3-Dioxolane; 2-methyl-,molecules.csv
+M-503173,5,molecule,2-Butyne,molecules.csv
+M-503297,5,molecule,Azetidine,molecules.csv
+M-503300,5,molecule,Oxetane,molecules.csv
+M-504632,5,molecule,1;3-Propanediol,molecules.csv
+M-504643,5,molecule,Carbon suboxide,molecules.csv
+M-505226,5,molecule,1;3-Dioxane,molecules.csv
+M-506785,5,molecule,Cyanogen iodide,molecules.csv
+M-507200,5,molecule,Propane; 2-chloro-2-methyl-,molecules.csv
+M-536743,5,molecule,phenylacetylene,molecules.csv
+M-540545,5,molecule,Propane; 1-chloro-,molecules.csv
+M-540636,5,molecule,1;2-Ethanedithiol,molecules.csv
+M-540670,5,molecule,Ethane; methoxy-,molecules.csv
+M-541424,5,molecule,Isopropyl nitrite,molecules.csv
+M-541731,5,molecule,1;3-dichlorobenzene,molecules.csv
+M-542927,5,molecule,1;3-Cyclopentadiene,molecules.csv
+M-544978,5,molecule,dimethyl zinc,molecules.csv
+M-557175,5,molecule,Methyl propyl ether,molecules.csv
+M-557755,5,molecule,ethenol,molecules.csv
+M-557993,5,molecule,Acetyl fluoride,molecules.csv
+M-558134,5,molecule,Carbon tetrabromide,molecules.csv
+M-563462,5,molecule,1-Butene; 2-methyl-,molecules.csv
+M-563520,5,molecule,1-Butene; 3-chloro-,molecules.csv
+M-563791,5,molecule,2;3-dimethyl-but-2-ene,molecules.csv
+M-563804,5,molecule,2-Butanone; 3-methyl-,molecules.csv
+M-590181,5,molecule,2-Butene; (Z)-,molecules.csv
+M-590192,5,molecule,1;2-Butadiene,molecules.csv
+M-591935,5,molecule,1;4-Pentadiene,molecules.csv
+M-591979,5,molecule,2-Butene; 1-chloro-,molecules.csv
+M-592574,5,molecule,1;3-Cyclohexadiene,molecules.csv
+M-593533,5,molecule,Methyl fluoride,molecules.csv
+M-593544,5,molecule,Methyl phosphine,molecules.csv
+M-593704,5,molecule,fluorochloromethane,molecules.csv
+M-593715,5,molecule,chloroiodomethane,molecules.csv
+M-593759,5,molecule,methyl isocyanide,molecules.csv
+M-593782,5,molecule,methyl hypochlorite,molecules.csv
+M-593793,5,molecule,dimethylselenide,molecules.csv
+M-593908,5,molecule,trimethylborane,molecules.csv
+M-593953,5,molecule,Carbonic dibromide,molecules.csv
+M-593986,5,molecule,fluorochlorobromomethane,molecules.csv
+M-594207,5,molecule,Propane; 2;2-dichloro-,molecules.csv
+M-598254,5,molecule,1;2-Butadiene; 3-methyl-,molecules.csv
+M-598538,5,molecule,Propane; 2-methoxy-,molecules.csv
+M-598583,5,molecule,Methyl nitrate,molecules.csv
+M-616126,5,molecule,(E)-3-methylpent-2-ene,molecules.csv
+M-616444,5,molecule,Thiophene; 3-methyl-,molecules.csv
+M-624646,5,molecule,2-Butene; (E)-,molecules.csv
+M-624679,5,molecule,2-propynal,molecules.csv
+M-624726,5,molecule,1;2-difluoroethane,molecules.csv
+M-624895,5,molecule,Ethane; (methylthio)-,molecules.csv
+M-624919,5,molecule,Methyl nitrite,molecules.csv
+M-624920,5,molecule,Disulfide; dimethyl,molecules.csv
+M-625581,5,molecule,Nitric acid; ethyl ester,molecules.csv
+M-627203,5,molecule,2-Pentene; (Z)-,molecules.csv
+M-627269,5,molecule,(E)-2-Butenenitrile,molecules.csv
+M-628284,5,molecule,Butane; 1-methoxy-,molecules.csv
+M-628411,5,molecule,1;4-Cyclohexadiene,molecules.csv
+M-629209,5,molecule,cyclooctatetraene,molecules.csv
+M-646048,5,molecule,2-Pentene; (E)-,molecules.csv
+M-646060,5,molecule,1;3-Dioxolane,molecules.csv
+M-659858,5,molecule,Benzvalene,molecules.csv
+M-685632,5,molecule,perfluorobutadiene,molecules.csv
+M-689974,5,molecule,1-Buten-3-yne,molecules.csv
+M-693867,5,molecule,Ethenylcyclopropane,molecules.csv
+M-694019,5,molecule,Bicyclo[3.1.0]hex-2-ene,molecules.csv
+M-753446,5,molecule,fluoromethylsilane,molecules.csv
+M-765300,5,molecule,Cyclopropylamine,molecules.csv
+M-765435,5,molecule,Methyl cyclopropyl ketone,molecules.csv
+M-818928,5,molecule,Allyl Fluoride,molecules.csv
+M-822355,5,molecule,Cyclobutene,molecules.csv
+M-822413,5,molecule,Bicyclo[2.1.1]hex-2-ene,molecules.csv
+M-865361,5,molecule,Thioformaldehyde,molecules.csv
+M-865407,5,molecule,nitrosomethane,molecules.csv
+M-872366,5,molecule,vinylene carbonate,molecules.csv
+M-927731,5,molecule,1-Butene; 4-chloro-,molecules.csv
+M-927753,5,molecule,1;3-dichloropropyne,molecules.csv
+M-930609,5,molecule,4-Cyclopentene-1;3-dione,molecules.csv
+M-992949,5,molecule,methyl silane,molecules.csv
+M-1005512,5,molecule,bullvalene,molecules.csv
+M-1111746,5,molecule,dimethylsilane,molecules.csv
+M-1120565,5,molecule,Cyclobutane; methylene-,molecules.csv
+M-1191953,5,molecule,Cyclobutanone,molecules.csv
+M-1310583,5,molecule,Potassium hydroxide,molecules.csv
+M-1310663,5,molecule,lithium hydroxide,molecules.csv
+M-1396660,5,molecule,Silicon difluoride,molecules.csv
+M-1449656,5,molecule,methyl germane,molecules.csv
+M-1493023,5,molecule,formyl fluoride,molecules.csv
+M-1588674,5,molecule,diformyl ether,molecules.csv
+M-1590870,5,molecule,disilane,molecules.csv
+M-1603845,5,molecule,Carbonyl selenide,molecules.csv
+M-1605727,5,molecule,dichloromethylene,molecules.csv
+M-1613510,5,molecule,2H-Thiopyran; tetrahydro-,molecules.csv
+M-1630779,5,molecule,Ethene; 1;2-difluoro-; (Z)-,molecules.csv
+M-1630780,5,molecule,Ethene; 1;2-difluoro-; (E)-,molecules.csv
+M-1630940,5,molecule,Cyclopropane; 1;1-dimethyl-,molecules.csv
+M-1691889,5,molecule,chlorofluoromethylene,molecules.csv
+M-1708298,5,molecule,Furan; 2;5-dihydro-,molecules.csv
+M-1708323,5,molecule,Thiophene; 2;5-dihydro-,molecules.csv
+M-1871245,5,molecule,Carbonyl fluoride,molecules.csv
+M-1981802,5,molecule,Allyl radical,molecules.csv
+M-2053294,5,molecule,Methanimine,molecules.csv
+M-2108205,5,molecule,Chloromethylene,molecules.csv
+M-2122487,5,molecule,Ethynyl radical,molecules.csv
+M-2143682,5,molecule,Methoxy radical,molecules.csv
+M-2154509,5,molecule,Ethoxy radical,molecules.csv
+M-2154598,5,molecule,Difluoromethylene,molecules.csv
+M-2229074,5,molecule,Methyl radical,molecules.csv
+M-2264213,5,molecule,Trifluoromethyl radical,molecules.csv
+M-2314978,5,molecule,trifluoroiodomethane,molecules.csv
+M-2317911,5,molecule,1-chloro-1-fluoroethylene,molecules.csv
+M-2465567,5,molecule,Methylene,molecules.csv
+M-2551624,5,molecule,Sulfur Hexafluoride,molecules.csv
+M-2597446,5,molecule,Formyl radical,molecules.csv
+M-2612466,5,molecule,(Z)-hexa-1;3;5-triene,molecules.csv
+M-2669898,5,molecule,vinyl,molecules.csv
+M-2696926,5,molecule,Nitrosyl chloride,molecules.csv
+M-2699798,5,molecule,Sulfuryl fluoride,molecules.csv
+M-2713099,5,molecule,Fluoroacetylene,molecules.csv
+M-2781853,5,molecule,cyclopropene,molecules.csv
+M-2873509,5,molecule,Butatriene,molecules.csv
+M-2961800,5,molecule,cyclopropenone,molecules.csv
+M-3100047,5,molecule,1-Methylcyclopropene,molecules.csv
+M-3129906,5,molecule,Isothiocyanic acid,molecules.csv
+M-3170830,5,molecule,Hydroperoxy radical,molecules.csv
+M-3744078,5,molecule,Difluoroamino radical,molecules.csv
+M-4109960,5,molecule,dichlorosilane,molecules.csv
+M-4164287,5,molecule,Dimethylnitroamine,molecules.csv
+M-4170303,5,molecule,2-Butenal,molecules.csv
+M-4426113,5,molecule,Cyclobutanecarbonitrile,molecules.csv
+M-5009278,5,molecule,Cyclopropanone,molecules.csv
+M-5500210,5,molecule,Cyclopropanecarbonitrile,molecules.csv
+M-6004440,5,molecule,Methylketene,molecules.csv
+M-6142730,5,molecule,Methylenecyclopropane,molecules.csv
+M-6251269,5,molecule,Hydrogen methyl disulfide,molecules.csv
+M-6569513,5,molecule,borazine,molecules.csv
+M-6596505,5,molecule,Selenoformaldehyde,molecules.csv
+M-6746947,5,molecule,Cyclopropylacetylene,molecules.csv
+M-6806866,5,molecule,chloromethyl radical,molecules.csv
+M-6829523,5,molecule,Phosphaethyne,molecules.csv
+M-6851930,5,molecule,Thioacetaldehyde,molecules.csv
+M-6914074,5,molecule,hydrogen isocyanide,molecules.csv
+M-7175759,5,molecule,thiomethoxy,molecules.csv
+M-7446073,5,molecule,Tellurium Dioxide,molecules.csv
+M-7446084,5,molecule,Selenium dioxide,molecules.csv
+M-7446095,5,molecule,Sulfur dioxide,molecules.csv
+M-7446119,5,molecule,Sulfur trioxide,molecules.csv
+M-7572294,5,molecule,dichloroacetylene,molecules.csv
+M-7601903,5,molecule,perchloric acid,molecules.csv
+M-7616946,5,molecule,Perchloryl fluoride,molecules.csv
+M-7637072,5,molecule,Borane; trifluoro-,molecules.csv
+M-7647189,5,molecule,Antimony pentachloride,molecules.csv
+M-7664417,5,molecule,Ammonia,molecules.csv
+M-7664939,5,molecule,Sulfuric acid,molecules.csv
+M-7697372,5,molecule,Nitric acid,molecules.csv
+M-7719097,5,molecule,thionyl chloride,molecules.csv
+M-7719122,5,molecule,Phosphorus trichloride,molecules.csv
+M-7722841,5,molecule,Hydrogen peroxide,molecules.csv
+M-7727153,5,molecule,Aluminum Bromide,molecules.csv
+M-7732185,5,molecule,Water,molecules.csv
+M-7782776,5,molecule,Nitrous acid,molecules.csv
+M-7782798,5,molecule,hydrogen azide,molecules.csv
+M-7782890,5,molecule,lithium amide,molecules.csv
+M-7783064,5,molecule,Hydrogen sulfide,molecules.csv
+M-7783075,5,molecule,Hydrogen selenide,molecules.csv
+M-7783097,5,molecule,Hydrogen Telluride,molecules.csv
+M-7783417,5,molecule,Difluorine monoxide,molecules.csv
+M-7783428,5,molecule,Thionyl Fluoride,molecules.csv
+M-7783542,5,molecule,Nitrogen trifluoride,molecules.csv
+M-7783553,5,molecule,Phosphorus trifluoride,molecules.csv
+M-7783564,5,molecule,Antimony Trifluoride,molecules.csv
+M-7783600,5,molecule,Sulfur tetrafluoride,molecules.csv
+M-7783611,5,molecule,Silicon tetrafluoride,molecules.csv
+M-7784330,5,molecule,Arsenic tribromide,molecules.csv
+M-7784341,5,molecule,Arsenous trichloride,molecules.csv
+M-7784352,5,molecule,Arsenic trifluoride,molecules.csv
+M-7784363,5,molecule,Arsenic pentafluoride,molecules.csv
+M-7784421,5,molecule,Arsine,molecules.csv
+M-7787522,5,molecule,beryllium dihydride,molecules.csv
+M-7787715,5,molecule,Bromine trifluoride,molecules.csv
+M-7789255,5,molecule,Nitrosyl fluoride,molecules.csv
+M-7789266,5,molecule,Fluorine nitrate,molecules.csv
+M-7789302,5,molecule,bromine pentafluoride,molecules.csv
+M-7789415,5,molecule,Calcium dibromide,molecules.csv
+M-7789608,5,molecule,Phosphorus tribromide,molecules.csv
+M-7790912,5,molecule,Chlorine trifluoride,molecules.csv
+M-7790923,5,molecule,hypochlorous acid,molecules.csv
+M-7791211,5,molecule,Dichlorine monoxide,molecules.csv
+M-7791255,5,molecule,Sulfuryl chloride,molecules.csv
+M-7803498,5,molecule,hydroxylamine,molecules.csv
+M-7803512,5,molecule,Phosphine,molecules.csv
+M-7803523,5,molecule,Stibine,molecules.csv
+M-7803625,5,molecule,Silane,molecules.csv
+M-10022501,5,molecule,Nitryl fluoride,molecules.csv
+M-10024972,5,molecule,Nitrous oxide,molecules.csv
+M-10025679,5,molecule,Disulfur dichloride,molecules.csv
+M-10025782,5,molecule,Trichlorosilane,molecules.csv
+M-10025851,5,molecule,nitrogen trichloride,molecules.csv
+M-10025873,5,molecule,Phosphoryl chloride,molecules.csv
+M-10025919,5,molecule,Antimony Trichloride,molecules.csv
+M-10026047,5,molecule,Silane; tetrachloro-,molecules.csv
+M-10028156,5,molecule,Ozone,molecules.csv
+M-10049044,5,molecule,Chlorine dioxide,molecules.csv
+M-10060114,5,molecule,Germanium dichloride,molecules.csv
+M-10102440,5,molecule,Nitrogen dioxide,molecules.csv
+M-10325390,5,molecule,Borane; dichloro-,molecules.csv
+M-10405273,5,molecule,difluoramine,molecules.csv
+M-10544500,5,molecule,Octasulfur,molecules.csv
+M-10544726,5,molecule,Dinitrogen tetroxide,molecules.csv
+M-10544737,5,molecule,Dinitrogen trioxide,molecules.csv
+M-10545990,5,molecule,Sulfur dichloride,molecules.csv
+M-12033497,5,molecule,Nitrogen trioxide,molecules.csv
+M-12057248,5,molecule,dilithium oxide,molecules.csv
+M-12071271,5,molecule,Silicon dicarbide,molecules.csv
+M-12075353,5,molecule,carbon trimer,molecules.csv
+M-12141116,5,molecule,magnesium hydroxide,molecules.csv
+M-12164975,5,molecule,Phosphorus dioxide,molecules.csv
+M-12185103,5,molecule,Phosphorus tetramer,molecules.csv
+M-12258989,5,molecule,Disodium dichloride,molecules.csv
+M-12285642,5,molecule,Sodium Fluoride Dimer,molecules.csv
+M-12292238,5,molecule,Dichlorine dioxide,molecules.csv
+M-12597034,5,molecule,Sulfur trimer,molecules.csv
+M-13205442,5,molecule,Borane carbonyl,molecules.csv
+M-13444876,5,molecule,Nitrosyl bromide,molecules.csv
+M-13444901,5,molecule,Nitryl chloride,molecules.csv
+M-13445506,5,molecule,Diphosphine,molecules.csv
+M-13453526,5,molecule,Fluoromethylene,molecules.csv
+M-13465071,5,molecule,Disulfane,molecules.csv
+M-13465662,5,molecule,Selenium tetrafluoride,molecules.csv
+M-13465719,5,molecule,trifluorosilane,molecules.csv
+M-13465731,5,molecule,bromosilane,molecules.csv
+M-13465786,5,molecule,chlorosilane,molecules.csv
+M-13478201,5,molecule,Phosphoryl fluoride,molecules.csv
+M-13517118,5,molecule,Hypobromous acid,molecules.csv
+M-13537309,5,molecule,monofluorogermane,molecules.csv
+M-13537332,5,molecule,monofluorosilane,molecules.csv
+M-13569329,5,molecule,Dichlorosilylene,molecules.csv
+M-13569454,5,molecule,monobromosilylene,molecules.csv
+M-13637633,5,molecule,chlorinepentafluoride,molecules.csv
+M-13637655,5,molecule,monochlorogermane,molecules.csv
+M-13701672,5,molecule,Diboron tetrachloride,molecules.csv
+M-13709358,5,molecule,Difluorodisulfane,molecules.csv
+M-13709369,5,molecule,Xenon difluoride,molecules.csv
+M-13709541,5,molecule,Sulfur tetrafluoride oxide,molecules.csv
+M-13709610,5,molecule,Xenon tetrafluoride,molecules.csv
+M-13709836,5,molecule,Difluoroborane,molecules.csv
+M-13765430,5,molecule,Phosphino radical,molecules.csv
+M-13765441,5,molecule,Silyl radical,molecules.csv
+M-13770406,5,molecule,Amino radical,molecules.csv
+M-13773814,5,molecule,Krypton difluoride,molecules.csv
+M-13774817,5,molecule,borane ammonia,molecules.csv
+M-13780579,5,molecule,sulfur chloropentafluoride,molecules.csv
+M-13812436,5,molecule,(Z)-Difluorodiazene,molecules.csv
+M-13814250,5,molecule,sulfur difluoride,molecules.csv
+M-13817066,5,molecule,Hydrogen phosphorus oxide,molecules.csv
+M-13824367,5,molecule,difluorosilane,molecules.csv
+M-13825906,5,molecule,silicon dihydride,molecules.csv
+M-13840885,5,molecule,Boron dioxide,molecules.csv
+M-13845120,5,molecule,Aluminum; di-μ-chlorotetrachlorodi-,molecules.csv
+M-13845233,5,molecule,trisulfane,molecules.csv
+M-13847659,5,molecule,Nitrogen trifluoride oxide,molecules.csv
+M-13873524,5,molecule,Phosphorus difluoride,molecules.csv
+M-13931970,5,molecule,Chlorosilylene,molecules.csv
+M-13940631,5,molecule,Germanium difluoride,molecules.csv
+M-13965736,5,molecule,Diboron tetrafluoride,molecules.csv
+M-14034798,5,molecule,Hypofluorous acid,molecules.csv
+M-14097008,5,molecule,Thiohydroxylamine,molecules.csv
+M-14332219,5,molecule,Hypoiodous acid,molecules.csv
+M-14332286,5,molecule,Nitrosyl hydride,molecules.csv
+M-14452643,5,molecule,boron dihydride,molecules.csv
+M-14457659,5,molecule,aluminum dihydride,molecules.csv
+M-14457706,5,molecule,Selenium Dichloride,molecules.csv
+M-14457853,5,molecule,hydrogen boron sulfide,molecules.csv
+M-14523989,5,molecule,Formic acid dimer,molecules.csv
+M-14699991,5,molecule,Hydrogen trioxide,molecules.csv
+M-14720300,5,molecule,Chlorodifluoroborane,molecules.csv
+M-14720355,5,molecule,Boranamine,molecules.csv
+M-15499237,5,molecule,Dioxygen monofluoride radical,molecules.csv
+M-15626434,5,molecule,(E)-diazene,molecules.csv
+M-15861059,5,molecule,monofluoroamine,molecules.csv
+M-16136848,5,molecule,1-chloro-1-propene(Z),molecules.csv
+M-16136859,5,molecule,1-chloro-1-propene(E),molecules.csv
+M-16955354,5,molecule,Bicyclo[1.1.0]butane-1-carbonitrile,molecules.csv
+M-18282774,5,molecule,Thioketene,molecules.csv
+M-18283937,5,molecule,Tetraborane(10),molecules.csv
+M-18447535,5,molecule,diaminoborane,molecules.csv
+M-18820638,5,molecule,Thiazyl fluoride,molecules.csv
+M-19121563,5,molecule,borane phosphine,molecules.csv
+M-19269853,5,molecule,Sulfur tetramer,molecules.csv
+M-19287457,5,molecule,Diborane,molecules.csv
+M-20901217,5,molecule,Disulfur monoxide,molecules.csv
+M-21295501,5,molecule,Phosphorus oxychloride,molecules.csv
+M-24968556,5,molecule,germylene,molecules.csv
+M-25474924,5,molecule,Disulfur dinitride,molecules.csv
+M-30664121,5,molecule,Hydrogen fluoride dimer,molecules.csv
+M-30708806,5,molecule,Chlorine trifluoride oxide,molecules.csv
+M-35634107,5,molecule,Propellane,molecules.csv
+M-39594917,5,molecule,Sulfur chloride,molecules.csv
+M-50561303,5,molecule,fluorosilylene,molecules.csv
+M-54680523,5,molecule,Nitrosoethylene,molecules.csv
+M-56077920,5,molecule,Dioxymethyl radical,molecules.csv
+M-57932566,5,molecule,NO dimer,molecules.csv
+M-61183537,5,molecule,Phosphaethene,molecules.csv
+M-61192709,5,molecule,Aluminum isocyanide,molecules.csv
+M-62607447,5,molecule,hydrogen thioperoxide,molecules.csv
+M-64422260,5,molecule,Sulfur chloride fluoride,molecules.csv

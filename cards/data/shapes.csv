@@ -1,0 +1,102 @@
+card_id,band,kind,element_id,symbol,bonds,family,typical_angle_deg,lowest_deg,highest_deg,measurements,molecules,status,source,neighbours
+S-Al-single-single,4,shape,E013,Al,single-single,flat,119.5,87.0,122.0,4.0,3.0,measured,NIST CCCBDB,
+S-As-single-single,4,shape,E033,As,single-single,bent,97.4,90.0,120.0,6.0,5.0,measured,NIST CCCBDB,
+S-B-double-double,4,shape,E005,B,double-double,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-B-double-single,4,shape,E005,B,double-single,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-B-single-single,4,shape,E005,B,single-single,flat,118.2,54.7,143.7,32.0,16.0,measured,NIST CCCBDB,
+S-Be-single-single,4,shape,E004,Be,single-single,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-Br-single-single,4,shape,E035,Br,single-single,tight,86.21,84.8,89.53,3.0,2.0,measured,NIST CCCBDB,
+S-C-aromatic-aromatic,4,shape,E006,C,aromatic-aromatic,flat,120.06,106.76,129.83,47.0,17.0,measured,NIST CCCBDB,
+S-C-aromatic-single,4,shape,E006,C,aromatic-single,flat,120.0,111.7,125.17,26.0,12.0,measured,NIST CCCBDB,
+S-C-double-double,4,shape,E006,C,double-double,line,179.75,170.63,180.0,10.0,10.0,measured,NIST CCCBDB,
+S-C-double-single,4,shape,E006,C,double-single,flat,122.5,62.55,152.8,253.0,133.0,measured,NIST CCCBDB,
+S-C-single-single,4,shape,E006,C,single-single,tetrahedron,110.3,50.84,180.0,818.0,294.0,measured,NIST CCCBDB,
+S-C-single-triple,4,shape,E006,C,single-triple,line,180.0,176.6,182.7,16.0,13.0,measured,NIST CCCBDB,
+S-Ca-single-single,4,shape,E020,Ca,single-single,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-Cl-double-double,4,shape,E017,Cl,double-double,flat,115.15,114.6,117.4,4.0,3.0,measured,NIST CCCBDB,
+S-Cl-double-single,4,shape,E017,Cl,double-single,bent,102.71,94.7,108.9,5.0,3.0,measured,NIST CCCBDB,
+S-Cl-single-single,4,shape,E017,Cl,single-single,tight,87.68,86.5,174.9,4.0,3.0,measured,NIST CCCBDB,
+S-F-single-single,4,shape,E009,F,single-single,flat,117.0,95.4,120.95,3.0,3.0,measured,NIST CCCBDB,
+S-Ge-single-single,4,shape,E032,Ge,single-single,bent,106.07,91.22,110.52,7.0,6.0,measured,NIST CCCBDB,
+S-H-single-single,4,shape,E001,H,single-single,tight,83.3,82.8,83.8,2.0,2.0,measured,NIST CCCBDB,
+S-Kr-single-single,4,shape,E036,Kr,single-single,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-Li-single-single,4,shape,E003,Li,single-single,line,180.0,180.0,180.0,1.0,1.0,measured,NIST CCCBDB,
+S-N-aromatic-aromatic,4,shape,E007,N,aromatic-aromatic,flat,116.7,115.65,119.3,3.0,3.0,measured,NIST CCCBDB,
+S-N-double-double,4,shape,E007,N,double-double,flat,130.34,125.3,135.4,10.0,10.0,measured,NIST CCCBDB,
+S-N-double-single,4,shape,E007,N,double-single,tetrahedron,112.94,99.6,136.0,36.0,31.0,measured,NIST CCCBDB,
+S-N-single-single,4,shape,E007,N,single-single,tetrahedron,111.0,60.25,127.61,75.0,44.0,measured,NIST CCCBDB,
+S-N-single-triple,4,shape,E007,N,single-triple,line,180.0,180.0,180.0,3.0,3.0,measured,NIST CCCBDB,
+S-Na-single-single,4,shape,E011,Na,single-single,tight,93.0,84.6,101.4,2.0,2.0,measured,NIST CCCBDB,
+S-O-double-single,4,shape,E008,O,double-single,flat,118.02,118.02,118.02,1.0,1.0,measured,NIST CCCBDB,
+S-O-single-single,4,shape,E008,O,single-single,tetrahedron,108.5,56.91,180.0,71.0,68.0,measured,NIST CCCBDB,
+S-P-double-single,4,shape,E015,P,double-single,tetrahedron,112.4,97.4,116.76,4.0,4.0,measured,NIST CCCBDB,
+S-P-single-single,4,shape,E015,P,single-single,bent,99.6,60.0,135.28,16.0,13.0,measured,NIST CCCBDB,
+S-S-double-double,4,shape,E016,S,double-double,flat,122.15,119.5,130.35,6.0,6.0,measured,NIST CCCBDB,
+S-S-double-single,4,shape,E016,S,double-single,bent,106.3,97.7,123.6,7.0,6.0,measured,NIST CCCBDB,
+S-S-single-single,4,shape,E016,S,single-single,bent,97.88,48.27,180.0,55.0,43.0,measured,NIST CCCBDB,
+S-S-single-triple,4,shape,E016,S,single-triple,flat,116.92,116.92,116.92,1.0,1.0,measured,NIST CCCBDB,
+S-Sb-single-single,4,shape,E051,Sb,single-single,tight,94.9,90.0,120.0,5.0,4.0,measured,NIST CCCBDB,
+S-Se-single-single,4,shape,E034,Se,single-single,bent,97.9,87.77,169.2,8.0,7.0,measured,NIST CCCBDB,
+S-Si-single-single,4,shape,E014,Si,single-single,tetrahedron,109.4,40.29,114.57,38.0,23.0,measured,NIST CCCBDB,
+S-Te-double-double,4,shape,E052,Te,double-double,tetrahedron,110.0,110.0,110.0,1.0,1.0,measured,NIST CCCBDB,
+S-Te-single-single,4,shape,E052,Te,single-single,tight,90.26,90.26,90.26,1.0,1.0,measured,NIST CCCBDB,
+S-Xe-single-single,4,shape,E054,Xe,single-single,line,180.0,90.0,180.0,3.0,2.0,measured,NIST CCCBDB,
+S-Li-crystal,4,shape,E003,Li,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Be-crystal,4,shape,E004,Be,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-C-crystal,4,shape,E006,C,"crystal, DIA",tetrahedron,109.47,,,,,calculated from ideal crystal,lattice type: mendeleev package,4.0
+S-Na-crystal,4,shape,E011,Na,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Mg-crystal,4,shape,E012,Mg,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Al-crystal,4,shape,E013,Al,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Si-crystal,4,shape,E014,Si,"crystal, DIA",tetrahedron,109.47,,,,,calculated from ideal crystal,lattice type: mendeleev package,4.0
+S-K-crystal,4,shape,E019,K,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Ca-crystal,4,shape,E020,Ca,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Sc-crystal,4,shape,E021,Sc,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ti-crystal,4,shape,E022,Ti,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-V-crystal,4,shape,E023,V,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Cr-crystal,4,shape,E024,Cr,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Fe-crystal,4,shape,E026,Fe,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Co-crystal,4,shape,E027,Co,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ni-crystal,4,shape,E028,Ni,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Cu-crystal,4,shape,E029,Cu,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Zn-crystal,4,shape,E030,Zn,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ge-crystal,4,shape,E032,Ge,"crystal, DIA",tetrahedron,109.47,,,,,calculated from ideal crystal,lattice type: mendeleev package,4.0
+S-Rb-crystal,4,shape,E037,Rb,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Sr-crystal,4,shape,E038,Sr,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Y-crystal,4,shape,E039,Y,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Zr-crystal,4,shape,E040,Zr,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Nb-crystal,4,shape,E041,Nb,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Mo-crystal,4,shape,E042,Mo,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Tc-crystal,4,shape,E043,Tc,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ru-crystal,4,shape,E044,Ru,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Rh-crystal,4,shape,E045,Rh,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Pd-crystal,4,shape,E046,Pd,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ag-crystal,4,shape,E047,Ag,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Cd-crystal,4,shape,E048,Cd,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Cs-crystal,4,shape,E055,Cs,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Ba-crystal,4,shape,E056,Ba,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-La-crystal,4,shape,E057,La,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ce-crystal,4,shape,E058,Ce,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Pr-crystal,4,shape,E059,Pr,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Nd-crystal,4,shape,E060,Nd,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Eu-crystal,4,shape,E063,Eu,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Gd-crystal,4,shape,E064,Gd,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Tb-crystal,4,shape,E065,Tb,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Dy-crystal,4,shape,E066,Dy,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ho-crystal,4,shape,E067,Ho,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Er-crystal,4,shape,E068,Er,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Tm-crystal,4,shape,E069,Tm,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Yb-crystal,4,shape,E070,Yb,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Lu-crystal,4,shape,E071,Lu,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Hf-crystal,4,shape,E072,Hf,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ta-crystal,4,shape,E073,Ta,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-W-crystal,4,shape,E074,W,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Re-crystal,4,shape,E075,Re,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Os-crystal,4,shape,E076,Os,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Ir-crystal,4,shape,E077,Ir,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Pt-crystal,4,shape,E078,Pt,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Au-crystal,4,shape,E079,Au,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Tl-crystal,4,shape,E081,Tl,"crystal, HEX",packed,60;90;109.47;120;146.44;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Pb-crystal,4,shape,E082,Pb,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Fr-crystal,4,shape,E087,Fr,"crystal, BCC",packed,70.53;109.47;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,8.0
+S-Ac-crystal,4,shape,E089,Ac,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0
+S-Th-crystal,4,shape,E090,Th,"crystal, FCC",packed,60;90;120;180,,,,,calculated from ideal crystal,lattice type: mendeleev package,12.0

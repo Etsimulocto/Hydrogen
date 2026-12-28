@@ -1,0 +1,2325 @@
+from_id,to_id,count,relation
+E006,M-204,1,is part of
+E001,M-204,4,is part of
+E034,M-204,1,is part of
+S-C-single-single,M-204,,is bonded this way in
+S-Se-single-single,M-204,,is bonded this way in
+E006,M-50000,1,is part of
+E001,M-50000,2,is part of
+E008,M-50000,1,is part of
+S-C-single-single,M-50000,,is bonded this way in
+E006,M-56235,1,is part of
+E017,M-56235,4,is part of
+S-C-single-single,M-56235,,is bonded this way in
+E006,M-56406,2,is part of
+E001,M-56406,5,is part of
+E007,M-56406,1,is part of
+E008,M-56406,2,is part of
+S-C-double-single,M-56406,,is bonded this way in
+S-C-single-single,M-56406,,is bonded this way in
+S-O-single-single,M-56406,,is bonded this way in
+E006,M-56417,3,is part of
+E001,M-56417,7,is part of
+E007,M-56417,1,is part of
+E008,M-56417,2,is part of
+S-C-double-single,M-56417,,is bonded this way in
+S-C-single-single,M-56417,,is bonded this way in
+E006,M-57136,1,is part of
+E001,M-57136,4,is part of
+E007,M-57136,2,is part of
+E008,M-57136,1,is part of
+S-C-double-single,M-57136,,is bonded this way in
+S-C-single-single,M-57136,,is bonded this way in
+S-N-single-single,M-57136,,is bonded this way in
+E006,M-57556,3,is part of
+E001,M-57556,8,is part of
+E008,M-57556,2,is part of
+S-C-single-single,M-57556,,is bonded this way in
+S-O-single-single,M-57556,,is bonded this way in
+E006,M-60297,4,is part of
+E001,M-60297,10,is part of
+E008,M-60297,1,is part of
+S-C-single-single,M-60297,,is bonded this way in
+S-O-single-single,M-60297,,is bonded this way in
+E006,M-60355,2,is part of
+E001,M-60355,5,is part of
+E007,M-60355,1,is part of
+E008,M-60355,1,is part of
+S-C-double-single,M-60355,,is bonded this way in
+S-C-single-single,M-60355,,is bonded this way in
+E006,M-62533,6,is part of
+E001,M-62533,7,is part of
+E007,M-62533,1,is part of
+S-N-single-single,M-62533,,is bonded this way in
+E006,M-62555,2,is part of
+E001,M-62555,5,is part of
+E007,M-62555,1,is part of
+E016,M-62555,1,is part of
+S-C-double-single,M-62555,,is bonded this way in
+S-C-single-single,M-62555,,is bonded this way in
+S-N-single-single,M-62555,,is bonded this way in
+E006,M-64175,2,is part of
+E001,M-64175,6,is part of
+E008,M-64175,1,is part of
+S-C-single-single,M-64175,,is bonded this way in
+S-O-single-single,M-64175,,is bonded this way in
+E006,M-64186,1,is part of
+E001,M-64186,2,is part of
+E008,M-64186,2,is part of
+S-C-double-single,M-64186,,is bonded this way in
+S-C-single-single,M-64186,,is bonded this way in
+S-O-single-single,M-64186,,is bonded this way in
+E006,M-64197,2,is part of
+E001,M-64197,4,is part of
+E008,M-64197,2,is part of
+S-C-double-single,M-64197,,is bonded this way in
+S-C-single-single,M-64197,,is bonded this way in
+E006,M-66228,4,is part of
+E001,M-66228,4,is part of
+E007,M-66228,2,is part of
+E008,M-66228,2,is part of
+S-C-double-single,M-66228,,is bonded this way in
+S-C-single-single,M-66228,,is bonded this way in
+S-N-single-single,M-66228,,is bonded this way in
+E006,M-66251,6,is part of
+E001,M-66251,12,is part of
+E008,M-66251,1,is part of
+S-C-double-single,M-66251,,is bonded this way in
+S-C-single-single,M-66251,,is bonded this way in
+E006,M-67561,1,is part of
+E001,M-67561,4,is part of
+E008,M-67561,1,is part of
+S-C-single-single,M-67561,,is bonded this way in
+S-O-single-single,M-67561,,is bonded this way in
+E006,M-67641,3,is part of
+E001,M-67641,6,is part of
+E008,M-67641,1,is part of
+S-C-double-single,M-67641,,is bonded this way in
+S-C-single-single,M-67641,,is bonded this way in
+E006,M-67663,1,is part of
+E017,M-67663,3,is part of
+E001,M-67663,1,is part of
+S-C-single-single,M-67663,,is bonded this way in
+E006,M-67685,2,is part of
+E001,M-67685,6,is part of
+E008,M-67685,1,is part of
+E016,M-67685,1,is part of
+S-C-single-single,M-67685,,is bonded this way in
+S-S-single-single,M-67685,,is bonded this way in
+E006,M-67710,2,is part of
+E001,M-67710,6,is part of
+E008,M-67710,2,is part of
+E016,M-67710,1,is part of
+S-S-double-double,M-67710,,is bonded this way in
+S-S-double-single,M-67710,,is bonded this way in
+S-S-single-single,M-67710,,is bonded this way in
+E006,M-68122,3,is part of
+E001,M-68122,7,is part of
+E007,M-68122,1,is part of
+E008,M-68122,1,is part of
+S-C-double-single,M-68122,,is bonded this way in
+S-C-single-single,M-68122,,is bonded this way in
+S-N-single-single,M-68122,,is bonded this way in
+E006,M-71432,6,is part of
+E001,M-71432,6,is part of
+S-C-aromatic-aromatic,M-71432,,is bonded this way in
+S-C-aromatic-single,M-71432,,is bonded this way in
+E006,M-71556,2,is part of
+E017,M-71556,3,is part of
+E001,M-71556,3,is part of
+S-C-single-single,M-71556,,is bonded this way in
+E006,M-74828,1,is part of
+E001,M-74828,4,is part of
+S-C-single-single,M-74828,,is bonded this way in
+E035,M-74839,1,is part of
+E006,M-74839,1,is part of
+E001,M-74839,3,is part of
+S-C-single-single,M-74839,,is bonded this way in
+E006,M-74840,2,is part of
+E001,M-74840,6,is part of
+S-C-single-single,M-74840,,is bonded this way in
+E006,M-74851,2,is part of
+E001,M-74851,4,is part of
+S-C-double-single,M-74851,,is bonded this way in
+S-C-single-single,M-74851,,is bonded this way in
+E006,M-74862,2,is part of
+E001,M-74862,2,is part of
+S-C-single-triple,M-74862,,is bonded this way in
+E006,M-74873,1,is part of
+E017,M-74873,1,is part of
+E001,M-74873,3,is part of
+S-C-single-single,M-74873,,is bonded this way in
+E006,M-74884,1,is part of
+E001,M-74884,3,is part of
+E053,M-74884,1,is part of
+S-C-single-single,M-74884,,is bonded this way in
+E006,M-74895,1,is part of
+E001,M-74895,5,is part of
+E007,M-74895,1,is part of
+S-C-single-single,M-74895,,is bonded this way in
+S-N-single-single,M-74895,,is bonded this way in
+E006,M-74908,1,is part of
+E001,M-74908,1,is part of
+E007,M-74908,1,is part of
+S-C-single-triple,M-74908,,is bonded this way in
+E006,M-74931,1,is part of
+E001,M-74931,4,is part of
+E016,M-74931,1,is part of
+S-C-single-single,M-74931,,is bonded this way in
+S-S-single-single,M-74931,,is bonded this way in
+E035,M-74953,2,is part of
+E006,M-74953,1,is part of
+E001,M-74953,2,is part of
+S-C-single-single,M-74953,,is bonded this way in
+E035,M-74964,1,is part of
+E006,M-74964,2,is part of
+E001,M-74964,5,is part of
+S-C-single-single,M-74964,,is bonded this way in
+E035,M-74975,1,is part of
+E006,M-74975,1,is part of
+E017,M-74975,1,is part of
+E001,M-74975,2,is part of
+S-C-single-single,M-74975,,is bonded this way in
+E006,M-74986,3,is part of
+E001,M-74986,8,is part of
+S-C-single-single,M-74986,,is bonded this way in
+E006,M-74997,3,is part of
+E001,M-74997,4,is part of
+S-C-single-single,M-74997,,is bonded this way in
+E006,M-75003,2,is part of
+E017,M-75003,1,is part of
+E001,M-75003,5,is part of
+S-C-single-single,M-75003,,is bonded this way in
+E006,M-75014,2,is part of
+E017,M-75014,1,is part of
+E001,M-75014,3,is part of
+S-C-double-single,M-75014,,is bonded this way in
+E006,M-75025,2,is part of
+E009,M-75025,1,is part of
+E001,M-75025,3,is part of
+S-C-double-single,M-75025,,is bonded this way in
+S-C-single-single,M-75025,,is bonded this way in
+E006,M-75036,2,is part of
+E001,M-75036,5,is part of
+E053,M-75036,1,is part of
+S-C-single-single,M-75036,,is bonded this way in
+E006,M-75047,2,is part of
+E001,M-75047,7,is part of
+E007,M-75047,1,is part of
+S-C-single-single,M-75047,,is bonded this way in
+S-N-single-single,M-75047,,is bonded this way in
+E006,M-75058,2,is part of
+E001,M-75058,3,is part of
+E007,M-75058,1,is part of
+S-C-single-single,M-75058,,is bonded this way in
+E006,M-75070,2,is part of
+E001,M-75070,4,is part of
+E008,M-75070,1,is part of
+S-C-double-single,M-75070,,is bonded this way in
+S-C-single-single,M-75070,,is bonded this way in
+E006,M-75081,2,is part of
+E001,M-75081,6,is part of
+E016,M-75081,1,is part of
+S-C-single-single,M-75081,,is bonded this way in
+S-S-single-single,M-75081,,is bonded this way in
+E006,M-75092,1,is part of
+E017,M-75092,2,is part of
+E001,M-75092,2,is part of
+S-C-single-single,M-75092,,is bonded this way in
+E006,M-75105,1,is part of
+E009,M-75105,2,is part of
+E001,M-75105,2,is part of
+S-C-single-single,M-75105,,is bonded this way in
+E006,M-75116,1,is part of
+E001,M-75116,2,is part of
+E053,M-75116,2,is part of
+S-C-single-single,M-75116,,is bonded this way in
+E006,M-75127,1,is part of
+E001,M-75127,3,is part of
+E007,M-75127,1,is part of
+E008,M-75127,1,is part of
+S-C-double-single,M-75127,,is bonded this way in
+S-C-single-single,M-75127,,is bonded this way in
+S-N-single-single,M-75127,,is bonded this way in
+E006,M-75138,1,is part of
+E001,M-75138,1,is part of
+E007,M-75138,1,is part of
+E008,M-75138,1,is part of
+S-C-double-double,M-75138,,is bonded this way in
+S-N-double-single,M-75138,,is bonded this way in
+E006,M-75150,1,is part of
+E016,M-75150,2,is part of
+S-C-single-single,M-75150,,is bonded this way in
+E006,M-75172,1,is part of
+E001,M-75172,3,is part of
+E007,M-75172,1,is part of
+E008,M-75172,1,is part of
+S-C-double-single,M-75172,,is bonded this way in
+S-N-double-single,M-75172,,is bonded this way in
+S-O-single-single,M-75172,,is bonded this way in
+E006,M-75183,2,is part of
+E001,M-75183,6,is part of
+E016,M-75183,1,is part of
+S-C-single-single,M-75183,,is bonded this way in
+S-S-single-single,M-75183,,is bonded this way in
+E006,M-75194,3,is part of
+E001,M-75194,6,is part of
+S-C-single-single,M-75194,,is bonded this way in
+E006,M-75218,2,is part of
+E001,M-75218,4,is part of
+E008,M-75218,1,is part of
+S-C-single-single,M-75218,,is bonded this way in
+S-O-single-single,M-75218,,is bonded this way in
+E035,M-75252,3,is part of
+E006,M-75252,1,is part of
+E001,M-75252,1,is part of
+S-C-single-single,M-75252,,is bonded this way in
+E006,M-75285,4,is part of
+E001,M-75285,10,is part of
+S-C-single-single,M-75285,,is bonded this way in
+E006,M-75296,3,is part of
+E017,M-75296,1,is part of
+E001,M-75296,7,is part of
+S-C-single-single,M-75296,,is bonded this way in
+E006,M-75332,3,is part of
+E001,M-75332,8,is part of
+E016,M-75332,1,is part of
+S-C-single-single,M-75332,,is bonded this way in
+S-S-single-single,M-75332,,is bonded this way in
+E006,M-75343,2,is part of
+E017,M-75343,2,is part of
+E001,M-75343,4,is part of
+S-C-single-single,M-75343,,is bonded this way in
+E006,M-75354,2,is part of
+E017,M-75354,2,is part of
+E001,M-75354,2,is part of
+S-C-double-single,M-75354,,is bonded this way in
+S-C-single-single,M-75354,,is bonded this way in
+E006,M-75365,2,is part of
+E017,M-75365,1,is part of
+E001,M-75365,3,is part of
+E008,M-75365,1,is part of
+S-C-double-single,M-75365,,is bonded this way in
+S-C-single-single,M-75365,,is bonded this way in
+E006,M-75376,2,is part of
+E009,M-75376,2,is part of
+E001,M-75376,4,is part of
+S-C-single-single,M-75376,,is bonded this way in
+E006,M-75387,2,is part of
+E009,M-75387,2,is part of
+E001,M-75387,2,is part of
+S-C-double-single,M-75387,,is bonded this way in
+S-C-single-single,M-75387,,is bonded this way in
+E006,M-75445,1,is part of
+E017,M-75445,2,is part of
+E008,M-75445,1,is part of
+S-C-double-single,M-75445,,is bonded this way in
+S-C-single-single,M-75445,,is bonded this way in
+E006,M-75456,1,is part of
+E017,M-75456,1,is part of
+E009,M-75456,2,is part of
+E001,M-75456,1,is part of
+S-C-single-single,M-75456,,is bonded this way in
+E006,M-75467,1,is part of
+E009,M-75467,3,is part of
+E001,M-75467,1,is part of
+S-C-single-single,M-75467,,is bonded this way in
+E006,M-75503,3,is part of
+E001,M-75503,9,is part of
+E007,M-75503,1,is part of
+S-C-single-single,M-75503,,is bonded this way in
+S-N-single-single,M-75503,,is bonded this way in
+E006,M-75525,1,is part of
+E001,M-75525,3,is part of
+E007,M-75525,1,is part of
+E008,M-75525,2,is part of
+S-C-single-single,M-75525,,is bonded this way in
+S-N-double-double,M-75525,,is bonded this way in
+E035,M-75627,1,is part of
+E006,M-75627,1,is part of
+E017,M-75627,3,is part of
+S-C-single-single,M-75627,,is bonded this way in
+E035,M-75638,1,is part of
+E006,M-75638,1,is part of
+E009,M-75638,3,is part of
+S-C-single-single,M-75638,,is bonded this way in
+E006,M-75649,4,is part of
+E001,M-75649,11,is part of
+E007,M-75649,1,is part of
+S-C-single-single,M-75649,,is bonded this way in
+S-N-single-single,M-75649,,is bonded this way in
+E006,M-75650,4,is part of
+E001,M-75650,10,is part of
+E008,M-75650,1,is part of
+S-C-single-single,M-75650,,is bonded this way in
+S-O-single-single,M-75650,,is bonded this way in
+E006,M-75694,1,is part of
+E017,M-75694,3,is part of
+E009,M-75694,1,is part of
+S-C-single-single,M-75694,,is bonded this way in
+E006,M-75718,1,is part of
+E017,M-75718,2,is part of
+E009,M-75718,2,is part of
+S-C-single-single,M-75718,,is bonded this way in
+E006,M-75729,1,is part of
+E017,M-75729,1,is part of
+E009,M-75729,3,is part of
+S-C-single-single,M-75729,,is bonded this way in
+E006,M-75730,1,is part of
+E009,M-75730,4,is part of
+S-C-single-single,M-75730,,is bonded this way in
+E006,M-75763,4,is part of
+E001,M-75763,12,is part of
+E014,M-75763,1,is part of
+S-C-single-single,M-75763,,is bonded this way in
+E006,M-75796,1,is part of
+E017,M-75796,3,is part of
+E001,M-75796,3,is part of
+E014,M-75796,1,is part of
+S-Si-single-single,M-75796,,is bonded this way in
+E006,M-76051,2,is part of
+E009,M-76051,3,is part of
+E001,M-76051,1,is part of
+E008,M-76051,2,is part of
+S-C-double-single,M-76051,,is bonded this way in
+S-C-single-single,M-76051,,is bonded this way in
+E006,M-76164,2,is part of
+E009,M-76164,6,is part of
+S-C-single-single,M-76164,,is bonded this way in
+E006,M-76197,3,is part of
+E009,M-76197,8,is part of
+S-C-single-single,M-76197,,is bonded this way in
+E006,M-78795,5,is part of
+E001,M-78795,8,is part of
+S-C-double-single,M-78795,,is bonded this way in
+S-C-single-single,M-78795,,is bonded this way in
+E006,M-78808,5,is part of
+E001,M-78808,6,is part of
+S-C-double-single,M-78808,,is bonded this way in
+E006,M-78842,4,is part of
+E001,M-78842,8,is part of
+E008,M-78842,1,is part of
+S-C-double-single,M-78842,,is bonded this way in
+S-C-single-single,M-78842,,is bonded this way in
+E006,M-78864,4,is part of
+E017,M-78864,1,is part of
+E001,M-78864,9,is part of
+S-C-single-single,M-78864,,is bonded this way in
+E006,M-78875,3,is part of
+E017,M-78875,2,is part of
+E001,M-78875,6,is part of
+S-C-single-single,M-78875,,is bonded this way in
+E006,M-78933,4,is part of
+E001,M-78933,8,is part of
+E008,M-78933,1,is part of
+S-C-double-single,M-78933,,is bonded this way in
+S-C-single-single,M-78933,,is bonded this way in
+E006,M-78999,3,is part of
+E017,M-78999,2,is part of
+E001,M-78999,6,is part of
+S-C-single-single,M-78999,,is bonded this way in
+E006,M-79005,2,is part of
+E017,M-79005,3,is part of
+E001,M-79005,3,is part of
+S-C-single-single,M-79005,,is bonded this way in
+E006,M-79016,2,is part of
+E017,M-79016,3,is part of
+E001,M-79016,1,is part of
+S-C-double-single,M-79016,,is bonded this way in
+S-C-single-single,M-79016,,is bonded this way in
+E006,M-79141,2,is part of
+E001,M-79141,4,is part of
+E008,M-79141,3,is part of
+S-C-double-single,M-79141,,is bonded this way in
+S-C-single-single,M-79141,,is bonded this way in
+S-O-single-single,M-79141,,is bonded this way in
+E006,M-79356,2,is part of
+E017,M-79356,2,is part of
+E009,M-79356,2,is part of
+S-C-double-single,M-79356,,is bonded this way in
+S-C-single-single,M-79356,,is bonded this way in
+E006,M-79378,2,is part of
+E017,M-79378,2,is part of
+E008,M-79378,2,is part of
+S-C-double-single,M-79378,,is bonded this way in
+S-C-single-single,M-79378,,is bonded this way in
+E006,M-91203,10,is part of
+E001,M-91203,8,is part of
+S-C-aromatic-aromatic,M-91203,,is bonded this way in
+E006,M-96184,3,is part of
+E017,M-96184,3,is part of
+E001,M-96184,5,is part of
+S-C-single-single,M-96184,,is bonded this way in
+E006,M-98953,6,is part of
+E001,M-98953,5,is part of
+E007,M-98953,1,is part of
+E008,M-98953,2,is part of
+S-C-aromatic-aromatic,M-98953,,is bonded this way in
+S-N-double-double,M-98953,,is bonded this way in
+S-N-double-single,M-98953,,is bonded this way in
+E006,M-100414,8,is part of
+E001,M-100414,10,is part of
+S-C-single-single,M-100414,,is bonded this way in
+E006,M-100470,7,is part of
+E001,M-100470,5,is part of
+E007,M-100470,1,is part of
+S-C-aromatic-aromatic,M-100470,,is bonded this way in
+S-C-aromatic-single,M-100470,,is bonded this way in
+E006,M-100663,7,is part of
+E001,M-100663,8,is part of
+E008,M-100663,1,is part of
+S-O-single-single,M-100663,,is bonded this way in
+E006,M-106467,6,is part of
+E017,M-106467,2,is part of
+E001,M-106467,4,is part of
+S-C-aromatic-aromatic,M-106467,,is bonded this way in
+E006,M-106898,3,is part of
+E017,M-106898,1,is part of
+E001,M-106898,5,is part of
+E008,M-106898,1,is part of
+S-C-single-single,M-106898,,is bonded this way in
+E006,M-106978,4,is part of
+E001,M-106978,10,is part of
+S-C-single-single,M-106978,,is bonded this way in
+E006,M-106989,4,is part of
+E001,M-106989,8,is part of
+S-C-double-single,M-106989,,is bonded this way in
+S-C-single-single,M-106989,,is bonded this way in
+E006,M-106990,4,is part of
+E001,M-106990,6,is part of
+S-C-single-single,M-106990,,is bonded this way in
+E006,M-107006,4,is part of
+E001,M-107006,6,is part of
+S-C-single-single,M-107006,,is bonded this way in
+E006,M-107028,3,is part of
+E001,M-107028,4,is part of
+E008,M-107028,1,is part of
+S-C-double-single,M-107028,,is bonded this way in
+S-C-single-single,M-107028,,is bonded this way in
+E006,M-107039,3,is part of
+E001,M-107039,8,is part of
+E016,M-107039,1,is part of
+S-C-single-single,M-107039,,is bonded this way in
+S-S-single-single,M-107039,,is bonded this way in
+E006,M-107062,2,is part of
+E017,M-107062,2,is part of
+E001,M-107062,4,is part of
+S-C-single-single,M-107062,,is bonded this way in
+E006,M-107120,3,is part of
+E001,M-107120,5,is part of
+E007,M-107120,1,is part of
+S-C-single-single,M-107120,,is bonded this way in
+E006,M-107131,3,is part of
+E001,M-107131,3,is part of
+E007,M-107131,1,is part of
+S-C-double-single,M-107131,,is bonded this way in
+E006,M-107153,2,is part of
+E001,M-107153,8,is part of
+E007,M-107153,2,is part of
+S-C-single-single,M-107153,,is bonded this way in
+E006,M-107186,3,is part of
+E001,M-107186,6,is part of
+E008,M-107186,1,is part of
+S-C-double-single,M-107186,,is bonded this way in
+S-C-single-single,M-107186,,is bonded this way in
+S-O-single-single,M-107186,,is bonded this way in
+E006,M-107200,2,is part of
+E017,M-107200,1,is part of
+E001,M-107200,3,is part of
+E008,M-107200,1,is part of
+S-C-double-single,M-107200,,is bonded this way in
+S-C-single-single,M-107200,,is bonded this way in
+E006,M-107222,2,is part of
+E001,M-107222,2,is part of
+E008,M-107222,2,is part of
+S-C-double-single,M-107222,,is bonded this way in
+S-C-single-single,M-107222,,is bonded this way in
+E006,M-107313,2,is part of
+E001,M-107313,4,is part of
+E008,M-107313,2,is part of
+S-C-double-single,M-107313,,is bonded this way in
+S-C-single-single,M-107313,,is bonded this way in
+S-O-single-single,M-107313,,is bonded this way in
+E006,M-108316,4,is part of
+E001,M-108316,2,is part of
+E008,M-108316,3,is part of
+S-C-double-single,M-108316,,is bonded this way in
+S-C-single-single,M-108316,,is bonded this way in
+S-O-single-single,M-108316,,is bonded this way in
+E035,M-108861,1,is part of
+E006,M-108861,6,is part of
+E001,M-108861,5,is part of
+S-C-aromatic-aromatic,M-108861,,is bonded this way in
+E006,M-108883,7,is part of
+E001,M-108883,8,is part of
+S-C-aromatic-aromatic,M-108883,,is bonded this way in
+S-C-aromatic-single,M-108883,,is bonded this way in
+E006,M-108907,6,is part of
+E017,M-108907,1,is part of
+E001,M-108907,5,is part of
+S-C-aromatic-aromatic,M-108907,,is bonded this way in
+S-C-aromatic-single,M-108907,,is bonded this way in
+S-C-single-single,M-108907,,is bonded this way in
+E006,M-108941,6,is part of
+E001,M-108941,10,is part of
+E008,M-108941,1,is part of
+S-C-single-single,M-108941,,is bonded this way in
+E006,M-108952,6,is part of
+E001,M-108952,6,is part of
+E008,M-108952,1,is part of
+S-O-single-single,M-108952,,is bonded this way in
+E006,M-109660,5,is part of
+E001,M-109660,12,is part of
+S-C-single-single,M-109660,,is bonded this way in
+E006,M-109693,4,is part of
+E017,M-109693,1,is part of
+E001,M-109693,9,is part of
+S-C-single-single,M-109693,,is bonded this way in
+E006,M-109773,3,is part of
+E001,M-109773,2,is part of
+E007,M-109773,2,is part of
+S-C-single-single,M-109773,,is bonded this way in
+S-C-single-triple,M-109773,,is bonded this way in
+E006,M-109875,3,is part of
+E001,M-109875,8,is part of
+E008,M-109875,2,is part of
+S-C-single-single,M-109875,,is bonded this way in
+S-O-single-single,M-109875,,is bonded this way in
+E006,M-109933,4,is part of
+E001,M-109933,6,is part of
+E008,M-109933,1,is part of
+S-C-double-single,M-109933,,is bonded this way in
+E006,M-109977,4,is part of
+E001,M-109977,5,is part of
+E007,M-109977,1,is part of
+S-C-double-single,M-109977,,is bonded this way in
+S-C-single-single,M-109977,,is bonded this way in
+S-N-single-single,M-109977,,is bonded this way in
+E006,M-110009,4,is part of
+E001,M-110009,4,is part of
+E008,M-110009,1,is part of
+S-C-double-single,M-110009,,is bonded this way in
+S-C-single-single,M-110009,,is bonded this way in
+S-O-single-single,M-110009,,is bonded this way in
+E006,M-110010,4,is part of
+E001,M-110010,8,is part of
+E016,M-110010,1,is part of
+S-C-single-single,M-110010,,is bonded this way in
+S-S-single-single,M-110010,,is bonded this way in
+E006,M-110021,4,is part of
+E001,M-110021,4,is part of
+E016,M-110021,1,is part of
+S-C-double-single,M-110021,,is bonded this way in
+S-C-single-single,M-110021,,is bonded this way in
+S-S-single-single,M-110021,,is bonded this way in
+E006,M-110543,6,is part of
+E001,M-110543,14,is part of
+S-C-single-single,M-110543,,is bonded this way in
+E006,M-110598,5,is part of
+E001,M-110598,9,is part of
+E007,M-110598,1,is part of
+S-C-single-single,M-110598,,is bonded this way in
+E006,M-110612,4,is part of
+E001,M-110612,4,is part of
+E007,M-110612,2,is part of
+S-C-single-single,M-110612,,is bonded this way in
+S-C-single-triple,M-110612,,is bonded this way in
+E006,M-110714,4,is part of
+E001,M-110714,10,is part of
+E008,M-110714,2,is part of
+S-C-single-single,M-110714,,is bonded this way in
+S-O-single-single,M-110714,,is bonded this way in
+E006,M-110827,6,is part of
+E001,M-110827,12,is part of
+S-C-single-single,M-110827,,is bonded this way in
+E006,M-110838,6,is part of
+E001,M-110838,10,is part of
+S-C-double-single,M-110838,,is bonded this way in
+S-C-single-single,M-110838,,is bonded this way in
+E006,M-110861,5,is part of
+E001,M-110861,5,is part of
+E007,M-110861,1,is part of
+S-C-aromatic-aromatic,M-110861,,is bonded this way in
+S-C-aromatic-single,M-110861,,is bonded this way in
+S-N-aromatic-aromatic,M-110861,,is bonded this way in
+E006,M-110883,3,is part of
+E001,M-110883,6,is part of
+E008,M-110883,3,is part of
+S-C-single-single,M-110883,,is bonded this way in
+S-O-single-single,M-110883,,is bonded this way in
+E006,M-110894,5,is part of
+E001,M-110894,11,is part of
+E007,M-110894,1,is part of
+S-C-single-single,M-110894,,is bonded this way in
+S-N-single-single,M-110894,,is bonded this way in
+E006,M-115071,3,is part of
+E001,M-115071,6,is part of
+S-C-single-single,M-115071,,is bonded this way in
+E006,M-115082,1,is part of
+E001,M-115082,3,is part of
+E007,M-115082,1,is part of
+E016,M-115082,1,is part of
+S-C-double-single,M-115082,,is bonded this way in
+S-C-single-single,M-115082,,is bonded this way in
+S-N-single-single,M-115082,,is bonded this way in
+E006,M-115106,2,is part of
+E001,M-115106,6,is part of
+E008,M-115106,1,is part of
+S-C-single-single,M-115106,,is bonded this way in
+S-O-single-single,M-115106,,is bonded this way in
+E006,M-115117,4,is part of
+E001,M-115117,8,is part of
+S-C-double-single,M-115117,,is bonded this way in
+S-C-single-single,M-115117,,is bonded this way in
+E006,M-116110,4,is part of
+E001,M-116110,8,is part of
+E008,M-116110,1,is part of
+S-C-double-single,M-116110,,is bonded this way in
+S-C-single-single,M-116110,,is bonded this way in
+S-O-single-single,M-116110,,is bonded this way in
+E006,M-116143,2,is part of
+E009,M-116143,4,is part of
+S-C-double-single,M-116143,,is bonded this way in
+S-C-single-single,M-116143,,is bonded this way in
+E006,M-116154,3,is part of
+E009,M-116154,6,is part of
+S-C-double-single,M-116154,,is bonded this way in
+S-C-single-single,M-116154,,is bonded this way in
+E006,M-120923,5,is part of
+E001,M-120923,8,is part of
+E008,M-120923,1,is part of
+S-C-single-single,M-120923,,is bonded this way in
+E006,M-121460,7,is part of
+E001,M-121460,8,is part of
+S-C-double-single,M-121460,,is bonded this way in
+S-C-single-single,M-121460,,is bonded this way in
+E006,M-123386,3,is part of
+E001,M-123386,6,is part of
+E008,M-123386,1,is part of
+S-C-double-single,M-123386,,is bonded this way in
+S-C-single-single,M-123386,,is bonded this way in
+E006,M-123397,2,is part of
+E001,M-123397,5,is part of
+E007,M-123397,1,is part of
+E008,M-123397,1,is part of
+S-C-double-single,M-123397,,is bonded this way in
+S-N-single-single,M-123397,,is bonded this way in
+E006,M-123751,4,is part of
+E001,M-123751,9,is part of
+E007,M-123751,1,is part of
+S-C-single-single,M-123751,,is bonded this way in
+S-N-single-single,M-123751,,is bonded this way in
+E006,M-124389,1,is part of
+E008,M-124389,2,is part of
+S-C-double-double,M-124389,,is bonded this way in
+E006,M-124403,2,is part of
+E001,M-124403,7,is part of
+E007,M-124403,1,is part of
+S-C-single-single,M-124403,,is bonded this way in
+S-N-single-single,M-124403,,is bonded this way in
+E006,M-126998,4,is part of
+E017,M-126998,1,is part of
+E001,M-126998,5,is part of
+S-C-double-single,M-126998,,is bonded this way in
+S-C-single-single,M-126998,,is bonded this way in
+E006,M-127184,2,is part of
+E017,M-127184,4,is part of
+S-C-double-single,M-127184,,is bonded this way in
+S-C-single-single,M-127184,,is bonded this way in
+E006,M-141786,4,is part of
+E001,M-141786,8,is part of
+E008,M-141786,2,is part of
+S-C-double-single,M-141786,,is bonded this way in
+S-C-single-single,M-141786,,is bonded this way in
+S-O-single-single,M-141786,,is bonded this way in
+E006,M-142290,5,is part of
+E001,M-142290,8,is part of
+S-C-single-single,M-142290,,is bonded this way in
+E006,M-142687,5,is part of
+E001,M-142687,10,is part of
+E008,M-142687,1,is part of
+S-C-single-single,M-142687,,is bonded this way in
+S-O-single-single,M-142687,,is bonded this way in
+E006,M-142825,7,is part of
+E001,M-142825,16,is part of
+S-C-single-single,M-142825,,is bonded this way in
+E006,M-144627,2,is part of
+E001,M-144627,2,is part of
+E008,M-144627,4,is part of
+S-C-double-single,M-144627,,is bonded this way in
+S-O-single-single,M-144627,,is bonded this way in
+E006,M-151519,1,is part of
+E001,M-151519,2,is part of
+E007,M-151519,2,is part of
+S-C-double-double,M-151519,,is bonded this way in
+S-N-double-single,M-151519,,is bonded this way in
+E006,M-151564,2,is part of
+E001,M-151564,5,is part of
+E007,M-151564,1,is part of
+S-C-single-single,M-151564,,is bonded this way in
+S-N-single-single,M-151564,,is bonded this way in
+E006,M-156592,2,is part of
+E017,M-156592,2,is part of
+E001,M-156592,2,is part of
+S-C-double-single,M-156592,,is bonded this way in
+S-C-single-single,M-156592,,is bonded this way in
+E006,M-156605,2,is part of
+E017,M-156605,2,is part of
+E001,M-156605,2,is part of
+S-C-double-single,M-156605,,is bonded this way in
+E006,M-157222,1,is part of
+E001,M-157222,2,is part of
+E007,M-157222,2,is part of
+S-C-single-single,M-157222,,is bonded this way in
+E006,M-157266,1,is part of
+E001,M-157266,2,is part of
+E008,M-157266,2,is part of
+S-C-single-single,M-157266,,is bonded this way in
+S-O-single-single,M-157266,,is bonded this way in
+E006,M-157335,4,is part of
+E001,M-157335,6,is part of
+S-C-single-single,M-157335,,is bonded this way in
+E006,M-157404,5,is part of
+E001,M-157404,8,is part of
+S-C-single-single,M-157404,,is bonded this way in
+E006,M-259790,12,is part of
+E001,M-259790,8,is part of
+S-C-aromatic-aromatic,M-259790,,is bonded this way in
+E006,M-275514,10,is part of
+E001,M-275514,8,is part of
+S-C-aromatic-aromatic,M-275514,,is bonded this way in
+S-C-aromatic-single,M-275514,,is bonded this way in
+E006,M-277101,8,is part of
+E001,M-277101,8,is part of
+S-C-single-single,M-277101,,is bonded this way in
+E006,M-279232,7,is part of
+E001,M-279232,12,is part of
+S-C-single-single,M-279232,,is bonded this way in
+E006,M-285585,6,is part of
+E001,M-285585,10,is part of
+S-C-single-single,M-285585,,is bonded this way in
+E006,M-287230,4,is part of
+E001,M-287230,8,is part of
+S-C-single-single,M-287230,,is bonded this way in
+E006,M-287274,3,is part of
+E001,M-287274,6,is part of
+E016,M-287274,1,is part of
+S-C-single-single,M-287274,,is bonded this way in
+S-S-single-single,M-287274,,is bonded this way in
+E006,M-287923,5,is part of
+E001,M-287923,10,is part of
+S-C-single-single,M-287923,,is bonded this way in
+E006,M-288051,4,is part of
+E001,M-288051,4,is part of
+E034,M-288051,1,is part of
+S-C-double-single,M-288051,,is bonded this way in
+S-C-single-single,M-288051,,is bonded this way in
+S-Se-single-single,M-288051,,is bonded this way in
+E006,M-288131,3,is part of
+E001,M-288131,4,is part of
+E007,M-288131,2,is part of
+S-C-double-single,M-288131,,is bonded this way in
+S-C-single-single,M-288131,,is bonded this way in
+S-N-single-single,M-288131,,is bonded this way in
+E006,M-288142,3,is part of
+E001,M-288142,3,is part of
+E007,M-288142,1,is part of
+E008,M-288142,1,is part of
+S-C-double-single,M-288142,,is bonded this way in
+S-N-double-single,M-288142,,is bonded this way in
+S-O-single-single,M-288142,,is bonded this way in
+E006,M-288324,3,is part of
+E001,M-288324,4,is part of
+E007,M-288324,2,is part of
+S-C-double-single,M-288324,,is bonded this way in
+S-N-double-single,M-288324,,is bonded this way in
+S-N-single-single,M-288324,,is bonded this way in
+E006,M-288379,2,is part of
+E001,M-288379,2,is part of
+E007,M-288379,2,is part of
+E008,M-288379,1,is part of
+S-C-double-single,M-288379,,is bonded this way in
+S-C-single-single,M-288379,,is bonded this way in
+S-N-double-single,M-288379,,is bonded this way in
+S-O-single-single,M-288379,,is bonded this way in
+E006,M-288426,3,is part of
+E001,M-288426,3,is part of
+E007,M-288426,1,is part of
+E008,M-288426,1,is part of
+S-C-double-single,M-288426,,is bonded this way in
+S-C-single-single,M-288426,,is bonded this way in
+S-N-double-single,M-288426,,is bonded this way in
+S-O-single-single,M-288426,,is bonded this way in
+E006,M-288880,2,is part of
+E001,M-288880,3,is part of
+E007,M-288880,3,is part of
+S-C-double-single,M-288880,,is bonded this way in
+S-C-single-single,M-288880,,is bonded this way in
+S-N-single-single,M-288880,,is bonded this way in
+E006,M-289065,2,is part of
+E001,M-289065,2,is part of
+E007,M-289065,2,is part of
+E016,M-289065,1,is part of
+S-C-double-single,M-289065,,is bonded this way in
+S-C-single-single,M-289065,,is bonded this way in
+S-N-double-single,M-289065,,is bonded this way in
+S-S-single-single,M-289065,,is bonded this way in
+E006,M-289805,4,is part of
+E001,M-289805,4,is part of
+E007,M-289805,2,is part of
+S-C-aromatic-aromatic,M-289805,,is bonded this way in
+S-C-aromatic-single,M-289805,,is bonded this way in
+S-N-aromatic-aromatic,M-289805,,is bonded this way in
+E006,M-289952,4,is part of
+E001,M-289952,4,is part of
+E007,M-289952,2,is part of
+S-C-aromatic-aromatic,M-289952,,is bonded this way in
+S-C-aromatic-single,M-289952,,is bonded this way in
+E006,M-290379,4,is part of
+E001,M-290379,4,is part of
+E007,M-290379,2,is part of
+S-C-aromatic-aromatic,M-290379,,is bonded this way in
+S-C-aromatic-single,M-290379,,is bonded this way in
+S-N-aromatic-aromatic,M-290379,,is bonded this way in
+E006,M-291214,3,is part of
+E001,M-291214,6,is part of
+E016,M-291214,3,is part of
+S-C-single-single,M-291214,,is bonded this way in
+S-S-single-single,M-291214,,is bonded this way in
+E001,M-302012,4,is part of
+E007,M-302012,2,is part of
+S-N-single-single,M-302012,,is bonded this way in
+E006,M-311751,5,is part of
+E001,M-311751,8,is part of
+S-C-single-single,M-311751,,is bonded this way in
+E006,M-334883,1,is part of
+E001,M-334883,2,is part of
+E007,M-334883,2,is part of
+S-C-single-single,M-334883,,is bonded this way in
+E006,M-353366,2,is part of
+E009,M-353366,1,is part of
+E001,M-353366,5,is part of
+S-C-single-single,M-353366,,is bonded this way in
+E006,M-353504,1,is part of
+E009,M-353504,2,is part of
+E008,M-353504,1,is part of
+S-C-double-single,M-353504,,is bonded this way in
+S-C-single-single,M-353504,,is bonded this way in
+E035,M-353593,1,is part of
+E006,M-353593,1,is part of
+E017,M-353593,1,is part of
+E009,M-353593,2,is part of
+S-C-single-single,M-353593,,is bonded this way in
+E006,M-353855,2,is part of
+E009,M-353855,3,is part of
+E007,M-353855,1,is part of
+S-C-single-single,M-353855,,is bonded this way in
+E006,M-354585,2,is part of
+E017,M-354585,3,is part of
+E009,M-354585,3,is part of
+S-C-single-single,M-354585,,is bonded this way in
+E006,M-359115,2,is part of
+E009,M-359115,3,is part of
+E001,M-359115,1,is part of
+S-C-double-single,M-359115,,is bonded this way in
+S-C-single-single,M-359115,,is bonded this way in
+E006,M-359353,2,is part of
+E009,M-359353,4,is part of
+E001,M-359353,2,is part of
+S-C-single-single,M-359353,,is bonded this way in
+E035,M-373524,1,is part of
+E006,M-373524,1,is part of
+E009,M-373524,1,is part of
+E001,M-373524,2,is part of
+S-C-single-single,M-373524,,is bonded this way in
+E006,M-373535,1,is part of
+E009,M-373535,1,is part of
+E001,M-373535,2,is part of
+E053,M-373535,1,is part of
+S-C-single-single,M-373535,,is bonded this way in
+E006,M-373911,1,is part of
+E009,M-373911,4,is part of
+E008,M-373911,1,is part of
+S-C-single-single,M-373911,,is bonded this way in
+S-O-single-single,M-373911,,is bonded this way in
+E006,M-392563,6,is part of
+E009,M-392563,6,is part of
+S-C-aromatic-aromatic,M-392563,,is bonded this way in
+S-C-aromatic-single,M-392563,,is bonded this way in
+E006,M-420042,1,is part of
+E001,M-420042,2,is part of
+E007,M-420042,2,is part of
+S-C-single-triple,M-420042,,is bonded this way in
+S-N-single-single,M-420042,,is bonded this way in
+E006,M-420122,2,is part of
+E001,M-420122,4,is part of
+E016,M-420122,1,is part of
+S-C-single-single,M-420122,,is bonded this way in
+S-S-single-single,M-420122,,is bonded this way in
+E006,M-420268,3,is part of
+E009,M-420268,1,is part of
+E001,M-420268,7,is part of
+S-C-single-single,M-420268,,is bonded this way in
+E006,M-420462,2,is part of
+E009,M-420462,3,is part of
+E001,M-420462,3,is part of
+S-C-single-single,M-420462,,is bonded this way in
+E006,M-431038,4,is part of
+E001,M-431038,6,is part of
+E008,M-431038,2,is part of
+S-C-double-single,M-431038,,is bonded this way in
+S-C-single-single,M-431038,,is bonded this way in
+E006,M-454502,4,is part of
+E001,M-454502,1,is part of
+E007,M-454502,3,is part of
+S-C-single-single,M-454502,,is bonded this way in
+S-C-single-triple,M-454502,,is bonded this way in
+E006,M-460139,3,is part of
+E009,M-460139,1,is part of
+E001,M-460139,7,is part of
+S-C-single-single,M-460139,,is bonded this way in
+E006,M-460195,2,is part of
+E007,M-460195,2,is part of
+S-C-single-triple,M-460195,,is bonded this way in
+E006,M-461687,3,is part of
+E009,M-461687,4,is part of
+S-C-double-single,M-461687,,is bonded this way in
+S-C-single-single,M-461687,,is bonded this way in
+E006,M-462066,6,is part of
+E009,M-462066,1,is part of
+E001,M-462066,5,is part of
+S-C-aromatic-aromatic,M-462066,,is bonded this way in
+S-C-aromatic-single,M-462066,,is bonded this way in
+E006,M-463490,3,is part of
+E001,M-463490,4,is part of
+S-C-double-single,M-463490,,is bonded this way in
+S-C-single-single,M-463490,,is bonded this way in
+E006,M-463514,2,is part of
+E001,M-463514,2,is part of
+E008,M-463514,1,is part of
+S-C-double-single,M-463514,,is bonded this way in
+S-C-single-single,M-463514,,is bonded this way in
+E006,M-463581,1,is part of
+E008,M-463581,1,is part of
+E016,M-463581,1,is part of
+S-C-double-double,M-463581,,is bonded this way in
+E006,M-463821,5,is part of
+E001,M-463821,12,is part of
+S-C-single-single,M-463821,,is bonded this way in
+E006,M-497201,6,is part of
+E001,M-497201,6,is part of
+S-C-double-single,M-497201,,is bonded this way in
+S-C-single-single,M-497201,,is bonded this way in
+E006,M-497267,4,is part of
+E001,M-497267,8,is part of
+E008,M-497267,2,is part of
+S-C-single-single,M-497267,,is bonded this way in
+E006,M-503173,4,is part of
+E001,M-503173,6,is part of
+S-C-single-single,M-503173,,is bonded this way in
+E006,M-503297,3,is part of
+E001,M-503297,7,is part of
+E007,M-503297,1,is part of
+S-N-single-single,M-503297,,is bonded this way in
+E006,M-503300,3,is part of
+E001,M-503300,6,is part of
+E008,M-503300,1,is part of
+S-C-single-single,M-503300,,is bonded this way in
+S-O-single-single,M-503300,,is bonded this way in
+E006,M-504632,3,is part of
+E001,M-504632,8,is part of
+E008,M-504632,2,is part of
+S-C-single-single,M-504632,,is bonded this way in
+S-O-single-single,M-504632,,is bonded this way in
+E006,M-504643,3,is part of
+E008,M-504643,2,is part of
+S-C-double-double,M-504643,,is bonded this way in
+S-C-single-single,M-504643,,is bonded this way in
+E006,M-505226,4,is part of
+E001,M-505226,8,is part of
+E008,M-505226,2,is part of
+S-C-single-single,M-505226,,is bonded this way in
+S-O-single-single,M-505226,,is bonded this way in
+E006,M-506785,1,is part of
+E053,M-506785,1,is part of
+E007,M-506785,1,is part of
+S-C-single-triple,M-506785,,is bonded this way in
+E006,M-507200,4,is part of
+E017,M-507200,1,is part of
+E001,M-507200,9,is part of
+S-C-single-single,M-507200,,is bonded this way in
+E006,M-536743,8,is part of
+E001,M-536743,6,is part of
+S-C-single-single,M-536743,,is bonded this way in
+E006,M-540545,3,is part of
+E017,M-540545,1,is part of
+E001,M-540545,7,is part of
+S-C-single-single,M-540545,,is bonded this way in
+E006,M-540636,2,is part of
+E001,M-540636,6,is part of
+E016,M-540636,2,is part of
+S-C-single-single,M-540636,,is bonded this way in
+S-S-single-single,M-540636,,is bonded this way in
+E006,M-540670,3,is part of
+E001,M-540670,8,is part of
+E008,M-540670,1,is part of
+S-C-single-single,M-540670,,is bonded this way in
+S-O-single-single,M-540670,,is bonded this way in
+E006,M-541424,3,is part of
+E001,M-541424,7,is part of
+E007,M-541424,1,is part of
+E008,M-541424,2,is part of
+S-C-single-single,M-541424,,is bonded this way in
+S-N-double-single,M-541424,,is bonded this way in
+S-O-single-single,M-541424,,is bonded this way in
+E006,M-541731,6,is part of
+E017,M-541731,2,is part of
+E001,M-541731,4,is part of
+S-C-aromatic-aromatic,M-541731,,is bonded this way in
+S-C-aromatic-single,M-541731,,is bonded this way in
+E006,M-542927,5,is part of
+E001,M-542927,6,is part of
+S-C-single-single,M-542927,,is bonded this way in
+E006,M-544978,2,is part of
+E001,M-544978,6,is part of
+E030,M-544978,1,is part of
+S-C-single-single,M-544978,,is bonded this way in
+E006,M-557175,4,is part of
+E001,M-557175,10,is part of
+E008,M-557175,1,is part of
+S-C-single-single,M-557175,,is bonded this way in
+S-O-single-single,M-557175,,is bonded this way in
+E006,M-557755,2,is part of
+E001,M-557755,4,is part of
+E008,M-557755,1,is part of
+S-C-single-single,M-557755,,is bonded this way in
+S-O-single-single,M-557755,,is bonded this way in
+E006,M-557993,2,is part of
+E009,M-557993,1,is part of
+E001,M-557993,3,is part of
+E008,M-557993,1,is part of
+S-C-double-single,M-557993,,is bonded this way in
+S-C-single-single,M-557993,,is bonded this way in
+E035,M-558134,4,is part of
+E006,M-558134,1,is part of
+S-C-single-single,M-558134,,is bonded this way in
+E006,M-563462,5,is part of
+E001,M-563462,10,is part of
+S-C-double-single,M-563462,,is bonded this way in
+S-C-single-single,M-563462,,is bonded this way in
+E006,M-563520,4,is part of
+E017,M-563520,1,is part of
+E001,M-563520,7,is part of
+S-C-double-single,M-563520,,is bonded this way in
+S-C-single-single,M-563520,,is bonded this way in
+E006,M-563791,6,is part of
+E001,M-563791,12,is part of
+S-C-double-single,M-563791,,is bonded this way in
+S-C-single-single,M-563791,,is bonded this way in
+E006,M-563804,5,is part of
+E001,M-563804,10,is part of
+E008,M-563804,1,is part of
+S-C-double-single,M-563804,,is bonded this way in
+S-C-single-single,M-563804,,is bonded this way in
+E006,M-590181,4,is part of
+E001,M-590181,8,is part of
+S-C-double-single,M-590181,,is bonded this way in
+E006,M-590192,4,is part of
+E001,M-590192,6,is part of
+S-C-double-double,M-590192,,is bonded this way in
+S-C-double-single,M-590192,,is bonded this way in
+E006,M-591935,5,is part of
+E001,M-591935,8,is part of
+S-C-double-single,M-591935,,is bonded this way in
+S-C-single-single,M-591935,,is bonded this way in
+E006,M-591979,4,is part of
+E017,M-591979,1,is part of
+E001,M-591979,7,is part of
+S-C-double-single,M-591979,,is bonded this way in
+S-C-single-single,M-591979,,is bonded this way in
+E006,M-592574,6,is part of
+E001,M-592574,8,is part of
+S-C-double-single,M-592574,,is bonded this way in
+S-C-single-single,M-592574,,is bonded this way in
+E006,M-593533,1,is part of
+E009,M-593533,1,is part of
+E001,M-593533,3,is part of
+S-C-single-single,M-593533,,is bonded this way in
+E006,M-593544,1,is part of
+E001,M-593544,5,is part of
+E015,M-593544,1,is part of
+S-C-single-single,M-593544,,is bonded this way in
+E006,M-593704,1,is part of
+E017,M-593704,1,is part of
+E009,M-593704,1,is part of
+E001,M-593704,2,is part of
+S-C-single-single,M-593704,,is bonded this way in
+E006,M-593715,1,is part of
+E017,M-593715,1,is part of
+E001,M-593715,2,is part of
+E053,M-593715,1,is part of
+S-C-single-single,M-593715,,is bonded this way in
+E006,M-593759,2,is part of
+E001,M-593759,3,is part of
+E007,M-593759,1,is part of
+S-C-single-single,M-593759,,is bonded this way in
+E006,M-593782,1,is part of
+E017,M-593782,1,is part of
+E001,M-593782,3,is part of
+E008,M-593782,1,is part of
+S-C-single-single,M-593782,,is bonded this way in
+S-O-single-single,M-593782,,is bonded this way in
+E006,M-593793,2,is part of
+E001,M-593793,6,is part of
+E034,M-593793,1,is part of
+S-C-single-single,M-593793,,is bonded this way in
+S-Se-single-single,M-593793,,is bonded this way in
+E005,M-593908,1,is part of
+E006,M-593908,3,is part of
+E001,M-593908,9,is part of
+S-B-single-single,M-593908,,is bonded this way in
+S-C-single-single,M-593908,,is bonded this way in
+E035,M-593953,2,is part of
+E006,M-593953,1,is part of
+E008,M-593953,1,is part of
+S-C-double-single,M-593953,,is bonded this way in
+S-C-single-single,M-593953,,is bonded this way in
+E035,M-593986,1,is part of
+E006,M-593986,1,is part of
+E017,M-593986,1,is part of
+E009,M-593986,1,is part of
+E001,M-593986,1,is part of
+S-C-single-single,M-593986,,is bonded this way in
+E006,M-594207,3,is part of
+E017,M-594207,2,is part of
+E001,M-594207,6,is part of
+S-C-single-single,M-594207,,is bonded this way in
+E006,M-598254,5,is part of
+E001,M-598254,8,is part of
+S-C-double-single,M-598254,,is bonded this way in
+S-C-single-single,M-598254,,is bonded this way in
+E006,M-598538,4,is part of
+E001,M-598538,10,is part of
+E008,M-598538,1,is part of
+S-C-single-single,M-598538,,is bonded this way in
+S-O-single-single,M-598538,,is bonded this way in
+E006,M-598583,1,is part of
+E001,M-598583,3,is part of
+E007,M-598583,1,is part of
+E008,M-598583,3,is part of
+S-C-single-single,M-598583,,is bonded this way in
+S-N-double-double,M-598583,,is bonded this way in
+S-N-double-single,M-598583,,is bonded this way in
+S-O-single-single,M-598583,,is bonded this way in
+E006,M-616126,6,is part of
+E001,M-616126,12,is part of
+S-C-double-single,M-616126,,is bonded this way in
+S-C-single-single,M-616126,,is bonded this way in
+E006,M-616444,5,is part of
+E001,M-616444,6,is part of
+E016,M-616444,1,is part of
+S-C-single-single,M-616444,,is bonded this way in
+E006,M-624646,4,is part of
+E001,M-624646,8,is part of
+S-C-double-single,M-624646,,is bonded this way in
+E006,M-624679,3,is part of
+E001,M-624679,2,is part of
+E008,M-624679,1,is part of
+S-C-double-single,M-624679,,is bonded this way in
+S-C-single-triple,M-624679,,is bonded this way in
+E006,M-624726,2,is part of
+E009,M-624726,2,is part of
+E001,M-624726,4,is part of
+S-C-single-single,M-624726,,is bonded this way in
+E006,M-624895,3,is part of
+E001,M-624895,8,is part of
+E016,M-624895,1,is part of
+S-C-single-single,M-624895,,is bonded this way in
+S-S-single-single,M-624895,,is bonded this way in
+E006,M-624919,1,is part of
+E001,M-624919,3,is part of
+E007,M-624919,1,is part of
+E008,M-624919,2,is part of
+S-C-single-single,M-624919,,is bonded this way in
+S-N-double-single,M-624919,,is bonded this way in
+S-O-single-single,M-624919,,is bonded this way in
+E006,M-624920,2,is part of
+E001,M-624920,6,is part of
+E016,M-624920,2,is part of
+S-C-single-single,M-624920,,is bonded this way in
+S-S-single-single,M-624920,,is bonded this way in
+E006,M-625581,2,is part of
+E001,M-625581,5,is part of
+E007,M-625581,1,is part of
+E008,M-625581,3,is part of
+S-N-single-single,M-625581,,is bonded this way in
+S-O-single-single,M-625581,,is bonded this way in
+E006,M-627203,5,is part of
+E001,M-627203,10,is part of
+S-C-double-single,M-627203,,is bonded this way in
+S-C-single-single,M-627203,,is bonded this way in
+E006,M-627269,4,is part of
+E001,M-627269,5,is part of
+E007,M-627269,1,is part of
+S-C-double-single,M-627269,,is bonded this way in
+S-C-single-single,M-627269,,is bonded this way in
+E006,M-628284,5,is part of
+E001,M-628284,12,is part of
+E008,M-628284,1,is part of
+S-C-single-single,M-628284,,is bonded this way in
+S-O-single-single,M-628284,,is bonded this way in
+E006,M-628411,6,is part of
+E001,M-628411,8,is part of
+S-C-double-single,M-628411,,is bonded this way in
+E006,M-629209,8,is part of
+E001,M-629209,8,is part of
+S-C-double-single,M-629209,,is bonded this way in
+S-C-single-single,M-629209,,is bonded this way in
+E006,M-646048,5,is part of
+E001,M-646048,10,is part of
+S-C-double-single,M-646048,,is bonded this way in
+S-C-single-single,M-646048,,is bonded this way in
+E006,M-646060,3,is part of
+E001,M-646060,6,is part of
+E008,M-646060,2,is part of
+S-C-single-single,M-646060,,is bonded this way in
+E006,M-659858,6,is part of
+E001,M-659858,6,is part of
+S-C-double-single,M-659858,,is bonded this way in
+S-C-single-single,M-659858,,is bonded this way in
+E006,M-685632,4,is part of
+E009,M-685632,6,is part of
+S-C-double-single,M-685632,,is bonded this way in
+E006,M-689974,4,is part of
+E001,M-689974,4,is part of
+S-C-double-single,M-689974,,is bonded this way in
+S-C-single-triple,M-689974,,is bonded this way in
+E006,M-693867,5,is part of
+E001,M-693867,8,is part of
+S-C-double-single,M-693867,,is bonded this way in
+S-C-single-single,M-693867,,is bonded this way in
+E006,M-694019,6,is part of
+E001,M-694019,8,is part of
+S-C-double-single,M-694019,,is bonded this way in
+S-C-single-single,M-694019,,is bonded this way in
+E006,M-753446,1,is part of
+E009,M-753446,1,is part of
+E001,M-753446,5,is part of
+E014,M-753446,1,is part of
+S-C-single-single,M-753446,,is bonded this way in
+S-Si-single-single,M-753446,,is bonded this way in
+E006,M-765300,3,is part of
+E001,M-765300,7,is part of
+E007,M-765300,1,is part of
+S-C-single-single,M-765300,,is bonded this way in
+E006,M-765435,5,is part of
+E001,M-765435,8,is part of
+E008,M-765435,1,is part of
+S-C-double-single,M-765435,,is bonded this way in
+S-C-single-single,M-765435,,is bonded this way in
+E006,M-818928,3,is part of
+E009,M-818928,1,is part of
+E001,M-818928,5,is part of
+S-C-double-single,M-818928,,is bonded this way in
+S-C-single-single,M-818928,,is bonded this way in
+E006,M-822355,4,is part of
+E001,M-822355,6,is part of
+S-C-double-single,M-822355,,is bonded this way in
+S-C-single-single,M-822355,,is bonded this way in
+E006,M-822413,6,is part of
+E001,M-822413,8,is part of
+S-C-double-single,M-822413,,is bonded this way in
+E006,M-865361,1,is part of
+E001,M-865361,2,is part of
+E016,M-865361,1,is part of
+S-C-double-single,M-865361,,is bonded this way in
+S-C-single-single,M-865361,,is bonded this way in
+E006,M-865407,1,is part of
+E001,M-865407,3,is part of
+E007,M-865407,1,is part of
+E008,M-865407,1,is part of
+S-C-single-single,M-865407,,is bonded this way in
+S-N-double-single,M-865407,,is bonded this way in
+E006,M-872366,3,is part of
+E001,M-872366,2,is part of
+E008,M-872366,3,is part of
+S-C-double-single,M-872366,,is bonded this way in
+S-C-single-single,M-872366,,is bonded this way in
+S-O-single-single,M-872366,,is bonded this way in
+E006,M-927731,4,is part of
+E017,M-927731,1,is part of
+E001,M-927731,7,is part of
+S-C-double-single,M-927731,,is bonded this way in
+S-C-single-single,M-927731,,is bonded this way in
+E006,M-927753,3,is part of
+E017,M-927753,2,is part of
+E001,M-927753,2,is part of
+S-C-single-single,M-927753,,is bonded this way in
+S-C-single-triple,M-927753,,is bonded this way in
+E006,M-930609,5,is part of
+E001,M-930609,4,is part of
+E008,M-930609,2,is part of
+S-C-double-single,M-930609,,is bonded this way in
+S-C-single-single,M-930609,,is bonded this way in
+E006,M-992949,1,is part of
+E001,M-992949,6,is part of
+E014,M-992949,1,is part of
+S-C-single-single,M-992949,,is bonded this way in
+S-Si-single-single,M-992949,,is bonded this way in
+E006,M-1005512,10,is part of
+E001,M-1005512,10,is part of
+S-C-double-single,M-1005512,,is bonded this way in
+S-C-single-single,M-1005512,,is bonded this way in
+E006,M-1111746,2,is part of
+E001,M-1111746,8,is part of
+E014,M-1111746,1,is part of
+S-C-single-single,M-1111746,,is bonded this way in
+S-Si-single-single,M-1111746,,is bonded this way in
+E006,M-1120565,5,is part of
+E001,M-1120565,8,is part of
+S-C-single-single,M-1120565,,is bonded this way in
+E006,M-1191953,4,is part of
+E001,M-1191953,6,is part of
+E008,M-1191953,1,is part of
+S-C-single-single,M-1191953,,is bonded this way in
+E001,M-1310583,1,is part of
+E019,M-1310583,1,is part of
+E008,M-1310583,1,is part of
+S-O-single-single,M-1310583,,is bonded this way in
+E001,M-1310663,1,is part of
+E003,M-1310663,1,is part of
+E008,M-1310663,1,is part of
+S-O-single-single,M-1310663,,is bonded this way in
+E009,M-1396660,2,is part of
+E014,M-1396660,1,is part of
+S-Si-single-single,M-1396660,,is bonded this way in
+E006,M-1449656,1,is part of
+E032,M-1449656,1,is part of
+E001,M-1449656,6,is part of
+S-C-single-single,M-1449656,,is bonded this way in
+S-Ge-single-single,M-1449656,,is bonded this way in
+E006,M-1493023,1,is part of
+E009,M-1493023,1,is part of
+E001,M-1493023,1,is part of
+E008,M-1493023,1,is part of
+S-C-double-single,M-1493023,,is bonded this way in
+S-C-single-single,M-1493023,,is bonded this way in
+E006,M-1588674,2,is part of
+E001,M-1588674,2,is part of
+E008,M-1588674,3,is part of
+S-C-double-single,M-1588674,,is bonded this way in
+S-C-single-single,M-1588674,,is bonded this way in
+S-O-single-single,M-1588674,,is bonded this way in
+E001,M-1590870,6,is part of
+E014,M-1590870,2,is part of
+S-Si-single-single,M-1590870,,is bonded this way in
+E006,M-1603845,1,is part of
+E008,M-1603845,1,is part of
+E034,M-1603845,1,is part of
+S-C-double-double,M-1603845,,is bonded this way in
+E006,M-1605727,1,is part of
+E017,M-1605727,2,is part of
+S-C-single-single,M-1605727,,is bonded this way in
+E006,M-1613510,5,is part of
+E001,M-1613510,10,is part of
+E016,M-1613510,1,is part of
+S-C-single-single,M-1613510,,is bonded this way in
+S-S-single-single,M-1613510,,is bonded this way in
+E006,M-1630779,2,is part of
+E009,M-1630779,2,is part of
+E001,M-1630779,2,is part of
+S-C-double-single,M-1630779,,is bonded this way in
+E006,M-1630780,2,is part of
+E009,M-1630780,2,is part of
+E001,M-1630780,2,is part of
+S-C-single-single,M-1630780,,is bonded this way in
+E006,M-1630940,5,is part of
+E001,M-1630940,10,is part of
+S-C-single-single,M-1630940,,is bonded this way in
+E006,M-1691889,1,is part of
+E017,M-1691889,1,is part of
+E009,M-1691889,1,is part of
+S-C-single-single,M-1691889,,is bonded this way in
+E006,M-1708298,4,is part of
+E001,M-1708298,6,is part of
+E008,M-1708298,1,is part of
+S-C-double-single,M-1708298,,is bonded this way in
+S-C-single-single,M-1708298,,is bonded this way in
+E006,M-1708323,4,is part of
+E001,M-1708323,6,is part of
+E016,M-1708323,1,is part of
+S-C-double-single,M-1708323,,is bonded this way in
+S-C-single-single,M-1708323,,is bonded this way in
+S-S-single-single,M-1708323,,is bonded this way in
+E006,M-1871245,1,is part of
+E009,M-1871245,1,is part of
+E008,M-1871245,1,is part of
+S-C-double-single,M-1871245,,is bonded this way in
+E006,M-1981802,3,is part of
+E001,M-1981802,5,is part of
+S-C-double-single,M-1981802,,is bonded this way in
+S-C-single-single,M-1981802,,is bonded this way in
+E006,M-2053294,1,is part of
+E001,M-2053294,3,is part of
+E007,M-2053294,1,is part of
+S-C-double-single,M-2053294,,is bonded this way in
+S-C-single-single,M-2053294,,is bonded this way in
+S-N-double-single,M-2053294,,is bonded this way in
+E006,M-2108205,1,is part of
+E017,M-2108205,1,is part of
+E001,M-2108205,1,is part of
+S-C-single-single,M-2108205,,is bonded this way in
+E006,M-2122487,2,is part of
+E001,M-2122487,1,is part of
+S-C-single-single,M-2122487,,is bonded this way in
+E006,M-2143682,1,is part of
+E001,M-2143682,3,is part of
+E008,M-2143682,1,is part of
+S-C-single-single,M-2143682,,is bonded this way in
+E006,M-2154509,2,is part of
+E001,M-2154509,5,is part of
+E008,M-2154509,1,is part of
+S-C-single-single,M-2154509,,is bonded this way in
+E006,M-2154598,1,is part of
+E009,M-2154598,2,is part of
+S-C-single-single,M-2154598,,is bonded this way in
+E006,M-2229074,1,is part of
+E001,M-2229074,3,is part of
+S-C-single-single,M-2229074,,is bonded this way in
+E006,M-2264213,1,is part of
+E009,M-2264213,3,is part of
+S-C-single-single,M-2264213,,is bonded this way in
+E006,M-2314978,1,is part of
+E009,M-2314978,3,is part of
+E053,M-2314978,1,is part of
+S-C-single-single,M-2314978,,is bonded this way in
+E006,M-2317911,2,is part of
+E017,M-2317911,1,is part of
+E009,M-2317911,1,is part of
+E001,M-2317911,2,is part of
+S-C-double-single,M-2317911,,is bonded this way in
+E006,M-2465567,1,is part of
+E001,M-2465567,2,is part of
+S-C-single-single,M-2465567,,is bonded this way in
+E009,M-2551624,6,is part of
+E016,M-2551624,1,is part of
+S-S-single-single,M-2551624,,is bonded this way in
+E006,M-2597446,1,is part of
+E001,M-2597446,1,is part of
+E008,M-2597446,1,is part of
+S-C-single-single,M-2597446,,is bonded this way in
+E006,M-2612466,6,is part of
+E001,M-2612466,8,is part of
+S-C-double-single,M-2612466,,is bonded this way in
+E006,M-2669898,2,is part of
+E001,M-2669898,3,is part of
+S-C-double-single,M-2669898,,is bonded this way in
+S-C-single-single,M-2669898,,is bonded this way in
+E017,M-2696926,1,is part of
+E007,M-2696926,1,is part of
+E008,M-2696926,1,is part of
+S-N-double-single,M-2696926,,is bonded this way in
+E009,M-2699798,2,is part of
+E008,M-2699798,2,is part of
+E016,M-2699798,1,is part of
+S-S-double-double,M-2699798,,is bonded this way in
+S-S-single-single,M-2699798,,is bonded this way in
+E006,M-2713099,2,is part of
+E009,M-2713099,1,is part of
+E001,M-2713099,1,is part of
+S-C-single-triple,M-2713099,,is bonded this way in
+E006,M-2781853,3,is part of
+E001,M-2781853,4,is part of
+S-C-double-single,M-2781853,,is bonded this way in
+S-C-single-single,M-2781853,,is bonded this way in
+E006,M-2873509,4,is part of
+E001,M-2873509,4,is part of
+S-C-double-single,M-2873509,,is bonded this way in
+E006,M-2961800,3,is part of
+E001,M-2961800,2,is part of
+E008,M-2961800,1,is part of
+S-C-double-single,M-2961800,,is bonded this way in
+E006,M-3100047,4,is part of
+E001,M-3100047,6,is part of
+S-C-double-single,M-3100047,,is bonded this way in
+E006,M-3129906,1,is part of
+E001,M-3129906,1,is part of
+E007,M-3129906,1,is part of
+E016,M-3129906,1,is part of
+S-C-double-double,M-3129906,,is bonded this way in
+S-N-double-single,M-3129906,,is bonded this way in
+E001,M-3170830,1,is part of
+E008,M-3170830,2,is part of
+S-O-single-single,M-3170830,,is bonded this way in
+E009,M-3744078,2,is part of
+E007,M-3744078,1,is part of
+S-N-single-single,M-3744078,,is bonded this way in
+E017,M-4109960,2,is part of
+E001,M-4109960,2,is part of
+E014,M-4109960,1,is part of
+S-Si-single-single,M-4109960,,is bonded this way in
+E006,M-4164287,2,is part of
+E001,M-4164287,6,is part of
+E007,M-4164287,2,is part of
+E008,M-4164287,2,is part of
+S-C-single-single,M-4164287,,is bonded this way in
+S-N-double-double,M-4164287,,is bonded this way in
+S-N-double-single,M-4164287,,is bonded this way in
+S-N-single-single,M-4164287,,is bonded this way in
+E006,M-4170303,4,is part of
+E001,M-4170303,6,is part of
+E008,M-4170303,1,is part of
+S-C-double-single,M-4170303,,is bonded this way in
+S-C-single-single,M-4170303,,is bonded this way in
+E006,M-4426113,5,is part of
+E001,M-4426113,7,is part of
+E007,M-4426113,1,is part of
+S-C-single-single,M-4426113,,is bonded this way in
+E006,M-5009278,3,is part of
+E001,M-5009278,4,is part of
+E008,M-5009278,1,is part of
+S-C-double-single,M-5009278,,is bonded this way in
+S-C-single-single,M-5009278,,is bonded this way in
+E006,M-5500210,4,is part of
+E001,M-5500210,5,is part of
+E007,M-5500210,1,is part of
+S-C-single-single,M-5500210,,is bonded this way in
+E006,M-6004440,3,is part of
+E001,M-6004440,4,is part of
+E008,M-6004440,1,is part of
+S-C-double-double,M-6004440,,is bonded this way in
+S-C-double-single,M-6004440,,is bonded this way in
+S-C-single-single,M-6004440,,is bonded this way in
+E006,M-6142730,4,is part of
+E001,M-6142730,6,is part of
+S-C-double-single,M-6142730,,is bonded this way in
+S-C-single-single,M-6142730,,is bonded this way in
+E006,M-6251269,1,is part of
+E001,M-6251269,4,is part of
+E016,M-6251269,2,is part of
+S-C-single-single,M-6251269,,is bonded this way in
+S-S-single-single,M-6251269,,is bonded this way in
+E005,M-6569513,3,is part of
+E001,M-6569513,6,is part of
+E007,M-6569513,3,is part of
+S-B-single-single,M-6569513,,is bonded this way in
+S-N-single-single,M-6569513,,is bonded this way in
+E006,M-6596505,1,is part of
+E001,M-6596505,2,is part of
+E034,M-6596505,1,is part of
+S-C-double-single,M-6596505,,is bonded this way in
+S-C-single-single,M-6596505,,is bonded this way in
+E006,M-6746947,5,is part of
+E001,M-6746947,6,is part of
+S-C-single-single,M-6746947,,is bonded this way in
+E006,M-6806866,1,is part of
+E017,M-6806866,1,is part of
+E001,M-6806866,2,is part of
+S-C-single-single,M-6806866,,is bonded this way in
+E006,M-6829523,1,is part of
+E001,M-6829523,1,is part of
+E015,M-6829523,1,is part of
+S-C-single-single,M-6829523,,is bonded this way in
+E006,M-6851930,2,is part of
+E001,M-6851930,4,is part of
+E016,M-6851930,1,is part of
+S-C-double-single,M-6851930,,is bonded this way in
+S-C-single-single,M-6851930,,is bonded this way in
+E006,M-6914074,1,is part of
+E001,M-6914074,1,is part of
+E007,M-6914074,1,is part of
+S-N-single-triple,M-6914074,,is bonded this way in
+E006,M-7175759,1,is part of
+E001,M-7175759,3,is part of
+E016,M-7175759,1,is part of
+S-C-single-single,M-7175759,,is bonded this way in
+E008,M-7446073,2,is part of
+E052,M-7446073,1,is part of
+S-Te-double-double,M-7446073,,is bonded this way in
+E008,M-7446084,2,is part of
+E034,M-7446084,1,is part of
+S-Se-single-single,M-7446084,,is bonded this way in
+E008,M-7446095,2,is part of
+E016,M-7446095,1,is part of
+S-S-double-double,M-7446095,,is bonded this way in
+E008,M-7446119,3,is part of
+E016,M-7446119,1,is part of
+S-S-double-double,M-7446119,,is bonded this way in
+E006,M-7572294,2,is part of
+E017,M-7572294,2,is part of
+S-C-single-triple,M-7572294,,is bonded this way in
+E017,M-7601903,1,is part of
+E001,M-7601903,1,is part of
+E008,M-7601903,4,is part of
+S-Cl-double-double,M-7601903,,is bonded this way in
+S-Cl-double-single,M-7601903,,is bonded this way in
+S-O-single-single,M-7601903,,is bonded this way in
+E017,M-7616946,1,is part of
+E009,M-7616946,1,is part of
+E008,M-7616946,3,is part of
+S-Cl-double-double,M-7616946,,is bonded this way in
+S-Cl-double-single,M-7616946,,is bonded this way in
+E005,M-7637072,1,is part of
+E009,M-7637072,3,is part of
+S-B-single-single,M-7637072,,is bonded this way in
+E017,M-7647189,5,is part of
+E051,M-7647189,1,is part of
+S-Sb-single-single,M-7647189,,is bonded this way in
+E001,M-7664417,3,is part of
+E007,M-7664417,1,is part of
+S-N-single-single,M-7664417,,is bonded this way in
+E001,M-7664939,2,is part of
+E008,M-7664939,4,is part of
+E016,M-7664939,1,is part of
+S-O-single-single,M-7664939,,is bonded this way in
+S-S-double-double,M-7664939,,is bonded this way in
+S-S-single-single,M-7664939,,is bonded this way in
+E001,M-7697372,1,is part of
+E007,M-7697372,1,is part of
+E008,M-7697372,3,is part of
+S-N-double-double,M-7697372,,is bonded this way in
+S-N-double-single,M-7697372,,is bonded this way in
+S-O-single-single,M-7697372,,is bonded this way in
+E017,M-7719097,2,is part of
+E008,M-7719097,1,is part of
+E016,M-7719097,1,is part of
+S-S-double-single,M-7719097,,is bonded this way in
+S-S-single-single,M-7719097,,is bonded this way in
+E017,M-7719122,3,is part of
+E015,M-7719122,1,is part of
+S-P-single-single,M-7719122,,is bonded this way in
+E001,M-7722841,2,is part of
+E008,M-7722841,2,is part of
+S-O-single-single,M-7722841,,is bonded this way in
+E013,M-7727153,1,is part of
+E035,M-7727153,3,is part of
+S-Al-single-single,M-7727153,,is bonded this way in
+E001,M-7732185,2,is part of
+E008,M-7732185,1,is part of
+S-O-single-single,M-7732185,,is bonded this way in
+E001,M-7782776,1,is part of
+E007,M-7782776,1,is part of
+E008,M-7782776,2,is part of
+S-N-double-single,M-7782776,,is bonded this way in
+S-O-single-single,M-7782776,,is bonded this way in
+E001,M-7782798,1,is part of
+E007,M-7782798,3,is part of
+S-N-double-single,M-7782798,,is bonded this way in
+E001,M-7782890,2,is part of
+E003,M-7782890,1,is part of
+E007,M-7782890,1,is part of
+S-N-single-single,M-7782890,,is bonded this way in
+E001,M-7783064,2,is part of
+E016,M-7783064,1,is part of
+S-S-single-single,M-7783064,,is bonded this way in
+E001,M-7783075,2,is part of
+E034,M-7783075,1,is part of
+S-Se-single-single,M-7783075,,is bonded this way in
+E001,M-7783097,2,is part of
+E052,M-7783097,1,is part of
+S-Te-single-single,M-7783097,,is bonded this way in
+E009,M-7783417,2,is part of
+E008,M-7783417,1,is part of
+S-O-single-single,M-7783417,,is bonded this way in
+E009,M-7783428,2,is part of
+E008,M-7783428,1,is part of
+E016,M-7783428,1,is part of
+S-S-double-single,M-7783428,,is bonded this way in
+S-S-single-single,M-7783428,,is bonded this way in
+E009,M-7783542,3,is part of
+E007,M-7783542,1,is part of
+S-N-single-single,M-7783542,,is bonded this way in
+E009,M-7783553,3,is part of
+E015,M-7783553,1,is part of
+S-P-single-single,M-7783553,,is bonded this way in
+E009,M-7783564,3,is part of
+E051,M-7783564,1,is part of
+S-Sb-single-single,M-7783564,,is bonded this way in
+E009,M-7783600,4,is part of
+E016,M-7783600,1,is part of
+S-S-single-single,M-7783600,,is bonded this way in
+E009,M-7783611,4,is part of
+E014,M-7783611,1,is part of
+S-Si-single-single,M-7783611,,is bonded this way in
+E033,M-7784330,1,is part of
+E035,M-7784330,3,is part of
+S-As-single-single,M-7784330,,is bonded this way in
+E033,M-7784341,1,is part of
+E017,M-7784341,3,is part of
+S-As-single-single,M-7784341,,is bonded this way in
+E033,M-7784352,1,is part of
+E009,M-7784352,3,is part of
+S-As-single-single,M-7784352,,is bonded this way in
+E033,M-7784363,1,is part of
+E009,M-7784363,5,is part of
+S-As-single-single,M-7784363,,is bonded this way in
+E033,M-7784421,1,is part of
+E001,M-7784421,3,is part of
+S-As-single-single,M-7784421,,is bonded this way in
+E004,M-7787522,1,is part of
+E001,M-7787522,2,is part of
+S-Be-single-single,M-7787522,,is bonded this way in
+E035,M-7787715,1,is part of
+E009,M-7787715,3,is part of
+S-Br-single-single,M-7787715,,is bonded this way in
+E009,M-7789255,1,is part of
+E007,M-7789255,1,is part of
+E008,M-7789255,1,is part of
+S-N-single-single,M-7789255,,is bonded this way in
+E009,M-7789266,1,is part of
+E007,M-7789266,1,is part of
+E008,M-7789266,3,is part of
+S-N-double-double,M-7789266,,is bonded this way in
+S-N-double-single,M-7789266,,is bonded this way in
+S-O-single-single,M-7789266,,is bonded this way in
+E035,M-7789302,1,is part of
+E009,M-7789302,5,is part of
+S-Br-single-single,M-7789302,,is bonded this way in
+E035,M-7789415,2,is part of
+E020,M-7789415,1,is part of
+S-Ca-single-single,M-7789415,,is bonded this way in
+E035,M-7789608,3,is part of
+E015,M-7789608,1,is part of
+S-P-single-single,M-7789608,,is bonded this way in
+E017,M-7790912,1,is part of
+E009,M-7790912,3,is part of
+S-Cl-single-single,M-7790912,,is bonded this way in
+E017,M-7790923,1,is part of
+E001,M-7790923,1,is part of
+E008,M-7790923,1,is part of
+S-O-single-single,M-7790923,,is bonded this way in
+E017,M-7791211,2,is part of
+E008,M-7791211,1,is part of
+S-O-single-single,M-7791211,,is bonded this way in
+E017,M-7791255,2,is part of
+E008,M-7791255,2,is part of
+E016,M-7791255,1,is part of
+S-S-double-double,M-7791255,,is bonded this way in
+S-S-double-single,M-7791255,,is bonded this way in
+S-S-single-single,M-7791255,,is bonded this way in
+E001,M-7803498,3,is part of
+E007,M-7803498,1,is part of
+E008,M-7803498,1,is part of
+S-N-single-single,M-7803498,,is bonded this way in
+S-O-single-single,M-7803498,,is bonded this way in
+E001,M-7803512,3,is part of
+E015,M-7803512,1,is part of
+S-P-single-single,M-7803512,,is bonded this way in
+E001,M-7803523,3,is part of
+E051,M-7803523,1,is part of
+S-Sb-single-single,M-7803523,,is bonded this way in
+E001,M-7803625,4,is part of
+E014,M-7803625,1,is part of
+S-Si-single-single,M-7803625,,is bonded this way in
+E009,M-10022501,1,is part of
+E007,M-10022501,1,is part of
+E008,M-10022501,2,is part of
+S-N-double-single,M-10022501,,is bonded this way in
+S-N-single-single,M-10022501,,is bonded this way in
+E007,M-10024972,2,is part of
+E008,M-10024972,1,is part of
+S-N-single-triple,M-10024972,,is bonded this way in
+E017,M-10025679,2,is part of
+E016,M-10025679,2,is part of
+S-S-single-single,M-10025679,,is bonded this way in
+E017,M-10025782,3,is part of
+E001,M-10025782,1,is part of
+E014,M-10025782,1,is part of
+S-Si-single-single,M-10025782,,is bonded this way in
+E017,M-10025851,3,is part of
+E007,M-10025851,1,is part of
+S-N-single-single,M-10025851,,is bonded this way in
+E017,M-10025873,3,is part of
+E008,M-10025873,1,is part of
+E015,M-10025873,1,is part of
+S-P-double-single,M-10025873,,is bonded this way in
+S-P-single-single,M-10025873,,is bonded this way in
+E017,M-10025919,3,is part of
+E051,M-10025919,1,is part of
+S-Sb-single-single,M-10025919,,is bonded this way in
+E017,M-10026047,4,is part of
+E014,M-10026047,1,is part of
+S-Si-single-single,M-10026047,,is bonded this way in
+E008,M-10028156,3,is part of
+S-O-single-single,M-10028156,,is bonded this way in
+E017,M-10049044,1,is part of
+E008,M-10049044,2,is part of
+S-Cl-double-double,M-10049044,,is bonded this way in
+E017,M-10060114,2,is part of
+E032,M-10060114,1,is part of
+S-Ge-single-single,M-10060114,,is bonded this way in
+E007,M-10102440,1,is part of
+E008,M-10102440,2,is part of
+S-N-double-double,M-10102440,,is bonded this way in
+E005,M-10325390,1,is part of
+E017,M-10325390,2,is part of
+E001,M-10325390,1,is part of
+S-B-single-single,M-10325390,,is bonded this way in
+E009,M-10405273,2,is part of
+E001,M-10405273,1,is part of
+E007,M-10405273,1,is part of
+S-N-single-single,M-10405273,,is bonded this way in
+E016,M-10544500,8,is part of
+S-S-single-single,M-10544500,,is bonded this way in
+E007,M-10544726,2,is part of
+E008,M-10544726,4,is part of
+S-N-double-double,M-10544726,,is bonded this way in
+S-N-double-single,M-10544726,,is bonded this way in
+E007,M-10544737,2,is part of
+E008,M-10544737,3,is part of
+S-N-double-double,M-10544737,,is bonded this way in
+S-N-double-single,M-10544737,,is bonded this way in
+E017,M-10545990,2,is part of
+E016,M-10545990,1,is part of
+S-S-single-single,M-10545990,,is bonded this way in
+E007,M-12033497,1,is part of
+E008,M-12033497,3,is part of
+S-N-single-single,M-12033497,,is bonded this way in
+E003,M-12057248,2,is part of
+E008,M-12057248,1,is part of
+S-Li-single-single,M-12057248,,is bonded this way in
+E006,M-12071271,2,is part of
+E014,M-12071271,1,is part of
+S-Si-single-single,M-12071271,,is bonded this way in
+E006,M-12075353,3,is part of
+S-C-double-double,M-12075353,,is bonded this way in
+E001,M-12141116,1,is part of
+E012,M-12141116,1,is part of
+E008,M-12141116,1,is part of
+S-O-single-single,M-12141116,,is bonded this way in
+E008,M-12164975,2,is part of
+E015,M-12164975,1,is part of
+S-P-single-single,M-12164975,,is bonded this way in
+E015,M-12185103,4,is part of
+S-P-single-single,M-12185103,,is bonded this way in
+E017,M-12258989,2,is part of
+E011,M-12258989,2,is part of
+S-Na-single-single,M-12258989,,is bonded this way in
+E009,M-12285642,2,is part of
+E011,M-12285642,2,is part of
+S-F-single-single,M-12285642,,is bonded this way in
+S-Na-single-single,M-12285642,,is bonded this way in
+E017,M-12292238,2,is part of
+E008,M-12292238,2,is part of
+S-O-single-single,M-12292238,,is bonded this way in
+E016,M-12597034,3,is part of
+S-S-single-single,M-12597034,,is bonded this way in
+E005,M-13205442,1,is part of
+E006,M-13205442,1,is part of
+E001,M-13205442,3,is part of
+E008,M-13205442,1,is part of
+S-B-single-single,M-13205442,,is bonded this way in
+E035,M-13444876,1,is part of
+E007,M-13444876,1,is part of
+E008,M-13444876,1,is part of
+S-N-double-single,M-13444876,,is bonded this way in
+E017,M-13444901,1,is part of
+E007,M-13444901,1,is part of
+E008,M-13444901,2,is part of
+S-N-double-double,M-13444901,,is bonded this way in
+S-N-double-single,M-13444901,,is bonded this way in
+E001,M-13445506,4,is part of
+E015,M-13445506,2,is part of
+S-P-single-single,M-13445506,,is bonded this way in
+E006,M-13453526,1,is part of
+E009,M-13453526,1,is part of
+E001,M-13453526,1,is part of
+S-C-single-single,M-13453526,,is bonded this way in
+E001,M-13465071,2,is part of
+E016,M-13465071,2,is part of
+S-S-single-single,M-13465071,,is bonded this way in
+E009,M-13465662,4,is part of
+E034,M-13465662,1,is part of
+S-Se-single-single,M-13465662,,is bonded this way in
+E009,M-13465719,3,is part of
+E001,M-13465719,1,is part of
+E014,M-13465719,1,is part of
+S-Si-single-single,M-13465719,,is bonded this way in
+E035,M-13465731,1,is part of
+E001,M-13465731,3,is part of
+E014,M-13465731,1,is part of
+S-Si-single-single,M-13465731,,is bonded this way in
+E017,M-13465786,1,is part of
+E001,M-13465786,3,is part of
+E014,M-13465786,1,is part of
+S-Si-single-single,M-13465786,,is bonded this way in
+E009,M-13478201,3,is part of
+E008,M-13478201,1,is part of
+E015,M-13478201,1,is part of
+S-P-double-single,M-13478201,,is bonded this way in
+S-P-single-single,M-13478201,,is bonded this way in
+E035,M-13517118,1,is part of
+E001,M-13517118,1,is part of
+E008,M-13517118,1,is part of
+S-O-single-single,M-13517118,,is bonded this way in
+E009,M-13537309,1,is part of
+E032,M-13537309,1,is part of
+E001,M-13537309,3,is part of
+S-Ge-single-single,M-13537309,,is bonded this way in
+E009,M-13537332,1,is part of
+E001,M-13537332,3,is part of
+E014,M-13537332,1,is part of
+S-Si-single-single,M-13537332,,is bonded this way in
+E017,M-13569329,2,is part of
+E014,M-13569329,1,is part of
+S-Si-single-single,M-13569329,,is bonded this way in
+E035,M-13569454,1,is part of
+E001,M-13569454,1,is part of
+E014,M-13569454,1,is part of
+S-Si-single-single,M-13569454,,is bonded this way in
+E017,M-13637633,1,is part of
+E009,M-13637633,5,is part of
+S-Cl-single-single,M-13637633,,is bonded this way in
+E017,M-13637655,1,is part of
+E032,M-13637655,1,is part of
+E001,M-13637655,3,is part of
+S-Ge-single-single,M-13637655,,is bonded this way in
+E005,M-13701672,2,is part of
+E017,M-13701672,4,is part of
+S-B-single-single,M-13701672,,is bonded this way in
+E009,M-13709358,2,is part of
+E016,M-13709358,2,is part of
+S-S-single-single,M-13709358,,is bonded this way in
+E009,M-13709369,2,is part of
+E054,M-13709369,1,is part of
+S-Xe-single-single,M-13709369,,is bonded this way in
+E009,M-13709541,4,is part of
+E008,M-13709541,1,is part of
+E016,M-13709541,1,is part of
+S-S-double-single,M-13709541,,is bonded this way in
+S-S-single-single,M-13709541,,is bonded this way in
+E009,M-13709610,4,is part of
+E054,M-13709610,1,is part of
+S-Xe-single-single,M-13709610,,is bonded this way in
+E005,M-13709836,1,is part of
+E009,M-13709836,2,is part of
+E001,M-13709836,1,is part of
+S-B-single-single,M-13709836,,is bonded this way in
+E001,M-13765430,2,is part of
+E015,M-13765430,1,is part of
+S-P-single-single,M-13765430,,is bonded this way in
+E001,M-13765441,3,is part of
+E014,M-13765441,1,is part of
+S-Si-single-single,M-13765441,,is bonded this way in
+E001,M-13770406,2,is part of
+E007,M-13770406,1,is part of
+S-N-single-single,M-13770406,,is bonded this way in
+E009,M-13773814,2,is part of
+E036,M-13773814,1,is part of
+S-Kr-single-single,M-13773814,,is bonded this way in
+E005,M-13774817,1,is part of
+E001,M-13774817,6,is part of
+E007,M-13774817,1,is part of
+S-B-single-single,M-13774817,,is bonded this way in
+S-N-single-single,M-13774817,,is bonded this way in
+E017,M-13780579,1,is part of
+E009,M-13780579,5,is part of
+E016,M-13780579,1,is part of
+S-S-single-single,M-13780579,,is bonded this way in
+E009,M-13812436,2,is part of
+E007,M-13812436,2,is part of
+S-N-double-single,M-13812436,,is bonded this way in
+E009,M-13814250,2,is part of
+E016,M-13814250,1,is part of
+S-S-single-single,M-13814250,,is bonded this way in
+E001,M-13817066,1,is part of
+E008,M-13817066,1,is part of
+E015,M-13817066,1,is part of
+S-P-single-single,M-13817066,,is bonded this way in
+E009,M-13824367,2,is part of
+E001,M-13824367,2,is part of
+E014,M-13824367,1,is part of
+S-Si-single-single,M-13824367,,is bonded this way in
+E001,M-13825906,2,is part of
+E014,M-13825906,1,is part of
+S-Si-single-single,M-13825906,,is bonded this way in
+E005,M-13840885,1,is part of
+E008,M-13840885,2,is part of
+S-B-double-double,M-13840885,,is bonded this way in
+E013,M-13845120,2,is part of
+E017,M-13845120,6,is part of
+S-Al-single-single,M-13845120,,is bonded this way in
+E001,M-13845233,2,is part of
+E016,M-13845233,3,is part of
+S-S-single-single,M-13845233,,is bonded this way in
+E009,M-13847659,3,is part of
+E007,M-13847659,1,is part of
+E008,M-13847659,1,is part of
+S-N-single-single,M-13847659,,is bonded this way in
+E009,M-13873524,2,is part of
+E015,M-13873524,1,is part of
+S-P-single-single,M-13873524,,is bonded this way in
+E017,M-13931970,1,is part of
+E001,M-13931970,1,is part of
+E014,M-13931970,1,is part of
+S-Si-single-single,M-13931970,,is bonded this way in
+E009,M-13940631,2,is part of
+E032,M-13940631,1,is part of
+S-Ge-single-single,M-13940631,,is bonded this way in
+E005,M-13965736,2,is part of
+E009,M-13965736,4,is part of
+S-B-single-single,M-13965736,,is bonded this way in
+E009,M-14034798,1,is part of
+E001,M-14034798,1,is part of
+E008,M-14034798,1,is part of
+S-O-single-single,M-14034798,,is bonded this way in
+E001,M-14097008,3,is part of
+E007,M-14097008,1,is part of
+E016,M-14097008,1,is part of
+S-N-single-single,M-14097008,,is bonded this way in
+S-S-single-single,M-14097008,,is bonded this way in
+E001,M-14332219,1,is part of
+E053,M-14332219,1,is part of
+E008,M-14332219,1,is part of
+S-O-single-single,M-14332219,,is bonded this way in
+E001,M-14332286,1,is part of
+E007,M-14332286,1,is part of
+E008,M-14332286,1,is part of
+S-N-double-single,M-14332286,,is bonded this way in
+E005,M-14452643,1,is part of
+E001,M-14452643,2,is part of
+S-B-single-single,M-14452643,,is bonded this way in
+E013,M-14457659,1,is part of
+E001,M-14457659,2,is part of
+S-Al-single-single,M-14457659,,is bonded this way in
+E017,M-14457706,2,is part of
+E034,M-14457706,1,is part of
+S-Se-single-single,M-14457706,,is bonded this way in
+E005,M-14457853,1,is part of
+E001,M-14457853,1,is part of
+E016,M-14457853,1,is part of
+S-B-double-single,M-14457853,,is bonded this way in
+E006,M-14523989,2,is part of
+E001,M-14523989,4,is part of
+E008,M-14523989,4,is part of
+S-C-double-single,M-14523989,,is bonded this way in
+S-O-single-single,M-14523989,,is bonded this way in
+E001,M-14699991,2,is part of
+E008,M-14699991,3,is part of
+S-O-single-single,M-14699991,,is bonded this way in
+E005,M-14720300,1,is part of
+E017,M-14720300,1,is part of
+E009,M-14720300,2,is part of
+S-B-single-single,M-14720300,,is bonded this way in
+S-F-single-single,M-14720300,,is bonded this way in
+E005,M-14720355,1,is part of
+E001,M-14720355,4,is part of
+E007,M-14720355,1,is part of
+S-B-single-single,M-14720355,,is bonded this way in
+S-N-single-single,M-14720355,,is bonded this way in
+E009,M-15499237,1,is part of
+E008,M-15499237,2,is part of
+S-O-single-single,M-15499237,,is bonded this way in
+E001,M-15626434,2,is part of
+E007,M-15626434,2,is part of
+S-N-double-single,M-15626434,,is bonded this way in
+E009,M-15861059,1,is part of
+E001,M-15861059,2,is part of
+E007,M-15861059,1,is part of
+S-N-single-single,M-15861059,,is bonded this way in
+E006,M-16136848,3,is part of
+E017,M-16136848,1,is part of
+E001,M-16136848,5,is part of
+S-C-double-single,M-16136848,,is bonded this way in
+E006,M-16136859,3,is part of
+E017,M-16136859,1,is part of
+E001,M-16136859,5,is part of
+S-C-double-single,M-16136859,,is bonded this way in
+E006,M-16955354,5,is part of
+E001,M-16955354,5,is part of
+E007,M-16955354,1,is part of
+S-C-single-single,M-16955354,,is bonded this way in
+E006,M-18282774,2,is part of
+E001,M-18282774,2,is part of
+E016,M-18282774,1,is part of
+S-C-single-single,M-18282774,,is bonded this way in
+E005,M-18283937,4,is part of
+E001,M-18283937,10,is part of
+S-B-single-single,M-18283937,,is bonded this way in
+S-H-single-single,M-18283937,,is bonded this way in
+E005,M-18447535,1,is part of
+E001,M-18447535,5,is part of
+E007,M-18447535,2,is part of
+S-B-single-single,M-18447535,,is bonded this way in
+S-N-single-single,M-18447535,,is bonded this way in
+E009,M-18820638,1,is part of
+E007,M-18820638,1,is part of
+E016,M-18820638,1,is part of
+S-S-single-triple,M-18820638,,is bonded this way in
+E005,M-19121563,1,is part of
+E001,M-19121563,6,is part of
+E015,M-19121563,1,is part of
+S-B-single-single,M-19121563,,is bonded this way in
+S-P-single-single,M-19121563,,is bonded this way in
+E016,M-19269853,4,is part of
+S-S-double-single,M-19269853,,is bonded this way in
+E005,M-19287457,2,is part of
+E001,M-19287457,6,is part of
+S-B-single-single,M-19287457,,is bonded this way in
+S-H-single-single,M-19287457,,is bonded this way in
+E008,M-20901217,1,is part of
+E016,M-20901217,2,is part of
+S-S-single-single,M-20901217,,is bonded this way in
+E017,M-21295501,1,is part of
+E008,M-21295501,1,is part of
+E015,M-21295501,1,is part of
+S-P-double-single,M-21295501,,is bonded this way in
+E032,M-24968556,1,is part of
+E001,M-24968556,2,is part of
+S-Ge-single-single,M-24968556,,is bonded this way in
+E007,M-25474924,2,is part of
+E016,M-25474924,2,is part of
+S-N-single-single,M-25474924,,is bonded this way in
+S-S-single-single,M-25474924,,is bonded this way in
+E009,M-30664121,2,is part of
+E001,M-30664121,2,is part of
+S-F-single-single,M-30664121,,is bonded this way in
+E017,M-30708806,1,is part of
+E009,M-30708806,3,is part of
+E008,M-30708806,1,is part of
+S-Cl-double-single,M-30708806,,is bonded this way in
+S-Cl-single-single,M-30708806,,is bonded this way in
+E006,M-35634107,5,is part of
+E001,M-35634107,6,is part of
+S-C-single-single,M-35634107,,is bonded this way in
+E017,M-39594917,1,is part of
+E016,M-39594917,2,is part of
+S-S-single-single,M-39594917,,is bonded this way in
+E009,M-50561303,1,is part of
+E001,M-50561303,1,is part of
+E014,M-50561303,1,is part of
+S-Si-single-single,M-50561303,,is bonded this way in
+E006,M-54680523,2,is part of
+E001,M-54680523,3,is part of
+E007,M-54680523,1,is part of
+E008,M-54680523,1,is part of
+S-C-double-single,M-54680523,,is bonded this way in
+S-N-double-single,M-54680523,,is bonded this way in
+E006,M-56077920,1,is part of
+E001,M-56077920,2,is part of
+E008,M-56077920,2,is part of
+S-C-double-single,M-56077920,,is bonded this way in
+S-O-double-single,M-56077920,,is bonded this way in
+E007,M-57932566,2,is part of
+E008,M-57932566,2,is part of
+S-N-double-single,M-57932566,,is bonded this way in
+E006,M-61183537,1,is part of
+E001,M-61183537,3,is part of
+E015,M-61183537,1,is part of
+S-C-double-single,M-61183537,,is bonded this way in
+S-C-single-single,M-61183537,,is bonded this way in
+S-P-double-single,M-61183537,,is bonded this way in
+E013,M-61192709,1,is part of
+E006,M-61192709,1,is part of
+E007,M-61192709,1,is part of
+S-N-single-triple,M-61192709,,is bonded this way in
+E001,M-62607447,2,is part of
+E008,M-62607447,1,is part of
+E016,M-62607447,1,is part of
+S-O-single-single,M-62607447,,is bonded this way in
+S-S-single-single,M-62607447,,is bonded this way in
+E017,M-64422260,1,is part of
+E009,M-64422260,1,is part of
+E016,M-64422260,1,is part of
+S-S-single-single,M-64422260,,is bonded this way in
+E013,S-Al-single-single,,bonds as
+E033,S-As-single-single,,bonds as
+E005,S-B-double-double,,bonds as
+E005,S-B-double-single,,bonds as
+E005,S-B-single-single,,bonds as
+E004,S-Be-single-single,,bonds as
+E035,S-Br-single-single,,bonds as
+E006,S-C-aromatic-aromatic,,bonds as
+E006,S-C-aromatic-single,,bonds as
+E006,S-C-double-double,,bonds as
+E006,S-C-double-single,,bonds as
+E006,S-C-single-single,,bonds as
+E006,S-C-single-triple,,bonds as
+E020,S-Ca-single-single,,bonds as
+E017,S-Cl-double-double,,bonds as
+E017,S-Cl-double-single,,bonds as
+E017,S-Cl-single-single,,bonds as
+E009,S-F-single-single,,bonds as
+E032,S-Ge-single-single,,bonds as
+E001,S-H-single-single,,bonds as
+E036,S-Kr-single-single,,bonds as
+E003,S-Li-single-single,,bonds as
+E007,S-N-aromatic-aromatic,,bonds as
+E007,S-N-double-double,,bonds as
+E007,S-N-double-single,,bonds as
+E007,S-N-single-single,,bonds as
+E007,S-N-single-triple,,bonds as
+E011,S-Na-single-single,,bonds as
+E008,S-O-double-single,,bonds as
+E008,S-O-single-single,,bonds as
+E015,S-P-double-single,,bonds as
+E015,S-P-single-single,,bonds as
+E016,S-S-double-double,,bonds as
+E016,S-S-double-single,,bonds as
+E016,S-S-single-single,,bonds as
+E016,S-S-single-triple,,bonds as
+E051,S-Sb-single-single,,bonds as
+E034,S-Se-single-single,,bonds as
+E014,S-Si-single-single,,bonds as
+E052,S-Te-double-double,,bonds as
+E052,S-Te-single-single,,bonds as
+E054,S-Xe-single-single,,bonds as
+E003,S-Li-crystal,,bonds as
+E004,S-Be-crystal,,bonds as
+E006,S-C-crystal,,bonds as
+E011,S-Na-crystal,,bonds as
+E012,S-Mg-crystal,,bonds as
+E013,S-Al-crystal,,bonds as
+E014,S-Si-crystal,,bonds as
+E019,S-K-crystal,,bonds as
+E020,S-Ca-crystal,,bonds as
+E021,S-Sc-crystal,,bonds as
+E022,S-Ti-crystal,,bonds as
+E023,S-V-crystal,,bonds as
+E024,S-Cr-crystal,,bonds as
+E026,S-Fe-crystal,,bonds as
+E027,S-Co-crystal,,bonds as
+E028,S-Ni-crystal,,bonds as
+E029,S-Cu-crystal,,bonds as
+E030,S-Zn-crystal,,bonds as
+E032,S-Ge-crystal,,bonds as
+E037,S-Rb-crystal,,bonds as
+E038,S-Sr-crystal,,bonds as
+E039,S-Y-crystal,,bonds as
+E040,S-Zr-crystal,,bonds as
+E041,S-Nb-crystal,,bonds as
+E042,S-Mo-crystal,,bonds as
+E043,S-Tc-crystal,,bonds as
+E044,S-Ru-crystal,,bonds as
+E045,S-Rh-crystal,,bonds as
+E046,S-Pd-crystal,,bonds as
+E047,S-Ag-crystal,,bonds as
+E048,S-Cd-crystal,,bonds as
+E055,S-Cs-crystal,,bonds as
+E056,S-Ba-crystal,,bonds as
+E057,S-La-crystal,,bonds as
+E058,S-Ce-crystal,,bonds as
+E059,S-Pr-crystal,,bonds as
+E060,S-Nd-crystal,,bonds as
+E063,S-Eu-crystal,,bonds as
+E064,S-Gd-crystal,,bonds as
+E065,S-Tb-crystal,,bonds as
+E066,S-Dy-crystal,,bonds as
+E067,S-Ho-crystal,,bonds as
+E068,S-Er-crystal,,bonds as
+E069,S-Tm-crystal,,bonds as
+E070,S-Yb-crystal,,bonds as
+E071,S-Lu-crystal,,bonds as
+E072,S-Hf-crystal,,bonds as
+E073,S-Ta-crystal,,bonds as
+E074,S-W-crystal,,bonds as
+E075,S-Re-crystal,,bonds as
+E076,S-Os-crystal,,bonds as
+E077,S-Ir-crystal,,bonds as
+E078,S-Pt-crystal,,bonds as
+E079,S-Au-crystal,,bonds as
+E081,S-Tl-crystal,,bonds as
+E082,S-Pb-crystal,,bonds as
+E087,S-Fr-crystal,,bonds as
+E089,S-Ac-crystal,,bonds as
+E090,S-Th-crystal,,bonds as

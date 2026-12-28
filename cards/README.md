@@ -1,0 +1,68 @@
+# God's Palette: indexed info cards
+
+One card per thing, one file per kind, one index over all of it. The map draws what is in the files.
+
+| File | What it holds |
+|---|---|
+| `data/index.csv` | Every card: id, band, kind, name, file |
+| `data/links.csv` | The branches: what is part of what, with atom counts |
+| `data/elements.csv` | 118 element cards |
+| `data/shapes.csv` | Element + bonding shape, with the typical angle and its range |
+| `data/molecules.csv` | 525 molecules that have measured angles |
+| `data/angles.csv` | 1,593 measured angles behind the shapes, each with its NIST page |
+| `data/gaps.csv` | What is missing or needs checking |
+| `wave/` | The electron wave solver (Julia, plus a Python twin) |
+| `map/index.html` | The 3D map. Open it in a browser (it loads three.js from the web) |
+
+Card ids: `E006` element, `S-C-single-single` shape, `M-67641` molecule (CAS number without dashes).
+
+## Element card layout
+
+Ordered by what each layer of the map needs, inside to outside.
+
+1. **Name:** id, number, symbol, name
+2. **Place on the wave:** step, side, wave shape (s p d f), whether it closes a set
+3. **Shapes:** measured angles by bond type
+4. **Electrons and bonding:** configuration, ionization energy, electronegativity, electron affinity, charges, bond radius
+5. **In bulk:** state, crystal, melting, boiling, density
+6. **Core:** weight, commonest isotope, stable forms, longest half-life
+7. **History:** year found, original phasing and magnetic class
+
+**Left in ELEMENTS7.1, off the card:** repeated text copies of numbers, per-value status and reference columns, all 6,019 ionization stages, spectral lines, energy levels, the assigned XYZ grid.
+
+**Added, because ELEMENTS7.1 lacks it:** bonding angles and shapes, bond radius, crystal type, and the wave position (its `waveform_position` and `reynolds_curve_class` columns were empty).
+
+## The wave check
+
+`wave/root_wave.jl` solves the electron wave equation for each atom from Z = 1 to 118 and fills the lowest waves first. No periodic table, period lengths or filling order is typed in.
+
+Results from the Python twin (`wave/root_wave_reference.csv`):
+
+- All 118 atoms settled.
+- Only seven atoms have every wave full with a gap above 4 eV to the next one: He, Ne, Ar, Kr, Xe, Rn, Og. Those are the noble gases. The next largest is Zn at 3.7 eV, so the cut falls in a clear break, but 4 eV was picked after seeing the numbers.
+- Compared with the configurations in ELEMENTS7.1, 83 atoms are within about half an electron, and 117 of 118 within two. The misses are mostly d and f atoms.
+
+This is known physics (Herman-Skillman type atoms), reproduced here, not a new discovery. It leaves out relativity and correlation.
+
+**The Julia version has not been run yet.** From the repository root:
+
+    julia cards/wave/root_wave.jl 36
+    julia cards/wave/root_wave.jl
+
+The first line is a quick test on light atoms. Both compare themselves with the Python result.
+
+## Where the data comes from
+
+- Element values: ELEMENTS7.1 (PubChem, NIST ASD, NIST atomic weights, IAEA; see its sources sheet)
+- Angles: NIST CCCBDB experimental angles, from the SpiralFieldMap_v2 download. Ions, dummy atoms and values marked assumed or fixed are left out.
+- Bond radius (Cordero) and crystal type: the `mendeleev` Python package, a secondary source
+- Crystal angles: calculated for ideal fcc, bcc, hcp and diamond lattices. Real hcp metals such as Zn and Cd are stretched.
+
+Shape families are labels set by the median angle: line 170 and up, flat 114, tetrahedron 107.5, bent 97, tight below that.
+
+The map also has hand-placed parts that are not in these files yet: the large labelled molecules, big structures, cells and whole things, and some crystal and compound shapes from textbooks. That is why it shows shapes for more elements than `shapes.csv` does.
+
+## Rebuild
+
+    pip install pandas mendeleev
+    python cards/build_cards.py ELEMENTS7.1_export/csv SpiralFieldMap_v2/data/angles_cccbdb.csv
