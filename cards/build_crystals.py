@@ -14,10 +14,6 @@ from collections import defaultdict
 import numpy as np, pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "data")
-if len(sys.argv) > 1: DB = sys.argv[1]
-else:
-    import importlib.util
-    DB = os.path.join(os.path.dirname(importlib.util.find_spec("larixite").origin), "amcsd_cif1.db")
 el = pd.read_csv(os.path.join(OUT, "elements.csv"), keep_default_na=False)
 RAD = {s: float(r)/100 for s, r in zip(el.symbol, el.bond_radius_pm) if r != ""}; SYM = set(el.symbol)
 CUBE = np.array([60, 70.53, 90, 109.47, 120, 180])
@@ -106,6 +102,10 @@ def family(n, g):
     return ""
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1: DB = sys.argv[1]
+    else:
+        import importlib.util
+        DB = os.path.join(os.path.dirname(importlib.util.find_spec("larixite").origin), "amcsd_cif1.db")
     db = sqlite3.connect(DB); db.row_factory = sqlite3.Row
     rows = [dict(r) for r in db.execute("""select c.*, m.name, s.symmetry_xyz, s.hm_notation, p.journalname, p.volume, p.year, p.page_first from cif c join minerals m on m.id=c.mineral_id
         join spacegroups s on s.id=c.spacegroup_id join publications p on p.id=c.publication_id where m.name != '<missing>'""")]

@@ -113,6 +113,17 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 **Cube test on crystals:** of 52,937 angles, 69% are within 5 degrees of a cube angle; average distance 4.5 against 9.3 for random sets, and none of 4,000 random sets fit as well. It fits less well than for molecules (84%). By number of neighbours it is strong for 3, 4 and 12, and weak for 2, 5, 6, 7 and 9 (8 is in between), where about 9% to 25% of random sets do as well. Crystal symmetry forces many of these angles, and similar minerals repeat them, so they are not independent evidence.
 
+## Famous molecules and the tour
+
+`python cards/build_famous.py --solve` (needs `pip install rdkit tblite ase`, about 3 minutes) makes 83 cards such as caffeine, aspirin and nylon.
+
+- **Told:** which atom joins which (`data/famous_list.txt`, typed by hand). Each recipe has to match a separately typed formula or it is left out. Left- and right-handed centers in the sugars, steroids, vitamins and drugs were checked against their standard names.
+- **Not told:** any angle or length. RDKit makes a rough start; GFN2-xTB, an approximate electron-wave method, relaxes it.
+- **Test:** `famous_test.py` solves 20 small molecules the same way and compares 68 lab angles: 0.7 degrees off on average, 3.8 at worst (`data/famous_test.csv`).
+- **Limits:** floppy molecules can fold many ways and one is shown. Plastics and beeswax are short pieces. The plain-word notes (`famous_list.txt`, `famous_notes.csv`) are entered by hand and not individually sourced.
+
+The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).

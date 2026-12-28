@@ -1,0 +1,69 @@
+mol,ang,measured,solved,diff
+Water,HOH,104.48,107.2,2.7
+Methane,HCH,109.47,109.5,0.0
+Ammonia,HNH,106.67,107.7,1.0
+Ethanol,CCO,107.8,108.5,0.7
+Ethanol,HOC,105.4,109.2,3.8
+Acetone,CCC,116.0,114.4,-1.6
+Acetone,CCO,122.0,122.8,0.8
+Acetone,HCC,110.5,110.1,-0.4
+Acetone,HCH,108.4,108.0,-0.4
+Benzene,CCC,120.0,120.0,-0.0
+Benzene,HCC,120.0,120.0,0.0
+Urea,HNC,112.78,115.3,2.5
+Urea,HNC,119.21,120.0,0.8
+Urea,HNH,118.61,116.4,-2.2
+Urea,NCN,114.71,114.2,-0.5
+Urea,NCO,122.64,122.9,0.2
+Dimethyl sulfide,CSC,98.9,98.6,-0.3
+Dimethyl sulfide,HCH,109.6,110.0,0.4
+Acetic acid,CCO,110.6,111.7,1.1
+Acetic acid,CCO,126.6,125.9,-0.7
+Acetic acid,OCO,123.0,122.4,-0.6
+Pyrrole,CCC,104.7,107.2,2.5
+Pyrrole,CCN,107.7,108.2,0.5
+Pyrrole,CNC,109.8,109.3,-0.5
+Pyrrole,HCC,127.1,126.5,-0.6
+Pyrrole,HCC,128.2,126.5,-1.7
+Pyrrole,HCC,130.8,130.4,-0.4
+Pyrrole,HCN,121.5,121.5,-0.0
+Pyrrole,HNC,125.1,125.3,0.2
+Dimethyl ether,COC,111.2,112.8,1.6
+Dimethyl ether,HCH,108.03,108.7,0.7
+Dimethyl ether,HCH,109.21,109.4,0.2
+Dimethyl ether,HCO,107.12,106.7,-0.4
+Dimethyl ether,HCO,111.01,111.2,0.2
+Propane,CCC,112.4,112.0,-0.4
+Propane,HCC,109.54,109.4,-0.2
+Propane,HCC,110.6,110.6,0.0
+Propane,HCC,111.8,110.6,-1.2
+Propane,HCH,106.1,107.4,1.3
+Propane,HCH,107.3,107.4,0.1
+Propane,HCH,108.1,108.2,0.1
+Cyclopropane,CCC,60.0,60.0,0.0
+Cyclopropane,HCC,117.9,118.2,0.3
+Cyclopropane,HCH,114.5,113.8,-0.7
+formamide,HCN,112.7,112.0,-0.7
+formamide,HCO,122.5,123.1,0.6
+formamide,HNC,118.5,118.5,-0.0
+formamide,HNC,120.0,118.5,-1.5
+formamide,HNH,121.6,118.9,-2.7
+formamide,NCO,124.7,124.9,0.2
+Thiophene,CCC,112.4,112.4,-0.0
+Thiophene,CCS,111.5,112.1,0.6
+Thiophene,CSC,92.2,90.9,-1.3
+Thiophene,HCC,123.3,123.6,0.3
+Thiophene,HCC,124.3,124.0,-0.3
+Thiophene,HCC,128.6,128.5,-0.1
+Thiophene,HCS,119.9,119.3,-0.6
+Pyridine,CCC,118.1,118.2,0.1
+Pyridine,CCC,118.6,118.6,0.0
+Pyridine,CCN,124.0,123.4,-0.6
+Pyridine,CNC,116.7,118.0,1.3
+Pyridine,HCC,120.7,120.7,-0.0
+Methyl chloride,HCCl,108.16,108.2,0.1
+Methyl chloride,HCH,110.75,110.7,-0.1
+Ethylene,HCC,121.2,122.0,0.8
+Ethylene,HCH,117.6,116.0,-1.6
+Hydrogen sulfide,HSH,92.11,92.4,0.3
+Carbon dioxide,OCO,180.0,180.0,-0.0
