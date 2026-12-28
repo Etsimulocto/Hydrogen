@@ -12,6 +12,7 @@ One card per thing, one file per kind, one index over all of it. The map draws w
 | `data/angles.csv` | 1,593 measured angles behind the shapes, each with its NIST page |
 | `data/gaps.csv` | What is missing or needs checking |
 | `wave/` | The electron wave solver (Julia, plus a Python twin) |
+| `snap/` | Snap Lab, the self-assembly toy, and its ring test |
 | `map/index.html` | The 3D map. Open it in a browser (it loads three.js from the web) |
 
 Card ids: `E006` element, `S-C-single-single` shape, `M-67641` molecule (CAS number without dashes).
@@ -51,6 +52,25 @@ This is known physics (Herman-Skillman type atoms), reproduced here, not a new d
 
 The first line is a quick test on light atoms. Both compare themselves with the Python result.
 
+## Snap Lab: self-assembly
+
+Open `snap/index.html`. Loose C, H, N and O atoms drift, meet and bond. `snap/snap.js` is the engine.
+
+- **Told:** bonds per atom, bond lengths (card bond radii), the median measured angle per bond type (`data/shapes.csv`), average bond energies (textbook values).
+- **Not told:** any molecule, formula or ring size.
+
+**Ring test** (`node cards/snap/ring_test.js`, results in `snap/ring_test.csv`): 60 C + 60 H, 12 runs per rule, only the angle rule changes.
+
+| Angle rule | 3 | 4 | 5 | 6 | 7 | 8+ |
+|---|---|---|---|---|---|---|
+| Measured | 0 | 20 | 74 | 54 | 13 | 3 |
+| All 90 degrees | 20 | 255 | 11 | 0 | 0 | 0 |
+| All 140 degrees | 0 | 0 | 1 | 4 | 1 | 2 |
+
+So in this model the 5- and 6-sided rings come from the measured angles. The strain penalty strength was set by hand and not tuned to the result.
+
+Limits: equal atom weights, no reaction barriers, no charges or hydrogen bonds. It shows what the shapes allow, not real reaction rates or amounts.
+
 ## Where the data comes from
 
 - Element values: ELEMENTS7.1 (PubChem, NIST ASD, NIST atomic weights, IAEA; see its sources sheet)
@@ -66,3 +86,4 @@ The map also has hand-placed parts that are not in these files yet: the large la
 
     pip install pandas mendeleev
     python cards/build_cards.py ELEMENTS7.1_export/csv SpiralFieldMap_v2/data/angles_cccbdb.csv
+    python cards/build_snap.py
