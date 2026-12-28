@@ -1,0 +1,50 @@
+[
+  {
+    "symbol": "H",
+    "phase": "solid",
+    "temperature_K": 6.0,
+    "pressure_Pa": 0.16,
+    "density_kg_m3": 88.61,
+    "molar_mass_kg_mol": 0.00201588,
+    "source": "NASA, Table 2: Tabulated properties of solid hydrogen",
+    "url": "https://ntrs.nasa.gov/api/citations/19720020080/downloads/19720020080.pdf",
+    "note": "Saturation-pressure datum. Used as a constant low-pressure approximation for the cold solid at 1 atm, including the 0 K limit.",
+    "review": "Review 2026-11-30: 0.08861 g/cm3 is printed in the NASA table, but the scanned columns are misaligned. It may belong to 5.00 K (the 6.00 K neighbour reads 0.08839). The 0.160 Pa pressure could not be confirmed from the scan. Either reading changes the spacing by under 0.1%."
+  },
+  {
+    "symbol": "H",
+    "phase": "liquid",
+    "temperature_K": 20.28,
+    "pressure_Pa": 101325,
+    "density_kg_m3": 70.8,
+    "molar_mass_kg_mol": 0.00201588,
+    "source": "NIST, Table 3: Properties of Several Cryogenic Fluids",
+    "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50016",
+    "note": "Density at the normal boiling point used as a constant approximation across the liquid interval.",
+    "review": "Review 2026-11-30: the source table is an image and could not be machine-read. Cross-check: NIST Chemistry WebBook, saturated normal H2 at 0.10189 MPa (20.388 K), gives 70.827 kg/m3."
+  },
+  {
+    "symbol": "He",
+    "phase": "liquid",
+    "temperature_K": 0.0,
+    "pressure_Pa": 0.0,
+    "density_kg_m3": 145.1,
+    "molar_mass_kg_mol": 0.0040026,
+    "source": "Universidad de Zaragoza, Helium, a quantum cryogenic liquid",
+    "url": "https://zaguan.unizar.es/record/89291/files/BOOK-2020-101.pdf",
+    "note": "Helium-4 density at the saturated-vapor-pressure 0 K limit. Used as a low-pressure approximation at 1 atm.",
+    "review": "Review 2026-11-30: confirmed in the source table (4He density 0.1451 g/cm3, molar volume 27.58 cm3/mol). WebBook shows a density maximum of about 146.0 kg/m3 near the lambda point (2.177 K). The linear illustration does not capture it."
+  },
+  {
+    "symbol": "He",
+    "phase": "liquid",
+    "temperature_K": 4.22,
+    "pressure_Pa": 101325,
+    "density_kg_m3": 125.0,
+    "molar_mass_kg_mol": 0.0040026,
+    "source": "NIST Cryogen Safety, Table 1",
+    "url": "https://www.nist.gov/system/files/documents/2025/12/11/FINAL-MOD--NIST%20S%207101-52_Cryogen%20Safety_062223.pdf",
+    "note": "Liquid density at the normal boiling point. Helium uses a linear illustration between the two density points.",
+    "review": "Review 2026-11-30: confirmed in the source table (Density at 101.325 kPa: 125)."
+  }
+]

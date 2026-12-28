@@ -1,0 +1,61 @@
+set,model,n,covered,mae_deg,median_abs_err_deg,rmse_deg
+held-out, rows both fitted models cover,Global median (baseline),94,94,5.637340425531917,3.509999999999998,9.328984745564693
+held-out, rows both fitted models cover,Vertex element median (baseline),94,94,5.19936170212766,3.289999999999999,8.776549175247178
+held-out, rows both fitted models cover,Vertex environment median (baseline),94,94,3.2950531914893637,2.220000000000006,4.781220549902349
+held-out, rows both fitted models cover,Element triple median (baseline),94,94,4.654574468085107,2.5150000000000006,8.065374376294459
+held-out, rows both fitted models cover,Environment triple median (baseline),94,94,4.456276595744681,2.5150000000000006,7.865504271615935
+held-out, rows both fitted models cover,Element points, random start (control),94,94,74.0266168314562,79.95386514571823,77.6376555595992
+held-out, rows both fitted models cover,Element points, fitted,94,94,28.898878192465915,23.438603264262696,36.155557454733284
+held-out, rows both fitted models cover,Environment points, random start (control),94,94,59.91498746986179,63.64776140253738,64.9722221318191
+held-out, rows both fitted models cover,Environment points, fitted,94,94,11.133671428720966,5.171070633019383,23.628968421662698
+held-out, rows both fitted models cover,Element points, shuffled angles #1 (control),94,94,27.904870550867813,24.267139360472676,34.543640288442695
+held-out, rows both fitted models cover,Element points, shuffled angles #2 (control),94,94,27.42289897194362,22.719252094039106,35.30743374139316
+held-out, rows both fitted models cover,Element points, shuffled angles #3 (control),94,94,26.798141200443435,23.01993096429414,35.17602918215077
+held-out, rows both fitted models cover,Environment points, shuffled angles #1 (control),94,94,11.515766901126264,5.716192150993514,22.358331636911995
+held-out, rows both fitted models cover,Environment points, shuffled angles #2 (control),94,94,10.70015408689603,4.158021444146364,23.980551309257656
+held-out, rows both fitted models cover,Environment points, shuffled angles #3 (control),94,94,11.956356991382224,6.7817392623794746,23.976075250876985
+held-out, element-representable,Global median (baseline),97,97,7.041855670103096,3.6000000000000085,13.564332549955166
+held-out, element-representable,Vertex element median (baseline),97,97,6.635154639175257,3.799999999999997,13.299602176051625
+held-out, element-representable,Vertex environment median (baseline),97,97,4.103453608247423,2.240000000000009,8.873551326516903
+held-out, element-representable,Element triple median (baseline),97,97,6.10721649484536,2.6300000000000097,12.855827712969981
+held-out, element-representable,Environment triple median (baseline),97,97,5.915051546391752,2.6300000000000097,12.735253327656565
+held-out, element-representable,Element points, random start (control),97,95,73.4744399877873,79.6457384195684,77.25965650468521
+held-out, element-representable,Element points, fitted,97,95,28.76959968847825,23.20357956959569,36.00514965141236
+held-out, element-representable,Environment points, random start (control),97,94,59.91498746986179,63.64776140253738,64.9722221318191
+held-out, element-representable,Environment points, fitted,97,94,11.133671428720966,5.171070633019383,23.628968421662698
+held-out, element-representable,Element points, shuffled angles #1 (control),97,95,27.98752722020529,24.276810485229007,34.5566371345959
+held-out, element-representable,Element points, shuffled angles #2 (control),97,95,27.450434794064453,23.074180336547073,35.25607496825355
+held-out, element-representable,Element points, shuffled angles #3 (control),97,95,26.85931395844989,23.143212045700395,35.14998954687811
+held-out, element-representable,Environment points, shuffled angles #1 (control),97,94,11.515766901126264,5.716192150993514,22.358331636911995
+held-out, element-representable,Environment points, shuffled angles #2 (control),97,94,10.70015408689603,4.158021444146364,23.980551309257656
+held-out, element-representable,Environment points, shuffled angles #3 (control),97,94,11.956356991382224,6.7817392623794746,23.976075250876985
+held-out, environment-only rows,Global median (baseline),147,147,10.039319727891154,5.799999999999997,18.944238116723753
+held-out, environment-only rows,Vertex element median (baseline),147,147,9.971156462585034,6.299999999999997,19.07788137669194
+held-out, environment-only rows,Vertex environment median (baseline),147,147,5.083265306122448,1.7800000000000011,13.04629806486418
+held-out, environment-only rows,Element triple median (baseline),147,147,9.818979591836733,5.6000000000000085,18.49120513506188
+held-out, environment-only rows,Environment triple median (baseline),147,147,5.041836734693877,1.9500000000000028,12.87956223904321
+held-out, environment-only rows,Element points, random start (control),147,0,NaN,NaN,NaN
+held-out, environment-only rows,Element points, fitted,147,0,NaN,NaN,NaN
+held-out, environment-only rows,Environment points, random start (control),147,147,47.80564136103814,40.033180242133184,54.465710259767064
+held-out, environment-only rows,Environment points, fitted,147,147,11.307771713732807,4.596981264139259,21.538669200940088
+held-out, environment-only rows,Element points, shuffled angles #1 (control),147,0,NaN,NaN,NaN
+held-out, environment-only rows,Element points, shuffled angles #2 (control),147,0,NaN,NaN,NaN
+held-out, environment-only rows,Element points, shuffled angles #3 (control),147,0,NaN,NaN,NaN
+held-out, environment-only rows,Environment points, shuffled angles #1 (control),147,147,13.966148107486342,7.655563754397733,24.882390684291707
+held-out, environment-only rows,Environment points, shuffled angles #2 (control),147,147,12.26281487130162,5.416061837840928,23.19665040868982
+held-out, environment-only rows,Environment points, shuffled angles #3 (control),147,147,12.895827467224015,6.142603748820974,23.593373290505536
+training, element-representable,Global median (baseline),225,225,8.397111111111112,4.290000000000006,15.973999777416076
+training, element-representable,Vertex element median (baseline),225,225,7.722533333333334,3.8499999999999943,15.537299937033247
+training, element-representable,Vertex environment median (baseline),225,225,4.555044444444445,2.1500000000000057,9.841841737082435
+training, element-representable,Element triple median (baseline),225,225,3.677377777777778,1.0,9.019874611101866
+training, element-representable,Environment triple median (baseline),225,225,2.505600000000001,0.7999999999999972,5.136620549219756
+training, element-representable,Element points, random start (control),225,225,74.499180202854,78.05487785299984,78.99609215499667
+training, element-representable,Element points, fitted,225,225,26.261173978730493,21.88049851687066,34.86252365108407
+training, element-representable,Environment points, random start (control),225,225,55.87828097227759,57.20776140253738,63.45145705918248
+training, element-representable,Environment points, fitted,225,225,9.606409067117315,5.0496171681303395,18.528381882220533
+training, element-representable,Element points, shuffled angles #1 (control),225,225,30.037925518190157,24.63356279006669,38.77382103164183
+training, element-representable,Element points, shuffled angles #2 (control),225,225,26.196023425797993,22.062234755189962,35.21153338148178
+training, element-representable,Element points, shuffled angles #3 (control),225,225,26.18625753059862,20.543212045700386,35.18406509829491
+training, element-representable,Environment points, shuffled angles #1 (control),225,225,12.405451052123636,7.209249773502449,22.51336490849721
+training, element-representable,Environment points, shuffled angles #2 (control),225,225,11.238784369907467,5.143275607623622,21.981411885646605
+training, element-representable,Environment points, shuffled angles #3 (control),225,225,11.449546865803564,6.179264190916243,20.271010908697125

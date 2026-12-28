@@ -1,0 +1,33 @@
+{
+ "description": "Experimental equilibrium (re) geometries from NIST CCCBDB Release 22 experimental-geometry pages, copied as listed. The raw pages are saved in data/sources/cccbdb_geom/. A value of null means CCCBDB lists none; nothing is filled in from elsewhere.",
+ "retrieved": "2026-11-30",
+ "molecules": {
+  "H2": {
+   "bond_angstrom": 0.7414, "bond_table_value": "rHH 0.741 (re)",
+   "angle_degree": null,
+   "reference": "1979HUB/HER: Huber & Herzberg, Constants of Diatomic Molecules (1979), doi:10.1007/978-1-4757-0961-2",
+   "source": "https://cccbdb.nist.gov/expgeom2x.asp?casno=1333740&charge=0",
+   "raw_file": "data/sources/cccbdb_geom/expgeom2x_casno1333740_charge0.html"
+  },
+  "HeH+": {
+   "bond_angstrom": null, "angle_degree": null,
+   "note": "CCCBDB's experimental diatomic table lists HeH+ (reference 2014Per/Hod:101101) with every spectroscopic column empty, and gives no experimental bond length. Kept as a data gap.",
+   "source": "https://cccbdb.nist.gov/expdiatomicsx.asp",
+   "raw_file": "data/sources/cccbdb_geom/expdiatomicsx.html"
+  },
+  "LiH": {
+   "bond_angstrom": 1.5949, "bond_table_value": "rLiH 1.595 (re 7Li 1H)",
+   "angle_degree": null,
+   "reference": "NISTdiatomic: NIST Diatomic Spectral Database, doi:10.18434/T4T59X",
+   "source": "https://cccbdb.nist.gov/expgeom2x.asp?casno=7580678&charge=0",
+   "raw_file": "data/sources/cccbdb_geom/expgeom2x_casno7580678_charge0.html"
+  },
+  "H2O": {
+   "bond_angstrom": 0.9578, "bond_table_value": "rOH 0.958 (re)",
+   "angle_degree": 104.4776, "angle_table_value": "aHOH 104.4776 (equilibrium)",
+   "reference": "1979Hoy/Bun:1: Hoy & Bunker, J. Mol. Spectrosc. 74, 1-8 (1979), doi:10.1016/0022-2852(79)90019-5",
+   "source": "https://cccbdb.nist.gov/expgeom2x.asp?casno=7732185&charge=0",
+   "raw_file": "data/sources/cccbdb_geom/expgeom2x_casno7732185_charge0.html"
+  }
+ }
+}

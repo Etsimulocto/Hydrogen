@@ -1,0 +1,17 @@
+a,b,c,angle_deg,molecule,split,source
+H,O,C,108.87,Methanol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,105.4,Ethanol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,106.3,Formic acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,109,Phenol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,K,180,Potassium hydroxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOK
+H,O,Li,180,Lithium hydroxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOLi
+H,O,F,97.2,Hypofluorous acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOF
+H,O,Cl,102.45,Hypochlorous acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOCl
+H,Si,Cl,96.9,Chlorosilylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiCl
+H,Si,Cl,108.3,Chlorosilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiCl
+H,Si,Cl,109.5,Trichlorosilane,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiCl
+H,S,C,90.5,1;2-Ethanedithiol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSC
+H,S,C,96,Ethanethiol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSC
+H,S,C,96.2,1-Propanethiol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSC
+H,S,C,96.5,2-Propanethiol,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSC
+H,S,C,100.3,Methanethiol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSC

@@ -1,0 +1,222 @@
+[
+{
+"boundary_id": "B_IONIZ_H",
+"domain": "atomic",
+"name": "Hydrogen ground-state ionization threshold",
+"value": 13.598434599702,
+"unit": "eV",
+"evidence_class": "established (NIST value is a theoretical QED evaluation consistent with experiment)",
+"formula": "",
+"source_id": "SRC_NIST_ASD_IE"
+},
+{
+"boundary_id": "B_IONIZ_MAXNEUTRAL",
+"domain": "atomic",
+"name": "Highest first ionization energy (He)",
+"value": 24.587389011,
+"unit": "eV",
+"evidence_class": "experimental",
+"formula": "max over elements",
+"source_id": "SRC_NIST_ASD_IE; SRC_DERIVED"
+},
+{
+"boundary_id": "B_IONIZ_MINNEUTRAL",
+"domain": "atomic",
+"name": "Lowest first ionization energy (Z=55, Cs)",
+"value": 3.89390572743,
+"unit": "eV",
+"evidence_class": "experimental",
+"formula": "min over elements",
+"source_id": "SRC_NIST_ASD_IE; SRC_DERIVED"
+},
+{
+"boundary_id": "B_BIND_MAX",
+"domain": "nuclear",
+"name": "Maximum binding energy per nucleon (Ni-62)",
+"value": 8794.5555,
+"unit": "keV",
+"evidence_class": "experimental (AME2020)",
+"formula": "max B/A over measured nuclides",
+"source_id": "SRC_IAEA_LC; SRC_DERIVED"
+},
+{
+"boundary_id": "B_BIND_DEUTERON",
+"domain": "nuclear",
+"name": "Deuteron binding energy (lightest bound nucleus)",
+"value": 2224.5662,
+"unit": "keV",
+"evidence_class": "experimental",
+"formula": "2 x (B/A)",
+"source_id": "SRC_IAEA_LC; SRC_DERIVED"
+},
+{
+"boundary_id": "B_FREE_NEUTRON",
+"domain": "nuclear",
+"name": "Free neutron half-life (neutron unbound outside nuclei)",
+"value": 613.9,
+"unit": "s",
+"evidence_class": "experimental (beam vs bottle methods disagree: unresolved 'neutron lifetime puzzle')",
+"formula": "",
+"source_id": "SRC_IAEA_LC"
+},
+{
+"boundary_id": "B_HEAVIEST_Z",
+"domain": "nuclear",
+"name": "Heaviest element observed",
+"value": 118.0,
+"unit": "Z",
+"evidence_class": "experimental",
+"formula": "",
+"source_id": "SRC_IAEA_LC"
+},
+{
+"boundary_id": "B_NUCLIDE_LIMITS",
+"domain": "nuclear",
+"name": "Observed nuclide range per element (NOT drip lines)",
+"value": null,
+"unit": "A",
+"evidence_class": "experimental (lightest/heaviest known A per Z are in nuclear_properties)",
+"formula": "",
+"source_id": "SRC_IAEA_LC"
+},
+{
+"boundary_id": "B_DRIPLINES",
+"domain": "nuclear",
+"name": "Proton and neutron drip lines beyond light nuclei",
+"value": null,
+"unit": "",
+"evidence_class": "unresolved (neutron drip line known only to Z~10)",
+"formula": "",
+"source_id": ""
+},
+{
+"boundary_id": "B_ISLAND",
+"domain": "nuclear",
+"name": "Island of stability (superheavy)",
+"value": null,
+"unit": "",
+"evidence_class": "theoretical hypothesis, unconfirmed",
+"formula": "",
+"source_id": ""
+},
+{
+"boundary_id": "B_STABLE_MAXZ",
+"domain": "nuclear",
+"name": "Heaviest element with a stable nuclide in source",
+"value": 82.0,
+"unit": "Z",
+"evidence_class": "experimental (no decay observed)",
+"formula": "",
+"source_id": "SRC_IAEA_LC; SRC_DERIVED"
+},
+{
+"boundary_id": "B_PAIR",
+"domain": "relativistic",
+"name": "Electron-positron pair-production threshold (2 m_e c^2)",
+"value": 1.0219979,
+"unit": "MeV",
+"evidence_class": "derived from measured mass",
+"formula": "2 m_e c^2",
+"source_id": "SRC_PDG2025; SRC_DERIVED"
+},
+{
+"boundary_id": "B_C",
+"domain": "relativistic",
+"name": "Speed of light (no massive particle reaches it)",
+"value": 299792458.0,
+"unit": "m/s",
+"evidence_class": "exact by definition",
+"formula": "",
+"source_id": "SRC_CODATA2022"
+},
+{
+"boundary_id": "B_SCHWINGER",
+"domain": "QED",
+"name": "Schwinger critical field",
+"value": 1.323285478550767e+18,
+"unit": "V/m",
+"evidence_class": "theoretical scale (not directly reached in lab)",
+"formula": "m_e^2 c^3 / (e hbar)",
+"source_id": "SRC_CODATA2022; SRC_DERIVED"
+},
+{
+"boundary_id": "B_Z137",
+"domain": "QED",
+"name": "Point-nucleus Dirac 1s breakdown (Z alpha = 1)",
+"value": 137.03599917759013,
+"unit": "Z",
+"evidence_class": "theoretical (finite nuclear size moves real critical Z to ~170; not observed)",
+"formula": "1/alpha",
+"source_id": "SRC_CODATA2022; SRC_DERIVED"
+},
+{
+"boundary_id": "B_CONFINE",
+"domain": "QCD",
+"name": "Colour confinement",
+"value": null,
+"unit": "",
+"evidence_class": "experimental fact (no free quark observed); mechanism theoretically unresolved",
+"formula": "",
+"source_id": "SRC_SM"
+},
+{
+"boundary_id": "B_WEAKRANGE",
+"domain": "electroweak",
+"name": "Weak interaction characteristic range",
+"value": 0.0024552623573766003,
+"unit": "fm",
+"evidence_class": "derived scale",
+"formula": "hbar c / (m_W c^2)",
+"source_id": "SRC_PDG2025; SRC_CODATA2022; SRC_DERIVED"
+},
+{
+"boundary_id": "B_PLANCK_E",
+"domain": "quantum gravity",
+"name": "Planck energy",
+"value": 1.2208901282098643e+19,
+"unit": "GeV",
+"evidence_class": "theoretical scale; physics there unknown",
+"formula": "sqrt(hbar c^5 / G)/e",
+"source_id": "SRC_CODATA2022; SRC_DERIVED"
+},
+{
+"boundary_id": "B_PLANCK_L",
+"domain": "quantum gravity",
+"name": "Planck length",
+"value": 1.616255e-35,
+"unit": "m",
+"evidence_class": "theoretical scale",
+"formula": "",
+"source_id": "SRC_CODATA2022"
+},
+{
+"boundary_id": "B_PHASE_HE",
+"domain": "phase",
+"name": "Helium remains liquid at 1 atm down to 0 K",
+"value": null,
+"unit": "",
+"evidence_class": "experimental",
+"formula": "",
+"source_id": "SRC_PUBCHEM_PT (note)"
+},
+{
+"boundary_id": "B_PHASE_MP_MIN",
+"domain": "phase",
+"name": "Lowest listed melting point (He, only under ~2.5 MPa)",
+"value": 0.95,
+"unit": "K",
+"evidence_class": "reference_secondary",
+"formula": "min",
+"source_id": "SRC_PUBCHEM_PT; SRC_DERIVED"
+},
+{
+"boundary_id": "B_PHASE_MP_MAX",
+"domain": "phase",
+"name": "Highest listed melting point",
+"value": 3823.0,
+"unit": "K",
+"evidence_class": "reference_secondary",
+"formula": "max",
+"source_id": "SRC_PUBCHEM_PT; SRC_DERIVED"
+}
+]

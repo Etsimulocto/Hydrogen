@@ -1,0 +1,135 @@
+a,b,c,angle_deg,molecule,split,source
+B,N,H,121.1,diaminoborane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aBNH
+B,N,H,123.7,diaminoborane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aBNH
+C,O,Cl,112.8,methyl hypochlorite,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCOCl
+C,O,F,104.8,Trifluoromethylhypofluorite,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCOF
+C,O,N,108.8,Isoxazole,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCON
+C,O,N,111.0,Nitric acid; ethyl ester,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCON
+C,O,N,112.72,Methyl nitrate,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCON
+C,O,N,113.2,Isopropyl nitrite,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCON
+C,S,O,106.5,Dimethyl sulfoxide,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCSO
+C,Si,Cl,110.3,methyltrichlorosilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCSiCl
+C,Si,F,109.15,fluoromethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCSiF
+C,Si,H,109.5,dimethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCSiH
+C,Si,H,112.28,fluoromethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aCSiH
+Cl,C,Br,109.2,Methane; bromotrichloro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCBr
+Cl,C,Br,112.09,fluorochlorobromomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCBr
+Cl,C,Br,112.31,Methane; bromochlorodifluoro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCBr
+Cl,C,Br,113.3,Methane; bromochloro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCBr
+Cl,C,H,107.7,1;1-dichloropropane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCH
+Cl,C,I,112.8,chloroiodomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aClCI
+F,C,Br,108.58,Methane; bromochlorodifluoro-,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCBr
+F,C,Br,108.95,fluorochlorobromomethane,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCBr
+F,C,Br,111.0,Methane; bromofluoro-,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCBr
+F,C,Cl,107.6,chlorofluoromethylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCCl
+F,C,Cl,109.93,fluorochlorobromomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCCl
+F,C,Cl,110.1,fluorochloromethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCCl
+F,C,I,110.47,fluoroiodomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFCI
+F,Ge,H,106.07,monofluorogermane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFGeH
+F,S,Cl,100.66,Sulfur chloride fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFSCl
+F,Si,H,106.43,fluoromethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aFSiH
+H,B,C,103.79,Borane carbonyl,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHBC
+H,B,N,105.0,borane ammonia,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHBN
+H,B,N,121.2,borazine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHBN
+H,B,P,103.6,borane phosphine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHBP
+H,C,Br,105.4,Ethyl bromide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCBr
+H,C,Br,107.2,bromoform,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCBr
+H,C,Br,109.3,Methane; bromochloro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCBr
+H,C,Cl,101.4,Chloromethylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,106.5,1-Butene; 4-chloro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,108.7,chloroiodomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,109.0,Propane; 1;2-dichloro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,109.4,fluorochloromethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,110.74,difluorochloromethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,Cl,112.55,Ethene; 1;2-dichloro-; (Z)-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCCl
+H,C,F,104.1,Fluoromethylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,107.1,Allyl Fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,107.2,1-Fluoropropane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,107.37,Allyl Fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,108.2,1;2-difluoroethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,108.5,Ethane; 1;1-difluoro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,108.99,difluorochloromethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,109.66,fluoroiodomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,109.9,formyl fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,110.0,Ethene; fluoro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,114.68,Allyl Fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,F,116.0,Trifluoroethylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCF
+H,C,I,104.83,Ethyl iodide,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCI
+H,C,I,107.0,fluoroiodomethane,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCI
+H,C,I,107.47,methyl iodide,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCI
+H,C,N,101.91,Dimethylnitroamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,107.2,Methane; nitro-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,108.1,thioformamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,110.1,dimethylformamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,111.08,nitrosomethane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,112.7,formamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,117.0,dimethylformamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,121.4,1H-Pyrazole,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,121.5,Pyrrole,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,N,121.9,Oxazole,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCN
+H,C,O,107.3,2-Propen-1-ol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,109.7,1-Propene; 2-methoxy-,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,110.0,Ethoxy ethane,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,110.3,Methane; dimethoxy-,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,110.6,Hydroxyacetic acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,111.3,Methoxy radical,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,113.3,2-Propen-1-ol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,115.9,Furan,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,119.5,Formyl radical,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,O,124.1,Formic acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCO
+H,C,P,109.6,Methyl phosphine,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCP
+H,C,P,180.0,Phosphaethyne,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCP
+H,C,Se,106.7,dimethylselenide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCSe
+H,C,Se,109.6,dimethylselenide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCSe
+H,C,Se,121.7,selenophene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCSe
+H,C,Zn,112.5,dimethyl zinc,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHCZn
+H,Ge,Cl,107.11,monochlorogermane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHGeCl
+H,N,C,108.9,Dimethylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,109.31,Aziridine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,109.9,2-Propanamine; 2-methyl-,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,111.0,methyl amine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,111.1,Ethylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,112.78,Urea,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,114.4,Ethanethioamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,117.9,thioformamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,120.4,thioformamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,C,124.0,Ethanethioamide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNC
+H,N,O,107.01,hydroxylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHNO
+H,O,C,97.0,1;3-Propanediol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,104.4,Oxalic Acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,105.2,Hydroxyacetic acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,105.4,Ethanol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,105.5,Hydroxyacetic acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,106.3,Formic acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,107.3,2-Propen-1-ol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,108.0,Ethanol; 1;1-dimethyl-,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,108.0,Propylene glycol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,108.3,ethenol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,108.87,Methyl alcohol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,109.0,phenol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,C,110.5,Glycine,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOC
+H,O,F,97.2,Hypofluorous acid,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOF
+H,O,K,180.0,Potassium hydroxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOK
+H,O,N,101.37,hydroxylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHON
+H,O,N,102.1,Nitrous acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHON
+H,O,N,102.15,Nitric acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHON
+H,O,N,102.68,formaldoxime,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHON
+H,O,S,108.5,Sulfuric acid,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHOS
+H,P,O,104.7,Hydrogen phosphorus oxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHPO
+H,S,N,96.2,Thiohydroxylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSN
+H,S,N,101.9,Thiohydroxylamine,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSN
+H,S,O,98.57,hydrogen thioperoxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSO
+H,Se,C,95.45,Methane selenol,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSeC
+H,Si,Br,93.4,monobromosilylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiBr
+H,Si,Br,107.9,bromosilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiBr
+H,Si,Cl,96.9,Chlorosilylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiCl
+H,Si,Cl,109.5,Trichlorosilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiCl
+H,Si,F,96.9,fluorosilylene,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiF
+H,Si,F,110.69,trifluorosilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aHSiF
+N,O,F,106.0,Fluorine nitrate,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aNOF
+O,C,H,108.55,diformyl ether,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aOCH
+O,C,H,112.05,diformyl ether,test,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aOCH
+O,N,F,110.1,Nitrosyl fluoride,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aONF
+O,N,F,117.1,Nitrogen trifluoride oxide,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aONF
+Si,C,H,108.72,fluoromethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aSiCH
+Si,C,H,111.33,fluoromethylsilane,train,https://cccbdb.nist.gov/expangle2x.asp?all=0&descript=aSiCH

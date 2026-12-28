@@ -1,0 +1,1754 @@
+[
+{
+"sheet": "particles_elementary",
+"record_id": "P_1",
+"field": "width_MeV",
+"status": "not_applicable_or_unknown",
+"reason": "no width in PDG MC table (confined quark)",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_2",
+"field": "width_MeV",
+"status": "not_applicable_or_unknown",
+"reason": "no width in PDG MC table (confined quark)",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_3",
+"field": "width_MeV",
+"status": "not_applicable_or_unknown",
+"reason": "no width in PDG MC table (confined quark)",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_4",
+"field": "width_MeV",
+"status": "not_applicable_or_unknown",
+"reason": "no width in PDG MC table (confined quark)",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_5",
+"field": "width_MeV",
+"status": "not_applicable_or_unknown",
+"reason": "no width in PDG MC table (confined quark)",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_12",
+"field": "mass_MeV",
+"status": "unknown",
+"reason": "PDG lists no mass value (absolute neutrino masses are not measured; only mass-squared differences and upper limits exist)",
+"needed_source": "PDG RPP neutrino listings / KATRIN upper limit"
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_14",
+"field": "mass_MeV",
+"status": "unknown",
+"reason": "PDG lists no mass value (absolute neutrino masses are not measured; only mass-squared differences and upper limits exist)",
+"needed_source": "PDG RPP neutrino listings / KATRIN upper limit"
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_16",
+"field": "mass_MeV",
+"status": "unknown",
+"reason": "PDG lists no mass value (absolute neutrino masses are not measured; only mass-squared differences and upper limits exist)",
+"needed_source": "PDG RPP neutrino listings / KATRIN upper limit"
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_12",
+"field": "dirac_or_majorana",
+"status": "unresolved",
+"reason": "Whether neutrinos are Dirac or Majorana fermions is experimentally unresolved",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_14",
+"field": "dirac_or_majorana",
+"status": "unresolved",
+"reason": "Whether neutrinos are Dirac or Majorana fermions is experimentally unresolved",
+"needed_source": ""
+},
+{
+"sheet": "particles_elementary",
+"record_id": "P_16",
+"field": "dirac_or_majorana",
+"status": "unresolved",
+"reason": "Whether neutrinos are Dirac or Majorana fermions is experimentally unresolved",
+"needed_source": ""
+},
+{
+"sheet": "fields_interactions",
+"record_id": "I_STRONG",
+"field": "coupling_value",
+"status": "needs_source",
+"reason": "alpha_s(m_Z) is not in the downloaded PDG MC table or CODATA",
+"needed_source": "PDG RPP QCD review (world average alpha_s(m_Z))"
+},
+{
+"sheet": "fields_interactions",
+"record_id": "I_HIGGS",
+"field": "coupling_value",
+"status": "needs_source",
+"reason": "Higgs vacuum expectation value v (and hence Yukawa couplings) not in downloaded sources",
+"needed_source": "PDG RPP Higgs review / G_F relation"
+},
+{
+"sheet": "fields_interactions",
+"record_id": "I_GRAV",
+"field": "mediator",
+"status": "unresolved",
+"reason": "graviton is hypothetical; no quantum theory of gravity confirmed",
+"needed_source": ""
+},
+{
+"sheet": "fields_interactions",
+"record_id": "EIGHTH_FIELD",
+"field": "all",
+"status": "open_hypothesis",
+"reason": "The Eighth Field is a project research hypothesis, not an established physical field. No properties are recorded and none may be added without measurement.",
+"needed_source": "experimental evidence"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E111",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E112",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E113",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E114",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E115",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E116",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E117",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E118",
+"field": "all ion stages",
+"status": "not_served_by_source",
+"reason": "NIST ASD query covered H-Og but returned no records above Z=110",
+"needed_source": "primary literature (e.g. relativistic calculations / single-atom measurements)"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E104",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "24 listed stage(s) with blank energy (NIST: blank = unknown); 11 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E105",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "24 listed stage(s) with blank energy (NIST: blank = unknown); 11 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E106",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "24 listed stage(s) with blank energy (NIST: blank = unknown); 11 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E107",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "24 listed stage(s) with blank energy (NIST: blank = unknown); 11 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E108",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "24 listed stage(s) with blank energy (NIST: blank = unknown); 11 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E109",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "26 listed stage(s) with blank energy (NIST: blank = unknown); 15 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "ionization_energies",
+"record_id": "E110",
+"field": "ionization_energy_eV",
+"status": "unknown",
+"reason": "26 listed stage(s) with blank energy (NIST: blank = unknown); 16 stage(s) absent from NIST output",
+"needed_source": "NIST ASD / literature"
+},
+{
+"sheet": "magnetic_properties",
+"record_id": "ALL",
+"field": "magnetic_class_original",
+"status": "needs_source",
+"reason": "Bulk magnetic class (dia/para/ferro...) is not in any downloaded reference; ELEMENTS6 values kept but unverified. Note: several elements (Fe, Co, Ni, Gd) are ferromagnetic, not paramagnetic, at room temperature; ELEMENTS6 lists them as Paramagnetic.",
+"needed_source": "CRC Handbook 'Magnetic susceptibility of the elements' (molar susceptibility, cm^3/mol)"
+},
+{
+"sheet": "atomic_energy_levels / spectral_lines",
+"record_id": "Z=3..118",
+"field": "all",
+"status": "not_yet_imported",
+"reason": "Only H I and He I were downloaded in this pass; other spectra exist in NIST ASD",
+"needed_source": "NIST ASD per-spectrum queries"
+},
+{
+"sheet": "sfm_classifications",
+"record_id": "ALL",
+"field": "neutral_axis_class, reynolds_curve_class",
+"status": "not_present_in_source",
+"reason": "No neutral-axis or Reynold's Curve classification exists in ELEMENTS6 or ELEMENTS3 (both checked). Columns reserved; to be supplied by the project.",
+"needed_source": "project definition"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E002",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E002",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E004",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E007",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E010",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E010",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E012",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E018",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E018",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E020",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E025",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E030",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E036",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E038",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E048",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E054",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E056",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E059",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E060",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E061",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E061",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E062",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E063",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E063",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E064",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E065",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E065",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E066",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E067",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E068",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E069",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E070",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E070",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E071",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E072",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E080",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E086",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E086",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E088",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E089",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E090",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E091",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E092",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E093",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E094",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E095",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E096",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E097",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E098",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E099",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E100",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E100",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E101",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E101",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E102",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E102",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E103",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E103",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E104",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E104",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E104",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E105",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E105",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E105",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E106",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E106",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E106",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E107",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E107",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E107",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E108",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E108",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E108",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E109",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E109",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E109",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E109",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E110",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E110",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E110",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E110",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E111",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E111",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E111",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E111",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E112",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E112",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E112",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E112",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E113",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E113",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E113",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E113",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E114",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E114",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E114",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E114",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E115",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E115",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E115",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E115",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E116",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E116",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E116",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E116",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E117",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E117",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E117",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E117",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E118",
+"field": "electronegativity_pauling",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E118",
+"field": "electron_affinity_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E118",
+"field": "atomic_radius_vdw_pm",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "chemical_properties",
+"record_id": "E118",
+"field": "ionization_energy_1_eV",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E085",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E087",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E087",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E091",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E097",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E098",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E098",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E099",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E099",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E100",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E100",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E101",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E101",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E102",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E102",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E103",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E103",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E104",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E104",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E104",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E105",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E105",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E105",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E106",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E106",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E106",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E107",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E107",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E107",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E108",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E108",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E108",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E109",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E109",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E109",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E110",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E110",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E110",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E111",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E111",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E111",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E112",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E112",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E112",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E113",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E113",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E113",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E114",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E114",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E114",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E115",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E115",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E115",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E116",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E116",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E116",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E117",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E117",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E117",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E118",
+"field": "melting_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E118",
+"field": "boiling_point_K",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "phase_transitions",
+"record_id": "E118",
+"field": "density_g_cm3",
+"status": "not_listed_in_downloaded_source",
+"reason": "value absent in PubChem/NIST download (may be unmeasured, not applicable, or only predicted)",
+"needed_source": "CRC Handbook / primary literature"
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E110",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E111",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E112",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E113",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E114",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E115",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E116",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E117",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "electron_configurations",
+"record_id": "E118",
+"field": "electron_configuration",
+"status": "predicted",
+"reason": "configuration predicted (not measured)",
+"needed_source": ""
+},
+{
+"sheet": "elements",
+"record_id": "group 3",
+"field": "group",
+"status": "convention_unresolved",
+"reason": "Placement of La/Ac vs Lu/Lr in group 3 is a convention; IUPAC 2021 provisional report favours Lu/Lr",
+"needed_source": "IUPAC final recommendation"
+},
+{
+"sheet": "archive_e6_elements",
+"record_id": "ALL",
+"field": "AtomicRadius",
+"status": "definition_unknown",
+"reason": "ELEMENTS6 radius definition is not stated and mixes styles",
+"needed_source": "project: original source of these radii"
+}
+]

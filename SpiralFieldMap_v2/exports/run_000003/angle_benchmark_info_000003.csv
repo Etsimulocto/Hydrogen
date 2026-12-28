@@ -1,0 +1,17 @@
+key,value
+rows,857
+train,613
+test,244
+train_el,225
+test_common,97
+test_fair,94
+test_envonly,147
+molecules_train,269
+molecules_test,118
+element_nodes,17
+env_nodes,23
+starts,8
+shuffles,3
+el_cost,0.26053965860189854
+env_cost,0.043492235921823476
+dataset,data\angles_cccbdb.csv
