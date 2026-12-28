@@ -62,6 +62,20 @@ What follows without being set separately: the columns of the periodic table lin
 
 **Choices, not physics:** one ring per wave set, equal area per seat, the starting longitude of each ring, and the distance scale. About 20 elements have ground states that bend the standard filling order. Make-up of living things and rocks is rounded.
 
+## Shapes from the wave
+
+`solve_shapes.py` starts five molecules with their atoms in crooked random positions and lets the electron wave pull them into place. Told: which atoms, and the laws. Not told: any bond length, angle or shape. On Windows, double-click `solve_shapes.bat` (it uses the Python environment made by `qchem/setup_qchem.ps1`).
+
+| Molecule | Started at | Quick | Careful | Measured |
+|---|---|---|---|---|
+| Water | 89 | 101.9 | 103.6 | 104.5 |
+| Ammonia | 78, 91, 140 | 103.9 | 105.7 | 106.7 |
+| Methane | 63 to 134 | 109.5 | 109.5 | 109.5 |
+| Carbon dioxide | 103 | 180.0 | 180.0 | 180.0 |
+| BH3 | 63, 68, 80 | 120.0 | 120.0 | 120.0 |
+
+Quick is MP2 with the cc-pVDZ basis (about 10 seconds for all five). Careful is CCSD(T) with cc-pVTZ (about 9 minutes on two cores). Both were chosen before the results. The remaining 1 degree for water and ammonia is mostly the size of the basis: the November water run reached 104.1 with a larger one. One random start per molecule. Methane, carbon dioxide and BH3 are exact because of symmetry, which the solver found but was not given.
+
 ## The cube
 
 Take the directions from a cube's centre to its 8 corners, 12 edge middles and 6 face middles. The angles between two directions of the same kind are:
