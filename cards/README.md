@@ -62,6 +62,30 @@ What follows without being set separately: the columns of the periodic table lin
 
 **Choices, not physics:** one ring per wave set, equal area per seat, the starting longitude of each ring, and the distance scale. About 20 elements have ground states that bend the standard filling order. Make-up of living things and rocks is rounded.
 
+## The cube
+
+Take the directions from a cube's centre to its 8 corners, 12 edge middles and 6 face middles. The angles between two directions of the same kind are:
+
+- corners: 70.53, 109.47, 180
+- edges: 60, 90, 120, 180
+- faces: 90, 180
+
+That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc and bcc metals. Hcp metals use the same 12 edges with three turned by 60 degrees.
+
+**Test** (`python cards/cube_test.py`, results in `data/cube_test.csv`):
+
+| | Every measured angle | One per kind of angle |
+|---|---|---|
+| Angles | 1,592 | 258 |
+| Within 5 degrees | 84% | 76% |
+| Average distance off | 2.8 | 3.2 |
+| Random sets, average off | 7.9 | 7.5 |
+| Random sets that fit as well | 0.4% | 1.5% |
+
+**What it is not.** The ideal angles are standard chemistry (VSEPR, hybrid orbitals, cubic crystals), and the cube's symmetry is well known in crystallography. The cube gathers them in one picture; it does not explain them. The set was written down before the test but by someone who knew these ideal angles. The data is 85% angles near 109.5 or 120, mostly carbon. Corner and edge directions differ, so when a tetrahedral atom bonds to a flat one the second cube must turn. Molecules as a whole do not sit on one grid.
+
+**Use.** `off_by_deg` in `angles.csv` and `most_off_cube_deg` in `molecules.csv` give how far each real angle bends from the frame. The map colours molecules by it: 339 within 5 degrees, 166 within 12, 20 beyond. The 20 are mostly small strained rings, plus nitrogen dioxide and its relatives.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).

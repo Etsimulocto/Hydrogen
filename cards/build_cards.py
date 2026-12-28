@@ -39,6 +39,9 @@ a = pd.read_csv(angle_file, keep_default_na=False)
 a = a[~a.status.isin(["assumed_value", "non_element_symbol", "ion"]) & ~a.comment.str.contains("fixed|assumed", case=False)].copy()
 a["check"] = a.angle_deg.lt(40).map({True: "suspiciously small, check source", False: ""})
 a["bonds"] = ["-".join(sorted(x)) for x in zip(a.bond_ab, a.bond_bc)]
+CUBE = [60, 70.53, 90, 109.47, 120, 180]   # angles between a cube's like directions (corners, edges, faces)
+a["cube_angle"] = [min(CUBE, key=lambda c: abs(c-min(v, 180))) for v in a.angle_deg]
+a["off_by_deg"] = (a.angle_deg.clip(upper=180)-a.cube_angle).round(2)
 good = a[a.check == ""]
 def family(t): return "line" if t >= 170 else "flat" if t >= 114 else "tetrahedron" if t >= 107.5 else "bent" if t >= 97 else "tight"
 Z = dict(zip(el.symbol, el.z))
@@ -84,7 +87,7 @@ for cas, g in good.groupby("casno"):
     f = g.formula.iloc[0]; parts = atoms(f); seen = set(g.a) | set(g.b) | set(g.c)
     ok = seen <= set(parts) and set(parts) <= set(Z)
     mid = f"M-{cas}"
-    mols.append(dict(card_id=mid, band=5, kind="molecule", name=g.molecule.iloc[0], formula=f, angles_measured=len(g), status="measured", weakest_bond_kJ=weakest(g), comes_apart_K_rough=apart(weakest(g)),
+    mols.append(dict(card_id=mid, band=5, kind="molecule", name=g.molecule.iloc[0], formula=f, angles_measured=len(g), status="measured", weakest_bond_kJ=weakest(g), comes_apart_K_rough=apart(weakest(g)), most_off_cube_deg=g.off_by_deg.abs().max(),
         composition_check="ok" if ok else "formula needs a look", source=g.source.iloc[0]))
     for k in sorted(set(parts) if ok else seen & set(Z)): links.append((f"E{Z[k]:03d}", mid, parts.get(k, "") if ok else "", "is part of"))
     for s in sorted({f"S-{b}-{o}" for b, o in zip(g.b, g.bonds)}): links.append((s, mid, "", "is bonded this way in"))
@@ -126,7 +129,7 @@ index = pd.concat([pd.DataFrame([dict(card_id="ZERO", band=0, kind="zero", name=
 w = lambda d, n: d.to_csv(os.path.join(OUT, n), index=False, lineterminator="\n")
 w(index, "index.csv"); w(cards, "elements.csv"); w(shapes, "shapes.csv"); w(mols, "molecules.csv")
 w(pd.DataFrame(links, columns=["from_id", "to_id", "count", "relation"]), "links.csv")
-w(a[["casno", "molecule", "formula", "a", "b", "c", "angle_deg", "bond_ab", "bond_bc", "comment", "check", "source"]], "angles.csv")
+w(a[["casno", "molecule", "formula", "a", "b", "c", "angle_deg", "bond_ab", "bond_bc", "cube_angle", "off_by_deg", "comment", "check", "source"]], "angles.csv")
 w(pd.DataFrame(gaps, columns=["card_id", "name", "field", "issue"]), "gaps.csv")
 
 # ---- data for the map
@@ -138,9 +141,10 @@ for s in shapes.itertuples():
 M = []
 for cas, g in good.groupby("casno"):
     q = g.drop_duplicates(["a", "b", "c"]); f = g.formula.iloc[0]
-    M.append([g.molecule.iloc[0], f, [f"{r.a}–{r.b}–{r.c} {r.angle_deg:g}°" for r in q.head(5).itertuples()], sorted({(b, MAPF[family(t)]) for b, t in zip(g.b, g.angle_deg)}), sorted((set(atoms(f)) & set(Z)) | set(g.a) | set(g.b) | set(g.c)), apart(weakest(g))])
+    M.append([g.molecule.iloc[0], f, [f"{r.a}–{r.b}–{r.c} {r.angle_deg:g}°" for r in q.head(5).itertuples()], sorted({(b, MAPF[family(t)]) for b, t in zip(g.b, g.angle_deg)}), sorted((set(atoms(f)) & set(Z)) | set(g.a) | set(g.b) | set(g.c)), apart(weakest(g)), float(g.off_by_deg.abs().max())])
 HT = {q.map_id: [q.low_K, q.high_K, q.when_cold, q.when_hot] for q in pd.read_csv(os.path.join(OUT, 'heat.csv')).itertuples()}
-js = json.dumps(dict(E=E, S=S, M=M, H=HT), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
+Q = [len(good), round(100*float((good.off_by_deg.abs() <= 5).mean()))]
+js = json.dumps(dict(E=E, S=S, M=M, H=HT, Q=Q), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 page = os.path.join(HERE, "map", "index.html")
 if os.path.exists(page):
     t = open(page, encoding="utf-8").read()
