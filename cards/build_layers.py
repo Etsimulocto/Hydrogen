@@ -111,7 +111,73 @@ for (n, k), h in zip(sorted(ser), HS):
 for p in PP:
     if p["u"] == "bond": MV.append(dict(n=p["n"], i=-1, u="bond", k=p["k"], note=p["note"], src=p["src"], br=[False]*(len(p["s"])-1), s=[x[:6] for x in p["s"]]))
 print("can be watched:", len(MV))
+# ---- the info sheets
+def system(h):
+    """Crystal family from the space group symbol."""
+    t = [x for x in h.split("%")[0].replace("*", "").split()[1:] if x]; f = t[0] if t else "1"
+    if len(t) > 1 and t[1] in ("3", "-3"): return "cubic"
+    if f.startswith(("3", "-3")): return "trigonal"
+    if f.startswith(("6", "-6")): return "hexagonal"
+    if f.startswith(("4", "-4")): return "tetragonal"
+    q = [x for x in t if x != "1"]
+    if not q or q[0] in ("-1",): return "triclinic"
+    return "orthorhombic" if len(q) == 3 else "monoclinic"
+A64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-"; two = lambda v: (lambda q: A64[q//64]+A64[q % 64])(int(min(4095, max(0, round((v+20)/40*4095)))))
+def chunk(g, start, big=30, cap=46):
+    """A piece of the crystal: walk outward along bonds from one atom."""
+    P3, E3, S3, reach = g["allP"], g["allE"], g["site"], g["reach"]; to = lambda i: reach.get((i, "to"), set())
+    def near(k):
+        d = np.linalg.norm(P3-P3[k], axis=1); i = S3[k]; o = np.zeros(len(d), bool)
+        if i in reach: o |= (d > .3) & (d <= reach[i]) & (np.array([e in to(i) for e in E3]) if to(i) else True)
+        o |= (d > .3) & (d <= np.array([reach.get(j, 0) if (not to(j) or E3[k] in to(j)) else 0 for j in S3])); return [int(x) for x in np.argsort(d) if o[x]]
+    c = int(np.argmin(np.linalg.norm(P3-start, axis=1))); got, B, line_ = [c], [], [c]
+    while line_ and len(got) < big:
+        k = line_.pop(0); nb_ = near(k)
+        if len(got)+len([x for x in nb_ if x not in got]) > cap: break
+        for x in nb_:
+            if x not in got: got.append(x); line_.append(x)
+    ix = {k: q for q, k in enumerate(got)}
+    for k in got:
+        for x in near(k):
+            if x in ix and ix[x] > ix[k]: B.append((ix[k], ix[x]))
+    return [str(E3[k]) for k in got], P3[got]-P3[c], sorted(set(B))
+def pack(E_, P_, B): els = sorted(set(E_)); return [" ".join(els), "".join(A64[els.index(e)]+two(p[0])+two(p[1])+two(p[2]) for e, p in zip(E_, P_)), "".join(A64[a]+A64[b] for a, b in B)]
+per = defaultdict(int)
+for q in recs.values(): per[q["name"]] += 1
+cc = rd("crystals.csv").set_index("card_id"); INF, vec = {}, defaultdict(list); fail = 0; r1 = lambda v: round(float(v), 1)
+for k, i in enumerate(items):
+    if i["kind"] != "c": continue
+    q = recs[int(i["id"][2:])]; g = {}; res = corners(q, composition(q["formula"]), True, g)[0]; m = {}
+    for e, nb, n, a, d in res: m.setdefault((e, n, "/".join(nb)), []).append((a, d))
+    rows_ = [[e, int(n), nb, r1(np.median((lambda x: x[x < 135] if n == 6 and (x < 135).any() else x)(np.concatenate([x[0] for x in l])))), r1(min(x[0].min() for x in l)), r1(max(x[0].max() for x in l)), round(float(min(x[1] for x in l)), 2)] for (e, n, nb), l in m.items()]
+    mid = max((h for h in g["home"] if h[0] in g["reach"]), key=lambda h: (h[1] not in "O F Cl Br I S Se Te N H".split(), -g["reach"][h[0]]), default=g["home"][0])
+    try: ch = pack(*chunk(g, mid[2]))
+    except Exception: ch = None; fail += 1
+    for h in g["home"]:                               # real neighbor directions, for the corner cards
+        if h[0] in g["reach"]:
+            d = np.linalg.norm(g["allP"]-h[2], axis=1); to = g["reach"].get((h[0], "to")); o = (d > .3) & (d <= g["reach"][h[0]]) & (np.array([e in to for e in g["allE"]]) if to else True); v = g["allP"][o]-h[2]
+            if (h[1], len(v)) in cb: u = v/np.linalg.norm(v, axis=1)[:, None]; a = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]; vec[h[1], len(v)].append((float(np.linalg.norm(np.sqrt(curve(a))-cb[h[1], len(v)]))+(0 if i["note"] else .06), i["name"], [h[1]]+[str(e) for e in g["allE"][o]], np.vstack([[0, 0, 0], v]), float(d[o].min()), float(d[o].max())))
+    c = cc.loc[i["id"]]; dn = q["crystal_density"]; tt = re.sub(r"\s+", " ", re.sub(r"_cod_database_code\s*\d+|_database_code\S*\s*\d*|<missing>", "", q["pub_title"] or "")).strip()
+    INF[at[i["id"]]] = [system(q["hm_notation"]), c.space_group, [float(q[x]) for x in ("a", "b", "c", "alpha", "beta", "gamma")], None if dn in (None, "None", "") else float(dn), g["cell_atoms"], rows_, c.conditions, tt[:170], per[i["name"]]-1, ch, float(c.average_off_cube_deg)]
+mol = rd("molecules.csv").set_index("card_id"); ag = rd("angles.csv"); ag = ag[ag.check == ""]
+for i in items:
+    if i["kind"] == "m":
+        a_ = ag[ag.casno.astype(str) == i["id"][2:]]; mm = mol.loc[i["id"]] if i["id"] in mol.index else None; num = lambda v: None if v in ("", None) else float(v)
+        INF[at[i["id"]]] = [[[f"{x.a}–{x.b}–{x.c}", round(float(x.angle_deg), 2)] for x in a_.itertuples()], num(mm.weakest_bond_kJ) if mm is not None else None, num(mm.comes_apart_K_rough) if mm is not None else None, a_.source.iloc[0] if len(a_) else "", num(mm.most_off_cube_deg) if mm is not None else None]
+    if i["kind"] == "f":
+        f_ = fs[i["name"]]; m = {}
+        for e, n, nb, a in i["sh"]: m.setdefault((e, n, nb), []).append(a)
+        INF[at[i["id"]]] = [[[e, int(n), nb, r1(np.median(np.concatenate(l))), r1(min(x.min() for x in l)), r1(max(x.max() for x in l)), None] for (e, n, nb), l in m.items()], " ".join(f_["elements"]), [round(v*100) for p_ in f_["xyz"] for v in p_], [v for b in f_["bonds"] for v in b]]
+for k_ in cK:
+    v = sorted(vec.get(k_, []), key=lambda x: x[0]); n_ = defaultdict(int)
+    for _, nb in C[k_]:
+        for e in nb.split("/"): n_[e] += 1
+    q = np.concatenate([g for g, _ in C[k_]]); INF[at[f"K-{k_[0]}-{k_[1]}"]] = [r1(np.median(q)), r1(q.min()), r1(q.max()), len(C[k_]), sorted(n_.items(), key=lambda x: -x[1])[:6], [r1(100*min(x[4] for x in v)), r1(100*max(x[5] for x in v))] if v else None, v[0][1] if v else None, pack(v[0][2], v[0][3], [(0, j) for j in range(1, len(v[0][2]))]) if v else None]
+sh_ = rd("shapes.csv"); sh_ = sh_[sh_.source.str.contains("CCCBDB")]; nn_ = lambda v: None if v in ("", None) or v != v else float(v)
+for x in E.itertuples():
+    INF[at["E-"+x.symbol]] = [int(x.z), x.wave_shape, int(x.solved_closes), x.electrons, nn_(x.first_ionization_eV), nn_(x.electronegativity), nn_(x.electron_affinity_eV), x.charges, nn_(x.bond_radius_pm), nn_(x.outer_radius_pm), x.state, nn_(x.melts_K), nn_(x.boils_K), nn_(x.density_g_cm3), nn_(x.weight), nn_(x.commonest_mass_number), x.stable_forms, x.longest_half_life, str(x.found), [[q.bonds, float(q.typical_angle_deg), float(q.lowest_deg), float(q.highest_deg), int(float(q.measurements))] for q in sh_[sh_.symbol == x.symbol].itertuples()]]
+print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: sum(1 for n in N_ if n["layer"] == 6 and INF[at[n["id"]]][0] == k) for k in ("cubic", "hexagonal", "trigonal", "tetragonal", "orthorhombic", "monoclinic", "triclinic")})
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
-js = json.dumps(dict(B=B_, S=HS, Q={i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
+js = json.dumps(dict(I=INF, B=B_, S=HS, Q={i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")

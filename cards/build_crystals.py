@@ -54,7 +54,7 @@ def operation(t):
     return R, s
 SHIFT = np.array([(i, j, k) for i in (-1, 0, 1) for j in (-1, 0, 1) for k in (-1, 0, 1)])
 
-def corners(row, parts, linkers=False):
+def corners(row, parts, linkers=False, geo=None):
     """Every distinct atom's bonded neighbours: (element, neighbour elements, count, angles, nearest). linkers=True adds the bends at oxygen-like atoms, using the same bonds."""
     names = json.loads(row["atoms_sites"]); n = len(names); E = [element(x, parts) for x in names]
     if None in E: return None, "atom label not understood"
@@ -93,6 +93,7 @@ def corners(row, parts, linkers=False):
         u = v/np.linalg.norm(v, axis=1)[:, None]; g = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]
         if g.min() < 38: continue                   # half-filled spots too close together to both be real
         res.append((e, sorted(set(map(str, allE[ok])), key=lambda x: (pull.get(x, 99), x)), len(v), g, near)); done.add(i)
+    if geo is not None: geo.update(allP=allP, allE=allE, site=np.array(W*27), reach=reach, home=[(i, E[i], (xyz[i] % 1)@L) for i in keep], cell_atoms=len(P))
     if linkers:
         S = np.array(W*27)
         for i in keep:

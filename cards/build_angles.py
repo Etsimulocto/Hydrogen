@@ -65,7 +65,8 @@ M = np.array(M)
 
 # ---- does it hold together? Symmetry was not used to build it.
 cr = np.array([k for k, i in enumerate(items) if i["kind"] == "c"]); sg = np.array([items[k]["sg"] for k in cr]); rng = np.random.default_rng(0)
-near = lambda A, k=5: NearestNeighbors(n_neighbors=k+1).fit(A).kneighbors(A)[1][:, 1:]
+def near(A, k=5):
+    I = NearestNeighbors(n_neighbors=k+1).fit(A).kneighbors(A)[1]; return np.array([[j for j in r if j != i][:k] for i, r in enumerate(I)])      # exact twins can push a thing off the front of its own list
 def share(A): I = near(A+1e-9*rng.normal(size=A.shape)); return np.mean(sg[I] == sg[:, None])
 T = [dict(map=n, neighbors_sharing_symmetry=round(share(A), 3)) for n, A in (("angles, full blueprint", X[cr]), ("angles, 3D map", Y[cr]), ("recipe, live map", M[cr]))]
 T.append(dict(map="chance", neighbors_sharing_symmetry=round(np.mean([np.mean(sg == rng.permutation(sg)) for _ in range(200)]), 3)))
