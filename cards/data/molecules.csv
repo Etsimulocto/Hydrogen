@@ -1,526 +1,526 @@
-card_id,band,kind,name,formula,angles_measured,status,composition_check,source
-M-204,5,molecule,Methane selenol,CH3SeH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-50000,5,molecule,Formaldehyde,H2CO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-56235,5,molecule,Carbon tetrachloride,CCl4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-56406,5,molecule,Glycine,H2NCH2COOH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-56417,5,molecule,Alanine,CH3CH(NH2)COOH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-57136,5,molecule,Urea,NH2CONH2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-57556,5,molecule,Propylene glycol,C3H8O2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-60297,5,molecule,Ethoxy ethane,C4H10O,9,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-60355,5,molecule,Acetamide,CH3CONH2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-62533,5,molecule,aniline,C6H5NH2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-62555,5,molecule,Ethanethioamide,CH3CSNH2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-64175,5,molecule,Ethanol,CH3CH2OH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-64186,5,molecule,Formic acid,HCOOH,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCO&all=1
-M-64197,5,molecule,Acetic acid,CH3COOH,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-66228,5,molecule,Uracil,C4H4N2O2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-66251,5,molecule,hexanal,C6H12O,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-67561,5,molecule,Methyl alcohol,CH3OH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-67641,5,molecule,Acetone,CH3COCH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-67663,5,molecule,Chloroform,CHCl3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-67685,5,molecule,Dimethyl sulfoxide,CH3SOCH3,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
-M-67710,5,molecule,Dimethyl sulfone,C2H6O2S,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
-M-68122,5,molecule,dimethylformamide,C3H7NO,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-71432,5,molecule,Benzene,C6H6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-71556,5,molecule,Ethane; 1;1;1-trichloro-,CH3CCl3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-74828,5,molecule,Methane,CH4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-74839,5,molecule,methyl bromide,CH3Br,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCBr&all=1
-M-74840,5,molecule,Ethane,C2H6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-74851,5,molecule,Ethylene,C2H4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-74862,5,molecule,Acetylene,C2H2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-74873,5,molecule,Methyl chloride,CH3Cl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCCl&all=1
-M-74884,5,molecule,methyl iodide,CH3I,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-74895,5,molecule,methyl amine,CH3NH2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-74908,5,molecule,Hydrogen cyanide,HCN,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
-M-74931,5,molecule,Methanethiol,CH3SH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-74953,5,molecule,dibromomethane,CH2Br2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
-M-74964,5,molecule,Ethyl bromide,C2H5Br,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCBr&all=1
-M-74975,5,molecule,Methane; bromochloro-,CH2BrCl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
-M-74986,5,molecule,Propane,C3H8,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-74997,5,molecule,propyne,CH3CCH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-75003,5,molecule,Ethyl chloride,CH3CH2Cl,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-75014,5,molecule,Ethene; chloro-,C2H3Cl,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-75025,5,molecule,Ethene; fluoro-,CH2CHF,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-75036,5,molecule,Ethyl iodide,C2H5I,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCI&all=1
-M-75047,5,molecule,Ethylamine,CH3CH2NH2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-75058,5,molecule,Acetonitrile,CH3CN,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-75070,5,molecule,Acetaldehyde,CH3CHO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-75081,5,molecule,ethanethiol,CH3CH2SH,21,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCH&all=1
-M-75092,5,molecule,Methylene chloride,CH2Cl2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-75105,5,molecule,Methane; difluoro-,CH2F2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-75116,5,molecule,Diiodomethane,CH2I2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-75127,5,molecule,formamide,CHONH2,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
-M-75138,5,molecule,Isocyanic acid,HNCO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-75150,5,molecule,Carbon disulfide,CS2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSCS&all=1
-M-75172,5,molecule,formaldoxime,CH2NOH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNO&all=1
-M-75183,5,molecule,Dimethyl sulfide,CH3SCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
-M-75194,5,molecule,Cyclopropane,C3H6,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75218,5,molecule,Ethylene oxide,C2H4O,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-75252,5,molecule,bromoform,CHBr3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
-M-75285,5,molecule,Isobutane,CH3CH(CH3)CH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75296,5,molecule,Propane; 2-chloro-,CH3CHClCH3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75332,5,molecule,2-Propanethiol,CH3CHSHCH3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75343,5,molecule,Ethane; 1;1-dichloro-,CH3CHCl2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-75354,5,molecule,Ethene; 1;1-dichloro-,CH2CCl2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-75365,5,molecule,Acetyl Chloride,CH3COCl,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-75376,5,molecule,Ethane; 1;1-difluoro-,CH3CHF2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-75387,5,molecule,Ethene; 1;1-difluoro-,CH2CF2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-75445,5,molecule,Phosgene,CCl2O,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-75456,5,molecule,difluorochloromethane,CHF2Cl,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
-M-75467,5,molecule,Methane; trifluoro-,CHF3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-75503,5,molecule,Trimethylamine,N(CH3)3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-75525,5,molecule,Methane; nitro-,CH3NO2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
-M-75627,5,molecule,Methane; bromotrichloro-,CBrCl3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
-M-75638,5,molecule,Bromotrifluoromethane,CF3Br,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCBr&all=1
-M-75649,5,molecule,2-Propanamine; 2-methyl-,C(CH3)3NH2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75650,5,molecule,Ethanol; 1;1-dimethyl-,C4H10O,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-75694,5,molecule,Trichloromonofluoromethane,CFCl3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-75718,5,molecule,difluorodichloromethane,CF2Cl2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-75729,5,molecule,Methane; chlorotrifluoro-,CF3Cl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
-M-75730,5,molecule,Carbon tetrafluoride,CF4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-75763,5,molecule,tetramethylsilane,Si(CH3)4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-75796,5,molecule,methyltrichlorosilane,SiCl3CH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
-M-76051,5,molecule,trifluoroacetic acid,CF3COOH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-76164,5,molecule,hexafluoroethane,C2F6,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-76197,5,molecule,perfluoropropane,C3F8,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78795,5,molecule,1;3-Butadiene; 2-methyl-,C5H8,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78808,5,molecule,1-Buten-3-yne; 2-methyl-,C5H6,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78842,5,molecule,Propanal; 2-methyl-,CHOCH(CH3)CH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-78864,5,molecule,Butane; 2-chloro-,CH3CHClCH2CH3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78875,5,molecule,Propane; 1;2-dichloro-,CH2ClCHClCH3,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78933,5,molecule,2-Butanone,CH3COCH2CH3,12,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-78999,5,molecule,1;1-dichloropropane,CHCl2CH2CH3,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-79005,5,molecule,1;1;2-trichloroethane,CH2ClCHCl2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-79016,5,molecule,Trichloroethylene,CHClCCl2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-79141,5,molecule,Hydroxyacetic acid,HOCH2COOH,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-79356,5,molecule,difluorodichloroethylene,CF2CCl2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-79378,5,molecule,Oxalyl chloride,ClCOClCO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-91203,5,molecule,naphthalene,C10H8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-96184,5,molecule,Propane; 1;2;3-trichloro-,C3H5Cl3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-98953,5,molecule,Nitrobenzene,C6H5NO2,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-100414,5,molecule,Ethylbenzene,C6H5CH2CH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-100470,5,molecule,phenyl cyanide,C6H5CN,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-100663,5,molecule,Anisole,C6H5OCH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-106467,5,molecule,1;4-dichlorobenzene,C6H4Cl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-106898,5,molecule,Oxirane; (chloromethyl)-,C3H5ClO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-106978,5,molecule,Butane,CH3CH2CH2CH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-106989,5,molecule,1-Butene,CH2CHCH2CH3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-106990,5,molecule,1;3-Butadiene,CH2CHCHCH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107006,5,molecule,1-Butyne,CHCCH2CH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107028,5,molecule,Acrolein,CH2CHCHO,18,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107039,5,molecule,1-Propanethiol,C3H7SH,10,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
-M-107062,5,molecule,Ethane; 1;2-dichloro-,CH2ClCH2Cl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-107120,5,molecule,ethyl cyanide,C2H5CN,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107131,5,molecule,acrylonitrile,C3H3N,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107153,5,molecule,Ethylenediamine,C2H8N2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-107186,5,molecule,2-Propen-1-ol,C3H6O,10,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-107200,5,molecule,chloroacetaldehyde,CH2ClCHO,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-107222,5,molecule,Ethanedial,C2H2O2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-107313,5,molecule,methyl formate,CH3OCHO,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-108316,5,molecule,Maleic Anhydride,C4H2O3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-108861,5,molecule,bromobenzene,C6H5Br,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-108883,5,molecule,toluene,C6H5CH3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-108907,5,molecule,chlorobenzene,C6H5Cl,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-108941,5,molecule,cyclohexanone,C6H10O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-108952,5,molecule,phenol,C6H5OH,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOC&all=1
-M-109660,5,molecule,Pentane,C5H12,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-109693,5,molecule,Butane; 1-chloro-,CH2ClCH2CH2CH3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-109773,5,molecule,Malononitrile,C3H2N2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-109875,5,molecule,Methane; dimethoxy-,C3H8O2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-109933,5,molecule,Vinyl ether,CH2CHOCHCH2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-109977,5,molecule,Pyrrole,C4H5N,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110009,5,molecule,Furan,C4H4O,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110010,5,molecule,Thiophene; tetrahydro-,C4H8S,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110021,5,molecule,Thiophene,C4H4S,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110543,5,molecule,Hexane,C6H14,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110598,5,molecule,Pentanenitrile,C5H9N,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110612,5,molecule,Succinonitrile,C4H4N2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110714,5,molecule,Ethane; 1;2-dimethoxy-,C4H10O2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-110827,5,molecule,Cyclohexane,C6H12,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110838,5,molecule,cyclohexene,C6H10,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110861,5,molecule,Pyridine,C5H5N,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-110883,5,molecule,1;3;5-Trioxane,C3H6O3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-110894,5,molecule,Piperidine,C5H11N,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-115071,5,molecule,Propene,CH2CHCH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-115082,5,molecule,thioformamide,CHSNH2,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHC=S&all=1
-M-115106,5,molecule,Dimethyl ether,CH3OCH3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-115117,5,molecule,1-Propene; 2-methyl-,CH2C(CH3)CH3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-116110,5,molecule,1-Propene; 2-methoxy-,CH2C(CH3)OCH3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-116143,5,molecule,Tetrafluoroethylene,C2F4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-116154,5,molecule,hexafluoropropene,C3F6,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-120923,5,molecule,Cyclopentanone,C5H8O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-121460,5,molecule,Norbornadiene,C7H8,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-123386,5,molecule,Propanal,CH3CH2CHO,11,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-123397,5,molecule,N-methylformamide,HCONHCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-123751,5,molecule,Pyrrolidine,C4H9N,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-124389,5,molecule,Carbon dioxide,CO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCO&all=1
-M-124403,5,molecule,Dimethylamine,CH3NHCH3,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-126998,5,molecule,1;3-Butadiene; 2-chloro-,CH2CClCHCH2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-127184,5,molecule,Tetrachloroethylene,C2Cl4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-141786,5,molecule,Ethyl acetate,C4H8O2,9,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-142290,5,molecule,Cyclopentene,C5H8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-142687,5,molecule,2H-Pyran; tetrahydro-,C5H10O,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-142825,5,molecule,heptane,C7H16,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-144627,5,molecule,Oxalic Acid,C2H2O4,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-151519,5,molecule,diiminomethane,HNCNH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-151564,5,molecule,Aziridine,C2H5N,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-156592,5,molecule,Ethene; 1;2-dichloro-; (Z)-,CHClCHCl,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-156605,5,molecule,Ethene; 1;2-dichloro-; (E)-,CHClCHCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-157222,5,molecule,diazirine,CH2N2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-157266,5,molecule,Dioxirane,CH2O2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
-M-157335,5,molecule,Bicyclo[1.1.0]butane,C4H6,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-157404,5,molecule,Spiropentane,C5H8,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-259790,5,molecule,biphenylene,C12H8,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-275514,5,molecule,Azulene,C10H8,12,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-277101,5,molecule,cubane,C8H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-279232,5,molecule,Norbornane,C7H12,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-285585,5,molecule,Bicyclo[3.1.0]hexane,C6H10,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-287230,5,molecule,cyclobutane,C4H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-287274,5,molecule,Thietane,C3H6S,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-287923,5,molecule,Cyclopentane,C5H10,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-288051,5,molecule,selenophene,C4H4Se,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-288131,5,molecule,1H-Pyrazole,C3H4N2,9,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-288142,5,molecule,Isoxazole,C3H3NO,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-288324,5,molecule,1H-Imidazole,C3H4N2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-288379,5,molecule,Furazan,C2H2N2O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-288426,5,molecule,Oxazole,C3H3NO,11,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-288880,5,molecule,1H-1;2;4-Triazole,C2H3N3,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-289065,5,molecule,1;3;4-Thiadiazole,C2H2N2S,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNN&all=1
-M-289805,5,molecule,Pyridazine,C4H4N2,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-289952,5,molecule,1;3-Diazine,C4H4N2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-290379,5,molecule,Pyrazine,C4H4N2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-291214,5,molecule,1;3;5-Trithiane,C3H6S3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
-M-302012,5,molecule,Hydrazine,N2H4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-311751,5,molecule,Bicyclo[1.1.1]pentane,C5H8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-334883,5,molecule,diazomethane,CH2NN,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-353366,5,molecule,fluoroethane,C2H5F,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-353504,5,molecule,Carbonic difluoride,CF2O,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-353593,5,molecule,Methane; bromochlorodifluoro-,CBrClF2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
-M-353855,5,molecule,Acetonitrile; trifluoro-,CF3CN,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-354585,5,molecule,1;1;1-trifluoro-2;2;2-trichloroethane,CF3CCl3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-359115,5,molecule,Trifluoroethylene,C2HF3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-359353,5,molecule,1;1;2;2-tetrafluoroethane,CHF2CHF2,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-373524,5,molecule,Methane; bromofluoro-,CH2BrF,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCBr&all=1
-M-373535,5,molecule,fluoroiodomethane,CH2FI,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCI&all=1
-M-373911,5,molecule,Trifluoromethylhypofluorite,CF3OF,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOF&all=1
-M-392563,5,molecule,hexafluorobenzene,C6F6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-420042,5,molecule,cyanamide,NH2CN,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-420122,5,molecule,Thiirane,C2H4S,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
-M-420268,5,molecule,2-Fluoropropane,CH3CHFCH3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-420462,5,molecule,Ethane; 1;1;1-trifluoro-,CH3CF3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-431038,5,molecule,2;3-Butanedione,C4H6O2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-454502,5,molecule,tricyanomethane,CH(CN)3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-460139,5,molecule,1-Fluoropropane,CH2FCH2CH3,12,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-460195,5,molecule,Cyanogen,C2N2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-461687,5,molecule,tetrafluoroallene,F2CCCF2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-462066,5,molecule,Fluorobenzene,C6H5F,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-463490,5,molecule,allene,CH2CCH2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-463514,5,molecule,Ketene,CH2CO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-463581,5,molecule,Carbonyl sulfide,OCS,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCS&all=1
-M-463821,5,molecule,Propane; 2;2-dimethyl-,C5H12,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-497201,5,molecule,Fulvene,C6H6,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-497267,5,molecule,1;3-Dioxolane; 2-methyl-,C4H8O2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-503173,5,molecule,2-Butyne,CH3CCCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-503297,5,molecule,Azetidine,C3H7N,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-503300,5,molecule,Oxetane,C3H6O,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-504632,5,molecule,1;3-Propanediol,C3H8O2,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-504643,5,molecule,Carbon suboxide,C3O2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-505226,5,molecule,1;3-Dioxane,C4H8O2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-506785,5,molecule,Cyanogen iodide,ICN,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aICN&all=1
-M-507200,5,molecule,Propane; 2-chloro-2-methyl-,CH3CCl(CH3)CH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-536743,5,molecule,phenylacetylene,C6H5CCH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-540545,5,molecule,Propane; 1-chloro-,CH2ClCH2CH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-540636,5,molecule,1;2-Ethanedithiol,CH2SHCH2SH,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
-M-540670,5,molecule,Ethane; methoxy-,CH3OC2H5,11,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-541424,5,molecule,Isopropyl nitrite,CH3CH(CH3)ONO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-541731,5,molecule,1;3-dichlorobenzene,C6H4Cl2,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-542927,5,molecule,1;3-Cyclopentadiene,C5H6,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-544978,5,molecule,dimethyl zinc,Zn(CH3)2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCZn&all=1
-M-557175,5,molecule,Methyl propyl ether,C4H10O,17,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-557755,5,molecule,ethenol,CH2CHOH,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-557993,5,molecule,Acetyl fluoride,CH3COF,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-558134,5,molecule,Carbon tetrabromide,CBr4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
-M-563462,5,molecule,1-Butene; 2-methyl-,C5H10,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-563520,5,molecule,1-Butene; 3-chloro-,CH2CHCHClCH3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-563791,5,molecule,2;3-dimethyl-but-2-ene,C6H12,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-563804,5,molecule,2-Butanone; 3-methyl-,C5H10O,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-590181,5,molecule,2-Butene; (Z)-,CH3CHCHCH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-590192,5,molecule,1;2-Butadiene,CH2CCHCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-591935,5,molecule,1;4-Pentadiene,C5H8,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-591979,5,molecule,2-Butene; 1-chloro-,CH2ClCHCHCH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-592574,5,molecule,1;3-Cyclohexadiene,C6H8,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-593533,5,molecule,Methyl fluoride,CH3F,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCF&all=1
-M-593544,5,molecule,Methyl phosphine,CH3PH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCP&all=1
-M-593704,5,molecule,fluorochloromethane,CH2FCl,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
-M-593715,5,molecule,chloroiodomethane,CH2ClI,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCI&all=1
-M-593759,5,molecule,methyl isocyanide,CH3NC,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-593782,5,molecule,methyl hypochlorite,CH3OCl,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOCl&all=1
-M-593793,5,molecule,dimethylselenide,CH3SeCH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSeC&all=1
-M-593908,5,molecule,trimethylborane,B(CH3)3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCBC&all=1
-M-593953,5,molecule,Carbonic dibromide,COBr2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
-M-593986,5,molecule,fluorochlorobromomethane,CHFClBr,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
-M-594207,5,molecule,Propane; 2;2-dichloro-,CH3CCl2CH3,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-598254,5,molecule,1;2-Butadiene; 3-methyl-,C5H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-598538,5,molecule,Propane; 2-methoxy-,C4H10O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-598583,5,molecule,Methyl nitrate,CH3NO3,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
-M-616126,5,molecule,(E)-3-methylpent-2-ene,C6H12,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-616444,5,molecule,Thiophene; 3-methyl-,C5H6S,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-624646,5,molecule,2-Butene; (E)-,CH3CHCHCH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-624679,5,molecule,2-propynal,HCCCHO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-624726,5,molecule,1;2-difluoroethane,C2H4F2,10,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-624895,5,molecule,Ethane; (methylthio)-,CH3SCH2CH3,12,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
-M-624919,5,molecule,Methyl nitrite,CH3ONO,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
-M-624920,5,molecule,Disulfide; dimethyl,CH3SSCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSS&all=1
-M-625581,5,molecule,Nitric acid; ethyl ester,C2H5NO3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
-M-627203,5,molecule,2-Pentene; (Z)-,C5H10,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-627269,5,molecule,(E)-2-Butenenitrile,C4H5N,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-628284,5,molecule,Butane; 1-methoxy-,C5H12O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-628411,5,molecule,1;4-Cyclohexadiene,C6H8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-629209,5,molecule,cyclooctatetraene,C8H8,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-646048,5,molecule,2-Pentene; (E)-,C5H10,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-646060,5,molecule,1;3-Dioxolane,C3H6O2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-659858,5,molecule,Benzvalene,C6H6,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-685632,5,molecule,perfluorobutadiene,C4F6,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-689974,5,molecule,1-Buten-3-yne,C2H3CCH,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-693867,5,molecule,Ethenylcyclopropane,C5H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-694019,5,molecule,Bicyclo[3.1.0]hex-2-ene,C6H8,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-753446,5,molecule,fluoromethylsilane,CH3SiFH2,8,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiF&all=1
-M-765300,5,molecule,Cyclopropylamine,C3H7N,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-765435,5,molecule,Methyl cyclopropyl ketone,C5H8O,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-818928,5,molecule,Allyl Fluoride,CH2CHCH2F,18,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-822355,5,molecule,Cyclobutene,C4H6,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-822413,5,molecule,Bicyclo[2.1.1]hex-2-ene,C6H8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-865361,5,molecule,Thioformaldehyde,H2CS,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-865407,5,molecule,nitrosomethane,CH3NO,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNO&all=1
-M-872366,5,molecule,vinylene carbonate,C3H2O3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-927731,5,molecule,1-Butene; 4-chloro-,CH2CHCH2CH2Cl,10,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-927753,5,molecule,1;3-dichloropropyne,CH2ClCCCl,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-930609,5,molecule,4-Cyclopentene-1;3-dione,C5H4O2,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-992949,5,molecule,methyl silane,CH3SiH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-1005512,5,molecule,bullvalene,C10H10,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1111746,5,molecule,dimethylsilane,SiH2(CH3)2,7,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiC&all=1
-M-1120565,5,molecule,Cyclobutane; methylene-,C5H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1191953,5,molecule,Cyclobutanone,C4H6O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1310583,5,molecule,Potassium hydroxide,KOH,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOK&all=1
-M-1310663,5,molecule,lithium hydroxide,LiOH,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOLi&all=1
-M-1396660,5,molecule,Silicon difluoride,SiF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
-M-1449656,5,molecule,methyl germane,GeH3CH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCGe&all=1
-M-1493023,5,molecule,formyl fluoride,HFCO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCO&all=1
-M-1588674,5,molecule,diformyl ether,CHOOCHO,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
-M-1590870,5,molecule,disilane,Si2H6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
-M-1603845,5,molecule,Carbonyl selenide,OCSe,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCSe&all=1
-M-1605727,5,molecule,dichloromethylene,CCl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
-M-1613510,5,molecule,2H-Thiopyran; tetrahydro-,C5H10S,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1630779,5,molecule,Ethene; 1;2-difluoro-; (Z)-,C2H2F2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-1630780,5,molecule,Ethene; 1;2-difluoro-; (E)-,C2H2F2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-1630940,5,molecule,Cyclopropane; 1;1-dimethyl-,C5H10,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1691889,5,molecule,chlorofluoromethylene,CFCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
-M-1708298,5,molecule,Furan; 2;5-dihydro-,C4H6O,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-1708323,5,molecule,Thiophene; 2;5-dihydro-,C4H6S,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-1871245,5,molecule,Carbonyl fluoride,FCO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCO&all=1
-M-1981802,5,molecule,Allyl radical,C3H5,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-2053294,5,molecule,Methanimine,CH2NH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-2108205,5,molecule,Chloromethylene,HCCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCCl&all=1
-M-2122487,5,molecule,Ethynyl radical,C2H,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-2143682,5,molecule,Methoxy radical,CH3O,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-2154509,5,molecule,Ethoxy radical,CH3CH2O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
-M-2154598,5,molecule,Difluoromethylene,CF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-2229074,5,molecule,Methyl radical,CH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-2264213,5,molecule,Trifluoromethyl radical,CF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-2314978,5,molecule,trifluoroiodomethane,CF3I,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
-M-2317911,5,molecule,1-chloro-1-fluoroethylene,C2H2ClF,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-2465567,5,molecule,Methylene,CH2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-2551624,5,molecule,Sulfur Hexafluoride,SF6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-2597446,5,molecule,Formyl radical,HCO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCO&all=1
-M-2612466,5,molecule,(Z)-hexa-1;3;5-triene,C6H8,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-2669898,5,molecule,vinyl,C2H3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-2696926,5,molecule,Nitrosyl chloride,ClNO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONCl&all=1
-M-2699798,5,molecule,Sulfuryl fluoride,SO2F2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-2713099,5,molecule,Fluoroacetylene,HCCF,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
-M-2781853,5,molecule,cyclopropene,C3H4,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-2873509,5,molecule,Butatriene,H2CCCCH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-2961800,5,molecule,cyclopropenone,C2H2CO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-3100047,5,molecule,1-Methylcyclopropene,C4H6,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-3129906,5,molecule,Isothiocyanic acid,HNCS,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-3170830,5,molecule,Hydroperoxy radical,HO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
-M-3744078,5,molecule,Difluoroamino radical,NF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
-M-4109960,5,molecule,dichlorosilane,SiH2Cl2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
-M-4164287,5,molecule,Dimethylnitroamine,C2H6N2O2,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
-M-4170303,5,molecule,2-Butenal,CHOCHCHCH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-4426113,5,molecule,Cyclobutanecarbonitrile,C5H7N,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-5009278,5,molecule,Cyclopropanone,C3H4O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-5500210,5,molecule,Cyclopropanecarbonitrile,C4H5N,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
-M-6004440,5,molecule,Methylketene,C3H4O,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-6142730,5,molecule,Methylenecyclopropane,C4H6,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-6251269,5,molecule,Hydrogen methyl disulfide,CH3SSH,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCHS&all=1
-M-6569513,5,molecule,borazine,B3N3H6,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBNB&all=1
-M-6596505,5,molecule,Selenoformaldehyde,H2CSe,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-6746947,5,molecule,Cyclopropylacetylene,C5H6,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-6806866,5,molecule,chloromethyl radical,CH2Cl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-6829523,5,molecule,Phosphaethyne,HCP,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCP&all=1
-M-6851930,5,molecule,Thioacetaldehyde,CH3CHS,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
-M-6914074,5,molecule,hydrogen isocyanide,HNC,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
-M-7175759,5,molecule,thiomethoxy,CH3S,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-7446073,5,molecule,Tellurium Dioxide,TeO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOTeO&all=1
-M-7446084,5,molecule,Selenium dioxide,SeO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSeO&all=1
-M-7446095,5,molecule,Sulfur dioxide,SO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSO&all=1
-M-7446119,5,molecule,Sulfur trioxide,SO3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSO&all=1
-M-7572294,5,molecule,dichloroacetylene,C2Cl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-7601903,5,molecule,perchloric acid,HClO4,5,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOCl&all=1
-M-7616946,5,molecule,Perchloryl fluoride,ClFO3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOClF&all=1
-M-7637072,5,molecule,Borane; trifluoro-,BF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBF&all=1
-M-7647189,5,molecule,Antimony pentachloride,SbCl5,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSbCl&all=1
-M-7664417,5,molecule,Ammonia,NH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-7664939,5,molecule,Sulfuric acid,H2SO4,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOS&all=1
-M-7697372,5,molecule,Nitric acid,HNO3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHON&all=1
-M-7719097,5,molecule,thionyl chloride,SOCl2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
-M-7719122,5,molecule,Phosphorus trichloride,PCl3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClPCl&all=1
-M-7722841,5,molecule,Hydrogen peroxide,H2O2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
-M-7727153,5,molecule,Aluminum Bromide,AlBr3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrAlBr&all=1
-M-7732185,5,molecule,Water,H2O,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOH&all=1
-M-7782776,5,molecule,Nitrous acid,HNO2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHON&all=1
-M-7782798,5,molecule,hydrogen azide,HN3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNN&all=1
-M-7782890,5,molecule,lithium amide,LiNH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-7783064,5,molecule,Hydrogen sulfide,H2S,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSH&all=1
-M-7783075,5,molecule,Hydrogen selenide,H2Se,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSeH&all=1
-M-7783097,5,molecule,Hydrogen Telluride,H2Te,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHTeH&all=1
-M-7783417,5,molecule,Difluorine monoxide,F2O,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFOF&all=1
-M-7783428,5,molecule,Thionyl Fluoride,F2SO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-7783542,5,molecule,Nitrogen trifluoride,NF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
-M-7783553,5,molecule,Phosphorus trifluoride,PF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
-M-7783564,5,molecule,Antimony Trifluoride,SbF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSbF&all=1
-M-7783600,5,molecule,Sulfur tetrafluoride,SF4,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-7783611,5,molecule,Silicon tetrafluoride,SiF4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
-M-7784330,5,molecule,Arsenic tribromide,AsBr3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrAsBr&all=1
-M-7784341,5,molecule,Arsenous trichloride,AsCl3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClAsCl&all=1
-M-7784352,5,molecule,Arsenic trifluoride,AsF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFAsF&all=1
-M-7784363,5,molecule,Arsenic pentafluoride,AsF5,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFAsF&all=1
-M-7784421,5,molecule,Arsine,AsH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHAsH&all=1
-M-7787522,5,molecule,beryllium dihydride,BeH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBeH&all=1
-M-7787715,5,molecule,Bromine trifluoride,BrF3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBrF&all=1
-M-7789255,5,molecule,Nitrosyl fluoride,FNO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONF&all=1
-M-7789266,5,molecule,Fluorine nitrate,FNO3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNOF&all=1
-M-7789302,5,molecule,bromine pentafluoride,BrF5,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBrF&all=1
-M-7789415,5,molecule,Calcium dibromide,CaBr2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCaBr&all=1
-M-7789608,5,molecule,Phosphorus tribromide,PBr3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrPBr&all=1
-M-7790912,5,molecule,Chlorine trifluoride,ClF3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
-M-7790923,5,molecule,hypochlorous acid,HOCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOCl&all=1
-M-7791211,5,molecule,Dichlorine monoxide,Cl2O,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClOCl&all=1
-M-7791255,5,molecule,Sulfuryl chloride,SO2Cl2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
-M-7803498,5,molecule,hydroxylamine,NH2OH,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-7803512,5,molecule,Phosphine,PH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
-M-7803523,5,molecule,Stibine,SbH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSbH&all=1
-M-7803625,5,molecule,Silane,SiH4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
-M-10022501,5,molecule,Nitryl fluoride,FNO2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNO&all=1
-M-10024972,5,molecule,Nitrous oxide,N2O,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
-M-10025679,5,molecule,Disulfur dichloride,ClSSCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSCl&all=1
-M-10025782,5,molecule,Trichlorosilane,SiHCl3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
-M-10025851,5,molecule,nitrogen trichloride,NCl3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClNCl&all=1
-M-10025873,5,molecule,Phosphoryl chloride,Cl3PO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClPCl&all=1
-M-10025919,5,molecule,Antimony Trichloride,SbCl3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSbCl&all=1
-M-10026047,5,molecule,Silane; tetrachloro-,SiCl4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
-M-10028156,5,molecule,Ozone,O3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOO&all=1
-M-10049044,5,molecule,Chlorine dioxide,OClO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOClO&all=1
-M-10060114,5,molecule,Germanium dichloride,GeCl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClGeCl&all=1
-M-10102440,5,molecule,Nitrogen dioxide,NO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONO&all=1
-M-10325390,5,molecule,Borane; dichloro-,BHCl2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClBCl&all=1
-M-10405273,5,molecule,difluoramine,NHF2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
-M-10544500,5,molecule,Octasulfur,S8,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
-M-10544726,5,molecule,Dinitrogen tetroxide,N2O4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
-M-10544737,5,molecule,Dinitrogen trioxide,N2O3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
-M-10545990,5,molecule,Sulfur dichloride,SCl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
-M-12033497,5,molecule,Nitrogen trioxide,NO3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONO&all=1
-M-12057248,5,molecule,dilithium oxide,Li2O,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOLiO&all=1
-M-12071271,5,molecule,Silicon dicarbide,SiC2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiC&all=1
-M-12075353,5,molecule,carbon trimer,C3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-12141116,5,molecule,magnesium hydroxide,MgOH,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOMg&all=1
-M-12164975,5,molecule,Phosphorus dioxide,PO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOPO&all=1
-M-12185103,5,molecule,Phosphorus tetramer,P4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aPPP&all=1
-M-12258989,5,molecule,Disodium dichloride,Na2Cl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClNaCl&all=1
-M-12285642,5,molecule,Sodium Fluoride Dimer,Na2F2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNaF&all=1
-M-12292238,5,molecule,Dichlorine dioxide,ClOOCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOCl&all=1
-M-12597034,5,molecule,Sulfur trimer,S3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
-M-13205442,5,molecule,Borane carbonyl,BH3CO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBC&all=1
-M-13444876,5,molecule,Nitrosyl bromide,BrNO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONBr&all=1
-M-13444901,5,molecule,Nitryl chloride,ClNO2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONCl&all=1
-M-13445506,5,molecule,Diphosphine,P2H4,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
-M-13453526,5,molecule,Fluoromethylene,HCF,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCF&all=1
-M-13465071,5,molecule,Disulfane,H2S2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSS&all=1
-M-13465662,5,molecule,Selenium tetrafluoride,SeF4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSeF&all=1
-M-13465719,5,molecule,trifluorosilane,SiHF3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
-M-13465731,5,molecule,bromosilane,SiH3Br,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiBr&all=1
-M-13465786,5,molecule,chlorosilane,SiH3Cl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiCl&all=1
-M-13478201,5,molecule,Phosphoryl fluoride,F3PO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
-M-13517118,5,molecule,Hypobromous acid,HOBr,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOBr&all=1
-M-13537309,5,molecule,monofluorogermane,GeH3F,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFGeH&all=1
-M-13537332,5,molecule,monofluorosilane,SiH3F,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiF&all=1
-M-13569329,5,molecule,Dichlorosilylene,SiCl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
-M-13569454,5,molecule,monobromosilylene,HSiBr,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiBr&all=1
-M-13637633,5,molecule,chlorinepentafluoride,ClF5,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
-M-13637655,5,molecule,monochlorogermane,GeH3Cl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHGeCl&all=1
-M-13701672,5,molecule,Diboron tetrachloride,B2Cl4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBCl&all=1
-M-13709358,5,molecule,Difluorodisulfane,FSSF,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSF&all=1
-M-13709369,5,molecule,Xenon difluoride,XeF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFXeF&all=1
-M-13709541,5,molecule,Sulfur tetrafluoride oxide,SOF4,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-13709610,5,molecule,Xenon tetrafluoride,XeF4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFXeF&all=1
-M-13709836,5,molecule,Difluoroborane,BHF2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBF&all=1
-M-13765430,5,molecule,Phosphino radical,PH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
-M-13765441,5,molecule,Silyl radical,SiH3,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
-M-13770406,5,molecule,Amino radical,NH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-13773814,5,molecule,Krypton difluoride,KrF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFKrF&all=1
-M-13774817,5,molecule,borane ammonia,BH3NH3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBN&all=1
-M-13780579,5,molecule,sulfur chloropentafluoride,SF5Cl,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSCl&all=1
-M-13812436,5,molecule,(Z)-Difluorodiazene,N2F2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNF&all=1
-M-13814250,5,molecule,sulfur difluoride,SF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
-M-13817066,5,molecule,Hydrogen phosphorus oxide,HPO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPO&all=1
-M-13824367,5,molecule,difluorosilane,SiH2F2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
-M-13825906,5,molecule,silicon dihydride,SiH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
-M-13840885,5,molecule,Boron dioxide,BO2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOBO&all=1
-M-13845120,5,molecule,Aluminum; di-μ-chlorotetrachlorodi-,Al2Cl6,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClAlCl&all=1
-M-13845233,5,molecule,trisulfane,HSSSH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSS&all=1
-M-13847659,5,molecule,Nitrogen trifluoride oxide,F3NO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
-M-13873524,5,molecule,Phosphorus difluoride,PF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
-M-13931970,5,molecule,Chlorosilylene,HSiCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiCl&all=1
-M-13940631,5,molecule,Germanium difluoride,GeF2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFGeF&all=1
-M-13965736,5,molecule,Diboron tetrafluoride,B2F4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBF&all=1
-M-14034798,5,molecule,Hypofluorous acid,HOF,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOF&all=1
-M-14097008,5,molecule,Thiohydroxylamine,NH2SH,6,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
-M-14332219,5,molecule,Hypoiodous acid,HOI,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOI&all=1
-M-14332286,5,molecule,Nitrosyl hydride,HNO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNO&all=1
-M-14452643,5,molecule,boron dihydride,BH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
-M-14457659,5,molecule,aluminum dihydride,AlH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHAlH&all=1
-M-14457706,5,molecule,Selenium Dichloride,SeCl2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSeCl&all=1
-M-14457853,5,molecule,hydrogen boron sulfide,HBS,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBS&all=1
-M-14523989,5,molecule,Formic acid dimer,C2H4O4,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
-M-14699991,5,molecule,Hydrogen trioxide,H2O3,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
-M-14720300,5,molecule,Chlorodifluoroborane,BClF2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBFCl&all=1
-M-14720355,5,molecule,Boranamine,BH2NH2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
-M-15499237,5,molecule,Dioxygen monofluoride radical,FOO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOF&all=1
-M-15626434,5,molecule,(E)-diazene,N2H2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNN&all=1
-M-15861059,5,molecule,monofluoroamine,NH2F,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNF&all=1
-M-16136848,5,molecule,1-chloro-1-propene(Z),C3H5Cl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-16136859,5,molecule,1-chloro-1-propene(E),C3H5Cl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
-M-16955354,5,molecule,Bicyclo[1.1.0]butane-1-carbonitrile,C5H5N,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-18282774,5,molecule,Thioketene,CH2CS,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-18283937,5,molecule,Tetraborane(10),B4H10,9,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBB&all=1
-M-18447535,5,molecule,diaminoborane,NH2BHNH2,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBNH&all=1
-M-18820638,5,molecule,Thiazyl fluoride,FSN,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNSF&all=1
-M-19121563,5,molecule,borane phosphine,BH3PH3,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
-M-19269853,5,molecule,Sulfur tetramer,S4,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
-M-19287457,5,molecule,Diborane,B2H6,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBHB&all=1
-M-20901217,5,molecule,Disulfur monoxide,SSO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSS&all=1
-M-21295501,5,molecule,Phosphorus oxychloride,OPCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOPCl&all=1
-M-24968556,5,molecule,germylene,GeH2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHGeH&all=1
-M-25474924,5,molecule,Disulfur dinitride,S2N2,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNSN&all=1
-M-30664121,5,molecule,Hydrogen fluoride dimer,H2F2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHFF&all=1
-M-30708806,5,molecule,Chlorine trifluoride oxide,ClOF3,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
-M-35634107,5,molecule,Propellane,C5H6,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
-M-39594917,5,molecule,Sulfur chloride,ClS2,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSCl&all=1
-M-50561303,5,molecule,fluorosilylene,HSiF,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiF&all=1
-M-54680523,5,molecule,Nitrosoethylene,C2H3NO,3,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
-M-56077920,5,molecule,Dioxymethyl radical,H2COO,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
-M-57932566,5,molecule,NO dimer,ONNO,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
-M-61183537,5,molecule,Phosphaethene,CH2PH,4,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
-M-61192709,5,molecule,Aluminum isocyanide,AlNC,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aAlNC&all=1
-M-62607447,5,molecule,hydrogen thioperoxide,HOSH,2,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOS&all=1
-M-64422260,5,molecule,Sulfur chloride fluoride,SFCl,1,measured,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSCl&all=1
+card_id,band,kind,name,formula,angles_measured,status,weakest_bond_kJ,comes_apart_K_rough,composition_check,source
+M-204,5,molecule,Methane selenol,CH3SeH,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-50000,5,molecule,Formaldehyde,H2CO,2,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-56235,5,molecule,Carbon tetrachloride,CCl4,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-56406,5,molecule,Glycine,H2NCH2COOH,4,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-56417,5,molecule,Alanine,CH3CH(NH2)COOH,4,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-57136,5,molecule,Urea,NH2CONH2,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-57556,5,molecule,Propylene glycol,C3H8O2,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-60297,5,molecule,Ethoxy ethane,C4H10O,9,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-60355,5,molecule,Acetamide,CH3CONH2,4,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-62533,5,molecule,aniline,C6H5NH2,2,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-62555,5,molecule,Ethanethioamide,CH3CSNH2,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-64175,5,molecule,Ethanol,CH3CH2OH,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-64186,5,molecule,Formic acid,HCOOH,3,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCO&all=1
+M-64197,5,molecule,Acetic acid,CH3COOH,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-66228,5,molecule,Uracil,C4H4N2O2,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-66251,5,molecule,hexanal,C6H12O,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-67561,5,molecule,Methyl alcohol,CH3OH,2,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-67641,5,molecule,Acetone,CH3COCH3,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-67663,5,molecule,Chloroform,CHCl3,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-67685,5,molecule,Dimethyl sulfoxide,CH3SOCH3,8,measured,265.0,1065.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
+M-67710,5,molecule,Dimethyl sulfone,C2H6O2S,3,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
+M-68122,5,molecule,dimethylformamide,C3H7NO,6,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-71432,5,molecule,Benzene,C6H6,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-71556,5,molecule,Ethane; 1;1;1-trichloro-,CH3CCl3,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-74828,5,molecule,Methane,CH4,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-74839,5,molecule,methyl bromide,CH3Br,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCBr&all=1
+M-74840,5,molecule,Ethane,C2H6,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-74851,5,molecule,Ethylene,C2H4,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-74862,5,molecule,Acetylene,C2H2,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-74873,5,molecule,Methyl chloride,CH3Cl,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCCl&all=1
+M-74884,5,molecule,methyl iodide,CH3I,2,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-74895,5,molecule,methyl amine,CH3NH2,3,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-74908,5,molecule,Hydrogen cyanide,HCN,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
+M-74931,5,molecule,Methanethiol,CH3SH,2,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-74953,5,molecule,dibromomethane,CH2Br2,3,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
+M-74964,5,molecule,Ethyl bromide,C2H5Br,6,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCBr&all=1
+M-74975,5,molecule,Methane; bromochloro-,CH2BrCl,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
+M-74986,5,molecule,Propane,C3H8,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-74997,5,molecule,propyne,CH3CCH,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-75003,5,molecule,Ethyl chloride,CH3CH2Cl,6,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-75014,5,molecule,Ethene; chloro-,C2H3Cl,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-75025,5,molecule,Ethene; fluoro-,CH2CHF,6,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-75036,5,molecule,Ethyl iodide,C2H5I,8,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCI&all=1
+M-75047,5,molecule,Ethylamine,CH3CH2NH2,3,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-75058,5,molecule,Acetonitrile,CH3CN,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-75070,5,molecule,Acetaldehyde,CH3CHO,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-75081,5,molecule,ethanethiol,CH3CH2SH,21,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCH&all=1
+M-75092,5,molecule,Methylene chloride,CH2Cl2,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-75105,5,molecule,Methane; difluoro-,CH2F2,3,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-75116,5,molecule,Diiodomethane,CH2I2,2,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-75127,5,molecule,formamide,CHONH2,6,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
+M-75138,5,molecule,Isocyanic acid,HNCO,2,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-75150,5,molecule,Carbon disulfide,CS2,1,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSCS&all=1
+M-75172,5,molecule,formaldoxime,CH2NOH,4,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNO&all=1
+M-75183,5,molecule,Dimethyl sulfide,CH3SCH3,2,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
+M-75194,5,molecule,Cyclopropane,C3H6,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75218,5,molecule,Ethylene oxide,C2H4O,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-75252,5,molecule,bromoform,CHBr3,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
+M-75285,5,molecule,Isobutane,CH3CH(CH3)CH3,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75296,5,molecule,Propane; 2-chloro-,CH3CHClCH3,5,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75332,5,molecule,2-Propanethiol,CH3CHSHCH3,3,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75343,5,molecule,Ethane; 1;1-dichloro-,CH3CHCl2,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-75354,5,molecule,Ethene; 1;1-dichloro-,CH2CCl2,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-75365,5,molecule,Acetyl Chloride,CH3COCl,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-75376,5,molecule,Ethane; 1;1-difluoro-,CH3CHF2,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-75387,5,molecule,Ethene; 1;1-difluoro-,CH2CF2,4,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-75445,5,molecule,Phosgene,CCl2O,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-75456,5,molecule,difluorochloromethane,CHF2Cl,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
+M-75467,5,molecule,Methane; trifluoro-,CHF3,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-75503,5,molecule,Trimethylamine,N(CH3)3,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-75525,5,molecule,Methane; nitro-,CH3NO2,2,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCN&all=1
+M-75627,5,molecule,Methane; bromotrichloro-,CBrCl3,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
+M-75638,5,molecule,Bromotrifluoromethane,CF3Br,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCBr&all=1
+M-75649,5,molecule,2-Propanamine; 2-methyl-,C(CH3)3NH2,3,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75650,5,molecule,Ethanol; 1;1-dimethyl-,C4H10O,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-75694,5,molecule,Trichloromonofluoromethane,CFCl3,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-75718,5,molecule,difluorodichloromethane,CF2Cl2,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-75729,5,molecule,Methane; chlorotrifluoro-,CF3Cl,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
+M-75730,5,molecule,Carbon tetrafluoride,CF4,1,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-75763,5,molecule,tetramethylsilane,Si(CH3)4,2,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-75796,5,molecule,methyltrichlorosilane,SiCl3CH3,2,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
+M-76051,5,molecule,trifluoroacetic acid,CF3COOH,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-76164,5,molecule,hexafluoroethane,C2F6,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-76197,5,molecule,perfluoropropane,C3F8,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78795,5,molecule,1;3-Butadiene; 2-methyl-,C5H8,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78808,5,molecule,1-Buten-3-yne; 2-methyl-,C5H6,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78842,5,molecule,Propanal; 2-methyl-,CHOCH(CH3)CH3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-78864,5,molecule,Butane; 2-chloro-,CH3CHClCH2CH3,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78875,5,molecule,Propane; 1;2-dichloro-,CH2ClCHClCH3,8,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78933,5,molecule,2-Butanone,CH3COCH2CH3,12,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-78999,5,molecule,1;1-dichloropropane,CHCl2CH2CH3,8,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-79005,5,molecule,1;1;2-trichloroethane,CH2ClCHCl2,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-79016,5,molecule,Trichloroethylene,CHClCCl2,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-79141,5,molecule,Hydroxyacetic acid,HOCH2COOH,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-79356,5,molecule,difluorodichloroethylene,CF2CCl2,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-79378,5,molecule,Oxalyl chloride,ClCOClCO,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-91203,5,molecule,naphthalene,C10H8,1,measured,518.0,2082.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-96184,5,molecule,Propane; 1;2;3-trichloro-,C3H5Cl3,5,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-98953,5,molecule,Nitrobenzene,C6H5NO2,6,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-100414,5,molecule,Ethylbenzene,C6H5CH2CH3,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-100470,5,molecule,phenyl cyanide,C6H5CN,6,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-100663,5,molecule,Anisole,C6H5OCH3,1,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-106467,5,molecule,1;4-dichlorobenzene,C6H4Cl2,1,measured,518.0,2082.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-106898,5,molecule,Oxirane; (chloromethyl)-,C3H5ClO,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-106978,5,molecule,Butane,CH3CH2CH2CH3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-106989,5,molecule,1-Butene,CH2CHCH2CH3,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-106990,5,molecule,1;3-Butadiene,CH2CHCHCH2,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107006,5,molecule,1-Butyne,CHCCH2CH3,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107028,5,molecule,Acrolein,CH2CHCHO,18,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107039,5,molecule,1-Propanethiol,C3H7SH,10,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
+M-107062,5,molecule,Ethane; 1;2-dichloro-,CH2ClCH2Cl,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-107120,5,molecule,ethyl cyanide,C2H5CN,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107131,5,molecule,acrylonitrile,C3H3N,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107153,5,molecule,Ethylenediamine,C2H8N2,3,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-107186,5,molecule,2-Propen-1-ol,C3H6O,10,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-107200,5,molecule,chloroacetaldehyde,CH2ClCHO,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-107222,5,molecule,Ethanedial,C2H2O2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-107313,5,molecule,methyl formate,CH3OCHO,4,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-108316,5,molecule,Maleic Anhydride,C4H2O3,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-108861,5,molecule,bromobenzene,C6H5Br,1,measured,518.0,2082.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-108883,5,molecule,toluene,C6H5CH3,6,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-108907,5,molecule,chlorobenzene,C6H5Cl,8,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-108941,5,molecule,cyclohexanone,C6H10O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-108952,5,molecule,phenol,C6H5OH,1,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOC&all=1
+M-109660,5,molecule,Pentane,C5H12,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-109693,5,molecule,Butane; 1-chloro-,CH2ClCH2CH2CH3,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-109773,5,molecule,Malononitrile,C3H2N2,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-109875,5,molecule,Methane; dimethoxy-,C3H8O2,3,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-109933,5,molecule,Vinyl ether,CH2CHOCHCH2,2,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-109977,5,molecule,Pyrrole,C4H5N,8,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110009,5,molecule,Furan,C4H4O,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110010,5,molecule,Thiophene; tetrahydro-,C4H8S,3,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110021,5,molecule,Thiophene,C4H4S,7,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110543,5,molecule,Hexane,C6H14,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110598,5,molecule,Pentanenitrile,C5H9N,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110612,5,molecule,Succinonitrile,C4H4N2,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110714,5,molecule,Ethane; 1;2-dimethoxy-,C4H10O2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-110827,5,molecule,Cyclohexane,C6H12,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110838,5,molecule,cyclohexene,C6H10,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110861,5,molecule,Pyridine,C5H5N,5,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-110883,5,molecule,1;3;5-Trioxane,C3H6O3,2,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-110894,5,molecule,Piperidine,C5H11N,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-115071,5,molecule,Propene,CH2CHCH3,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-115082,5,molecule,thioformamide,CHSNH2,6,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHC=S&all=1
+M-115106,5,molecule,Dimethyl ether,CH3OCH3,5,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-115117,5,molecule,1-Propene; 2-methyl-,CH2C(CH3)CH3,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-116110,5,molecule,1-Propene; 2-methoxy-,CH2C(CH3)OCH3,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-116143,5,molecule,Tetrafluoroethylene,C2F4,2,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-116154,5,molecule,hexafluoropropene,C3F6,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-120923,5,molecule,Cyclopentanone,C5H8O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-121460,5,molecule,Norbornadiene,C7H8,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-123386,5,molecule,Propanal,CH3CH2CHO,11,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-123397,5,molecule,N-methylformamide,HCONHCH3,2,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-123751,5,molecule,Pyrrolidine,C4H9N,4,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-124389,5,molecule,Carbon dioxide,CO2,1,measured,745.0,2994.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCO&all=1
+M-124403,5,molecule,Dimethylamine,CH3NHCH3,8,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-126998,5,molecule,1;3-Butadiene; 2-chloro-,CH2CClCHCH2,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-127184,5,molecule,Tetrachloroethylene,C2Cl4,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-141786,5,molecule,Ethyl acetate,C4H8O2,9,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-142290,5,molecule,Cyclopentene,C5H8,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-142687,5,molecule,2H-Pyran; tetrahydro-,C5H10O,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-142825,5,molecule,heptane,C7H16,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-144627,5,molecule,Oxalic Acid,C2H2O4,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-151519,5,molecule,diiminomethane,HNCNH,2,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-151564,5,molecule,Aziridine,C2H5N,7,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-156592,5,molecule,Ethene; 1;2-dichloro-; (Z)-,CHClCHCl,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-156605,5,molecule,Ethene; 1;2-dichloro-; (E)-,CHClCHCl,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-157222,5,molecule,diazirine,CH2N2,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-157266,5,molecule,Dioxirane,CH2O2,4,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
+M-157335,5,molecule,Bicyclo[1.1.0]butane,C4H6,8,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-157404,5,molecule,Spiropentane,C5H8,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-259790,5,molecule,biphenylene,C12H8,3,measured,518.0,2082.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-275514,5,molecule,Azulene,C10H8,12,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-277101,5,molecule,cubane,C8H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-279232,5,molecule,Norbornane,C7H12,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-285585,5,molecule,Bicyclo[3.1.0]hexane,C6H10,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-287230,5,molecule,cyclobutane,C4H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-287274,5,molecule,Thietane,C3H6S,3,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-287923,5,molecule,Cyclopentane,C5H10,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-288051,5,molecule,selenophene,C4H4Se,5,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-288131,5,molecule,1H-Pyrazole,C3H4N2,9,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-288142,5,molecule,Isoxazole,C3H3NO,8,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-288324,5,molecule,1H-Imidazole,C3H4N2,5,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-288379,5,molecule,Furazan,C2H2N2O,4,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-288426,5,molecule,Oxazole,C3H3NO,11,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-288880,5,molecule,1H-1;2;4-Triazole,C2H3N3,8,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-289065,5,molecule,1;3;4-Thiadiazole,C2H2N2S,4,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNN&all=1
+M-289805,5,molecule,Pyridazine,C4H4N2,7,measured,350.0,1407.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-289952,5,molecule,1;3-Diazine,C4H4N2,5,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-290379,5,molecule,Pyrazine,C4H4N2,4,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-291214,5,molecule,1;3;5-Trithiane,C3H6S3,4,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSC&all=1
+M-302012,5,molecule,Hydrazine,N2H4,2,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-311751,5,molecule,Bicyclo[1.1.1]pentane,C5H8,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-334883,5,molecule,diazomethane,CH2NN,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-353366,5,molecule,fluoroethane,C2H5F,8,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-353504,5,molecule,Carbonic difluoride,CF2O,2,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-353593,5,molecule,Methane; bromochlorodifluoro-,CBrClF2,3,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
+M-353855,5,molecule,Acetonitrile; trifluoro-,CF3CN,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-354585,5,molecule,1;1;1-trifluoro-2;2;2-trichloroethane,CF3CCl3,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-359115,5,molecule,Trifluoroethylene,C2HF3,6,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-359353,5,molecule,1;1;2;2-tetrafluoroethane,CHF2CHF2,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-373524,5,molecule,Methane; bromofluoro-,CH2BrF,1,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCBr&all=1
+M-373535,5,molecule,fluoroiodomethane,CH2FI,4,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCI&all=1
+M-373911,5,molecule,Trifluoromethylhypofluorite,CF3OF,2,measured,190.0,764.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOF&all=1
+M-392563,5,molecule,hexafluorobenzene,C6F6,2,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-420042,5,molecule,cyanamide,NH2CN,2,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-420122,5,molecule,Thiirane,C2H4S,4,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
+M-420268,5,molecule,2-Fluoropropane,CH3CHFCH3,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-420462,5,molecule,Ethane; 1;1;1-trifluoro-,CH3CF3,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-431038,5,molecule,2;3-Butanedione,C4H6O2,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-454502,5,molecule,tricyanomethane,CH(CN)3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-460139,5,molecule,1-Fluoropropane,CH2FCH2CH3,12,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-460195,5,molecule,Cyanogen,C2N2,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-461687,5,molecule,tetrafluoroallene,F2CCCF2,2,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-462066,5,molecule,Fluorobenzene,C6H5F,6,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-463490,5,molecule,allene,CH2CCH2,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-463514,5,molecule,Ketene,CH2CO,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-463581,5,molecule,Carbonyl sulfide,OCS,1,measured,573.0,2303.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCS&all=1
+M-463821,5,molecule,Propane; 2;2-dimethyl-,C5H12,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-497201,5,molecule,Fulvene,C6H6,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-497267,5,molecule,1;3-Dioxolane; 2-methyl-,C4H8O2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-503173,5,molecule,2-Butyne,CH3CCCH3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-503297,5,molecule,Azetidine,C3H7N,1,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-503300,5,molecule,Oxetane,C3H6O,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-504632,5,molecule,1;3-Propanediol,C3H8O2,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-504643,5,molecule,Carbon suboxide,C3O2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-505226,5,molecule,1;3-Dioxane,C4H8O2,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-506785,5,molecule,Cyanogen iodide,ICN,1,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aICN&all=1
+M-507200,5,molecule,Propane; 2-chloro-2-methyl-,CH3CCl(CH3)CH3,2,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-536743,5,molecule,phenylacetylene,C6H5CCH,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-540545,5,molecule,Propane; 1-chloro-,CH2ClCH2CH3,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-540636,5,molecule,1;2-Ethanedithiol,CH2SHCH2SH,3,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
+M-540670,5,molecule,Ethane; methoxy-,CH3OC2H5,11,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-541424,5,molecule,Isopropyl nitrite,CH3CH(CH3)ONO,3,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-541731,5,molecule,1;3-dichlorobenzene,C6H4Cl2,6,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-542927,5,molecule,1;3-Cyclopentadiene,C5H6,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-544978,5,molecule,dimethyl zinc,Zn(CH3)2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCZn&all=1
+M-557175,5,molecule,Methyl propyl ether,C4H10O,17,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-557755,5,molecule,ethenol,CH2CHOH,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-557993,5,molecule,Acetyl fluoride,CH3COF,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-558134,5,molecule,Carbon tetrabromide,CBr4,1,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
+M-563462,5,molecule,1-Butene; 2-methyl-,C5H10,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-563520,5,molecule,1-Butene; 3-chloro-,CH2CHCHClCH3,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-563791,5,molecule,2;3-dimethyl-but-2-ene,C6H12,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-563804,5,molecule,2-Butanone; 3-methyl-,C5H10O,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-590181,5,molecule,2-Butene; (Z)-,CH3CHCHCH3,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-590192,5,molecule,1;2-Butadiene,CH2CCHCH3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-591935,5,molecule,1;4-Pentadiene,C5H8,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-591979,5,molecule,2-Butene; 1-chloro-,CH2ClCHCHCH3,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-592574,5,molecule,1;3-Cyclohexadiene,C6H8,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-593533,5,molecule,Methyl fluoride,CH3F,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCF&all=1
+M-593544,5,molecule,Methyl phosphine,CH3PH2,1,measured,264.0,1061.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCP&all=1
+M-593704,5,molecule,fluorochloromethane,CH2FCl,3,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
+M-593715,5,molecule,chloroiodomethane,CH2ClI,3,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCI&all=1
+M-593759,5,molecule,methyl isocyanide,CH3NC,2,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-593782,5,molecule,methyl hypochlorite,CH3OCl,3,measured,203.0,816.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOCl&all=1
+M-593793,5,molecule,dimethylselenide,CH3SeCH3,4,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSeC&all=1
+M-593908,5,molecule,trimethylborane,B(CH3)3,2,measured,356.0,1431.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCBC&all=1
+M-593953,5,molecule,Carbonic dibromide,COBr2,2,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCBr&all=1
+M-593986,5,molecule,fluorochlorobromomethane,CHFClBr,3,measured,276.0,1109.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCBr&all=1
+M-594207,5,molecule,Propane; 2;2-dichloro-,CH3CCl2CH3,5,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-598254,5,molecule,1;2-Butadiene; 3-methyl-,C5H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-598538,5,molecule,Propane; 2-methoxy-,C4H10O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-598583,5,molecule,Methyl nitrate,CH3NO3,6,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
+M-616126,5,molecule,(E)-3-methylpent-2-ene,C6H12,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-616444,5,molecule,Thiophene; 3-methyl-,C5H6S,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-624646,5,molecule,2-Butene; (E)-,CH3CHCHCH3,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-624679,5,molecule,2-propynal,HCCCHO,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-624726,5,molecule,1;2-difluoroethane,C2H4F2,10,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-624895,5,molecule,Ethane; (methylthio)-,CH3SCH2CH3,12,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
+M-624919,5,molecule,Methyl nitrite,CH3ONO,6,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
+M-624920,5,molecule,Disulfide; dimethyl,CH3SSCH3,2,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSS&all=1
+M-625581,5,molecule,Nitric acid; ethyl ester,C2H5NO3,3,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCON&all=1
+M-627203,5,molecule,2-Pentene; (Z)-,C5H10,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-627269,5,molecule,(E)-2-Butenenitrile,C4H5N,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-628284,5,molecule,Butane; 1-methoxy-,C5H12O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-628411,5,molecule,1;4-Cyclohexadiene,C6H8,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-629209,5,molecule,cyclooctatetraene,C8H8,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-646048,5,molecule,2-Pentene; (E)-,C5H10,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-646060,5,molecule,1;3-Dioxolane,C3H6O2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-659858,5,molecule,Benzvalene,C6H6,7,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-685632,5,molecule,perfluorobutadiene,C4F6,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-689974,5,molecule,1-Buten-3-yne,C2H3CCH,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-693867,5,molecule,Ethenylcyclopropane,C5H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-694019,5,molecule,Bicyclo[3.1.0]hex-2-ene,C6H8,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-753446,5,molecule,fluoromethylsilane,CH3SiFH2,8,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiF&all=1
+M-765300,5,molecule,Cyclopropylamine,C3H7N,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-765435,5,molecule,Methyl cyclopropyl ketone,C5H8O,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-818928,5,molecule,Allyl Fluoride,CH2CHCH2F,18,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-822355,5,molecule,Cyclobutene,C4H6,5,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-822413,5,molecule,Bicyclo[2.1.1]hex-2-ene,C6H8,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-865361,5,molecule,Thioformaldehyde,H2CS,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-865407,5,molecule,nitrosomethane,CH3NO,4,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNO&all=1
+M-872366,5,molecule,vinylene carbonate,C3H2O3,3,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-927731,5,molecule,1-Butene; 4-chloro-,CH2CHCH2CH2Cl,10,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-927753,5,molecule,1;3-dichloropropyne,CH2ClCCCl,5,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-930609,5,molecule,4-Cyclopentene-1;3-dione,C5H4O2,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-992949,5,molecule,methyl silane,CH3SiH3,4,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-1005512,5,molecule,bullvalene,C10H10,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1111746,5,molecule,dimethylsilane,SiH2(CH3)2,7,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiC&all=1
+M-1120565,5,molecule,Cyclobutane; methylene-,C5H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1191953,5,molecule,Cyclobutanone,C4H6O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1310583,5,molecule,Potassium hydroxide,KOH,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOK&all=1
+M-1310663,5,molecule,lithium hydroxide,LiOH,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOLi&all=1
+M-1396660,5,molecule,Silicon difluoride,SiF2,1,measured,565.0,2271.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
+M-1449656,5,molecule,methyl germane,GeH3CH3,4,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCGe&all=1
+M-1493023,5,molecule,formyl fluoride,HFCO,3,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCO&all=1
+M-1588674,5,molecule,diformyl ether,CHOOCHO,5,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOC&all=1
+M-1590870,5,molecule,disilane,Si2H6,2,measured,222.0,892.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
+M-1603845,5,molecule,Carbonyl selenide,OCSe,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOCSe&all=1
+M-1605727,5,molecule,dichloromethylene,CCl2,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClCCl&all=1
+M-1613510,5,molecule,2H-Thiopyran; tetrahydro-,C5H10S,5,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1630779,5,molecule,Ethene; 1;2-difluoro-; (Z)-,C2H2F2,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-1630780,5,molecule,Ethene; 1;2-difluoro-; (E)-,C2H2F2,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-1630940,5,molecule,Cyclopropane; 1;1-dimethyl-,C5H10,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1691889,5,molecule,chlorofluoromethylene,CFCl,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCCl&all=1
+M-1708298,5,molecule,Furan; 2;5-dihydro-,C4H6O,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-1708323,5,molecule,Thiophene; 2;5-dihydro-,C4H6S,5,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-1871245,5,molecule,Carbonyl fluoride,FCO,1,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCO&all=1
+M-1981802,5,molecule,Allyl radical,C3H5,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-2053294,5,molecule,Methanimine,CH2NH,4,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-2108205,5,molecule,Chloromethylene,HCCl,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCCl&all=1
+M-2122487,5,molecule,Ethynyl radical,C2H,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-2143682,5,molecule,Methoxy radical,CH3O,2,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-2154509,5,molecule,Ethoxy radical,CH3CH2O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCO&all=1
+M-2154598,5,molecule,Difluoromethylene,CF2,1,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-2229074,5,molecule,Methyl radical,CH3,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-2264213,5,molecule,Trifluoromethyl radical,CF3,1,measured,485.0,1949.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-2314978,5,molecule,trifluoroiodomethane,CF3I,2,measured,240.0,964.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFCF&all=1
+M-2317911,5,molecule,1-chloro-1-fluoroethylene,C2H2ClF,4,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-2465567,5,molecule,Methylene,CH2,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-2551624,5,molecule,Sulfur Hexafluoride,SF6,2,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-2597446,5,molecule,Formyl radical,HCO,1,measured,358.0,1439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCO&all=1
+M-2612466,5,molecule,(Z)-hexa-1;3;5-triene,C6H8,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-2669898,5,molecule,vinyl,C2H3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-2696926,5,molecule,Nitrosyl chloride,ClNO,1,measured,200.0,804.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONCl&all=1
+M-2699798,5,molecule,Sulfuryl fluoride,SO2F2,2,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-2713099,5,molecule,Fluoroacetylene,HCCF,2,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCF&all=1
+M-2781853,5,molecule,cyclopropene,C3H4,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-2873509,5,molecule,Butatriene,H2CCCCH2,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-2961800,5,molecule,cyclopropenone,C2H2CO,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-3100047,5,molecule,1-Methylcyclopropene,C4H6,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-3129906,5,molecule,Isothiocyanic acid,HNCS,2,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-3170830,5,molecule,Hydroperoxy radical,HO2,1,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
+M-3744078,5,molecule,Difluoroamino radical,NF2,1,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
+M-4109960,5,molecule,dichlorosilane,SiH2Cl2,3,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
+M-4164287,5,molecule,Dimethylnitroamine,C2H6N2O2,5,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCNC&all=1
+M-4170303,5,molecule,2-Butenal,CHOCHCHCH3,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-4426113,5,molecule,Cyclobutanecarbonitrile,C5H7N,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-5009278,5,molecule,Cyclopropanone,C3H4O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-5500210,5,molecule,Cyclopropanecarbonitrile,C4H5N,2,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCC&all=1
+M-6004440,5,molecule,Methylketene,C3H4O,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-6142730,5,molecule,Methylenecyclopropane,C4H6,6,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-6251269,5,molecule,Hydrogen methyl disulfide,CH3SSH,5,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCHS&all=1
+M-6569513,5,molecule,borazine,B3N3H6,4,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBNB&all=1
+M-6596505,5,molecule,Selenoformaldehyde,H2CSe,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-6746947,5,molecule,Cyclopropylacetylene,C5H6,3,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-6806866,5,molecule,chloromethyl radical,CH2Cl,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-6829523,5,molecule,Phosphaethyne,HCP,1,measured,264.0,1061.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCP&all=1
+M-6851930,5,molecule,Thioacetaldehyde,CH3CHS,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCS&all=1
+M-6914074,5,molecule,hydrogen isocyanide,HNC,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNC&all=1
+M-7175759,5,molecule,thiomethoxy,CH3S,2,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-7446073,5,molecule,Tellurium Dioxide,TeO2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOTeO&all=1
+M-7446084,5,molecule,Selenium dioxide,SeO2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSeO&all=1
+M-7446095,5,molecule,Sulfur dioxide,SO2,1,measured,523.0,2102.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSO&all=1
+M-7446119,5,molecule,Sulfur trioxide,SO3,1,measured,523.0,2102.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSO&all=1
+M-7572294,5,molecule,dichloroacetylene,C2Cl2,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-7601903,5,molecule,perchloric acid,HClO4,5,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOCl&all=1
+M-7616946,5,molecule,Perchloryl fluoride,ClFO3,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOClF&all=1
+M-7637072,5,molecule,Borane; trifluoro-,BF3,1,measured,613.0,2463.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBF&all=1
+M-7647189,5,molecule,Antimony pentachloride,SbCl5,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSbCl&all=1
+M-7664417,5,molecule,Ammonia,NH3,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-7664939,5,molecule,Sulfuric acid,H2SO4,3,measured,265.0,1065.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOS&all=1
+M-7697372,5,molecule,Nitric acid,HNO3,4,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHON&all=1
+M-7719097,5,molecule,thionyl chloride,SOCl2,2,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
+M-7719122,5,molecule,Phosphorus trichloride,PCl3,1,measured,326.0,1310.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClPCl&all=1
+M-7722841,5,molecule,Hydrogen peroxide,H2O2,1,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
+M-7727153,5,molecule,Aluminum Bromide,AlBr3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrAlBr&all=1
+M-7732185,5,molecule,Water,H2O,1,measured,463.0,1861.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOH&all=1
+M-7782776,5,molecule,Nitrous acid,HNO2,2,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHON&all=1
+M-7782798,5,molecule,hydrogen azide,HN3,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNN&all=1
+M-7782890,5,molecule,lithium amide,LiNH2,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-7783064,5,molecule,Hydrogen sulfide,H2S,1,measured,363.0,1459.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSH&all=1
+M-7783075,5,molecule,Hydrogen selenide,H2Se,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSeH&all=1
+M-7783097,5,molecule,Hydrogen Telluride,H2Te,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHTeH&all=1
+M-7783417,5,molecule,Difluorine monoxide,F2O,1,measured,190.0,764.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFOF&all=1
+M-7783428,5,molecule,Thionyl Fluoride,F2SO,2,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-7783542,5,molecule,Nitrogen trifluoride,NF3,1,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
+M-7783553,5,molecule,Phosphorus trifluoride,PF3,1,measured,490.0,1969.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
+M-7783564,5,molecule,Antimony Trifluoride,SbF3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSbF&all=1
+M-7783600,5,molecule,Sulfur tetrafluoride,SF4,3,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-7783611,5,molecule,Silicon tetrafluoride,SiF4,1,measured,565.0,2271.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
+M-7784330,5,molecule,Arsenic tribromide,AsBr3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrAsBr&all=1
+M-7784341,5,molecule,Arsenous trichloride,AsCl3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClAsCl&all=1
+M-7784352,5,molecule,Arsenic trifluoride,AsF3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFAsF&all=1
+M-7784363,5,molecule,Arsenic pentafluoride,AsF5,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFAsF&all=1
+M-7784421,5,molecule,Arsine,AsH3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHAsH&all=1
+M-7787522,5,molecule,beryllium dihydride,BeH2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBeH&all=1
+M-7787715,5,molecule,Bromine trifluoride,BrF3,1,measured,237.0,952.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBrF&all=1
+M-7789255,5,molecule,Nitrosyl fluoride,FNO,1,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONF&all=1
+M-7789266,5,molecule,Fluorine nitrate,FNO3,4,measured,190.0,764.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNOF&all=1
+M-7789302,5,molecule,bromine pentafluoride,BrF5,2,measured,237.0,952.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBrF&all=1
+M-7789415,5,molecule,Calcium dibromide,CaBr2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrCaBr&all=1
+M-7789608,5,molecule,Phosphorus tribromide,PBr3,1,measured,264.0,1061.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBrPBr&all=1
+M-7790912,5,molecule,Chlorine trifluoride,ClF3,2,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
+M-7790923,5,molecule,hypochlorous acid,HOCl,1,measured,203.0,816.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOCl&all=1
+M-7791211,5,molecule,Dichlorine monoxide,Cl2O,1,measured,203.0,816.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClOCl&all=1
+M-7791255,5,molecule,Sulfuryl chloride,SO2Cl2,3,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
+M-7803498,5,molecule,hydroxylamine,NH2OH,3,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-7803512,5,molecule,Phosphine,PH3,1,measured,322.0,1294.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
+M-7803523,5,molecule,Stibine,SbH3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSbH&all=1
+M-7803625,5,molecule,Silane,SiH4,1,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
+M-10022501,5,molecule,Nitryl fluoride,FNO2,2,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNO&all=1
+M-10024972,5,molecule,Nitrous oxide,N2O,1,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
+M-10025679,5,molecule,Disulfur dichloride,ClSSCl,1,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSCl&all=1
+M-10025782,5,molecule,Trichlorosilane,SiHCl3,2,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
+M-10025851,5,molecule,nitrogen trichloride,NCl3,1,measured,200.0,804.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClNCl&all=1
+M-10025873,5,molecule,Phosphoryl chloride,Cl3PO,2,measured,326.0,1310.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClPCl&all=1
+M-10025919,5,molecule,Antimony Trichloride,SbCl3,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSbCl&all=1
+M-10026047,5,molecule,Silane; tetrachloro-,SiCl4,1,measured,381.0,1531.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
+M-10028156,5,molecule,Ozone,O3,1,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOO&all=1
+M-10049044,5,molecule,Chlorine dioxide,OClO,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOClO&all=1
+M-10060114,5,molecule,Germanium dichloride,GeCl2,1,measured,349.0,1403.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClGeCl&all=1
+M-10102440,5,molecule,Nitrogen dioxide,NO2,1,measured,607.0,2439.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONO&all=1
+M-10325390,5,molecule,Borane; dichloro-,BHCl2,2,measured,389.0,1563.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClBCl&all=1
+M-10405273,5,molecule,difluoramine,NHF2,2,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
+M-10544500,5,molecule,Octasulfur,S8,1,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
+M-10544726,5,molecule,Dinitrogen tetroxide,N2O4,2,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
+M-10544737,5,molecule,Dinitrogen trioxide,N2O3,4,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
+M-10545990,5,molecule,Sulfur dichloride,SCl2,1,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSCl&all=1
+M-12033497,5,molecule,Nitrogen trioxide,NO3,1,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONO&all=1
+M-12057248,5,molecule,dilithium oxide,Li2O,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOLiO&all=1
+M-12071271,5,molecule,Silicon dicarbide,SiC2,1,measured,301.0,1210.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCSiC&all=1
+M-12075353,5,molecule,carbon trimer,C3,1,measured,614.0,2467.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-12141116,5,molecule,magnesium hydroxide,MgOH,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOMg&all=1
+M-12164975,5,molecule,Phosphorus dioxide,PO2,1,measured,335.0,1346.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOPO&all=1
+M-12185103,5,molecule,Phosphorus tetramer,P4,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aPPP&all=1
+M-12258989,5,molecule,Disodium dichloride,Na2Cl2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClNaCl&all=1
+M-12285642,5,molecule,Sodium Fluoride Dimer,Na2F2,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNaF&all=1
+M-12292238,5,molecule,Dichlorine dioxide,ClOOCl,1,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOCl&all=1
+M-12597034,5,molecule,Sulfur trimer,S3,1,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
+M-13205442,5,molecule,Borane carbonyl,BH3CO,2,measured,356.0,1431.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBC&all=1
+M-13444876,5,molecule,Nitrosyl bromide,BrNO,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONBr&all=1
+M-13444901,5,molecule,Nitryl chloride,ClNO2,2,measured,200.0,804.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aONCl&all=1
+M-13445506,5,molecule,Diphosphine,P2H4,3,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
+M-13453526,5,molecule,Fluoromethylene,HCF,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCF&all=1
+M-13465071,5,molecule,Disulfane,H2S2,1,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSS&all=1
+M-13465662,5,molecule,Selenium tetrafluoride,SeF4,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSeF&all=1
+M-13465719,5,molecule,trifluorosilane,SiHF3,2,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
+M-13465731,5,molecule,bromosilane,SiH3Br,1,measured,310.0,1246.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiBr&all=1
+M-13465786,5,molecule,chlorosilane,SiH3Cl,2,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiCl&all=1
+M-13478201,5,molecule,Phosphoryl fluoride,F3PO,2,measured,490.0,1969.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
+M-13517118,5,molecule,Hypobromous acid,HOBr,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOBr&all=1
+M-13537309,5,molecule,monofluorogermane,GeH3F,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFGeH&all=1
+M-13537332,5,molecule,monofluorosilane,SiH3F,2,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiF&all=1
+M-13569329,5,molecule,Dichlorosilylene,SiCl2,1,measured,381.0,1531.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSiCl&all=1
+M-13569454,5,molecule,monobromosilylene,HSiBr,1,measured,310.0,1246.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiBr&all=1
+M-13637633,5,molecule,chlorinepentafluoride,ClF5,1,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
+M-13637655,5,molecule,monochlorogermane,GeH3Cl,1,measured,288.0,1157.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHGeCl&all=1
+M-13701672,5,molecule,Diboron tetrachloride,B2Cl4,2,measured,293.0,1177.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBCl&all=1
+M-13709358,5,molecule,Difluorodisulfane,FSSF,1,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSF&all=1
+M-13709369,5,molecule,Xenon difluoride,XeF2,1,measured,130.0,522.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFXeF&all=1
+M-13709541,5,molecule,Sulfur tetrafluoride oxide,SOF4,4,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-13709610,5,molecule,Xenon tetrafluoride,XeF4,2,measured,130.0,522.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFXeF&all=1
+M-13709836,5,molecule,Difluoroborane,BHF2,2,measured,389.0,1563.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFBF&all=1
+M-13765430,5,molecule,Phosphino radical,PH2,1,measured,322.0,1294.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPH&all=1
+M-13765441,5,molecule,Silyl radical,SiH3,1,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
+M-13770406,5,molecule,Amino radical,NH2,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-13773814,5,molecule,Krypton difluoride,KrF2,1,measured,50.0,201.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFKrF&all=1
+M-13774817,5,molecule,borane ammonia,BH3NH3,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBN&all=1
+M-13780579,5,molecule,sulfur chloropentafluoride,SF5Cl,2,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSCl&all=1
+M-13812436,5,molecule,(Z)-Difluorodiazene,N2F2,1,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNF&all=1
+M-13814250,5,molecule,sulfur difluoride,SF2,1,measured,327.0,1314.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSF&all=1
+M-13817066,5,molecule,Hydrogen phosphorus oxide,HPO,1,measured,322.0,1294.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHPO&all=1
+M-13824367,5,molecule,difluorosilane,SiH2F2,2,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSiF&all=1
+M-13825906,5,molecule,silicon dihydride,SiH2,1,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiH&all=1
+M-13840885,5,molecule,Boron dioxide,BO2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOBO&all=1
+M-13845120,5,molecule,Aluminum; di-μ-chlorotetrachlorodi-,Al2Cl6,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClAlCl&all=1
+M-13845233,5,molecule,trisulfane,HSSSH,4,measured,266.0,1069.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSS&all=1
+M-13847659,5,molecule,Nitrogen trifluoride oxide,F3NO,2,measured,201.0,808.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFNF&all=1
+M-13873524,5,molecule,Phosphorus difluoride,PF2,1,measured,490.0,1969.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFPF&all=1
+M-13931970,5,molecule,Chlorosilylene,HSiCl,1,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiCl&all=1
+M-13940631,5,molecule,Germanium difluoride,GeF2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFGeF&all=1
+M-13965736,5,molecule,Diboron tetrafluoride,B2F4,2,measured,293.0,1177.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBF&all=1
+M-14034798,5,molecule,Hypofluorous acid,HOF,1,measured,190.0,764.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOF&all=1
+M-14097008,5,molecule,Thiohydroxylamine,NH2SH,6,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNH&all=1
+M-14332219,5,molecule,Hypoiodous acid,HOI,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOI&all=1
+M-14332286,5,molecule,Nitrosyl hydride,HNO,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNO&all=1
+M-14452643,5,molecule,boron dihydride,BH2,1,measured,389.0,1563.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
+M-14457659,5,molecule,aluminum dihydride,AlH2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHAlH&all=1
+M-14457706,5,molecule,Selenium Dichloride,SeCl2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aClSeCl&all=1
+M-14457853,5,molecule,hydrogen boron sulfide,HBS,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBS&all=1
+M-14523989,5,molecule,Formic acid dimer,C2H4O4,2,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
+M-14699991,5,molecule,Hydrogen trioxide,H2O3,2,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOO&all=1
+M-14720300,5,molecule,Chlorodifluoroborane,BClF2,2,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBFCl&all=1
+M-14720355,5,molecule,Boranamine,BH2NH2,2,measured,389.0,1563.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
+M-15499237,5,molecule,Dioxygen monofluoride radical,FOO,1,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOOF&all=1
+M-15626434,5,molecule,(E)-diazene,N2H2,1,measured,391.0,1571.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNN&all=1
+M-15861059,5,molecule,monofluoroamine,NH2F,2,measured,272.0,1093.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHNF&all=1
+M-16136848,5,molecule,1-chloro-1-propene(Z),C3H5Cl,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-16136859,5,molecule,1-chloro-1-propene(E),C3H5Cl,1,measured,339.0,1362.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCCl&all=1
+M-16955354,5,molecule,Bicyclo[1.1.0]butane-1-carbonitrile,C5H5N,1,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-18282774,5,molecule,Thioketene,CH2CS,1,measured,413.0,1660.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-18283937,5,molecule,Tetraborane(10),B4H10,9,measured,293.0,1177.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBBB&all=1
+M-18447535,5,molecule,diaminoborane,NH2BHNH2,3,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBNH&all=1
+M-18820638,5,molecule,Thiazyl fluoride,FSN,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNSF&all=1
+M-19121563,5,molecule,borane phosphine,BH3PH3,4,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHBH&all=1
+M-19269853,5,molecule,Sulfur tetramer,S4,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSS&all=1
+M-19287457,5,molecule,Diborane,B2H6,4,measured,389.0,1563.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aBHB&all=1
+M-20901217,5,molecule,Disulfur monoxide,SSO,1,measured,265.0,1065.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOSS&all=1
+M-21295501,5,molecule,Phosphorus oxychloride,OPCl,1,measured,326.0,1310.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aOPCl&all=1
+M-24968556,5,molecule,germylene,GeH2,1,measured,288.0,1157.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHGeH&all=1
+M-25474924,5,molecule,Disulfur dinitride,S2N2,2,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNSN&all=1
+M-30664121,5,molecule,Hydrogen fluoride dimer,H2F2,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHFF&all=1
+M-30708806,5,molecule,Chlorine trifluoride oxide,ClOF3,3,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFClF&all=1
+M-35634107,5,molecule,Propellane,C5H6,4,measured,347.0,1394.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCC&all=1
+M-39594917,5,molecule,Sulfur chloride,ClS2,1,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aSSCl&all=1
+M-50561303,5,molecule,fluorosilylene,HSiF,1,measured,318.0,1278.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHSiF&all=1
+M-54680523,5,molecule,Nitrosoethylene,C2H3NO,3,measured,305.0,1226.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCCN&all=1
+M-56077920,5,molecule,Dioxymethyl radical,H2COO,2,measured,146.0,587.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aCOO&all=1
+M-57932566,5,molecule,NO dimer,ONNO,1,measured,163.0,655.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aNNO&all=1
+M-61183537,5,molecule,Phosphaethene,CH2PH,4,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHCH&all=1
+M-61192709,5,molecule,Aluminum isocyanide,AlNC,1,measured,,,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aAlNC&all=1
+M-62607447,5,molecule,hydrogen thioperoxide,HOSH,2,measured,265.0,1065.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aHOS&all=1
+M-64422260,5,molecule,Sulfur chloride fluoride,SFCl,1,measured,253.0,1017.0,ok,https://cccbdb.nist.gov/expangle2x.asp?descript=aFSCl&all=1

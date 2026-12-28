@@ -67,12 +67,24 @@ def atoms(f):
         elif c and len(stack) > 1:
             for k, v in stack.pop().items(): stack[-1][k] += v*int(m or 1)
     return dict(stack[0])
+# Average bond energies, kJ/mol, rounded textbook values: single, double, triple, aromatic
+BE = {k: dict(zip(("single", "double", "triple", "aromatic"), v)) for k, v in {
+ "C-H": (413,), "H-N": (391,), "H-O": (463,), "H-S": (363,), "H-P": (322,), "H-Si": (318,), "B-H": (389,), "Ge-H": (288,), "C-C": (347, 614, 839, 518), "C-N": (305, 615, 891, 460), "C-O": (358, 745, 1072, 460),
+ "C-F": (485,), "C-Cl": (339,), "Br-C": (276,), "C-I": (240,), "C-S": (272, 573, None, 420), "C-Si": (301,), "C-P": (264,), "B-C": (356,), "N-N": (163, 418, 945, 350), "N-O": (201, 607, None, 350), "F-N": (272,), "Cl-N": (200,),
+ "O-O": (146, 498), "F-O": (190,), "Cl-O": (203,), "O-Si": (452,), "O-P": (335, 544), "O-S": (265, 523), "B-O": (536,), "F-S": (327,), "F-P": (490,), "F-Si": (565,), "B-F": (613,), "Cl-S": (253,), "Cl-P": (326,), "Cl-Si": (381,),
+ "B-Cl": (456,), "S-S": (266,), "F-Xe": (130,), "F-Kr": (50,), "Cl-F": (253,), "Br-P": (264,), "B-B": (293,), "Si-Si": (222,), "Cl-Ge": (349,), "B-Br": (377,), "Br-Si": (310,), "Br-F": (237,)}.items()}
+def weakest(g):
+    """Weakest bond in the listed angles, or None if any bond type is not in the table."""
+    e = [BE.get("-".join(sorted((x, y))), {}).get(o) for q in g.itertuples() for x, y, o in ((q.a, q.b, q.bond_ab), (q.b, q.c, q.bond_bc))]
+    return None if None in e else min(e)
+# Heat at which that bond breaks about once a second: k = 1e13 exp(-D/RT) = 1/s. Rough: ignores easier routes.
+apart = lambda d: None if d is None else round(d/(0.008314*29.93))
 mols, links = [], []
 for cas, g in good.groupby("casno"):
     f = g.formula.iloc[0]; parts = atoms(f); seen = set(g.a) | set(g.b) | set(g.c)
     ok = seen <= set(parts) and set(parts) <= set(Z)
     mid = f"M-{cas}"
-    mols.append(dict(card_id=mid, band=5, kind="molecule", name=g.molecule.iloc[0], formula=f, angles_measured=len(g), status="measured",
+    mols.append(dict(card_id=mid, band=5, kind="molecule", name=g.molecule.iloc[0], formula=f, angles_measured=len(g), status="measured", weakest_bond_kJ=weakest(g), comes_apart_K_rough=apart(weakest(g)),
         composition_check="ok" if ok else "formula needs a look", source=g.source.iloc[0]))
     for k in sorted(set(parts) if ok else seen & set(Z)): links.append((f"E{Z[k]:03d}", mid, parts.get(k, "") if ok else "", "is part of"))
     for s in sorted({f"S-{b}-{o}" for b, o in zip(g.b, g.bonds)}): links.append((s, mid, "", "is bonded this way in"))
@@ -126,8 +138,9 @@ for s in shapes.itertuples():
 M = []
 for cas, g in good.groupby("casno"):
     q = g.drop_duplicates(["a", "b", "c"]); f = g.formula.iloc[0]
-    M.append([g.molecule.iloc[0], f, [f"{r.a}–{r.b}–{r.c} {r.angle_deg:g}°" for r in q.head(5).itertuples()], sorted({(b, MAPF[family(t)]) for b, t in zip(g.b, g.angle_deg)}), sorted((set(atoms(f)) & set(Z)) | set(g.a) | set(g.b) | set(g.c))])
-js = json.dumps(dict(E=E, S=S, M=M), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
+    M.append([g.molecule.iloc[0], f, [f"{r.a}–{r.b}–{r.c} {r.angle_deg:g}°" for r in q.head(5).itertuples()], sorted({(b, MAPF[family(t)]) for b, t in zip(g.b, g.angle_deg)}), sorted((set(atoms(f)) & set(Z)) | set(g.a) | set(g.b) | set(g.c)), apart(weakest(g))])
+HT = {q.map_id: [q.low_K, q.high_K, q.when_cold, q.when_hot] for q in pd.read_csv(os.path.join(OUT, 'heat.csv')).itertuples()}
+js = json.dumps(dict(E=E, S=S, M=M, H=HT), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 page = os.path.join(HERE, "map", "index.html")
 if os.path.exists(page):
     t = open(page, encoding="utf-8").read()

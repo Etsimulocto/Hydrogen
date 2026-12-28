@@ -1,0 +1,43 @@
+map_id,low_K,high_K,when_cold,when_hot
+nacl,0,1074,holds,melts
+caco,0,1100,holds,breaks down to lime and carbon dioxide
+gly,0,510,holds,breaks down
+glu,0,460,holds,caramelizes and breaks down
+base,0,630,holds,breaks down
+fat,0,600,holds,breaks down
+chl,0,420,holds,breaks down
+heme,0,500,holds,breaks down
+po4,0,1500,holds,breaks up
+sio4,0,1990,holds,melts
+dia,0,4000,holds,turns to graphite or vapor
+gra,0,3900,holds,turns to vapor
+sal,0,1074,holds,melts
+ice,0,273,holds,melts
+qua,0,1990,holds,melts
+lim,0,1100,holds,breaks down to lime and carbon dioxide
+pro,273,335,stiff and still,unfolds
+dna,273,360,stiff and still,its two strands unzip
+mem,273,345,stiffens like cold butter,falls apart
+cel,0,590,holds,chars
+sta,0,550,holds,chars
+lig,0,520,holds,chars
+pcell,273,320,freezes,cooks
+wcell,0,520,holds,chars
+acell,275,316,shuts down,cooks
+rbc,275,322,shuts down,bursts
+ner,290,315,stops firing,fails
+bac,263,340,goes dormant,dies in most kinds
+fun,270,333,goes dormant,dies in most kinds
+snow,0,273,holds,melts
+sand,0,1990,holds,melts
+sgr,0,1074,holds,melts
+she,0,1100,holds,breaks down
+tree,273,325,goes dormant,cooks
+flo,273,320,freezes,wilts and cooks
+cat,303,315,body shuts down,heat stroke
+you,303,315,body shuts down,heat stroke
+mus,273,315,goes dormant,cooks
+bea,0,1990,holds,melts
+sno,0,273,holds,melts
+sea,271,373,freezes,boils
+mou,0,1400,holds,starts melting

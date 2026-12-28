@@ -2,7 +2,7 @@
    Told to it: bond slots per atom, bond length (sum of card bond radii), typical angle per bond type
    (median of the measured angles in cards/data/shapes.csv), and average bond energies (textbook).
    Not told: any molecule, ring size or formula.
-   Toy limits: all atoms weigh the same, reaction barriers are ignored, no charges or hydrogen bonds. */
+   Toy limits: all atoms weigh the same, one rounded barrier per kind of reaction, no charges or hydrogen bonds. */
 const factory = function (root) {
 const EL = { H: { slots: 1, r: .31 }, C: { slots: 4, r: .73 }, N: { slots: 3, r: .71 }, O: { slots: 2, r: .66 } };
 const ANG = { C: { ss: 110.3, ds: 122.5, dd: 179.75, st: 180 }, N: { ss: 111, ds: 112.94, dd: 180, st: 180 }, O: { ss: 108.5, ds: 118, dd: 180, st: 180 } };
@@ -10,6 +10,8 @@ const ANG = { C: { ss: 110.3, ds: 122.5, dd: 179.75, st: 180 }, N: { ss: 111, ds
 const D = { HH: [436], CH: [413], HN: [391], HO: [463], CC: [347, 614, 839], CN: [305, 615, 891], CO: [358, 745, 1072], NN: [163, 418, 945], NO: [201, 607], OO: [146, 498] };
 const key = (a, b) => a < b ? a + b : b + a;
 const KB = 2500, KA = 500;
+// push needed before anything can happen, kJ/mol: an open atom stealing a partner, and two finished molecules swapping
+const PUSH = { steal: 35, swap: 120 };
 function lab(opt) {
   let s = (opt.seed || 1) % 2147483647; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
   const gs = () => Math.sqrt(-2 * Math.log(rnd() + 1e-12)) * Math.cos(6.283185 * rnd());
@@ -58,10 +60,10 @@ function lab(opt) {
       if (fi && fj && o < 3 && E(i, j, o + 1) > 0) {            // two open slots: snap, or tighten the bond
         if (o ? rnd() < .1 : d < 1.35 * r0(i, j)) if (yes(strain(i, j, o + 1) + strain(j, i, o + 1) - Math.max(0, 0))) { link(i, j, o + 1); L.made++ }
       } else if (!o && fi && !fj && d < 1.5 * r0(i, j)) {        // an open atom steals a partner
-        const B = [...nb[j]], [k, w] = B[rnd() * B.length | 0]; if (yes(E(j, k, w) - E(j, k, w - 1) - E(i, j, 1) + strain(j, i, 1))) { link(j, k, w - 1); link(i, j, 1) }
-      } else if (!o && !fi && !fj && d < 2.3 && rnd() < .02) {   // two full molecules swap partners
+        const B = [...nb[j]], [k, w] = B[rnd() * B.length | 0]; if (yes(Math.max(PUSH.steal, E(j, k, w) - E(j, k, w - 1) - E(i, j, 1) + strain(j, i, 1)))) { link(j, k, w - 1); link(i, j, 1) }
+      } else if (!o && !fi && !fj && d < 2.3 && rnd() < .3) {   // two full molecules swap partners
         const B = [...nb[i]], C = [...nb[j]], [k, w] = B[rnd() * B.length | 0], [l, v] = C[rnd() * C.length | 0]; if (k == j || l == i || k == l || dist(k, l) > 3.2) continue; const m = nb[k].get(l) || 0; if (E(k, l, m + 1) < 0) continue;
-        if (yes(E(i, k, w) - E(i, k, w - 1) + E(j, l, v) - E(j, l, v - 1) - E(i, j, 1) - (E(k, l, m + 1) - E(k, l, m)) + strain(i, j, 1) + strain(j, i, 1))) { link(i, k, w - 1); link(j, l, v - 1); link(i, j, 1); link(k, l, m + 1) }
+        if (yes(Math.max(PUSH.swap, E(i, k, w) - E(i, k, w - 1) + E(j, l, v) - E(j, l, v - 1) - E(i, j, 1) - (E(k, l, m + 1) - E(k, l, m)) + strain(i, j, 1) + strain(j, i, 1)))) { link(i, k, w - 1); link(j, l, v - 1); link(i, j, 1); link(k, l, m + 1) }
       } else if (o && rnd() < .5) {                             // heat can knock a bond loose
         const e = E(i, j, o) - E(i, j, o - 1) - strain(i, j, o) - strain(j, i, o); if (yes(Math.max(40, e))) link(i, j, o - 1)
       }

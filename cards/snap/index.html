@@ -28,7 +28,7 @@ footer{grid-column:1/3;border-top:1px solid var(--line);padding:10px 16px 12px;d
 <aside>
 <section><h2>What built itself</h2><p id="sum"></p><div id="list"></div></section>
 <section><h2>Do the real angles matter?</h2><p>Same 60 carbons and 60 hydrogens, 12 runs each. Only the angle rule changes. Bars show the size of the rings that formed.</p><div id="test"></div></section>
-<section><h2>What it was told</h2><p>How many bonds each atom makes, how long and how strong bonds are, and the typical measured angle for each kind of bond. It was not told any molecule, formula or ring.</p><p>It is a toy: every atom weighs the same, reactions skip their energy barrier, and there are no charges, so water does not stick to water or freeze.</p></section>
+<section><h2>What it was told</h2><p>How many bonds each atom makes, how long and how strong bonds are, and the typical measured angle for each kind of bond. It was not told any molecule, formula or ring.</p><p>It is a toy: every atom weighs the same, every reaction of one kind needs the same push, and there are no charges, so water does not stick to water or freeze.</p></section>
 </aside>
 <footer>
 <div class="g" id="kits"><span>Mix</span></div>
@@ -82,7 +82,7 @@ btns('kits',KITS,()=>kit,k=>kit=k);btns('rules',RULE,()=>rule,k=>rule=k);
 $('heat').oninput=e=>wk.postMessage({T:+e.target.value});$('play').onclick=()=>setRun(!run);$('play').textContent=run?'Pause':'Play';$('again').onclick=reset;
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){sel=sel==b.dataset.k?null:b.dataset.k;dirty=1;count()}};
 // totals of cards/snap/ring_test.csv
-const T=/*RINGS*/[["Real angles",[0,20,74,54,13,3]],["All 90°",[20,255,11,0,0,0]],["All 140°",[0,0,1,4,1,2]]]/*END*/,rc=['#FFD93D','#ff9a4d','#00F6D6','#4DA3FF','#c79bff','#FF4BCB'];
+const T=/*RINGS*/[["Real angles",[0,12,28,14,4,9]],["All 90°",[30,229,5,0,0,0]],["All 140°",[0,0,0,0,0,1]]]/*END*/,rc=['#FFD93D','#ff9a4d','#00F6D6','#4DA3FF','#c79bff','#FF4BCB'];
 $('test').innerHTML=T.map(([n,v])=>{const s=v.reduce((a,b)=>a+b,0);return`<div class="bl"><b>${n}</b>: ${s} rings</div><div class="bar" style="width:${Math.max(18,s/286*100)}%">${v.map((c,i)=>c?`<i style="width:${c/s*100}%;background:${rc[i]}">${c/s>.09?(i+3+(i==5?'+':'')):''}</i>`:'').join('')}</div>`}).join('');
 addEventListener('resize',()=>{size();dirty=1});size();reset();
 window.claude?.hot?.snapshot(()=>({kit,rule,heat:$('heat').value}));

@@ -62,6 +62,12 @@ What follows without being set separately: the columns of the periodic table lin
 
 **Choices, not physics:** one ring per wave set, equal area per seat, the starting longitude of each ring, and the distance scale. About 20 elements have ground states that bend the standard filling order. Make-up of living things and rocks is rounded.
 
+## Heat on the map
+
+- **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
+- **Small molecules:** `comes_apart_K_rough` in `molecules.csv` is the heat where the weakest listed bond would break about once a second, `k = 1e13 exp(-D/RT)`, with rounded average bond energies. Rough: many molecules have easier ways to break. 57 have a bond type with no energy in the table and stay faint.
+- **Big structures, cells and whole things:** `data/heat.csv`, rounded limits entered by hand and not individually sourced yet. Edit that file to change them.
+
 ## Snap Lab: self-assembly
 
 Open `snap/index.html`. Loose C, H, N and O atoms drift, meet and bond. `snap/snap.js` is the engine.
@@ -73,13 +79,17 @@ Open `snap/index.html`. Loose C, H, N and O atoms drift, meet and bond. `snap/sn
 
 | Angle rule | 3 | 4 | 5 | 6 | 7 | 8+ |
 |---|---|---|---|---|---|---|
-| Measured | 0 | 20 | 74 | 54 | 13 | 3 |
-| All 90 degrees | 20 | 255 | 11 | 0 | 0 | 0 |
-| All 140 degrees | 0 | 0 | 1 | 4 | 1 | 2 |
+| Measured | 0 | 12 | 28 | 14 | 4 | 9 |
+| All 90 degrees | 30 | 229 | 5 | 0 | 0 | 0 |
+| All 140 degrees | 0 | 0 | 0 | 0 | 0 | 1 |
 
 So in this model the 5- and 6-sided rings come from the measured angles. The strain penalty strength was set by hand and not tuned to the result.
 
-Limits: equal atom weights, no reaction barriers, no charges or hydrogen bonds. It shows what the shapes allow, not real reaction rates or amounts.
+An earlier version with no reaction barriers gave the same pattern with more rings (measured: 20, 74, 54, 13 and 3 rings of 4, 5, 6, 7 and 8+).
+
+Heat: finished molecules need a push to swap partners (`PUSH` in `snap.js`, two rounded hand-set barriers). From 80 H + 40 O, the average number of waters after the same time was 9 at heat 300, 18 at 2500 and 31 at 4000 (4 runs each).
+
+Limits: equal atom weights, one barrier per kind of reaction, a round container, no charges or hydrogen bonds. It shows what the shapes allow, not real reaction rates or amounts.
 
 ## Where the data comes from
 
