@@ -100,6 +100,19 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 **Use.** `off_by_deg` in `angles.csv` and `most_off_cube_deg` in `molecules.csv` give how far each real angle bends from the frame. The map colours molecules by it: 339 within 5 degrees, 166 within 12, 20 beyond. The 20 are mostly small strained rings, plus nitrogen dioxide and its relatives.
 
+## Minerals and crystals
+
+`python cards/build_crystals.py` (needs `pip install larixite`) makes 1,653 crystal cards from measured atom positions.
+
+- **Source:** American Mineralogist Crystal Structure Database (Downs and Hall-Wallace 2003, American Mineralogist 88, 247-250), using the trimmed copy packaged with larixite. It has 1,704 named minerals with a structure; 51 were left out (theory only, no angles, or unreadable). Some common ones are missing from that copy, such as talc, kaolinite, malachite and borax.
+- **One structure per name:** room conditions first, then the cleanest formula, then the most recent. 43 have only high-pressure or off-room-temperature data and say so.
+- **Angles:** worked out here from the cell, symmetry and positions. An atom counts as bonded up to 1.2 times the nearest neighbour (1.12 in metals) and within 1.35 times the summed bond radii. Those cut-offs are choices; they matter most for lopsided surroundings.
+- **Left out:** hydrogens, bends at oxygen-like atoms (such as Si-O-Si, about 144 degrees in quartz), and half-filled spots that sit too close together.
+- **Checked against textbook values:** halite, quartz, calcite, fluorite, diamond, galena, sphalerite, graphite, cuprite, magnetite, uraninite.
+- Files: `crystals.csv`, `crystal_corners.csv`, `crystal_notes.csv` (plain-word notes, entered by hand), `crystal_test.csv`.
+
+**Cube test on crystals:** of 52,937 angles, 69% are within 5 degrees of a cube angle; average distance 4.5 against 9.3 for random sets, and none of 4,000 random sets fit as well. It fits less well than for molecules (84%). By number of neighbours it is strong for 3, 4 and 12, and weak for 2, 5, 6, 7 and 9 (8 is in between), where about 9% to 25% of random sets do as well. Crystal symmetry forces many of these angles, and similar minerals repeat them, so they are not independent evidence.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
