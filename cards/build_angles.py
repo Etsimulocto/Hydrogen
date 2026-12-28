@@ -94,7 +94,7 @@ for (k, w), l in G.items():
     for c in {key(x) for x in pts[V[0]][1]}:
         m = [[np.median(np.concatenate([x[3][x[3] < 135] if x[2] == 6 and (x[3] < 135).any() else x[3] for x in pts[v][1] if key(x) == c])) if any(key(x) == c for x in pts[v][1]) else None for v in V]][0]
         if None not in m and (best is None or abs(m[-1]-m[0]) > abs(best[1][-1]-best[1][0])): best = (c, [round(float(x), 1) for x in m])
-    paths.append(dict(name=k[0], kind=w, source=f"{k[1]} {k[2]} ({k[3]}) {k[4]}", V=V, q=q, B=B, moved=go, straight=go/max(st.sum(), 1e-9), corner=best, same=len({tuple(sorted(key(x) for x in pts[v][1])) for v in V}) == 1, sg=[pts[v][0]["hm_notation"].split("%")[0].strip() for v in V]))
+    paths.append(dict(name=k[0], kind=w, source=f"{k[1]} {k[2]} ({k[3]}) {k[4]}", V=V, q=q, B=B, cs=[pts[v][1] for v in V], moved=go, straight=go/max(st.sum(), 1e-9), corner=best, same=len({tuple(sorted(key(x) for x in pts[v][1])) for v in V}) == 1, sg=[pts[v][0]["hm_notation"].split("%")[0].strip() for v in V]))
 paths.sort(key=lambda p: -p["moved"]*p["straight"])
 pd.DataFrame([dict(name=p["name"], changes="temperature_K" if p["kind"] == "T" else "pressure_GPa", low=p["V"][0], high=p["V"][-1], steps=len(p["V"]), moved=round(p["moved"], 2), straightness=round(p["straight"], 2), corner=p["corner"] and "-".join(map(str, p["corner"][0])), corner_from=p["corner"] and p["corner"][1][0], corner_to=p["corner"] and p["corner"][1][-1], same_neighbors=p["same"], source=p["source"]) for p in paths]).to_csv(os.path.join(OUT, "structure_paths.csv"), index=False, lineterminator="\n")
 if __name__ == "__main__" and "--look" in sys.argv:

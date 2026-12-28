@@ -36,8 +36,8 @@ Everything grows out of one zero point. Distance is the layer, direction is the 
 ## Controls (agreed 28 December)
 
 - Every slider says what it is: measured, calculated, or just the view.
-- Built in the test page, to carry over: corner builder, filters, free camera.
-- Next: one heat or pressure slider for everything that has measurements; the rest stays gray, never guessed.
+- Built in the test page, to carry over: corner builder, filters, free camera, A-Z lists, forgiving search, heat and squeeze.
+- Heat and squeeze move only what was measured; the rest stays gray, never guessed. The app could calculate more, labelled calculated.
 - Math knobs such as the blur go in a separate lab drawer. Anything that vanishes when they turn was not nature.
 - Reactions as paths: run many real and fake ones and see if real ones share stops.
 

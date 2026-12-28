@@ -87,7 +87,23 @@ B_ = dict(m=sig(pca.mean_), c=[sig(q*SC) for q in pca.components_], med=sig(MED)
 rr = np.random.default_rng(5); gaps = {n: np.percentile([np.linalg.norm(rv[rn == n]-fine(np.sqrt(curve(rand(n, 60 if n < 9 else 50)))), axis=1).min() for _ in range(200)], [10, 25, 50]).round(3).tolist() for n in (3, 4, 5, 6, 8)} if "--look" in sys.argv else None
 if gaps: print("distinct corners", len(reps), {int(n): int((rn == n).sum()) for n in sorted(set(rn))}, "| random corner to nearest real one, 10/25/50%:", gaps, "| smallest real gap between neighbors, 1% and 5%:", np.percentile([q for _, q in rmin], [1, 5]).round(1))
 fam = lambda q: rnd(aim(np.sqrt(curve([q])))); PP = [{**p, "s": [[s[0], *rnd(unit((np.array(s[1:4])-MED)/STD)), s[4], s[5], *s[1:4]] for s in p["s"]]} for p in J]
+# ---- heat and squeeze: every clean measured series. Left out: a corner that changes while the symmetry does not (a neighbor slipped past
+# the distance cut-off), a corner lost to half-filled spots, and second studies of the same mineral.
+ser, left = {}, []
+for p in paths:
+    kc = [{(x[0], x[2]) for x in s} for s in p["cs"]]; bad = any(a != b and g == h for a, b, g, h in zip(kc, kc[1:], p["sg"], p["sg"][1:])) or any({e for e, _ in a} != {e for e, _ in kc[0]} for a in kc)
+    if bad: left.append(f"{p['name']} {p['kind']}"); continue
+    k = (p["name"], p["kind"])
+    if k not in ser or (len(p["V"]), p["V"][-1]-p["V"][0]) > (len(ser[k]["V"]), ser[k]["V"][-1]-ser[k]["V"][0]): ser[k] = p
+AX = lambda c, v: f"{nm[c[0]]} with {c[1]}: {v:g}°"
+HS = []
+for (n, k), p in sorted(ser.items()):
+    u = [unit((q-MED)/STD) for q in p["q"]]; tx = []
+    for v, c in enumerate(p["cs"]):
+        w = words([x for x in c if x[0] not in "O F Cl Br I S Se Te N".split()] or c); tx.append(f"{nm[w[0]]}: {w[1]} neighbors" if any(a != b for a, b in zip(p["sg"], p["sg"][1:])) else AX(p["corner"][0], p["corner"][1][v]) if p["corner"] else "")
+    HS.append([at[next(i["id"] for i in items if i["name"] == n)], k, [round(float(v), 2) for v in p["V"]], [round(float(x), 4) for q in u for x in q], tx, p["source"], [p["sg"][j] != p["sg"][j-1] for j in range(1, len(u))], round(max(float(np.degrees(np.arccos(np.clip(a@b, -1, 1)))) for a in u for b in u), 1)])
+print("heat and squeeze:", sum(h[1] == "T" for h in HS), "heated,", sum(h[1] == "P" for h in HS), "squeezed | left out:", left, "| widest turn, degrees:", np.percentile([h[7] for h in HS], [25, 50, 75, 90]).round(1), "| hold still (<1 degree):", sum(h[7] < 1 for h in HS))
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
-js = json.dumps(dict(B=B_, Q={i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=PP, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
+js = json.dumps(dict(B=B_, S=HS, Q={i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=PP, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"))
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")
