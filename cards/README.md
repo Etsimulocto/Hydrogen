@@ -82,7 +82,7 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 | Random sets, average off | 7.9 | 7.5 |
 | Random sets that fit as well | 0.4% | 1.5% |
 
-**What it is not.** The ideal angles are standard chemistry (VSEPR, hybrid orbitals, cubic crystals), and the cube's symmetry is well known in crystallography. The cube gathers them in one picture; it does not explain them. The set was written down before the test but by someone who knew these ideal angles. The data is 85% angles near 109.5 or 120, mostly carbon. Corner and edge directions differ, so when a tetrahedral atom bonds to a flat one the second cube must turn. Molecules as a whole do not sit on one grid.
+**What it is not.** The ideal angles are standard chemistry (VSEPR, hybrid orbitals, cubic crystals), and the cube's symmetry is well known in crystallography. The cube gathers them in one picture; it does not explain them. The set was written down before the test but by someone who knew these ideal angles. For 89% of the data the nearest cube angle is 109.5 or 120, and most of it is carbon. Corner and edge directions differ, so when a tetrahedral atom bonds to a flat one the second cube must turn. Molecules as a whole do not sit on one grid.
 
 **Use.** `off_by_deg` in `angles.csv` and `most_off_cube_deg` in `molecules.csv` give how far each real angle bends from the frame. The map colours molecules by it: 339 within 5 degrees, 166 within 12, 20 beyond. The 20 are mostly small strained rings, plus nitrogen dioxide and its relatives.
 
