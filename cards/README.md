@@ -142,7 +142,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 
 `python cards/build_layers.py` writes `layers/index.html`. Distance from the center is the layer (zero point, quarks and electrons, nucleons, elements, corners, molecules, crystals); direction is the blueprint from the angle map above.
 
-- **Aim:** a corner (an element with a set number of neighbors) points along the average of every time it was seen; an element points along the average of its corners. 35 elements have no angles in the data and wait in a ring at the bottom. Quarks, electron and nucleons are placed by hand.
+- **Aim:** a corner (an element with a set number of neighbors) points along the average of every time it was seen; an element points along the average of its corners. 34 elements have no angles in the data and wait in a ring at the bottom. Quarks, electron and nucleons are placed by hand.
 - **Cost of the layers:** neighbors sharing symmetry drops from 27% (cloud) to 23%; chance is 2%.
 - **Haze:** 3,306 made-up crystals with real neighbor counts and gaps but random directions. Room only; stability not checked.
 - **Adjustments for seeing:** elements and corners are pushed apart where they overlap; molecules and crystals get a fixed nudge of up to 1 degree.
