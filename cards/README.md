@@ -1,5 +1,7 @@
 # God's Palette: indexed info cards
 
+**Where things stand:** three maps share these files. `layers/index.html` is the newest: layers by distance, bonding angles by direction. It is the base for the Julia app; see [JULIA_PLAN.md](JULIA_PLAN.md). `angles/index.html` is the same without layers. `map/index.html` is the older recipe map with the tour, and the one on spiralside.com.
+
 One card per thing, one file per kind, one index over all of it. The map draws what is in the files.
 
 | File | What it holds |
@@ -13,7 +15,13 @@ One card per thing, one file per kind, one index over all of it. The map draws w
 | `data/gaps.csv` | What is missing or needs checking |
 | `wave/` | The electron wave solver (Julia, plus a Python twin) |
 | `snap/` | Snap Lab, the self-assembly toy, and its ring test |
-| `map/index.html` | The 3D map. Open it in a browser (it loads three.js from the web) |
+| `data/crystals.csv`, `crystal_corners.csv` | 1,653 measured crystals and their corners |
+| `data/famous.csv` | 83 famous molecules with calculated shapes |
+| `data/layer_map.csv`, `structure_map.csv` | Where every dot sits, with and without layers |
+| `data/structure_paths.csv`, `bond_paths.json`, `path_neighbors.csv` | Things moving with heat, pressure and bonding, and what they pass |
+| `data/structure_*_test.csv` | Checks against chance |
+| `layers/index.html` | The layered structure map (newest) |
+| `map/index.html` | The older recipe map. Open it in a browser (it loads three.js from the web) |
 
 Card ids: `E006` element, `S-C-single-single` shape, `M-67641` molecule (CAS number without dashes).
 
@@ -148,6 +156,8 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Adjustments for seeing:** elements and corners are pushed apart where they overlap; molecules and crystals get a fixed nudge of up to 1 degree.
 - Stops at layer 6: there are no measured angles for cells or whole things.
 
+**What a path passes** (`path_neighbors.py`): as hydroxide joins carbon dioxide, the carbon's angle mix passes tungstite (163 degrees), cristobalite (147), then berlinite and quartz (143, bond 53% formed), and ends by flat three-way molecules such as nitryl chloride. Gap to quartz 0.05, against 0.57 for two random things. This is a match of angle mixes, not of chemistry: quartz gets its mix from two kinds of corner, silicon and oxygen, while here one carbon has all of it. It has not been tested against chance yet.
+
 ## Heat on the map
 
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
@@ -193,3 +203,7 @@ The map also has hand-placed parts that are not in these files yet: the large la
     pip install pandas mendeleev
     python cards/build_cards.py ELEMENTS7.1_export/csv SpiralFieldMap_v2/data/angles_cccbdb.csv
     python cards/build_snap.py
+    python cards/build_crystals.py
+    python cards/build_famous.py --solve
+    python cards/bond_paths.py
+    python cards/build_layers.py      (runs build_angles.py too)

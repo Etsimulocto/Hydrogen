@@ -1,0 +1,121 @@
+path,bond_formed,corner_angle,rank,passes,formula,card_id,blueprint_gap
+Boron trifluoride meets ammonia,0.0,120.0,1,hexafluorobenzene,C6F6,M-392563,0.0
+Boron trifluoride meets ammonia,0.0,120.0,2,Benzene,C6H6,M-71432,0.0
+Boron trifluoride meets ammonia,0.0,120.0,3,Aluminum Bromide,AlBr3,M-7727153,0.0
+Boron trifluoride meets ammonia,0.0,120.0,4,Methyl radical,CH3,M-2229074,0.0
+Boron trifluoride meets ammonia,0.0,120.0,5,Sulfur trioxide,SO3,M-7446119,0.0
+Boron trifluoride meets ammonia,0.01,120.0,1,hexafluorobenzene,C6F6,M-392563,0.0
+Boron trifluoride meets ammonia,0.01,120.0,2,Benzene,C6H6,M-71432,0.0
+Boron trifluoride meets ammonia,0.01,120.0,3,Aluminum Bromide,AlBr3,M-7727153,0.0
+Boron trifluoride meets ammonia,0.01,120.0,4,Methyl radical,CH3,M-2229074,0.0
+Boron trifluoride meets ammonia,0.01,120.0,5,Sulfur trioxide,SO3,M-7446119,0.0
+Boron trifluoride meets ammonia,0.04,119.9,1,Kevlar,C17H17N3O3,F-kevlar,0.114
+Boron trifluoride meets ammonia,0.04,119.9,2,Vitamin B3 (niacin),C6H5NO2,F-vitamin-b3-niacin,0.117
+Boron trifluoride meets ammonia,0.04,119.9,3,difluorodichloroethylene,CF2CCl2,M-79356,0.118
+Boron trifluoride meets ammonia,0.04,119.9,4,Ethene; 1;1-difluoro-,CH2CF2,M-75387,0.12
+Boron trifluoride meets ammonia,0.04,119.9,5,Pyridazine,C4H4N2,M-289805,0.121
+Boron trifluoride meets ammonia,0.08,119.8,1,Wulfingite,Zn O2 D2,C-15824,0.129
+Boron trifluoride meets ammonia,0.08,119.8,2,Aspirin,C9H8O4,F-aspirin,0.147
+Boron trifluoride meets ammonia,0.08,119.8,3,Vanillin,C8H8O3,F-vanillin,0.149
+Boron trifluoride meets ammonia,0.08,119.8,4,Tylenol (acetaminophen),C8H9NO2,F-tylenol-acetaminophen,0.151
+Boron trifluoride meets ammonia,0.08,119.8,5,Ethene; 1;1-difluoro-,CH2CF2,M-75387,0.151
+Boron trifluoride meets ammonia,0.14,119.5,1,Wulfingite,Zn O2 D2,C-15824,0.136
+Boron trifluoride meets ammonia,0.14,119.5,2,Penicillin G,C16H18N2O4S,F-penicillin-g,0.138
+Boron trifluoride meets ammonia,0.14,119.5,3,Kratochvilite,C13,C-18397,0.16
+Boron trifluoride meets ammonia,0.14,119.5,4,Zabuyelite,Li2 C O3,C-13246,0.162
+Boron trifluoride meets ammonia,0.14,119.5,5,Buckminsterfullerene,C5,C-9329,0.166
+Boron trifluoride meets ammonia,0.21,119.1,1,Penicillin G,C16H18N2O4S,F-penicillin-g,0.104
+Boron trifluoride meets ammonia,0.21,119.1,2,Zabuyelite,Li2 C O3,C-13246,0.135
+Boron trifluoride meets ammonia,0.21,119.1,3,Garlic smell (allicin),C6H10OS2,F-garlic-smell-allicin,0.146
+Boron trifluoride meets ammonia,0.21,119.1,4,Wulfingite,Zn O2 D2,C-15824,0.152
+Boron trifluoride meets ammonia,0.21,119.1,5,Leiteite,As2 Zn O4,C-1093,0.152
+Boron trifluoride meets ammonia,0.29,118.3,1,Garlic smell (allicin),C6H10OS2,F-garlic-smell-allicin,0.09
+Boron trifluoride meets ammonia,0.29,118.3,2,Penicillin G,C16H18N2O4S,F-penicillin-g,0.095
+Boron trifluoride meets ammonia,0.29,118.3,3,Nierite,Si3 N4,C-12185,0.131
+Boron trifluoride meets ammonia,0.29,118.3,4,Skunk spray,C4H8S,F-skunk-spray,0.133
+Boron trifluoride meets ammonia,0.29,118.3,5,Leiteite,As2 Zn O4,C-1093,0.134
+Boron trifluoride meets ammonia,0.34,117.7,1,Garlic smell (allicin),C6H10OS2,F-garlic-smell-allicin,0.069
+Boron trifluoride meets ammonia,0.34,117.7,2,Skunk spray,C4H8S,F-skunk-spray,0.098
+Boron trifluoride meets ammonia,0.34,117.7,3,Liberite,Li2 Be Si O4,C-14174,0.104
+Boron trifluoride meets ammonia,0.34,117.7,4,Penicillin G,C16H18N2O4S,F-penicillin-g,0.114
+Boron trifluoride meets ammonia,0.34,117.7,5,1H-Pyrazole,C3H4N2,M-288131,0.115
+Boron trifluoride meets ammonia,0.4,117.0,1,Liberite,Li2 Be Si O4,C-14174,0.078
+Boron trifluoride meets ammonia,0.4,117.0,2,Garlic smell (allicin),C6H10OS2,F-garlic-smell-allicin,0.082
+Boron trifluoride meets ammonia,0.4,117.0,3,Skunk spray,C4H8S,F-skunk-spray,0.083
+Boron trifluoride meets ammonia,0.4,117.0,4,Pine smell (pinene),C10H16,F-pine-smell-pinene,0.1
+Boron trifluoride meets ammonia,0.4,117.0,5,1H-Pyrazole,C3H4N2,M-288131,0.105
+Boron trifluoride meets ammonia,0.47,116.1,1,formaldoxime,CH2NOH,M-75172,0.065
+Boron trifluoride meets ammonia,0.47,116.1,2,Genthelvite,Zn4 O12 Be3 Si3 S,C-969,0.081
+Boron trifluoride meets ammonia,0.47,116.1,3,Liberite,Li2 Be Si O4,C-14174,0.083
+Boron trifluoride meets ammonia,0.47,116.1,4,Dimethyl sulfone,C2H6O2S,M-67710,0.084
+Boron trifluoride meets ammonia,0.47,116.1,5,Danalite,Be3 Si3 O12 Fe4 S,C-5895,0.087
+Boron trifluoride meets ammonia,0.53,115.1,1,formaldoxime,CH2NOH,M-75172,0.053
+Boron trifluoride meets ammonia,0.53,115.1,2,Genthelvite,Zn4 O12 Be3 Si3 S,C-969,0.058
+Boron trifluoride meets ammonia,0.53,115.1,3,Mothball crystal (camphor),C10H16O,F-mothball-crystal-camphor,0.062
+Boron trifluoride meets ammonia,0.53,115.1,4,Velikite,Cu1.6 Zn.28 Hg.875 Sn S4,C-15574,0.062
+Boron trifluoride meets ammonia,0.53,115.1,5,Cortisol,C21H30O5,F-cortisol,0.063
+Boron trifluoride meets ammonia,0.59,114.0,1,perfluoropropane,C3F8,M-76197,0.043
+Boron trifluoride meets ammonia,0.59,114.0,2,Cholesterol,C27H46O,F-cholesterol,0.044
+Boron trifluoride meets ammonia,0.59,114.0,3,Zincite,Zn O,C-15176,0.051
+Boron trifluoride meets ammonia,0.59,114.0,4,Ethoxy radical,CH3CH2O,M-2154509,0.051
+Boron trifluoride meets ammonia,0.59,114.0,5,Beeswax piece,C26H52O2,F-beeswax-piece,0.052
+Carbon dioxide turns to baking soda,0.15,171.0,1,Eucairite,Cu Ag Se,C-10578,0.138
+Carbon dioxide turns to baking soda,0.15,171.0,2,Parkerite,Ni1.5 Bi S,C-318,0.298
+Carbon dioxide turns to baking soda,0.15,171.0,3,Rosenbergite,Al F3 O3 H6,C-6508,0.32
+Carbon dioxide turns to baking soda,0.15,171.0,4,Meta-autunite,Ca.5 U P O9 H6,C-12438,0.332
+Carbon dioxide turns to baking soda,0.15,171.0,5,Tungstite,W O4 H2,C-5199,0.349
+Carbon dioxide turns to baking soda,0.17,167.3,1,Tungstite,W O4 H2,C-5199,0.222
+Carbon dioxide turns to baking soda,0.17,167.3,2,Eucairite,Cu Ag Se,C-10578,0.235
+Carbon dioxide turns to baking soda,0.17,167.3,3,Selenium tetrafluoride,SeF4,M-13465662,0.293
+Carbon dioxide turns to baking soda,0.17,167.3,4,Columbite,Fe Nb2 O6,C-17641,0.31
+Carbon dioxide turns to baking soda,0.17,167.3,5,Parkerite,Ni1.5 Bi S,C-318,0.334
+Carbon dioxide turns to baking soda,0.21,162.9,1,Tungstite,W O4 H2,C-5199,0.198
+Carbon dioxide turns to baking soda,0.21,162.9,2,Columbite,Fe Nb2 O6,C-17641,0.279
+Carbon dioxide turns to baking soda,0.21,162.9,3,Latrappite,(Ca.75 Na.25) (Nb.57 Fe.15 Ti.28) O3,C-5539,0.325
+Carbon dioxide turns to baking soda,0.21,162.9,4,Oskarssonite,Al F3,C-13259,0.333
+Carbon dioxide turns to baking soda,0.21,162.9,5,Selenium tetrafluoride,SeF4,M-13465662,0.337
+Carbon dioxide turns to baking soda,0.25,159.0,1,Weeksite,U Si O7,C-839,0.31
+Carbon dioxide turns to baking soda,0.25,159.0,2,Tungstite,W O4 H2,C-5199,0.322
+Carbon dioxide turns to baking soda,0.25,159.0,3,Tsaregorodtsevite,N C8 Si5 Al O12,C-12489,0.338
+Carbon dioxide turns to baking soda,0.25,159.0,4,Stetefeldite,Ag Sb O3,C-18131,0.354
+Carbon dioxide turns to baking soda,0.25,159.0,5,Oskarssonite,Al F3,C-13259,0.359
+Carbon dioxide turns to baking soda,0.31,154.5,1,Kanemite,Si2 O8 Na H6,C-6765,0.244
+Carbon dioxide turns to baking soda,0.31,154.5,2,Weeksite,U Si O7,C-839,0.269
+Carbon dioxide turns to baking soda,0.31,154.5,3,Augelite,Al2 P O7 H3,C-177,0.301
+Carbon dioxide turns to baking soda,0.31,154.5,4,Tsaregorodtsevite,N C8 Si5 Al O12,C-12489,0.314
+Carbon dioxide turns to baking soda,0.31,154.5,5,Pseudobrookite,Ti Fe2 O5,C-18179,0.319
+Carbon dioxide turns to baking soda,0.37,150.8,1,Cristobalite low,Si O2,C-17659,0.205
+Carbon dioxide turns to baking soda,0.37,150.8,2,Edingtonite-(Tl),Tl2 (Si3 Al2) O10,C-17959,0.228
+Carbon dioxide turns to baking soda,0.37,150.8,3,Kanemite,Si2 O8 Na H6,C-6765,0.229
+Carbon dioxide turns to baking soda,0.37,150.8,4,Cristobalite,Si O2,C-1629,0.261
+Carbon dioxide turns to baking soda,0.37,150.8,5,Shcherbinaite,V2 O5,C-13890,0.265
+Carbon dioxide turns to baking soda,0.44,147.0,1,Cristobalite,Si O2,C-1629,0.113
+Carbon dioxide turns to baking soda,0.44,147.0,2,Cristobalite low,Si O2,C-17659,0.122
+Carbon dioxide turns to baking soda,0.44,147.0,3,Alarsite,Al As O4,C-10554,0.166
+Carbon dioxide turns to baking soda,0.44,147.0,4,Quartz,Si O2,C-6212,0.171
+Carbon dioxide turns to baking soda,0.44,147.0,5,Edingtonite-(Tl),Tl2 (Si3 Al2) O10,C-17959,0.174
+Carbon dioxide turns to baking soda,0.53,143.0,1,Berlinite,Al P O4,C-4489,0.045
+Carbon dioxide turns to baking soda,0.53,143.0,2,Quartz,Si O2,C-6212,0.046
+Carbon dioxide turns to baking soda,0.53,143.0,3,Alarsite,Al As O4,C-10554,0.06
+Carbon dioxide turns to baking soda,0.53,143.0,4,Moganite,Si O2,C-2737,0.122
+Carbon dioxide turns to baking soda,0.53,143.0,5,Cristobalite,Si O2,C-1629,0.126
+Carbon dioxide turns to baking soda,0.64,139.0,1,Rodolicoite,Fe P O4,C-12693,0.066
+Carbon dioxide turns to baking soda,0.64,139.0,2,Gallium,Ga,C-11240,0.108
+Carbon dioxide turns to baking soda,0.64,139.0,3,Nitryl fluoride,FNO2,M-10022501,0.124
+Carbon dioxide turns to baking soda,0.64,139.0,4,Bertrandite,Be4 Si2 O9 H2,C-7375,0.127
+Carbon dioxide turns to baking soda,0.64,139.0,5,Dinitrogen tetroxide,N2O4,M-10544726,0.146
+Carbon dioxide turns to baking soda,0.74,135.6,1,Bertrandite,Be4 Si2 O9 H2,C-7375,0.068
+Carbon dioxide turns to baking soda,0.74,135.6,2,Dinitrogen tetroxide,N2O4,M-10544726,0.081
+Carbon dioxide turns to baking soda,0.74,135.6,3,Nitryl fluoride,FNO2,M-10022501,0.086
+Carbon dioxide turns to baking soda,0.74,135.6,4,Moraesite,Be2 P O9 H9,C-11025,0.176
+Carbon dioxide turns to baking soda,0.74,135.6,5,Furan; 2;5-dihydro-,C4H6O,M-1708298,0.181
+Carbon dioxide turns to baking soda,0.83,132.8,1,Azulene,C10H8,M-275514,0.107
+Carbon dioxide turns to baking soda,0.83,132.8,2,Nitryl chloride,ClNO2,M-13444901,0.109
+Carbon dioxide turns to baking soda,0.83,132.8,3,Moraesite,Be2 P O9 H9,C-11025,0.114
+Carbon dioxide turns to baking soda,0.83,132.8,4,2-Pentene; (E)-,C5H10,M-646048,0.127
+Carbon dioxide turns to baking soda,0.83,132.8,5,Uric acid,C5H4N4O3,F-uric-acid,0.127
+Carbon dioxide turns to baking soda,0.88,131.4,1,2-Pentene; (E)-,C5H10,M-646048,0.08
+Carbon dioxide turns to baking soda,0.88,131.4,2,Azulene,C10H8,M-275514,0.081
+Carbon dioxide turns to baking soda,0.88,131.4,3,Uric acid,C5H4N4O3,F-uric-acid,0.09
+Carbon dioxide turns to baking soda,0.88,131.4,4,Nitryl chloride,ClNO2,M-13444901,0.097
+Carbon dioxide turns to baking soda,0.88,131.4,5,formyl fluoride,HFCO,M-1493023,0.098
