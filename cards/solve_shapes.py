@@ -14,7 +14,7 @@ import numpy as np
 from scipy.optimize import minimize
 from pyscf import gto, scf, mp, cc
 from pyscf.lib import logger
-logger.WARN = 99   # its warnings are about digits far smaller than we print; settling is checked below
+logger.warn = logger.Logger.warn = lambda *a, **k: None   # warnings about digits far smaller than we print; settling is checked below
 
 SEED = 2027
 MOL = [  # name, centre, outer atoms, start distance (angstrom), shape, measured angle
