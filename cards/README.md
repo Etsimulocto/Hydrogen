@@ -45,12 +45,12 @@ Results from the Python twin (`wave/root_wave_reference.csv`):
 
 This is known physics (Herman-Skillman type atoms), reproduced here, not a new discovery. It leaves out relativity and correlation.
 
-**The Julia version has not been run yet.** From the repository root:
+**The Julia version** was first run on 27 December 2026 on a Windows PC, for all 118 elements, in about 3 minutes. All 118 matched the Python twin (same last wave, gap within 0.05 eV), and the big closures came out as 2, 10, 18, 36, 54, 86, 118. The two programs use the same method, so this checks the code, not the physics.
 
     julia cards/wave/root_wave.jl 36
     julia cards/wave/root_wave.jl
 
-The first line is a quick test on light atoms. Both compare themselves with the Python result.
+The first line is a quick test on light atoms.
 
 ## How the map places things
 
@@ -74,7 +74,7 @@ What follows without being set separately: the columns of the periodic table lin
 | Carbon dioxide | 103 | 180.0 | 180.0 | 180.0 |
 | BH3 | 63, 68, 80 | 120.0 | 120.0 | 120.0 |
 
-Quick is MP2 with the cc-pVDZ basis (about 10 seconds for all five). Careful is CCSD(T) with cc-pVTZ (about 9 minutes on two cores). Both were chosen before the results. The remaining 1 degree for water and ammonia is mostly the size of the basis: the November water run reached 104.1 with a larger one. One random start per molecule. Methane, carbon dioxide and BH3 are exact because of symmetry, which the solver found but was not given.
+Quick is MP2 with the cc-pVDZ basis (about 10 seconds for all five). Careful is CCSD(T) with cc-pVTZ (about 9 minutes on two cores). Both were chosen before the results. The remaining 1 degree for water and ammonia is mostly the size of the basis: the November water run reached 104.1 with a larger one. The quick pass gave identical angles on a second computer (Windows). One random start per molecule. Methane, carbon dioxide and BH3 are exact because of symmetry, which the solver found but was not given.
 
 ## The cube
 

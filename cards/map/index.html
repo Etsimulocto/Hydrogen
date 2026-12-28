@@ -29,6 +29,7 @@ h1{font-size:clamp(24px,4.5vw,44px)}
 #panel canvas{width:100%;height:170px;display:block;margin-top:8px;border-radius:8px;background:#101014}
 #x{position:absolute;right:8px;top:8px;width:44px;padding:0;border:0;background:none;font-size:22px}
 .c{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}.c button{min-height:36px;padding:0 10px;font-size:14px;background:#101014}
+.bd{display:inline-block;color:var(--c);border:1px solid var(--c);border-radius:99px;padding:0 9px;font-size:13px;line-height:1.55;white-space:nowrap}
 #fly{margin-top:12px;width:100%}
 dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0 0;font-size:15px}dt{color:var(--dim)}dd{margin:0;text-align:right;overflow-wrap:anywhere}
 .ang{position:relative;display:grid;grid-template-columns:1fr auto;font-size:15px;padding-bottom:29px;margin-top:6px}.ang i,.ang u{position:absolute;bottom:22px;height:5px;border-radius:3px;background:#4b5063}.ang u{width:3px;height:11px;bottom:19px;background:var(--teal)}.ang small{position:absolute;left:0;bottom:0;color:var(--dim);font-size:13px}
@@ -40,8 +41,8 @@ footer{position:absolute;left:0;right:0;bottom:0;padding:10px 16px 12px;backgrou
 #hread{width:120px;flex:none;line-height:1.15}#hread b{display:block;font-size:19px}#hread span{color:var(--dim);font-size:13px}#ht{flex:1;accent-color:#ff9a4d;height:44px;margin:0}.row[hidden]{display:none}
 #fam{overflow-x:auto;scrollbar-width:none}#fam button{flex:none;font-size:14px;display:flex;align-items:center;gap:7px}
 #fam i{width:11px;height:11px;border-radius:50%}
-#note{position:absolute;inset:0;background:#101014f2;display:grid;place-items:center;padding:16px;overflow:auto}#note[hidden]{display:none}
-#note div{max-width:560px}#note h2{font-size:30px}
+#note{position:absolute;inset:0;background:#101014f2;padding:28px 16px;overflow:auto}#note[hidden]{display:none}
+#note div{max-width:560px;margin:0 auto}#note h2{font-size:30px}
 @media(max-width:640px){
 header p{display:none}header{top:24px}h1{font-size:22px}#find{width:44vw}
 #panel{left:8px;right:8px;width:auto;top:auto;bottom:128px;max-height:33%;padding:10px 14px}
@@ -58,6 +59,7 @@ header p{display:none}header{top:24px}h1{font-size:22px}#find{width:44vw}
 <div class="row" id="fam"></div>
 </footer>
 <div id="note" hidden><div><h2>What is real here</h2>
+<p><b>Every card is marked.</b> <b>Calculated</b> comes from solving the electron wave or from exact geometry. <b>Measured</b> comes from published lab values. <b>Drawn</b> is textbook shape or rounded make-up, entered by hand. The wave solver was run for all 118 elements in two programs on two computers, and the answers matched.</p>
 <p><b>Measured:</b> every angle on an element’s card and every small molecule, from the NIST CCCBDB database. Ions and values marked as assumed are left out. The large labelled molecules use rounded textbook angles.</p>
 <p><b>Exact:</b> metal angles, which follow from how each metal’s atoms pack in an ideal crystal.</p>
 <p><b>True by make-up:</b> the branches. Each one means "is part of". Big things list main ingredients, not every one.</p>
@@ -313,22 +315,27 @@ const Q=mod.pts.map((p,i)=>{const f=Math.max(0,Math.min(1,(el-i*step)/.5)),e=1-(
 const rr=Math.max(3.4,Math.min(17,k*.36)),L=[];mod.bonds.forEach(([a,b])=>{const f=Math.min(Q[a].f,Q[b].f);if(f>.6)L.push({D:(Q[a].D+Q[b].D)/2-.01,a:Q[a],b:Q[b]})});Q.forEach(q=>q.f>0&&L.push(q));L.sort((a,b)=>a.D-b.D);
 for(const q of L){const sh=.55+.45*(q.D/mod.r+1)/2;x.globalAlpha=sh;if(q.a){x.strokeStyle='#c9d0de';x.lineWidth=Math.max(1.5,rr*.28);x.beginPath();x.moveTo(q.a.X,q.a.Y);x.lineTo(q.b.X,q.b.Y);x.stroke();continue}
 const r=rr*(q.e=='H'||q.e=='·'?.68:1)*q.pr;x.globalAlpha=q.f;x.fillStyle=q.e=='·'?'#5b6172':CP[q.e]||'#aeb6c6';x.beginPath();x.arc(q.X,q.Y,r,0,7);x.fill();x.fillStyle='rgba(16,16,20,'+(1-sh)*.9+')';x.fill();if(r>8&&q.e!='·'){x.fillStyle='#101014';x.font='700 '+Math.round(r*1.05)+'px Atkinson Hyperlegible,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(q.e,q.X,q.Y+.5)}}x.globalAlpha=1};
+// where each card's facts come from
+const BD={calc:['Calculated','#00F6D6'],meas:['Measured','#FFD93D'],drawn:['Drawn','#a9b0c0']},bd=k=>`<span class="bd" style="--c:${BD[k][1]}">${BD[k][0]}</span>`;
+// solved from the electron wave by cards/solve_shapes.py (careful pass): angle found, angles it started from
+const SOLVED={h2o:['103.6°','89°'],nh3:['105.7°','78°, 91° and 140°'],ch4:['109.5°','63° to 134°'],co2:['180°','103°']};
+const src=n=>n.b<3?['meas']:n.b==3?[]:n.b==4?[met(n)?'calc':n.t&&n.t.startsWith('Measured')?'meas':'drawn']:n.leaf?['meas']:n.id in SOLVED?['calc','meas']:['drawn'];
 const show=()=>{$('hp').hidden=!!sel&&((!heat&&!cube)||W0<641);const p=$('panel');mod=null;if(!sel){p.hidden=true;return}p.hidden=false;p.scrollTop=0;const n=sel;let t=n.t||'';
 if(n.b==3){const k=n.kids.filter(k=>k.b==4);t=k.length?`${n.z} proton${n.z>1?'s':''}. Bonds in ${k.length==1?'one shape':k.length+' shapes'} on this map.`:n.id=='H'?'1 proton. Makes one bond, so it is always the end of an angle, never the corner.':'FBr'.includes(n.id)||n.id=='Br'?`${n.z} protons. Usually makes one bond, so it sits at the end of an angle.`:['He','Ne','Ar'].includes(n.id)?`${n.z} protons. Barely bonds with anything, so it has no angle.`:`${n.z} protons. No well-measured bonding angle to show.`}
 let card='';if(n.leaf)card=`<p class="k">Formula</p><p><b>${n.f}</b></p><p class="k">Measured angles</p><p>${n.an.map(q=>{const v=Math.min(180,parseFloat(q.split(' ').pop())),k=[60,70.53,90,109.47,120,180].reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a);return q+' <span style="color:'+offC(Math.abs(v-k))+'">'+(Math.abs(v-k)<.05?'exact':Math.abs(v-k).toFixed(1)+'° off the cube’s '+Math.round(k*10)/10+'°')+'</span>'}).join('<br>')}</p>`;
 if(n.b==3){const[sd,wv,cl,cfg,ie,en,chg,br,sta,mk,bk,den,wt,ma,stb,hl,yr]=CARDS.E[n.sym],F_=k=>k==null?null:Math.round(k-273.15).toLocaleString()+' °C / '+Math.round(k*1.8-459.67).toLocaleString()+' °F',sg=[...(CARDS.S[n.sym]||[])].sort((a,b)=>b[4]-a[4]);const gone=[];
 const rows=l=>'<dl>'+l.map(([k,v])=>v==null||v===''?(gone.push(k.toLowerCase()),''):`<dt>${k}</dt><dd>${v}</dd>`).join('')+'</dl>';
-card='<p class="k">Place on the wave</p>'+rows([['Reynolds’ swing',sd==null?'side loop':sd==0?'at zero':Math.abs(sd)+' out, '+(sd>0?'first':'second')+' side'],['Seat',(q=>`${q[1]} of ${4*q[0]+2} in the ${WS[q[0]]} wave`+(q[1]==4*q[0]+2?', the last one':''))(SEAT[n.z])],['Across the ring',(q=>{const h=2*q[0]+1,z=n.z+(q[1]>h?-h:h);return EL[z-1]?EL[z-1][1]:null})(SEAT[n.z])]])
-+(sg.length?'<p class="k">Measured angles, by bond type</p>'+sg.map(([b,m,lo,hi,c])=>`<div class="ang"><span>${b.replace('-',' + ')}</span><b>${m}°</b><i style="left:${lo/1.8}%;width:${Math.max(1.5,(hi-lo)/1.8)}%"></i><u style="left:${m/1.8}%"></u><small>${c} measured${c>1?`, ${lo}° to ${hi}°`:''}</small></div>`).join(''):'')
-+'<p class="k">Electrons and bonding</p>'+rows([['Electrons',cfg],['Cost to pull one off',ie==null?null:ie.toFixed(2)+' eV'],['Pull on others',en],['Charges it takes',chg&&chg.replaceAll(';',', ').replaceAll('-','−')],['Bond radius',br==null?null:br+' pm']])
-+'<p class="k">In bulk</p>'+rows([['Room temperature',sta],['Melts',F_(mk)],['Boils',F_(bk)],['Density',den==null?null:den+' g/cm³']])
-+'<p class="k">Core</p>'+rows([['Protons',n.z],['Usual neutrons',ma==null?null:ma-n.z],['Weight',wt],['Stable forms',stb],...(hl?[['Longest-lived',hl]]:[]),['Found',yr]])
+card='<p class="k">Place on the wave '+bd('calc')+'</p>'+rows([['Reynolds’ swing',sd==null?'side loop':sd==0?'at zero':Math.abs(sd)+' out, '+(sd>0?'first':'second')+' side'],['Seat',(q=>`${q[1]} of ${4*q[0]+2} in the ${WS[q[0]]} wave`+(q[1]==4*q[0]+2?', the last one':''))(SEAT[n.z])],['Across the ring',(q=>{const h=2*q[0]+1,z=n.z+(q[1]>h?-h:h);return EL[z-1]?EL[z-1][1]:null})(SEAT[n.z])]])
++(sg.length?'<p class="k">Angles, by bond type '+bd('meas')+'</p>'+sg.map(([b,m,lo,hi,c])=>`<div class="ang"><span>${b.replace('-',' + ')}</span><b>${m}°</b><i style="left:${lo/1.8}%;width:${Math.max(1.5,(hi-lo)/1.8)}%"></i><u style="left:${m/1.8}%"></u><small>${c} measured${c>1?`, ${lo}° to ${hi}°`:''}</small></div>`).join(''):'')
++'<p class="k">Electrons and bonding '+bd('meas')+'</p>'+rows([['Electrons',cfg],['Cost to pull one off',ie==null?null:ie.toFixed(2)+' eV'],['Pull on others',en],['Charges it takes',chg&&chg.replaceAll(';',', ').replaceAll('-','−')],['Bond radius',br==null?null:br+' pm']])
++'<p class="k">In bulk '+bd('meas')+'</p>'+rows([['Room temperature',sta],['Melts',F_(mk)],['Boils',F_(bk)],['Density',den==null?null:den+' g/cm³']])
++'<p class="k">Core '+bd('meas')+'</p>'+rows([['Protons',n.z],['Usual neutrons',ma==null?null:ma-n.z],['Weight',wt],['Stable forms',stb],...(hl?[['Longest-lived',hl]]:[]),['Found',yr]])
 +(gone.length?`<p class="k">Still missing: ${gone.join(', ')}</p>`:'')}
 let m=n.b==4?famModel(n):n.m;if(m&&m.z){const q=place(m.z);if(m.extra)q.bonds.push(...m.extra);m=q}
 if(m){const c=[0,1,2,3].map(i=>i?m.pts.reduce((s,q)=>s+q[i],0)/m.pts.length:0),pts=m.pts.map(q=>[q[0],q[1]-c[1],q[2]-c[2],q[3]-c[3]]);const long=['pro','dna','fat'].includes(n.id);if(long){const q=n.id=='dna'?V(0,1,0):(()=>{const k=n.id=='pro'?9:2,s=V(0,0,0),e=V(0,0,0);pts.slice(0,k).forEach(p=>s.add(V(p[1],p[2],p[3])));pts.slice(-k).forEach(p=>e.add(V(p[1],p[2],p[3])));return e.sub(s).normalize()})(),qt=new THREE.Quaternion().setFromUnitVectors(q,V(1,0,0));pts.forEach(p=>{const v=V(p[1],p[2],p[3]).applyQuaternion(qt);p[1]=v.x;p[2]=v.y;p[3]=v.z})}mod={pts,long,bonds:m.bonds,r:Math.max(.8,...pts.map(q=>Math.hypot(q[1],q[2],q[3])))};mt=performance.now()}
 const chips=(k,l)=>l.length?`<p class="k">${k}</p><div class="c">${l.map(q=>`<button data-id="${q.id}">${q.name}</button>`).join('')}</div>`:'';
 const leaves=n.kids.filter(k=>k.leaf).length,kids=n.kids.length-leaves>30?[]:n.kids.filter(k=>!k.leaf);
-p.innerHTML=`<button id="x" aria-label="Clear selection">×</button><h2>${n.name}</h2><p style="color:${css(n)}">${n.b?'Band '+n.b+', '+BANDS[n.b][0].toLowerCase():'The centre'}${n.b==4?' · '+n.ang:''}</p>${m?'<canvas id="mc"></canvas>':''}<p id="hs" class="k"></p>${t?`<p>${t}</p>`:''}${card}${chips('Made from',n.par)}${chips('Goes into',kids)}${leaves?`<p class="k">And ${leaves} measured molecule${leaves>1?'s':''}, lit on the map.</p>`:''}${n.kids.length-leaves>30?'<p class="k">Goes into all '+n.kids.length+' branches above it.</p>':''}<button id="fly">Fly to it</button>`};
+p.innerHTML=`<button id="x" aria-label="Clear selection">×</button><h2>${n.name}</h2><p style="color:${css(n)}">${n.b?'Band '+n.b+', '+BANDS[n.b][0].toLowerCase():'The centre'}${n.b==4?' · '+n.ang:''}</p>${m?'<canvas id="mc"></canvas>':''}<p>${src(n).map(bd).join(' ')}</p>${SOLVED[n.id]?`<p>The electron wave found <b>${SOLVED[n.id][0]}</b> by itself, starting crooked at ${SOLVED[n.id][1]}.</p>`:''}<p id="hs" class="k"></p>${t?`<p>${t}</p>`:''}${card}${chips('Made from',n.par)}${chips('Goes into',kids)}${leaves?`<p class="k">And ${leaves} measured molecule${leaves>1?'s':''}, lit on the map.</p>`:''}${n.kids.length-leaves>30?'<p class="k">Goes into all '+n.kids.length+' branches above it.</p>':''}<button id="fly">Fly to it</button>`};
 const flat=()=>{wave=false;if(coil){coil=false;lay();build();grow=8;home()}};
 const pick=n=>{flat();sel=n;fam=null;stop=8;if(n&&grow<n.b)grow=n.b;$('g').value=grow;fams();paint();show();hot();size()};
 const fams=()=>{$('fam').innerHTML=`<button id="home">Whole tree</button><button id="heat" aria-pressed="${heat}">Heat</button><button id="cube" aria-pressed="${cube}">The cube</button><button id="fill">Fill the sphere</button><button id="wave" aria-pressed="${wave}">Reynolds’ wave</button><button id="why">What’s real</button>`+FAM.map(([k,l])=>`<button data-f="${k}" aria-pressed="${fam==k}"><i style="background:${k=='M'?F.fcc[1]:F[k][1]}"></i>${l}</button>`).join('')+``};
@@ -370,7 +377,7 @@ else if(b.id=='cube'){const on=!cube;cool();flat();cube=on;playing=0;sel=null;gr
 else if(b.id=='heat'){if(cube)cool();flat();heat=!heat;playing=0;if(heat&&grow<8)grow=8;$('g').value=grow;$('hrow').hidden=!heat;$('g').parentNode.hidden=heat;if(heat)setT(T);else $('hp').textContent=HP;show();size();paint();hot()}
 else if(b.id=='wave'){cool();const on=!wave;flat();sel=null;fam=null;playing=0;if(on){wave=coil=true;grow=3;lay();build()}else grow=8;$('g').value=grow;show();size();paint();home();if(on){G.th=-Math.PI/2+2*Math.PI*Math.round((C.th+Math.PI/2)/(2*Math.PI));G.ph=Math.PI/2;G.r=19;G.t.set(0,2.6,0)}}
 else if(b.id=='fill'){cool();flat();sel=null;fam=null;grow=calm?3:2;stop=3;playing=calm?0:1;$('play').textContent=calm?'Grow':'Pause';$('g').value=grow;show();size();paint();home();G.r=W0<641?30:21.5;G.ph=1.02;G.t.set(0,.4,0);idle=performance.now()}
-else if(b.id=='home'){cool();flat();sel=null;fam=null;playing=0;stop=8;grow=8;$('g').value=8;show();size();paint();home();idle=0}else if(b.id=='why'){$('note').hidden=false;$('ok').focus();return}fams();$('fam').scrollLeft=sx});
+else if(b.id=='home'){cool();flat();sel=null;fam=null;playing=0;stop=8;grow=8;$('g').value=8;show();size();paint();home();idle=0}else if(b.id=='why'){$('note').hidden=false;$('ok').focus({preventScroll:true});$('note').scrollTop=0;return}fams();$('fam').scrollLeft=sx});
 $('ok').onclick=()=>$('note').hidden=true;addEventListener('keydown',e=>{if(e.key=='Escape')$('note').hidden=true});
 addEventListener('resize',()=>{size();home()});
 const start=s=>{if(s&&s.g!=null)grow=s.g;pick(s?by[s.id]||null:by.C);home();Object.assign(C,{th:G.th,ph:G.ph,r:G.r});C.t.copy(G.t);requestAnimationFrame(tick)};
