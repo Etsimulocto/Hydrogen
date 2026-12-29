@@ -41,6 +41,10 @@ Everything grows out of one zero point. Distance is the layer, direction is the 
 - Math knobs such as the blur go in a separate lab drawer. Anything that vanishes when they turn was not nature.
 - Reactions as paths: run many real and fake ones and see if real ones share stops.
 
+## Start here (29 December 2026)
+
+The site part is done. Import `release/v1.0.0/`, never the web page. First Julia milestone: do what its `check.py` does and get PASS. Energy method that passed: M06-2X/def2-TZVP. Waiting: humps for reactions, energies for any reaction, the 535,000-crystal database, a fresh test of the 90% magnet rule, error ranges.
+
 ## Build order
 
 1. Database and frozen formula, checked against this Python version dot for dot.
