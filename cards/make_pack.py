@@ -21,7 +21,7 @@ with open(os.path.join(DST, "things.csv"), "w", newline="", encoding="utf-8") as
     w = csv.writer(f, lineterminator="\n"); w.writerow("id name formula layer kind placed_by dir_x dir_y dir_z radius x y z cloud_x cloud_y cloud_z source".split())
     for n in N_:
         r = float(np.linalg.norm(n["p"])); k = kd.get(n["id"]) or ("mix" if n["kind"] == 4 else ["zero point", "particle", "particle", "element", "corner"][n["layer"]])
-        w.writerow([n["id"], n["name"], n["f"], n["layer"], k, placed(n), *six(D_.get(n["id"], n["p"]/r if r else n["p"])), f"{r:.6f}", *six(n["p"]), *six(n["cloud"]), n["src"]])
+        w.writerow([re.sub(r"\s+", " ", str(v)).strip() if isinstance(v, str) else v for v in [n["id"], n["name"], n["f"], n["layer"], k, placed(n), *six(D_.get(n["id"], n["p"]/r if r else n["p"])), f"{r:.6f}", *six(n["p"]), *six(n["cloud"]), n["src"]]])
 with open(os.path.join(DST, "fingerprints.csv"), "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n"); w.writerow(["id"]+[f"d{int(g)}" for g in GRID])
     for k, i in enumerate(items): w.writerow([i["id"]]+[f"{v:.7f}" for v in X[k]])

@@ -25,7 +25,7 @@ E-Cl,Chlorine,3,-3.834,0.04,0.909
 E-Ar,Argon,3,1.423,-3.633,0.551
 E-K,Potassium,3,-3.434,-1.922,-1.186
 E-Ca,Calcium,3,-2.434,-1.692,-2.847
-E-Sc,Scandium,3,-3.964,0.368,-1.022
+E-Sc,Scandium,3,-3.961,0.371,-1.032
 E-Ti,Titanium,3,-3.732,1.722,0.041
 E-V,Vanadium,3,-0.165,3.964,1.074
 E-Cr,Chromium,3,-2.545,2.134,2.421
@@ -128,7 +128,7 @@ K-Pb-7,"Lead, 7 neighbors",4,-3.058,-3.058,-4.65
 K-C-3,"Carbon, 3 neighbors",4,5.341,-2.763,1.289
 K-O-5,"Oxygen, 5 neighbors",4,-5.273,1.004,-3.201
 K-O-4,"Oxygen, 4 neighbors",4,3.15,2.656,-4.633
-K-O-2,"Oxygen, 2 neighbors",4,0.859,-5.949,1.043
+K-O-2,"Oxygen, 2 neighbors",4,0.85,-5.952,1.032
 K-U-2,"Uranium, 2 neighbors",4,-1.898,-2.143,5.387
 K-As-4,"Arsenic, 4 neighbors",4,4.407,3.972,1.8
 K-Ag-2,"Silver, 2 neighbors",4,-1.521,-2.495,5.355
@@ -139,7 +139,7 @@ K-Fe-6,"Iron, 6 neighbors",4,-5.63,2.151,1.835
 K-Se-6,"Selenium, 6 neighbors",4,-6.142,0.443,-1.33
 K-Si-4,"Silicon, 4 neighbors",4,4.408,4.16,1.304
 K-Mg-6,"Magnesium, 6 neighbors",4,-5.424,2.586,1.892
-K-Ca-6,"Calcium, 6 neighbors",4,-6.016,-0.439,-1.817
+K-Ca-6,"Calcium, 6 neighbors",4,-6.011,-0.443,-1.835
 K-Na-2,"Sodium, 2 neighbors",4,-3.958,-3.654,2.862
 K-O-3,"Oxygen, 3 neighbors",4,4.249,-2.278,-3.818
 K-Sr-9,"Strontium, 9 neighbors",4,-1.802,-3.539,-5.083
@@ -153,7 +153,7 @@ K-Ni-6,"Nickel, 6 neighbors",4,-4.963,3.392,1.885
 K-As-6,"Arsenic, 6 neighbors",4,-4.401,-2.263,-3.898
 K-O-6,"Oxygen, 6 neighbors",4,-6.196,0.948,-0.632
 K-La-8,"Lanthanum, 8 neighbors",4,-2.763,-4.177,-3.984
-K-Nb-6,"Niobium, 6 neighbors",4,-6.078,1.629,-0.313
+K-Nb-6,"Niobium, 6 neighbors",4,-6.073,1.645,-0.316
 K-Cu-4,"Copper, 4 neighbors",4,-2.483,3.166,4.717
 K-Ce-9,"Cerium, 9 neighbors",4,-0.903,-3.934,-5.031
 K-Bi-6,"Bismuth, 6 neighbors",4,-6.113,1.512,0.189
@@ -356,7 +356,7 @@ K-Pt-6,"Platinum, 6 neighbors",4,-4.357,3.978,2.21
 K-Sr-12,"Strontium, 12 neighbors",4,-2.317,-6.157,-0.53
 K-Se-5,"Selenium, 5 neighbors",4,-3.311,-1.936,-4.935
 K-Si-14,"Silicon, 14 neighbors",4,-2.113,-5.81,-2.311
-K-Nd-10,"Neodymium, 10 neighbors",4,-1.486,-3.36,-5.362
+K-Nd-10,"Neodymium, 10 neighbors",4,-1.498,-3.387,-5.341
 K-Ni-5,"Nickel, 5 neighbors",4,-2.865,1.868,-5.231
 K-Si-8,"Silicon, 8 neighbors",4,-3.123,-4.716,-2.995
 K-Te-8,"Tellurium, 8 neighbors",4,-2.361,-4.849,-3.446

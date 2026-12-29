@@ -27,7 +27,7 @@ Everything the God's Palette map is made of, frozen so another program can rebui
 
 ## Test splits
 
-- Magnets: `tests/magnet_bridges.csv`, column `set`. "first" was used to learn; the others were held out or opened after the rule was locked.
+- Magnets: `tests/magnet_bridges.csv`, column `set`. "first" is the 39 magnets the rules were made on (10 of them held out of the first bend test). "fresh" was opened only after the rule was locked.
 - Reactions and energies: the lists are inside the `_locked.json` files.
 - Fair random crystals: `tests/fair_haze.csv`, column `copies`, gives the real crystal each one was scrambled from.
 
