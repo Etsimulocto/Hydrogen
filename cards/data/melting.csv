@@ -542,6 +542,7 @@ C-11463,Herzenbergite,1154.15,,CRC_INORG,,recipe: Tin(II) sulfide
 C-11030,Hessite,1228.15,,CRC_INORG,,recipe: Silver(I) telluride
 C-11763,Hydrophilite,1048.15,,CRC_INORG,,recipe: Calcium chloride
 C-11021,IMA2008-067,1995.15,,CRC_INORG,,recipe: Silicon dioxide (cristobalite)
+C-18366,Ice,273.15,373.12,CRC_INORG,CRC_INORG,CAS 7732-18-5
 C-11537,Iodargyrite,831.15,,CRC_INORG,,recipe: Silver(I) iodide
 C-11562,Jaipurite,1390.15,,CRC_INORG,,recipe: Cobalt(II) sulfide
 C-20524,Kalgoorlieite,648.15,,CRC_INORG,,recipe: Arsenic(III) telluride

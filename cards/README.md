@@ -15,7 +15,7 @@ One card per thing, one file per kind, one index over all of it. The map draws w
 | `data/gaps.csv` | What is missing or needs checking |
 | `wave/` | The electron wave solver (Julia, plus a Python twin) |
 | `snap/` | Snap Lab, the self-assembly toy, and its ring test |
-| `data/crystals.csv`, `crystal_corners.csv` | 1,719 measured crystals and their corners |
+| `data/crystals.csv`, `crystal_corners.csv` | 1,724 measured crystals and their corners |
 | `data/famous.csv` | 83 famous molecules with calculated shapes |
 | `data/layer_map.csv`, `structure_map.csv` | Where every dot sits, with and without layers |
 | `data/structure_paths.csv`, `bond_paths.json`, `path_neighbors.csv` | Things moving with heat, pressure and bonding, and what they pass |
@@ -110,7 +110,7 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 ## Minerals and crystals
 
-`python cards/build_crystals.py` (needs `pip install larixite`) makes 1,653 crystal cards (1,719 with the COD files below) from measured atom positions.
+`python cards/build_crystals.py` (needs `pip install larixite`) makes 1,653 crystal cards (1,724 with the COD files and ice) from measured atom positions.
 
 - **Source:** American Mineralogist Crystal Structure Database (Downs and Hall-Wallace 2003, American Mineralogist 88, 247-250), using the trimmed copy packaged with larixite. It has 1,704 named minerals with a structure; 51 were left out (theory only, no angles, or unreadable). Some common ones are missing from that copy, such as talc, kaolinite, malachite and borax.
 - **One structure per name:** room conditions first, then the cleanest formula, then the most recent. 43 have only high-pressure or off-room-temperature data and say so.
@@ -182,7 +182,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 2. `build_crystals.py merged.db` (this also rewrites the older `map/index.html`)
 3. `build_layers.py merged.db`, then `build_melting.py`, then `build_layers.py merged.db` again
 
-To add one: put its CIF in `data/cod/`, add a line to `list.csv`, and rebuild. Fetch single files slowly, one connection with a few seconds between files, as the site asks. For everything, use their 18 GB archive. Ice is not in: hydrogens are left out here, so nothing is left to bond its oxygens.
+To add one: put its CIF in `data/cod/`, add a line to `list.csv`, and rebuild. Fetch single files slowly, one connection with a few seconds between files, as the site asks. For everything, use their 18 GB archive.  **Ice** (Ice, II, IV, VI, VII) gets its own rule in `build_crystals.py`: two oxygens are linked when they are within 3.1 Å and, where hydrogens were measured, one sits on the line between them.
 
 ## Heat everything (layered map)
 

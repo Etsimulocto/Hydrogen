@@ -49,6 +49,9 @@ for cas, r in md.CRC_inorganic_data.iterrows():
     except Exception: pass
 for n in D["L"]:
     if n[3] != 6 or re.fullmatch(r"[A-Z][a-z]?[\d.]*", n[2].strip()): continue
+    if n[1].startswith("Ice"):                          # only everyday ice: the squeezed kinds need pressure to exist
+        if n[1] == "Ice": rows.append([n[0], n[1], 273.15, 373.12, "CRC_INORG", "CRC_INORG", "CAS 7732-18-5"])
+        continue
     t = table.get(recipe(n[2]))
     if not t: continue
     same = [q for q in t if n[1].lower() in q[0].lower()]; t = same or [q for q in t if "vitreous" not in q[0]]; q = next((q for q in t if "rutile" in q[0]), t[0]) if not same else same[0]

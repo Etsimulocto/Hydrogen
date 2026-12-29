@@ -127,11 +127,18 @@ def system(h):
     if not q or q[0] in ("-1",): return "triclinic"
     return "orthorhombic" if len(q) == 3 else "monoclinic"
 A64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-"; two = lambda v: (lambda q: A64[q//64]+A64[q % 64])(int(min(4095, max(0, round((v+20)/40*4095)))))
+def bridged(g, p, d):
+    """Ice only: pairs of oxygens with no hydrogen between them do not count as linked."""
+    if g.get("hyd") is None: return d
+    h = np.linalg.norm(g["hyd"]-p, axis=1); d = d.copy()
+    for k in np.where((d > .3) & (d < 3.1))[0]:
+        if (h+np.linalg.norm(g["hyd"]-g["allP"][k], axis=1)).min() >= d[k]+.25: d[k] = 99
+    return d
 def chunk(g, start, big=30, cap=46):
     """A piece of the crystal: walk outward along bonds from one atom."""
     P3, E3, S3, reach = g["allP"], g["allE"], g["site"], g["reach"]; to = lambda i: reach.get((i, "to"), set())
     def near(k):
-        d = np.linalg.norm(P3-P3[k], axis=1); i = S3[k]; o = np.zeros(len(d), bool)
+        d = bridged(g, P3[k], np.linalg.norm(P3-P3[k], axis=1)); i = S3[k]; o = np.zeros(len(d), bool)
         if i in reach: o |= (d > .3) & (d <= reach[i]) & (np.array([e in to(i) for e in E3]) if to(i) else True)
         o |= (d > .3) & (d <= np.array([reach.get(j, 0) if (not to(j) or E3[k] in to(j)) else 0 for j in S3])); return [int(x) for x in np.argsort(d) if o[x]]
     c = int(np.argmin(np.linalg.norm(P3-start, axis=1))); got, B, line_ = [c], [], [c]
@@ -159,7 +166,7 @@ for k, i in enumerate(items):
     except Exception: ch = None; fail += 1
     for h in g["home"]:                               # real neighbor directions, for the corner cards
         if h[0] in g["reach"]:
-            d = np.linalg.norm(g["allP"]-h[2], axis=1); to = g["reach"].get((h[0], "to")); o = (d > .3) & (d <= g["reach"][h[0]]) & (np.array([e in to for e in g["allE"]]) if to else True); v = g["allP"][o]-h[2]
+            d = bridged(g, h[2], np.linalg.norm(g["allP"]-h[2], axis=1)); to = g["reach"].get((h[0], "to")); o = (d > .3) & (d <= g["reach"][h[0]]) & (np.array([e in to for e in g["allE"]]) if to else True); v = g["allP"][o]-h[2]
             if (h[1], len(v)) in cb: u = v/np.linalg.norm(v, axis=1)[:, None]; a = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]; vec[h[1], len(v)].append((float(np.linalg.norm(np.sqrt(curve(a))-cb[h[1], len(v)]))+(0 if i["note"] else .06), i["name"], [h[1]]+[str(e) for e in g["allE"][o]], np.vstack([[0, 0, 0], v]), float(d[o].min()), float(d[o].max())))
     c = cc.loc[i["id"]]; dn = q["crystal_density"]; tt = re.sub(r"\s+", " ", re.sub(r"_cod_database_code\s*\d+|_database_code\S*\s*\d*|<missing>", "", q["pub_title"] or "")).strip()
     INF[at[i["id"]]] = [system(q["hm_notation"]), c.space_group, [float(q[x]) for x in ("a", "b", "c", "alpha", "beta", "gamma")], None if dn in (None, "None", "") else float(dn), g["cell_atoms"], rows_, c.conditions, tt[:170], per[i["name"]]-1, ch, float(c.average_off_cube_deg)]
@@ -191,7 +198,7 @@ for i in items:
         w = wobble(db, int(i["id"][2:])); one = re.fullmatch(r"([A-Z][a-z]?)[\d.]*", i["f"].strip())
         if i["name"] in LIMIT: k, what = LIMIT[i["name"]]; src = "hand"
         elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]; src = "element"
-        if mp is not None and what in ("", "melts") and src != "element": k, what, src = float(mp.melts_K), "melts", HS_[mp.melt_source]
+        if mp is not None and what in ("", "melts") and src != "element": k, what, src = float(mp.melts_K), "melts", HS_[mp.melt_source]; boil = float(mp.boils_K) if mp.boils_K not in ("", None) else None
     else:
         snap = INF[j][2] if i["kind"] == "m" else snaps(SMI[i["name"]])
         if mp is not None:

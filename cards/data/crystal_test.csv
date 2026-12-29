@@ -1,8 +1,8 @@
 test,crystals,angles,within_5deg,mean_off_deg,random_sets_mean_off_deg,share_of_random_sets_as_good
-all corners,1719,57349,0.681,4.5529,9.2697,0.0
+all corners,1724,57397,0.6809,4.5524,9.1839,0.0
 2 neighbours,122,169,0.6509,4.5323,5.9965,0.1262
 3 neighbours,320,1188,0.6305,3.9754,9.718,0.025
-4 neighbours,971,8544,0.8078,3.0675,8.1086,0.0148
+4 neighbours,976,8592,0.8068,3.0726,8.1287,0.018
 5 neighbours,156,1660,0.4729,7.0116,8.8914,0.2068
 6 neighbours,940,19575,0.6486,4.325,7.1581,0.11
 7 neighbours,80,1827,0.4625,7.7944,9.8381,0.1962

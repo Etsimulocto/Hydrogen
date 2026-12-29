@@ -1,6 +1,6 @@
 # Hydrogen — Element 001
 
-> **This branch also holds God's Palette**, a map of matter from a zero point out to 1,719 measured crystals, drawn by their bonding angles. Start at [cards/README.md](cards/README.md). The plan for the Julia app is in [cards/JULIA_PLAN.md](cards/JULIA_PLAN.md).
+> **This branch also holds God's Palette**, a map of matter from a zero point out to 1,724 measured crystals, drawn by their bonding angles. Start at [cards/README.md](cards/README.md). The plan for the Julia app is in [cards/JULIA_PLAN.md](cards/JULIA_PLAN.md).
 
 Experiment: how little source code is needed to numerically reproduce hydrogen's atomic properties? No orbital radius, energy levels, or spectral wavelengths are supplied to the numerical solver.
 

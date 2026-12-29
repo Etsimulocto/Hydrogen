@@ -77,23 +77,28 @@ def corners(row, parts, linkers=False, geo=None):
     if len(P) > 900: return None, "cell too large"
     P = np.array(P); allP = (P[None]+SHIFT[:, None]).reshape(-1, 3)@L; allE = np.array([E[i] for i in W]*27)
     head = [e for e in parts if e in PULL]; pull = PULL if head else {**PULL2}
-    res, reach, done = [], {}, set()
+    res, reach, done, hyd = [], {}, set(), None
     for i in keep:
         e = E[i]; d = np.linalg.norm(allP-(xyz[i] % 1)@L, axis=1)
         ok = np.array([(x in pull and pull[x] < pull.get(e, 99)) for x in allE]); metal = not any(x in pull for x in parts) or len(set(E)-{"H"}) == 1
         if metal: ok[:] = True
         elif not ok.any() or e in pull and pull is PULL and e in ("O", "F", "Cl", "Br", "I") : continue
         ok &= d > .3
-        lim = np.array([1.35*(RAD.get(e, 1.5)+RAD.get(x, 1.5)) for x in allE]); ok &= d < lim
+        ice = str(row.get("name", "")).startswith("Ice")      # frozen water: oxygens hold on to each other through the hydrogen between them
+        lim = np.full(len(allE), 3.1) if ice else np.array([1.35*(RAD.get(e, 1.5)+RAD.get(x, 1.5)) for x in allE]); ok &= d < lim
+        if ice and "H" in E:                             # where the hydrogens were seen, one must sit on the line between the two oxygens
+            if hyd is None: hyd = np.concatenate([(np.array([R@xyz[j]+s for R, s in ops]) % 1+t)@L for j in range(n) if E[j] == "H" for t in SHIFT])
+            hd = np.linalg.norm(hyd-(xyz[i] % 1)@L, axis=1)
+            for k in np.where(ok)[0]: ok[k] = (hd+np.linalg.norm(hyd-allP[k], axis=1)).min() < d[k]+.25
         if ok.sum() < 2: continue
-        near = d[ok].min(); ok &= d <= near*(1.12 if metal else 1.2); reach[i] = d[ok].max()+1e-6; bondto = set(allE[ok]) if not metal else set()
+        near = d[ok].min(); ok &= d <= near*(1.12 if metal and not ice else 1.2); reach[i] = d[ok].max()+1e-6; bondto = set(allE[ok]) if not metal else set()
         reach[i, 'to'] = bondto
         v = allP[ok]-(xyz[i] % 1)@L
         if len(v) < 2 or len(v) > 16: continue
         u = v/np.linalg.norm(v, axis=1)[:, None]; g = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]
         if g.min() < 38: continue                   # half-filled spots too close together to both be real
         res.append((e, sorted(set(map(str, allE[ok])), key=lambda x: (pull.get(x, 99), x)), len(v), g, near)); done.add(i)
-    if geo is not None: geo.update(allP=allP, allE=allE, site=np.array(W*27), reach=reach, home=[(i, E[i], (xyz[i] % 1)@L) for i in keep], cell_atoms=len(P))
+    if geo is not None: geo.update(allP=allP, allE=allE, site=np.array(W*27), hyd=hyd, reach=reach, home=[(i, E[i], (xyz[i] % 1)@L) for i in keep], cell_atoms=len(P))
     if linkers:
         S = np.array(W*27)
         for i in keep:
@@ -118,9 +123,11 @@ if __name__ == "__main__":
         DB = os.path.join(os.path.dirname(importlib.util.find_spec("larixite").origin), "amcsd_cif1.db")
     db = sqlite3.connect(DB); db.row_factory = sqlite3.Row
     rows = [dict(r) for r in db.execute("""select c.*, m.name, s.symmetry_xyz, s.hm_notation, p.journalname, p.volume, p.year, p.page_first from cif c join minerals m on m.id=c.mineral_id
-        join spacegroups s on s.id=c.spacegroup_id join publications p on p.id=c.publication_id where m.name != '<missing>'""")]
+        join spacegroups s on s.id=c.spacegroup_id join publications p on p.id=c.publication_id where m.name not in ('<missing>', 'Ice Ih', 'Ice Ih deuterated') and c.id != 17962""")]
     groups = defaultdict(list); why = defaultdict(int)
-    for r in rows: groups[r["name"]].append(r)
+    for r in rows:
+        if r["name"].startswith("Ice"): r["formula"] = "H2 O"
+        groups[r["name"]].append(r)
     def rank(r):
         t = r["pub_title"] or ""; h = HEAT.search(t); k = None
         if h: k = float(h[1])+(273 if h[2].upper() == "C" else 0)
@@ -138,7 +145,7 @@ if __name__ == "__main__":
             if not res: last = "no angles found"; continue
             break
         else: why[last] += 1; continue
-        cond = "room" if not any(rank(r)[:2]) else "high pressure" if rank(r)[0] else "not room temperature"
+        cond = "high pressure" if name.startswith("Ice ") else "room" if not any(rank(r)[:2]) else "high pressure" if rank(r)[0] else "not room temperature"
         merged = defaultdict(list)
         for e, nb, n, g, near in res: merged[e, "/".join(nb), n, family(n, g)].append((g, near))
         offs = []
