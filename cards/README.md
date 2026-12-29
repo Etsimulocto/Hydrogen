@@ -221,6 +221,10 @@ Five rules were fitted on the first 39 magnets. The one with the lowest leave-on
 - **All 65 magnets together** (not a prediction): bends under 125 degrees are opposite 81% of the time when both metals are half full (13 magnets, range 70 to 91) and 30% when both have 6 to 9 (23 magnets, 15 to 46). Bends of 125 and up: 92% (34 magnets, 85 to 98).
 - About 100 single entries of MAGNDATA have been used. Going much further should wait for their permission.
 
+## Tour (layered map)
+
+Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, live line, buttons, names to label. Each stop drives the real map. First-time visitors are asked if they want it; the Tour button replays it; a link ending in `#tour` starts it right away. Arrow keys and Escape work.
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.
