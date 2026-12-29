@@ -249,6 +249,23 @@ Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, li
 - The method shares charge too easily at long range, so negative partners show some bond too early and the first step of those roads is rough. Seven roads stop short of the farthest distances for the same reason.
 - `data/reaction_test.csv` has every reaction; `data/reaction_paths.json` has the roads, shown under Watch it move, "All 25 reactions at once".
 
+## Energy: downhill or uphill, and how high is the hump?
+
+`energy_test.py` checks two calculation methods against published numbers. Reactions, humps and pass marks were locked in `data/energy_test_locked.json` and committed (`acae0e3`) before any energy was calculated. The locked order was quick method first, stronger one only if it failed.
+
+| | Energy given off, 60 reactions (pass: direction right 90%, median error 20 kJ/mol) | Hump, 68 different ones in BH76 (pass: median error 20 kJ/mol) |
+|---|---|---|
+| Quick, GFN2-xTB | direction 56 of 60, error 42: **fail** | error 66: **fail** (always guessing the middle hump gives 31) |
+| Stronger, M06-2X | direction 60 of 60, error 11: **pass** | error 4.2: **pass** |
+
+- Answers: part 1 is measured (Active Thermochemical Tables 1.112, 0 K, through the `chemicals` package). Part 2 is high-level calculation, not direct measurement (BH76, github.com/grimme-lab/GMTKN55, branch v2).
+- Always saying "downhill" would get 38 of the 60.
+- M06-2X was tuned on data that overlaps BH76, so its hump score is flattering.
+- Biggest miss: trans-2-butene + peroxynitrous acid, 93 kJ/mol off. Cause not looked into.
+- Shapes and zero-point energy come from GFN2-xTB in part 1. In part 2 the published shapes were used, so finding the top of a hump ourselves is **not** tested.
+- Tested on H, C, N, O, F and Cl, with a little S and P in the humps. Not tested: boron, aluminum, silicon, or how much energy is given off by reactions of charged pieces, which most of the 25 roads have.
+- `data/energy_test.csv`, `data/hump_test.csv`: every reaction. `.energy_cache.json`: the finished energies and shapes, so the script scores in a second; delete it to calculate everything again (about 40 minutes).
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.

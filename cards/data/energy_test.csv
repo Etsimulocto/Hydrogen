@@ -1,0 +1,61 @@
+kind,reaction,published_kJ,quick_method_kJ,strong_method_kJ
+join,Carbon monoxide + Fluorine molecule -> Difluorophosgene,-489.8,-581.6,-524.6
+join,Acetylene + Hydrogen chloride -> Vinyl chloride,-107.3,-139.7,-118.6
+join,cis-2-Butene + Hydrogen molecule -> n-Butane,-112.5,-147.9,-109.4
+join,2-Propanol -> Propylene + Water,45.2,114.2,58.4
+join,1-Butyne + Hydrogen molecule -> 1-Butene,-158.0,-163.3,-155.4
+join,Ethane + Acetylene -> Isobutene,-157.3,-170.5,-162.5
+join,Isobutane -> 1-Butene + Hydrogen molecule,127.7,166.7,124.6
+join,Hydrogen molecule + Nitrosyl hydride -> Hydroxylamine,-143.0,-238.0,-154.5
+join,Methane + Allene -> cis-2-Butene,-117.1,-136.3,-114.1
+join,Ethylene + Hypochlorous acid -> 2-Chloroethanol,-237.3,-245.7,-251.6
+join,1-Butene -> Methane + Cyclopropene,205.2,200.6,192.5
+join,Ethane + Methylenimine -> Trimethylamine,-23.9,-125.2,-41.6
+join,Ethylene + Methylamine -> Trimethylamine,-50.7,-160.3,-65.1
+join,Acetyl chloride -> Chloroacetylene + Water,221.8,226.5,233.2
+join,Methane + Propyne -> cis-2-Butene,-112.4,-118.4,-114.9
+join,Hydrogen chloride + Ethynol -> Acetyl chloride,-235.4,-215.0,-232.8
+join,Methane + Acetylene -> Propylene,-126.9,-140.1,-136.1
+join,Acetylene + Hydrogen fluoride -> Vinyl fluoride,-90.9,-168.5,-111.6
+join,Carbon monoxide + Chlorine molecule -> Phosgene,-103.5,-244.0,-111.8
+join,Formaldehyde + Methanol -> Ethylene glycol,-74.6,-114.3,-80.8
+join,Vinyl fluoride + Water -> 2-Fluoroethanol,-33.5,-97.1,-48.0
+join,Water + Ethynol -> Methyl formate,-200.4,-224.1,-213.4
+join,Methyl formate -> Methanol + Carbon monoxide,40.9,238.5,52.5
+join,Acetyl chloride -> Methyl chloride + Carbon monoxide,44.1,227.7,47.1
+join,Oxirane + Hydrogen fluoride -> 2-Fluoroethanol,-94.3,-109.2,-98.3
+join,Isobutane -> Ethane + Ethylene,99.7,140.5,99.8
+join,Ethyl fluoride -> Ethylene + Hydrogen fluoride,46.1,153.0,63.9
+join,"Vinyl chloride + Hydrogen chloride -> 1,1-Dichloroethane",-52.3,-95.6,-65.4
+join,Formaldehyde + Ethane -> 2-Propanol,-75.2,-120.1,-79.1
+join,"Vinyl chloride + Hydrogen chloride -> 1,2-Dichloroethane",-55.7,-86.1,-67.7
+swap,Dimethylamine + Fluorine molecule -> Methylamine + Methylene fluoride,-455.3,-340.3,-480.3
+swap,2-Propanol + Nitrogen molecule -> Dimethylamine + Cyanic acid,242.5,-56.8,225.3
+swap,Dioxirane + cis-2-Butene -> 1-Butyne + Methyl hydroperoxide,40.7,56.0,36.7
+swap,Allene + Methanediol -> Propane + Carbon dioxide,-293.7,-340.6,-276.1
+swap,Ethynol + Ethynol -> Carbon dioxide + Cyclopropene,-290.0,-242.7,-284.7
+swap,Cyclopropane + Cyclopropane -> Propane + Propyne,-30.8,23.8,-3.5
+swap,Formaldehyde + Methyl formate -> Propyne + Dihydrogen trioxide,560.6,487.5,581.4
+swap,Acetone + Hydroxylamine -> Ethylene glycol + Methylenimine,-40.7,-29.1,-43.8
+swap,Ethanol + Ketene -> 1-Butyne + Hydrogen peroxide,311.8,290.7,333.3
+swap,Propyne + Methylene fluoride -> 1-Butyne + Fluorine molecule,429.5,352.2,463.2
+swap,Ethylene glycol + Allene -> Isobutene + Dioxirane,184.9,101.6,206.5
+swap,Ketene + Ammonia -> Methanol + Hydrogen isocyanide,85.8,123.6,80.0
+swap,Fluorodichloromethane + Hydrogen fluoride -> Methylene chloride + Fluorine molecule,463.9,325.6,477.2
+swap,Methanol + 2-Propanol -> n-Butane + Hydrogen peroxide,210.5,185.0,229.3
+swap,Chlorodifluoromethane + Hypochlorous acid -> Methylene chloride + Oxygen difluoride,489.7,415.9,508.7
+swap,Vinyl fluoride + Chlorotrifluoromethane -> Vinyl chloride + Tetrafluoromethane,-57.9,-44.8,-60.1
+swap,Dimethylamine + Hypochlorous acid -> 2-Chloroethanol + Ammonia,-220.8,-114.8,-217.3
+swap,Methyl formate + Allene -> Acetone + Ketene,-97.9,-88.1,-87.8
+swap,Formaldehyde + 2-Butyne -> Propylene + Ketene,-63.5,-68.8,-64.1
+swap,Dimethyl ether + Isobutene -> Ethanol + 1-Butene,-32.9,7.8,-21.8
+swap,Oxirane + Hypoflorous acid -> Vinyl fluoride + Hydrogen peroxide,-139.7,-52.5,-127.6
+swap,trans-2-Butene + Peroxynitrous acid -> Isobutene + Nitric acid,-124.2,-183.3,-217.4
+swap,Methylamine + Carbon dioxide -> Oxirane + Nitrosyl hydride,468.7,502.2,465.6
+swap,Fluorodichloromethane + Difluorodichloromethane -> Chloroform + Chlorotrifluoromethane,-33.7,-23.8,-31.6
+swap,"1,2-Dichloroethane + Difluorophosgene -> Oxirane + Difluorodichloromethane",190.5,126.2,186.0
+swap,Methylenimine + Methyl hydroperoxide -> Dimethyl ether + Nitrosyl hydride,-38.2,29.7,-43.0
+swap,Cyanic acid + Methanediol -> Glyoxal + Hydroxylamine,151.5,238.6,162.8
+swap,Ethyl chloride + Ammonia -> Methyl chloride + Methylamine,54.7,18.9,47.1
+swap,Dioxirane + trans-2-Butene -> Propane + Glyoxal,-307.6,-180.6,-311.4
+swap,Propylene + Nitric acid -> Ethylene glycol + Cyanic acid,-293.0,-264.7,-314.2
