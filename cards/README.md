@@ -202,6 +202,25 @@ Rules set before looking: oxides and fluorides with one kind of 3d metal (Cr to 
 - This is the known Goodenough-Kanamori rule, not a discovery. The bend alone cannot call the 90 degree cases: which metal, and how its electrons are arranged, matters.
 - **Data access:** the whole of MAGNDATA is only for approved academic accounts, so it was not bulk downloaded. Single entries are open; their files are not in this repo. Derived numbers: `data/magnet_bridges.csv`, `data/magnet_test.csv`, `data/magnets.json`.
 
+## Magnets, part two: add the electron count
+
+Each metal's charge comes from the recipe balancing to zero, checked against its bond lengths (bond valence, O'Keeffe and Brese 1991), so outer electrons = bare atom's minus charge. Known miss: Ag2NiO2 comes out as 8 and should be 7; left alone.
+
+Five rules were fitted on the first 39 magnets. The one with the lowest leave-one-out log loss was locked in `data/magnet_rule_locked.json` (commit 9e76155) before 40 fresh entries were opened. 24 of those were usable at the time. Pass mark: beat always "opposite" and the bend alone.
+
+| Rule | Fresh links right | 95% range |
+|---|---|---|
+| **Locked choice: bend + one number per electron count** | 73% | 58 to 87 |
+| Bend alone | 76% | 62 to 89 |
+| Always opposite | 69% | 53 to 83 |
+| Not chosen: bend + distance from half full | 90% | 81 to 97 |
+
+- **The locked rule failed.** It has eight numbers to learn from 38 magnets, which is too many.
+- **The 90% is a lead, not a result:** it was one of several rules looked at. It needs its own fresh sample.
+- After the test the reader was taught deuterium, which adds 2 magnets: 75, 77, 70 and 91%. Same conclusion.
+- **All 65 magnets together** (not a prediction): bends under 125 degrees are opposite 81% of the time when both metals are half full (13 magnets, range 70 to 91) and 30% when both have 6 to 9 (23 magnets, 15 to 46). Bends of 125 and up: 92% (34 magnets, 85 to 98).
+- About 100 single entries of MAGNDATA have been used. Going much further should wait for their permission.
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.

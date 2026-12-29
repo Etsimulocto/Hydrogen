@@ -27,7 +27,7 @@ def load(path):
     ml = column(b, "_atom_site_moment.label", "_atom_site_moment_label"); mv = np.array([[num(v) for v in column(b, "_atom_site_moment.crystalaxis_"+k, "_atom_site_moment_crystalaxis_"+k)] for k in "xyz"]).T; mom = dict(zip(ml, mv))
     E, P, M = [], [], []
     for l, t, x in zip(lab, typ, X):
-        e = "".join(ch for ch in t if ch.isalpha())[:2].capitalize(); e = e if e in RAD else e[:1]; m = mom.get(l, np.zeros(3))/ln; got = []
+        e = "".join(ch for ch in t if ch.isalpha())[:2].capitalize(); e = e if e in RAD else e[:1]; e = "H" if e == "D" else e; m = mom.get(l, np.zeros(3))/ln; got = []
         for R, s, h in G:
             y = (R@x+s) % 1
             if any(np.linalg.norm(((y-z+.5) % 1-.5)@L) < .1 for z in got): continue
