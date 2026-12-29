@@ -185,7 +185,22 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 
 ## Spin and magnetism
 
-`build_spin.py` writes `data/element_spin.csv` from the open `mendeleev` package: unpaired electrons, core spin, core magnetic strength, turning rate and polarizability. Shown on element sheets. Magnetic order in crystals would need MAGNDATA.
+`build_spin.py` writes `data/element_spin.csv` from the open `mendeleev` package: unpaired electrons, core spin, core magnetic strength, turning rate and polarizability. Shown on element sheets. Magnetic order in crystals is next.
+
+## Magnets: does the bend decide the spins?
+
+Rules set before looking: oxides and fluorides with one kind of 3d metal (Cr to Cu), 60 drawn at random from 407 formulas in MAGNDATA (Bilbao Crystallographic Server; Gallego et al. 2016, J. Appl. Cryst. 49, 1750), 20 of them held out. `mag_test.py` finds each metal - oxygen or fluorine - metal bridge with the map's bond rule and compares the two moments. LaMnO3 comes out as known (8 links the same way, 4 opposite, all near 154 degrees). 39 were usable (29 to learn on, 10 held out); in the others no ordered metals share an oxygen or fluorine, or the file was wave-like. Each magnet counts once.
+
+| Bend | Magnets | Opposite, of links not at a slant | 95% range |
+|---|---|---|---|
+| 125 to 180 | 22 | 95% | 88 to 100 |
+| 105 to 125 | 10 | 61% | 36 to 85 |
+| 80 to 105 | 21 | 44% | 29 to 60 |
+
+- **It sorts:** the chance that an opposite link has the wider bend is 0.83 (0.74 to 0.91); on held-out magnets 0.81 (0.61 to 0.92).
+- **It missed the mark set in advance:** a 118 degree cutoff learned on the first group got 72% of held-out links right; always saying "opposite" gets 87%. Balanced for that, 82% against 50%.
+- This is the known Goodenough-Kanamori rule, not a discovery. The bend alone cannot call the 90 degree cases: which metal, and how its electrons are arranged, matters.
+- **Data access:** the whole of MAGNDATA is only for approved academic accounts, so it was not bulk downloaded. Single entries are open; their files are not in this repo. Derived numbers: `data/magnet_bridges.csv`, `data/magnet_test.csv`, `data/magnets.json`.
 
 ## Room left
 

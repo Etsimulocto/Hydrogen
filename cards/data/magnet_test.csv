@@ -1,0 +1,4 @@
+bend,from,to,magnets,opposite_share,low,high,heldout_magnets,heldout_opposite
+about 90,80,105,21,0.436,0.29,0.6,5,0.724
+in between,105,125,10,0.614,0.36,0.85,3,0.817
+wide,125,181,22,0.949,0.88,1.0,6,0.99
