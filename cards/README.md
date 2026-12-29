@@ -160,7 +160,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **A-Z lists:** everyday things (grouped), minerals and crystals, molecules, elements, corners. Tested on desktop and phone sizes.
 - **Search:** names, symbols, formulas and the plain-word notes. If nothing matches, each unknown word is corrected to the closest word on the map (swapped letters, doubled letters and mixed-up vowels count less), then searched again.
 - **Heat & squeeze:** 36 heated and 42 squeezed crystals, one published series each, moved by one slider. Straight lines between measurements; where the space group changes, the jump is drawn halfway because the exact point was not measured. Twelve series are left out: the neighbor count changed without a symmetry change (our distance cut-off, or half-filled spots). 28 of the 78 turn less than 1 degree over their whole range. The "10 times bigger" switch changes only the view.
-- **Watch it move:** any one or two of 80 paths (36 heated, 42 squeezed, 2 calculated bonds). Two of the same kind share the real temperature or pressure; a dot waits, gray, where it was not measured. Dashed parts are changes of structure. "Degrees apart" is the angle between the two directions on the map.
+- **Watch it move:** any one or two of 103 paths (36 heated, 42 squeezed, 25 calculated bonds). Two of the same kind share the real temperature or pressure; a dot waits, gray, where it was not measured. Dashed parts are changes of structure. "Degrees apart" is the angle between the two directions on the map.
 - **Info sheets:** every dot. Elements: bulk, electrons, corners, lab angles, core, where it shows up. Corners: angle range, bond lengths, partners. Crystals: weight mix, corners with bond lengths, shape family, box, density, conditions, paper. Molecules: weight mix, angles, weakest bond, source. Missing values are listed as missing.
 - **Mixes** (`data/blends.csv`): things made of several molecules, such as petrichor. They have no angles of their own, so the dot sits at the average direction of its parts and links to each one. Add a line to add a mix.
 - **3D pieces:** crystals show 30 to 46 atoms or fewer, walked outward along bonds from one atom at its measured positions (no hydrogen). Corners show one real example. Famous molecules show the calculated shape. The 525 lab molecules have angles only, so no model.
@@ -237,6 +237,18 @@ Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, li
 - Following the commonest drawn way each time, 597 of 619 end as only electrons, protons, neutrinos and light, or their antiparticles.
 - The blank spot: with today's masses the ten step 1232, 1385, 1533; one more step gives 1684 and the Omega-minus is 1672.5.
 
+## Reactions: can the map tell a real one from a made-up one?
+
+**No.** `reaction_test.py` relaxes 25 textbook reactions (one new partner joins an atom) with GFN2-xTB and asks whether the real finish sits closer to its start than finishes swapped in from the same group (same element, same partner counts). Reactions, swaps and pass mark were locked in `data/reaction_test_locked.json` and committed (`51b2854`) before anything was calculated.
+
+- Locked result: p = 0.0435, "weak" by the locked rule (pass needed p < 0.01). The real finish was the closest one 6 times in 25; chance is 5.
+- It does not hold up: without carbonyl fluoride + fluoride p = 0.21, without trimethylaluminum + ammonia p = 0.18.
+- Average angle only: p = 0.25. Direction on the map: p = 0.0145, closest 5 of 25.
+- Seen afterwards, so a lead and not a test: the 25 roads fall into three, by partner count (2 to 3, 3 to 4, 4 to 5). The closest other road has the same partner count for 25 of 25 (about 11.5 by chance), the same element for 18. Much of this is automatic, since the partner count largely sets the angles.
+- One finish (methyltrifluorosilane + fluoride) needed a second starting guess to settle; the script tries fixed seeds in order.
+- The method shares charge too easily at long range, so negative partners show some bond too early and the first step of those roads is rough. Seven roads stop short of the farthest distances for the same reason.
+- `data/reaction_test.csv` has every reaction; `data/reaction_paths.json` has the roads, shown under Watch it move, "All 25 reactions at once".
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.
@@ -305,3 +317,4 @@ The map also has hand-placed parts that are not in these files yet: the large la
     python cards/bond_paths.py
     python cards/build_layers.py      (runs build_angles.py too)
     python cards/build_particles.py
+    python cards/reaction_test.py     (before build_layers.py)

@@ -113,6 +113,13 @@ for (n, k), h in zip(sorted(ser), HS):
     MV.append(dict(n=t, i=h[0], u=k, k="Measured", note=note, src=h[5], br=h[6], s=[[h[2][j], *h[3][3*j:3*j+3], code(p["B"][j]), h[4][j]] for j in range(len(h[2]))]))
 for p in PP:
     if p["u"] == "bond": MV.append(dict(n=p["n"], i=-1, u="bond", k=p["k"], note=p["note"], src=p["src"], br=[False]*(len(p["s"])-1), s=[x[:6] for x in p["s"]]))
+RG = {"carbon, 2 to 3 partners": ("c2", "A straight carbon bends flat as a new partner joins."), "carbon, 3 to 4 partners": ("c3", "A flat carbon lifts into a tent as a new partner joins."), "boron, 3 to 4 partners": ("b", "A flat boron lifts into a tent as a new partner joins."), "aluminum, 3 to 4 partners": ("al", "A flat aluminum lifts into a tent as a new partner joins."), "silicon, 4 to 5 partners": ("si", "Silicon makes room for a fifth partner.")}
+for m in MV:                             # the two roads that were here before the reactions test
+    if m["u"] == "bond": m["g"] = "c2" if "dioxide" in m["n"] else "b"
+for p in json.load(open(os.path.join(HERE, "data", "reaction_paths.json"), encoding="utf-8")):       # made with reaction_test.py
+    if p["name"] in ("Carbon dioxide + hydroxide", "Boron trifluoride + ammonia"): continue
+    ZP = [np.sqrt(curve(s["angles"], s["weights"])) for s in p["steps"]]; g, note = RG[p["group"]]
+    MV.append(dict(n=p["name"], i=-1, u="bond", k="Calculated", g=g, note=note, src="GFN2-xTB, this project", br=[False]*(len(ZP)-1), s=[[s["bond"], *rnd(aim(v)), code(v), f"Average corner angle: {s['old_angle']}°"] for s, v in zip(p["steps"], ZP)]))
 print("can be watched:", len(MV))
 # ---- the info sheets
 def system(h):
