@@ -1,0 +1,69 @@
+kind,reaction,published_kJ,quick_method_kJ,strong_method_kJ
+hump,h + n2o -> n2ohts,71.9,9.5,73.2
+hump,oh + n2 -> n2ohts,343.7,-104.3,341.0
+hump,h + hf -> hfhts,176.1,355.8,161.3
+hump,h + hcl -> hclhts,73.6,78.6,76.2
+hump,h + ch3f -> hfch3ts,127.6,226.5,128.4
+hump,hf + ch3 -> hfch3ts,238.1,223.5,223.4
+hump,h + f2 -> hf2ts,6.3,-28.9,10.0
+hump,hf + f -> hf2ts,438.5,310.1,450.6
+hump,ch3 + clf -> ch3fclts,28.9,-21.0,21.9
+hump,ch3f + cl -> ch3fclts,248.2,228.8,248.6
+hump,f- + ch3f -> fch3fts,-2.5,-33.3,3.8
+hump,fch3fcomp -> fch3fts,56.1,14.4,64.7
+hump,cl- + ch3cl -> clch3clts,10.5,10.9,12.0
+hump,clch3clcomp -> clch3clts,56.6,49.0,58.0
+hump,f- + ch3cl -> fch3clts,-51.5,-80.8,-53.2
+hump,cl- + ch3f -> fch3clts,82.8,72.0,96.2
+hump,fch3clcomp1 -> fch3clts,14.6,-15.6,16.6
+hump,fch3clcomp2 -> fch3clts,123.6,106.2,136.5
+hump,oh- + ch3f -> hoch3fts,-10.0,-83.6,-6.5
+hump,ch3oh + f- -> hoch3fts,74.3,76.8,78.5
+hump,hoch3fcomp2 -> hoch3fts,46.0,-37.1,53.1
+hump,hoch3fcomp1 -> hoch3fts,199.6,177.9,211.2
+hump,h + n2 -> hn2ts,59.9,-90.9,58.1
+hump,hn2 -> hn2ts,44.8,67.6,44.9
+hump,h + co -> hcots,13.4,-61.8,15.0
+hump,hco -> hcots,95.4,147.2,94.3
+hump,h + c2h4 -> c2h5ts,7.7,-30.3,11.9
+hump,c2h5_1 -> c2h5ts,175.2,154.8,181.4
+hump,ch3 + c2h4 -> c3h7ts,26.8,-28.0,25.3
+hump,c3h7 -> c3h7ts,138.1,142.4,143.8
+hump,hcn -> hcnts,201.4,305.1,192.6
+hump,hnc -> hcnts,137.7,222.2,138.6
+hump,h + hcl -> RKT01,25.5,-41.4,18.5
+hump,H2 + cl -> RKT01,33.5,6.6,29.2
+hump,oh + H2 -> RKT02,21.8,-94.8,21.6
+hump,H2O + h -> RKT02,90.4,45.5,87.3
+hump,ch3 + H2 -> RKT03,49.8,-39.8,49.8
+hump,CH4 + h -> RKT03,62.8,22.7,65.4
+hump,oh + CH4 -> RKT04,25.6,-86.9,23.0
+hump,H2O + ch3 -> RKT04,81.0,-9.1,73.1
+hump,h + H2 -> RKT06,40.6,-16.9,48.5
+hump,oh + NH3 -> RKT07,14.2,-94.4,11.1
+hump,H2O + NH2 -> RKT07,57.3,-31.5,49.8
+hump,hcl + ch3 -> RKT08,7.5,-81.5,0.2
+hump,cl + CH4 -> RKT08,28.5,29.0,26.5
+hump,oh + C2H6 -> RKT09,14.6,-102.1,12.0
+hump,H2O + C2H5_2 -> RKT09,85.4,4.9,78.9
+hump,f + H2 -> RKT10,6.7,-58.5,4.8
+hump,hf + h -> RKT10,141.4,-20.0,133.1
+hump,O + CH4 -> RKT11,60.2,-145.1,50.5
+hump,oh + ch3 -> RKT11,37.2,-18.1,26.3
+hump,h + PH3 -> RKT12,12.1,-62.7,15.2
+hump,H2 + PH2 -> RKT12,103.3,29.7,107.5
+hump,h + oh -> RKT14,44.6,25.9,40.7
+hump,H2 + O -> RKT14,54.0,-163.6,49.3
+hump,h + H2S -> RKT16,15.8,-55.5,18.7
+hump,H2 + HS -> RKT16,71.5,36.9,76.4
+hump,O + hcl -> RKT17,43.5,-191.0,30.6
+hump,oh + cl -> RKT17,41.4,46.5,32.6
+hump,NH2 + ch3 -> RKT18,37.2,-33.9,27.2
+hump,NH + CH4 -> RKT18,92.0,-18.5,87.3
+hump,NH2 + C2H5_2 -> RKT19,41.0,-18.7,32.8
+hump,NH + C2H6 -> RKT19,81.2,-32.4,76.0
+hump,C2H6 + NH2 -> RKT20,47.3,-48.1,42.5
+hump,C2H5_2 + NH3 -> RKT20,74.5,-4.0,70.7
+hump,NH2 + CH4 -> RKT21,58.2,-34.2,53.3
+hump,NH3 + ch3 -> RKT21,70.7,-19.2,64.7
+hump,C5H8 -> RKT22,166.1,122.8,163.9

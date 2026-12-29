@@ -1,0 +1,26 @@
+reaction,group,start_average_angle,finish_average_angle,finished_bond_order,gap_start_to_real_finish,gap_to_other_finishes_mean,real_finish_rank,out_of,p_without_this_one
+Carbon dioxide + hydroxide,"carbon, 2 to 3 partners",180.0,120.7,0.85,1.397,1.4,2,6,0.04
+Carbon disulfide + methoxide,"carbon, 2 to 3 partners",180.0,120.0,1.07,1.407,1.398,6,6,0.052
+Carbonyl sulfide + hydroxide,"carbon, 2 to 3 partners",180.0,120.0,0.99,1.404,1.399,4,6,0.049
+Isocyanic acid + hydroxide,"carbon, 2 to 3 partners",169.4,120.5,0.83,1.381,1.368,5,6,0.034
+Acetonitrile + hydroxide,"carbon, 2 to 3 partners",180.0,122.1,0.68,1.384,1.403,1,6,0.032
+Ketene + hydroxide,"carbon, 2 to 3 partners",169.5,120.5,0.88,1.362,1.357,3,6,0.044
+Formaldehyde + hydroxide,"carbon, 3 to 4 partners",120.1,109.6,0.82,0.492,0.51,2,6,0.045
+Acetone + cyanide,"carbon, 3 to 4 partners",120.0,108.5,0.94,0.518,0.499,5,6,0.056
+Acetaldehyde + cyanide,"carbon, 3 to 4 partners",120.1,108.5,0.96,0.507,0.494,4,6,0.053
+Benzaldehyde + cyanide,"carbon, 3 to 4 partners",120.1,108.5,0.94,0.502,0.497,3,6,0.05
+Carbonyl fluoride + fluoride,"carbon, 3 to 4 partners",120.0,110.0,0.78,0.388,0.489,1,6,0.205
+tert-Butyl cation + chloride,"carbon, 3 to 4 partners",112.5,109.5,0.9,0.51,0.464,6,6,0.031
+Boron trifluoride + ammonia,"boron, 3 to 4 partners",120.0,110.3,0.58,0.493,0.534,1,6,0.042
+Borane + ammonia,"boron, 3 to 4 partners",120.0,110.2,0.6,0.513,0.53,3,6,0.045
+Boron trichloride + trimethylamine,"boron, 3 to 4 partners",120.0,109.6,0.74,0.546,0.523,4,6,0.045
+Trimethylborane + ammonia,"boron, 3 to 4 partners",115.6,110.3,0.61,0.463,0.501,2,6,0.051
+Boric acid + hydroxide,"boron, 3 to 4 partners",120.0,109.5,0.83,0.54,0.51,5,6,0.045
+Boron trifluoride + fluoride,"boron, 3 to 4 partners",120.0,109.5,0.81,0.561,0.52,6,6,0.046
+Aluminum chloride + chloride,"aluminum, 3 to 4 partners",120.0,109.5,1.02,0.56,0.488,3,4,0.059
+Alane + trimethylamine,"aluminum, 3 to 4 partners",120.0,111.2,0.46,0.443,0.528,1,4,0.059
+Trimethylaluminum + ammonia,"aluminum, 3 to 4 partners",107.2,104.3,0.45,0.283,0.464,1,4,0.178
+Aluminum fluoride + fluoride,"aluminum, 3 to 4 partners",120.0,109.5,1.01,0.56,0.489,4,4,0.06
+Silicon tetrafluoride + fluoride,"silicon, 4 to 5 partners",109.5,107.8,0.92,0.698,0.702,2,3,0.041
+Methyltrifluorosilane + fluoride,"silicon, 4 to 5 partners",109.1,106.9,0.92,0.639,0.625,3,3,0.041
+Trimethylfluorosilane + fluoride,"silicon, 4 to 5 partners",109.1,107.0,0.92,0.657,0.664,1,3,0.043

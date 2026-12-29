@@ -1,0 +1,14 @@
+{
+"written": "2026-12-29, before any clump was looked for",
+"question": "Standing at the zero point and looking out, which clumps of crystals are there because nature builds that way, and which would show up in a sky of fair random crystals?",
+"real_sky": "The direction of every crystal that could be scrambled in all 20 batches, one star per recipe within 2 degrees (the same recipe twice in one spot is one star).",
+"scrambled_skies": "20 batches from fair_test.py: same box, symmetry, recipe and site types, free atom positions drawn at random. Same crystals, same one-star rule.",
+"count": "For a spot, the number of stars within 4 degrees.",
+"core": "A real star whose spot holds at least 8 stars, and more than that same spot holds in any of the 20 scrambled skies.",
+"constellation": "Cores within 4 degrees of each other join up. Members are all real stars within 4 degrees of a core. Kept if it has at least 8 recipes.",
+"luck_check": "Each scrambled sky takes a turn as the real one, judged against the other 19. The average number of constellations it gives is how many we would expect by luck.",
+"pass": "The real sky has at least 5 constellations, and at least 5 times as many as luck gives.",
+"fail": "Anything else. Then they are drawn as pretty pictures only, or not at all.",
+"set_by_symmetry": "Crystals with nothing to scramble (every atom pinned by symmetry) cannot be tested this way. Clumps of 8 or more of them are shown separately and labeled that way.",
+"visitors": "Molecules and left-out crystals inside a constellation can be shown with it, but do not count for it."
+}

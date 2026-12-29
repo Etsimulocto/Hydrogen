@@ -1,0 +1,825 @@
+{
+ "written": "2026-12-29, before any reaction energy or hump was calculated",
+ "question": "Can the quick method (GFN2-xTB) tell how much energy a reaction gives off or needs, and how high its hump is? If not, can a stronger one (M06-2X/def2-TZVP)?",
+ "part_1": "60 balanced gas reactions, picked by a seeded shuffle from every one that can be written with 103 measured molecules (up to 5 heavy atoms, H C N O F Cl): 30 joins (A + B = C) and 30 swaps (A + B = C + D), each molecule used at most 4 times, at least 20 kJ/mol in size, written left-to-right by coin toss so that guessing gets half right.",
+ "answers_1": "Measured: 0 K gas formation enthalpies from the Active Thermochemical Tables 1.112 (chemicals package).",
+ "part_2": "BH76, 76 reaction humps, duplicates counted once. Structures and reference values from github.com/grimme-lab/GMTKN55, branch v2, commit ccabc16c. The references are high-level calculations, not direct measurements.",
+ "method": "Shapes and zero-point energy: GFN2-xTB (lowest of up to 10 starting shapes) for part 1; the published shapes for part 2. Energies: GFN2-xTB, or M06-2X/def2-TZVP (def2-TZVPD in part 2, which has negative ions), density fitting.",
+ "order": "The quick method runs first on both parts. The stronger one runs only on a part the quick one fails. Same pass marks.",
+ "pass_1": "direction right for at least 90% of the 60, and median error at most 20 kJ/mol",
+ "pass_2": "median error at most 20 kJ/mol",
+ "left_out_if": "a calculation does not settle, or the shape changes its bonding while relaxing; counted and named",
+ "known_beforehand": "M06-2X was tuned on data that overlaps with BH76, so part 2 flatters it.",
+ "reactions": [
+  {
+   "kind": "join",
+   "left": [
+    "[C-]#[O+]",
+    "FF"
+   ],
+   "right": [
+    "O=C(F)F"
+   ],
+   "text": "Carbon monoxide + Fluorine molecule -> Difluorophosgene",
+   "measured_kJ": -489.8,
+   "error_bar_kJ": 0.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C#C",
+    "Cl"
+   ],
+   "right": [
+    "C=CCl"
+   ],
+   "text": "Acetylene + Hydrogen chloride -> Vinyl chloride",
+   "measured_kJ": -107.3,
+   "error_bar_kJ": 0.4
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C/C=C\\C",
+    "[HH]"
+   ],
+   "right": [
+    "CCCC"
+   ],
+   "text": "cis-2-Butene + Hydrogen molecule -> n-Butane",
+   "measured_kJ": -112.5,
+   "error_bar_kJ": 0.7
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC(C)O"
+   ],
+   "right": [
+    "C=CC",
+    "O"
+   ],
+   "text": "2-Propanol -> Propylene + Water",
+   "measured_kJ": 45.2,
+   "error_bar_kJ": 0.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C#CCC",
+    "[HH]"
+   ],
+   "right": [
+    "C=CCC"
+   ],
+   "text": "1-Butyne + Hydrogen molecule -> 1-Butene",
+   "measured_kJ": -158.0,
+   "error_bar_kJ": 1.0
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC",
+    "C#C"
+   ],
+   "right": [
+    "C=C(C)C"
+   ],
+   "text": "Ethane + Acetylene -> Isobutene",
+   "measured_kJ": -157.3,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC(C)C"
+   ],
+   "right": [
+    "C=CCC",
+    "[HH]"
+   ],
+   "text": "Isobutane -> 1-Butene + Hydrogen molecule",
+   "measured_kJ": 127.7,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "[HH]",
+    "N=O"
+   ],
+   "right": [
+    "NO"
+   ],
+   "text": "Hydrogen molecule + Nitrosyl hydride -> Hydroxylamine",
+   "measured_kJ": -143.0,
+   "error_bar_kJ": 0.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C",
+    "C=C=C"
+   ],
+   "right": [
+    "C/C=C\\C"
+   ],
+   "text": "Methane + Allene -> cis-2-Butene",
+   "measured_kJ": -117.1,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=C",
+    "OCl"
+   ],
+   "right": [
+    "OCCCl"
+   ],
+   "text": "Ethylene + Hypochlorous acid -> 2-Chloroethanol",
+   "measured_kJ": -237.3,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=CCC"
+   ],
+   "right": [
+    "C",
+    "C1=CC1"
+   ],
+   "text": "1-Butene -> Methane + Cyclopropene",
+   "measured_kJ": 205.2,
+   "error_bar_kJ": 0.8
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC",
+    "C=N"
+   ],
+   "right": [
+    "CN(C)C"
+   ],
+   "text": "Ethane + Methylenimine -> Trimethylamine",
+   "measured_kJ": -23.9,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=C",
+    "CN"
+   ],
+   "right": [
+    "CN(C)C"
+   ],
+   "text": "Ethylene + Methylamine -> Trimethylamine",
+   "measured_kJ": -50.7,
+   "error_bar_kJ": 0.8
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC(=O)Cl"
+   ],
+   "right": [
+    "C#CCl",
+    "O"
+   ],
+   "text": "Acetyl chloride -> Chloroacetylene + Water",
+   "measured_kJ": 221.8,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C",
+    "C#CC"
+   ],
+   "right": [
+    "C/C=C\\C"
+   ],
+   "text": "Methane + Propyne -> cis-2-Butene",
+   "measured_kJ": -112.4,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "Cl",
+    "C#CO"
+   ],
+   "right": [
+    "CC(=O)Cl"
+   ],
+   "text": "Hydrogen chloride + Ethynol -> Acetyl chloride",
+   "measured_kJ": -235.4,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C",
+    "C#C"
+   ],
+   "right": [
+    "C=CC"
+   ],
+   "text": "Methane + Acetylene -> Propylene",
+   "measured_kJ": -126.9,
+   "error_bar_kJ": 0.4
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C#C",
+    "F"
+   ],
+   "right": [
+    "C=CF"
+   ],
+   "text": "Acetylene + Hydrogen fluoride -> Vinyl fluoride",
+   "measured_kJ": -90.9,
+   "error_bar_kJ": 1.1
+  },
+  {
+   "kind": "join",
+   "left": [
+    "[C-]#[O+]",
+    "ClCl"
+   ],
+   "right": [
+    "O=C(Cl)Cl"
+   ],
+   "text": "Carbon monoxide + Chlorine molecule -> Phosgene",
+   "measured_kJ": -103.5,
+   "error_bar_kJ": 0.3
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=O",
+    "CO"
+   ],
+   "right": [
+    "OCCO"
+   ],
+   "text": "Formaldehyde + Methanol -> Ethylene glycol",
+   "measured_kJ": -74.6,
+   "error_bar_kJ": 0.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=CF",
+    "O"
+   ],
+   "right": [
+    "OCCF"
+   ],
+   "text": "Vinyl fluoride + Water -> 2-Fluoroethanol",
+   "measured_kJ": -33.5,
+   "error_bar_kJ": 1.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "O",
+    "C#CO"
+   ],
+   "right": [
+    "COC=O"
+   ],
+   "text": "Water + Ethynol -> Methyl formate",
+   "measured_kJ": -200.4,
+   "error_bar_kJ": 1.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "COC=O"
+   ],
+   "right": [
+    "CO",
+    "[C-]#[O+]"
+   ],
+   "text": "Methyl formate -> Methanol + Carbon monoxide",
+   "measured_kJ": 40.9,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC(=O)Cl"
+   ],
+   "right": [
+    "CCl",
+    "[C-]#[O+]"
+   ],
+   "text": "Acetyl chloride -> Methyl chloride + Carbon monoxide",
+   "measured_kJ": 44.1,
+   "error_bar_kJ": 0.4
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C1CO1",
+    "F"
+   ],
+   "right": [
+    "OCCF"
+   ],
+   "text": "Oxirane + Hydrogen fluoride -> 2-Fluoroethanol",
+   "measured_kJ": -94.3,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CC(C)C"
+   ],
+   "right": [
+    "CC",
+    "C=C"
+   ],
+   "text": "Isobutane -> Ethane + Ethylene",
+   "measured_kJ": 99.7,
+   "error_bar_kJ": 0.5
+  },
+  {
+   "kind": "join",
+   "left": [
+    "CCF"
+   ],
+   "right": [
+    "C=C",
+    "F"
+   ],
+   "text": "Ethyl fluoride -> Ethylene + Hydrogen fluoride",
+   "measured_kJ": 46.1,
+   "error_bar_kJ": 1.0
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=CCl",
+    "Cl"
+   ],
+   "right": [
+    "CC(Cl)Cl"
+   ],
+   "text": "Vinyl chloride + Hydrogen chloride -> 1,1-Dichloroethane",
+   "measured_kJ": -52.3,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=O",
+    "CC"
+   ],
+   "right": [
+    "CC(C)O"
+   ],
+   "text": "Formaldehyde + Ethane -> 2-Propanol",
+   "measured_kJ": -75.2,
+   "error_bar_kJ": 0.4
+  },
+  {
+   "kind": "join",
+   "left": [
+    "C=CCl",
+    "Cl"
+   ],
+   "right": [
+    "ClCCCl"
+   ],
+   "text": "Vinyl chloride + Hydrogen chloride -> 1,2-Dichloroethane",
+   "measured_kJ": -55.7,
+   "error_bar_kJ": 0.7
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CNC",
+    "FF"
+   ],
+   "right": [
+    "CN",
+    "FCF"
+   ],
+   "text": "Dimethylamine + Fluorine molecule -> Methylamine + Methylene fluoride",
+   "measured_kJ": -455.3,
+   "error_bar_kJ": 1.0
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CC(C)O",
+    "N#N"
+   ],
+   "right": [
+    "CNC",
+    "N#CO"
+   ],
+   "text": "2-Propanol + Nitrogen molecule -> Dimethylamine + Cyanic acid",
+   "measured_kJ": 242.5,
+   "error_bar_kJ": 1.3
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C1OO1",
+    "C/C=C\\C"
+   ],
+   "right": [
+    "C#CCC",
+    "COO"
+   ],
+   "text": "Dioxirane + cis-2-Butene -> 1-Butyne + Methyl hydroperoxide",
+   "measured_kJ": 40.7,
+   "error_bar_kJ": 1.8
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=C=C",
+    "OCO"
+   ],
+   "right": [
+    "CCC",
+    "O=C=O"
+   ],
+   "text": "Allene + Methanediol -> Propane + Carbon dioxide",
+   "measured_kJ": -293.7,
+   "error_bar_kJ": 1.1
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C#CO",
+    "C#CO"
+   ],
+   "right": [
+    "O=C=O",
+    "C1=CC1"
+   ],
+   "text": "Ethynol + Ethynol -> Carbon dioxide + Cyclopropene",
+   "measured_kJ": -290.0,
+   "error_bar_kJ": 2.1
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C1CC1",
+    "C1CC1"
+   ],
+   "right": [
+    "CCC",
+    "C#CC"
+   ],
+   "text": "Cyclopropane + Cyclopropane -> Propane + Propyne",
+   "measured_kJ": -30.8,
+   "error_bar_kJ": 0.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=O",
+    "COC=O"
+   ],
+   "right": [
+    "C#CC",
+    "OOO"
+   ],
+   "text": "Formaldehyde + Methyl formate -> Propyne + Dihydrogen trioxide",
+   "measured_kJ": 560.6,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CC(C)=O",
+    "NO"
+   ],
+   "right": [
+    "OCCO",
+    "C=N"
+   ],
+   "text": "Acetone + Hydroxylamine -> Ethylene glycol + Methylenimine",
+   "measured_kJ": -40.7,
+   "error_bar_kJ": 1.3
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CCO",
+    "C=C=O"
+   ],
+   "right": [
+    "C#CCC",
+    "OO"
+   ],
+   "text": "Ethanol + Ketene -> 1-Butyne + Hydrogen peroxide",
+   "measured_kJ": 311.8,
+   "error_bar_kJ": 0.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C#CC",
+    "FCF"
+   ],
+   "right": [
+    "C#CCC",
+    "FF"
+   ],
+   "text": "Propyne + Methylene fluoride -> 1-Butyne + Fluorine molecule",
+   "measured_kJ": 429.5,
+   "error_bar_kJ": 1.0
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "OCCO",
+    "C=C=C"
+   ],
+   "right": [
+    "C=C(C)C",
+    "C1OO1"
+   ],
+   "text": "Ethylene glycol + Allene -> Isobutene + Dioxirane",
+   "measured_kJ": 184.9,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=C=O",
+    "N"
+   ],
+   "right": [
+    "CO",
+    "[C-]#[NH+]"
+   ],
+   "text": "Ketene + Ammonia -> Methanol + Hydrogen isocyanide",
+   "measured_kJ": 85.8,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "FC(Cl)Cl",
+    "F"
+   ],
+   "right": [
+    "ClCCl",
+    "FF"
+   ],
+   "text": "Fluorodichloromethane + Hydrogen fluoride -> Methylene chloride + Fluorine molecule",
+   "measured_kJ": 463.9,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CO",
+    "CC(C)O"
+   ],
+   "right": [
+    "CCCC",
+    "OO"
+   ],
+   "text": "Methanol + 2-Propanol -> n-Butane + Hydrogen peroxide",
+   "measured_kJ": 210.5,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "FC(F)Cl",
+    "OCl"
+   ],
+   "right": [
+    "ClCCl",
+    "FOF"
+   ],
+   "text": "Chlorodifluoromethane + Hypochlorous acid -> Methylene chloride + Oxygen difluoride",
+   "measured_kJ": 489.7,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=CF",
+    "FC(F)(F)Cl"
+   ],
+   "right": [
+    "C=CCl",
+    "FC(F)(F)F"
+   ],
+   "text": "Vinyl fluoride + Chlorotrifluoromethane -> Vinyl chloride + Tetrafluoromethane",
+   "measured_kJ": -57.9,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CNC",
+    "OCl"
+   ],
+   "right": [
+    "OCCCl",
+    "N"
+   ],
+   "text": "Dimethylamine + Hypochlorous acid -> 2-Chloroethanol + Ammonia",
+   "measured_kJ": -220.8,
+   "error_bar_kJ": 0.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "COC=O",
+    "C=C=C"
+   ],
+   "right": [
+    "CC(C)=O",
+    "C=C=O"
+   ],
+   "text": "Methyl formate + Allene -> Acetone + Ketene",
+   "measured_kJ": -97.9,
+   "error_bar_kJ": 0.8
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=O",
+    "CC#CC"
+   ],
+   "right": [
+    "C=CC",
+    "C=C=O"
+   ],
+   "text": "Formaldehyde + 2-Butyne -> Propylene + Ketene",
+   "measured_kJ": -63.5,
+   "error_bar_kJ": 0.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "COC",
+    "C=C(C)C"
+   ],
+   "right": [
+    "CCO",
+    "C=CCC"
+   ],
+   "text": "Dimethyl ether + Isobutene -> Ethanol + 1-Butene",
+   "measured_kJ": -32.9,
+   "error_bar_kJ": 0.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C1CO1",
+    "OF"
+   ],
+   "right": [
+    "C=CF",
+    "OO"
+   ],
+   "text": "Oxirane + Hypoflorous acid -> Vinyl fluoride + Hydrogen peroxide",
+   "measured_kJ": -139.7,
+   "error_bar_kJ": 1.2
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C/C=C/C",
+    "O=NOO"
+   ],
+   "right": [
+    "C=C(C)C",
+    "O=[N+]([O-])O"
+   ],
+   "text": "trans-2-Butene + Peroxynitrous acid -> Isobutene + Nitric acid",
+   "measured_kJ": -124.2,
+   "error_bar_kJ": 0.8
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CN",
+    "O=C=O"
+   ],
+   "right": [
+    "C1CO1",
+    "N=O"
+   ],
+   "text": "Methylamine + Carbon dioxide -> Oxirane + Nitrosyl hydride",
+   "measured_kJ": 468.7,
+   "error_bar_kJ": 0.7
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "FC(Cl)Cl",
+    "FC(F)(Cl)Cl"
+   ],
+   "right": [
+    "ClC(Cl)Cl",
+    "FC(F)(F)Cl"
+   ],
+   "text": "Fluorodichloromethane + Difluorodichloromethane -> Chloroform + Chlorotrifluoromethane",
+   "measured_kJ": -33.7,
+   "error_bar_kJ": 1.9
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "ClCCCl",
+    "O=C(F)F"
+   ],
+   "right": [
+    "C1CO1",
+    "FC(F)(Cl)Cl"
+   ],
+   "text": "1,2-Dichloroethane + Difluorophosgene -> Oxirane + Difluorodichloromethane",
+   "measured_kJ": 190.5,
+   "error_bar_kJ": 1.3
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=N",
+    "COO"
+   ],
+   "right": [
+    "COC",
+    "N=O"
+   ],
+   "text": "Methylenimine + Methyl hydroperoxide -> Dimethyl ether + Nitrosyl hydride",
+   "measured_kJ": -38.2,
+   "error_bar_kJ": 1.4
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "N#CO",
+    "OCO"
+   ],
+   "right": [
+    "O=CC=O",
+    "NO"
+   ],
+   "text": "Cyanic acid + Methanediol -> Glyoxal + Hydroxylamine",
+   "measured_kJ": 151.5,
+   "error_bar_kJ": 1.6
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "CCCl",
+    "N"
+   ],
+   "right": [
+    "CCl",
+    "CN"
+   ],
+   "text": "Ethyl chloride + Ammonia -> Methyl chloride + Methylamine",
+   "measured_kJ": 54.7,
+   "error_bar_kJ": 0.6
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C1OO1",
+    "C/C=C/C"
+   ],
+   "right": [
+    "CCC",
+    "O=CC=O"
+   ],
+   "text": "Dioxirane + trans-2-Butene -> Propane + Glyoxal",
+   "measured_kJ": -307.6,
+   "error_bar_kJ": 1.5
+  },
+  {
+   "kind": "swap",
+   "left": [
+    "C=CC",
+    "O=[N+]([O-])O"
+   ],
+   "right": [
+    "OCCO",
+    "N#CO"
+   ],
+   "text": "Propylene + Nitric acid -> Ethylene glycol + Cyanic acid",
+   "measured_kJ": -293.0,
+   "error_bar_kJ": 1.2
+  }
+ ]
+}

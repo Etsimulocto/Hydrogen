@@ -1,0 +1,325 @@
+constellation,kind,card_id,name
+The Spinels,tested,C-1000,Violarite
+The Spinels,tested,C-10334,Tyrrellite
+The Spinels,tested,C-10983,Iwakiite
+The Spinels,tested,C-12015,Hetaerolite
+The Spinels,tested,C-12049,Polydymite
+The Spinels,tested,C-12158,Siegenite
+The Spinels,tested,C-12908,Kalininite
+The Spinels,tested,C-12911,Manganochromite
+The Spinels,tested,C-12947,Franklinite
+The Spinels,tested,C-12951,Nichromite
+The Spinels,tested,C-13181,Carrollite
+The Spinels,tested,C-13422,Cuprokalininite
+The Spinels,tested,C-13430,Daubreelite
+The Spinels,tested,C-13431,Cuprorhodsite
+The Spinels,tested,C-14173,Cuproiridsite
+The Spinels,tested,C-14610,Freibergite
+The Spinels,tested,C-15305,Cochromite
+The Spinels,tested,C-15406,Erniggliite
+The Spinels,tested,C-15751,Linnaeite
+The Spinels,tested,C-15766,Cadmoindite
+The Spinels,tested,C-15769,Indite
+The Spinels,tested,C-15774,Coulsonite
+The Spinels,tested,C-15787,Magnesiocoulsonite
+The Spinels,tested,C-15897,Florensovite
+The Spinels,tested,C-1746,Qandilite
+The Spinels,tested,C-19145,Vuorelainenite
+The Spinels,tested,C-19259,Gahnite
+The Spinels,tested,C-2024,Hausmannite
+The Spinels,tested,C-2031,Hercynite
+The Spinels,tested,C-2823,Spinel
+The Spinels,tested,C-3675,Magnesioferrite
+The Spinels,tested,C-3801,Zincochromite
+The Spinels,tested,C-6568,Ulvospinel
+The Spinels,tested,C-8903,Magnesiochromite
+The Spinels,tested,C-9195,Cuprospinel
+The Spinels,tested,C-9688,Rhodostannite
+The Zircons,tested,C-10488,Morelandite
+The Zircons,tested,C-11265,Plutonium-alpha
+The Zircons,tested,C-11931,Balyakinite
+The Zircons,tested,C-11990,Behierite
+The Zircons,tested,C-12042,Brandtite
+The Zircons,tested,C-12355,Pyromorphite
+The Zircons,tested,C-13801,Wakefieldite-(Ce)
+The Zircons,tested,C-13802,Wakefieldite-(Y)
+The Zircons,tested,C-14110,Vanadinite
+The Zircons,tested,C-14585,Stephanite
+The Zircons,tested,C-14733,Caracolite
+The Zircons,tested,C-14769,Dreyerite
+The Zircons,tested,C-15318,Stetindite-(Ce)
+The Zircons,tested,C-16797,Xenotime (Tb)
+The Zircons,tested,C-1706,Xenotime-(Y)
+The Zircons,tested,C-1712,Xenotime-(Yb)
+The Zircons,tested,C-17660,Chromatite
+The Zircons,tested,C-17982,Leucite high
+The Zircons,tested,C-19769,Zavaliaite
+The Zircons,tested,C-2010,Pretulite
+The Zircons,tested,C-262,Naumannite
+The Zircons,tested,C-2643,Zircon
+The Zircons,tested,C-5221,Magnolite
+The Zircons,tested,C-5264,Mimetite
+The Zircons,tested,C-6854,Schiavinatoite
+The Zircons,tested,C-7272,Wakefieldite-(La)
+The Zircons,tested,C-871,Hafnon
+The Zircons,tested,C-9158,Kalicinite
+The Zircons,tested,C-9316,Formanite-(Y)
+The Zircons,tested,C-9344,Natrosilite
+The Zircons,tested,C-9633,Thorite
+The Stacked Sheets,tested,C-10212,Spertiniite
+The Stacked Sheets,tested,C-10654,Koenenite
+The Stacked Sheets,tested,C-10874,Calaverite
+The Stacked Sheets,tested,C-1136,Titanomaghemite
+The Stacked Sheets,tested,C-11783,Amakinite
+The Stacked Sheets,tested,C-11785,Shuangfengite
+The Stacked Sheets,tested,C-11790,Pyrochroite
+The Stacked Sheets,tested,C-11792,Melonite
+The Stacked Sheets,tested,C-11794,Merenskyite
+The Stacked Sheets,tested,C-11795,Moncheite
+The Stacked Sheets,tested,C-11796,Sudovikovite
+The Stacked Sheets,tested,C-11973,Vesignieite
+The Stacked Sheets,tested,C-12113,Uranmicrolite
+The Stacked Sheets,tested,C-12114,Oxystannomicrolite
+The Stacked Sheets,tested,C-12246,Microlite
+The Stacked Sheets,tested,C-12250,Bindheimite
+The Stacked Sheets,tested,C-12857,Molysite
+The Stacked Sheets,tested,C-13343,Grimaldiite
+The Stacked Sheets,tested,C-13665,Betafite
+The Stacked Sheets,tested,C-13997,Bohmite
+The Stacked Sheets,tested,C-14459,Heterogenite
+The Stacked Sheets,tested,C-14731,Brucite
+The Stacked Sheets,tested,C-1641,Lithiophorite
+The Stacked Sheets,tested,C-17978,Gibbsite
+The Stacked Sheets,tested,C-17987,Krennerite
+The Stacked Sheets,tested,C-18022,Pyrochlore
+The Stacked Sheets,tested,C-18023,Theophrastite
+The Stacked Sheets,tested,C-19201,Khaidarkanite
+The Stacked Sheets,tested,C-19970,Oxyplumboromeite
+The Stacked Sheets,tested,C-4947,Birnessite
+The Stacked Sheets,tested,C-9874,Portlandite
+The Four Arms,tested,C-10484,Lautite
+The Four Arms,tested,C-11107,Luzonite
+The Four Arms,tested,C-11108,Enargite
+The Four Arms,tested,C-115,Wurtzite-6H
+The Four Arms,tested,C-11537,Iodargyrite
+The Four Arms,tested,C-11549,Rambergite
+The Four Arms,tested,C-12155,Barberiite
+The Four Arms,tested,C-13004,Gallite
+The Four Arms,tested,C-13005,Roquesite
+The Four Arms,tested,C-13950,Kuramite
+The Four Arms,tested,C-14274,Briartite
+The Four Arms,tested,C-15173,Bromellite
+The Four Arms,tested,C-15176,Zincite
+The Four Arms,tested,C-15177,Greenockite
+The Four Arms,tested,C-15178,Cadmoselite
+The Four Arms,tested,C-17954,Moissanite 6H
+The Four Arms,tested,C-18218,Lonsdaleite
+The Four Arms,tested,C-18366,Ice
+The Four Arms,tested,C-18622,Chalcopyrite
+The Four Arms,tested,C-19081,Buseckite
+The Four Arms,tested,C-19767,Pirquitasite
+The Four Arms,tested,C-5153,Cernyite
+The Four Arms,tested,C-5838,Stannite
+The Four Arms,tested,C-5843,Kesterite
+The Four Arms,tested,C-6082,Lenaite
+The Four Arms,tested,C-6150,Pauflerite
+The Four Arms,tested,C-9308,Adamantane
+The Four Arms,tested,C-9468,Famatinite
+The Four Arms,tested,C-9493,Biphosphammite
+The Garnets,tested,C-1255,Hibschite
+The Garnets,tested,C-14052,Kerimasite
+The Garnets,tested,C-14623,Yafsoanite
+The Garnets,tested,C-1469,Almandine
+The Garnets,tested,C-14813,Palenzonaite
+The Garnets,tested,C-14899,Schaferite
+The Garnets,tested,C-15619,Chvilevaite
+The Garnets,tested,C-1570,Grossular
+The Garnets,tested,C-17,Plazolite
+The Garnets,tested,C-17639,Berzeliite
+The Garnets,tested,C-1771,Garnet
+The Garnets,tested,C-18453,Goldmanite
+The Garnets,tested,C-18540,Pyrope
+The Garnets,tested,C-19615,Manganberzeliite
+The Garnets,tested,C-220,Cryolithionite
+The Garnets,tested,C-3565,Ramsdellite
+The Garnets,tested,C-4182,Andradite
+The Garnets,tested,C-4189,Eringaite
+The Garnets,tested,C-4999,Knorringite
+The Garnets,tested,C-5051,Bitikleite
+The Garnets,tested,C-775,Kimzeyite
+The Garnets,tested,C-8167,Blythite
+The Garnets,tested,C-8734,Uvarovite
+The Garnets,tested,C-9927,Spessartine
+The Jades,tested,C-10011,Massicot
+The Jades,tested,C-10035,Namansilite
+The Jades,tested,C-1054,Omphacite
+The Jades,tested,C-1063,Esseneite
+The Jades,tested,C-14124,Davisite
+The Jades,tested,C-15581,Reinhardbraunsite
+The Jades,tested,C-156,Johannsenite
+The Jades,tested,C-2101,Titanite
+The Jades,tested,C-292,Natrophilite
+The Jades,tested,C-310,Fassaite
+The Jades,tested,C-359,Kosmochlor
+The Jades,tested,C-406,Kushiroite
+The Jades,tested,C-4193,Hedenbergite
+The Jades,tested,C-4445,Jadeite
+The Jades,tested,C-6154,Vavrinite
+The Jades,tested,C-6718,Diopside
+The Jades,tested,C-9003,Petedunnite
+The Jades,tested,C-9007656,Trona
+The Jades,tested,C-9492,Jervisite
+The Coin Metals,pinned by symmetry,C-10552,Maldonite
+The Coin Metals,pinned by symmetry,C-11134,Actinium
+The Coin Metals,pinned by symmetry,C-11136,Aluminum
+The Coin Metals,pinned by symmetry,C-11138,Americium
+The Coin Metals,pinned by symmetry,C-11141,Calcium
+The Coin Metals,pinned by symmetry,C-11142,Cerium
+The Coin Metals,pinned by symmetry,C-11143,Cobalt
+The Coin Metals,pinned by symmetry,C-11146,Iron
+The Coin Metals,pinned by symmetry,C-11147,Iridium
+The Coin Metals,pinned by symmetry,C-11149,Lanthanum
+The Coin Metals,pinned by symmetry,C-11150,Lithium
+The Coin Metals,pinned by symmetry,C-11151,Molybdenum
+The Coin Metals,pinned by symmetry,C-11154,Lead
+The Coin Metals,pinned by symmetry,C-11156,Praseodymium
+The Coin Metals,pinned by symmetry,C-11157,Platinum
+The Coin Metals,pinned by symmetry,C-11158,Plutonium
+The Coin Metals,pinned by symmetry,C-11159,Rhodium
+The Coin Metals,pinned by symmetry,C-11161,Strontium
+The Coin Metals,pinned by symmetry,C-11162,Thorium
+The Coin Metals,pinned by symmetry,C-11164,Ytterbium
+The Coin Metals,pinned by symmetry,C-11268,Manganese-gamma
+The Coin Metals,pinned by symmetry,C-11894,Auricupride
+The Coin Metals,pinned by symmetry,C-11977,Chengdeite
+The Coin Metals,pinned by symmetry,C-11979,Yixunite
+The Coin Metals,pinned by symmetry,C-13087,Copper
+The Coin Metals,pinned by symmetry,C-13097,Nickel
+The Coin Metals,pinned by symmetry,C-13108,Gold
+The Coin Metals,pinned by symmetry,C-13118,Silver
+The Coin Metals,pinned by symmetry,C-13140,Cesium
+The Coin Metals,pinned by symmetry,C-14123,Eugenite
+The Coin Metals,pinned by symmetry,C-14125,Indium
+The Coin Metals,pinned by symmetry,C-14137,Yttrium
+The Coin Metals,pinned by symmetry,C-14146,Palladium
+The Coin Metals,pinned by symmetry,C-14383,IMA2009-083
+The Coin Metals,pinned by symmetry,C-14474,Awaruite
+The Coin Metals,pinned by symmetry,C-16738,Osmiridium
+The Coin Metals,pinned by symmetry,C-20481,Kitagohaite
+The Coin Metals,pinned by symmetry,C-5108,Isoferroplatinum
+The Coin Metals,pinned by symmetry,C-5110,Rustenburgite
+The Coin Metals,pinned by symmetry,C-5183,Atokite
+The Coin Metals,pinned by symmetry,C-5244,Tulameenite
+The Coin Metals,pinned by symmetry,C-5245,Ferronickelplatinum
+The Coin Metals,pinned by symmetry,C-5246,Potarite
+The Coin Metals,pinned by symmetry,C-5247,Tetraferroplatinum
+The Coin Metals,pinned by symmetry,C-5248,Tetraauricupride
+The Coin Metals,pinned by symmetry,C-5253,Bogdanovite
+The Coin Metals,pinned by symmetry,C-787,Tetrataenite
+The Salts,pinned by symmetry,C-10041,Altaite
+The Salts,pinned by symmetry,C-10046,Galena
+The Salts,pinned by symmetry,C-10048,Clausthalite
+The Salts,pinned by symmetry,C-11274,Bromargyrite
+The Salts,pinned by symmetry,C-11275,Chlorargyrite
+The Salts,pinned by symmetry,C-11284,Oldhamite
+The Salts,pinned by symmetry,C-11287,Monteponite
+The Salts,pinned by symmetry,C-11330,Carobbiite
+The Salts,pinned by symmetry,C-11345,Griceite
+The Salts,pinned by symmetry,C-11350,Niningerite
+The Salts,pinned by symmetry,C-11353,Alabandite
+The Salts,pinned by symmetry,C-11357,Villiaumite
+The Salts,pinned by symmetry,C-11360,Niobocarbide
+The Salts,pinned by symmetry,C-11371,Bunsenite
+The Salts,pinned by symmetry,C-11409,Tantalcarbide
+The Salts,pinned by symmetry,C-11426,Osbornite
+The Salts,pinned by symmetry,C-11949,Khamrabaevite
+The Salts,pinned by symmetry,C-13080,Antimony
+The Salts,pinned by symmetry,C-1345,Stibarsen
+The Salts,pinned by symmetry,C-13893,Wustite
+The Salts,pinned by symmetry,C-15626,Stistaite
+The Salts,pinned by symmetry,C-18021,Sylvine
+The Salts,pinned by symmetry,C-18370,Crerarite
+The Salts,pinned by symmetry,C-19174,Carlsbergite
+The Salts,pinned by symmetry,C-4274,Keilite
+The Salts,pinned by symmetry,C-7528,Manganosite
+The Salts,pinned by symmetry,C-8276,Lime
+The Salts,pinned by symmetry,C-8643,Periclase
+The Salts,pinned by symmetry,C-9219,Schapbachite
+The Salts,pinned by symmetry,C-9223,Cuboargyrite
+The Salts,pinned by symmetry,C-9295,Halite
+The Light Metals,pinned by symmetry,C-11166,Calcium-beta
+The Light Metals,pinned by symmetry,C-11167,Cadmium
+The Light Metals,pinned by symmetry,C-11172,Dysprosium
+The Light Metals,pinned by symmetry,C-11174,Erbium
+The Light Metals,pinned by symmetry,C-11176,Gadolinium
+The Light Metals,pinned by symmetry,C-11178,Hafnium
+The Light Metals,pinned by symmetry,C-11179,Holmium
+The Light Metals,pinned by symmetry,C-11182,Lutetium
+The Light Metals,pinned by symmetry,C-11183,Magnesium
+The Light Metals,pinned by symmetry,C-11185,Neodymium
+The Light Metals,pinned by symmetry,C-11190,Rhenium
+The Light Metals,pinned by symmetry,C-11194,Terbium
+The Light Metals,pinned by symmetry,C-11198,Thulium
+The Light Metals,pinned by symmetry,C-11200,Zinc
+The Light Metals,pinned by symmetry,C-11201,Zirconium
+The Light Metals,pinned by symmetry,C-12144,Garutiite
+The Light Metals,pinned by symmetry,C-14132,Weishanite
+The Light Metals,pinned by symmetry,C-15237,Scandium
+The Light Metals,pinned by symmetry,C-20235,Hexaferrum
+The Light Metals,pinned by symmetry,C-20237,Ruthenium
+The Light Metals,pinned by symmetry,C-20238,Osmium
+The Light Metals,pinned by symmetry,C-20263,Titanium
+The Light Metals,pinned by symmetry,C-20596,Beryllium
+The Light Metals,pinned by symmetry,C-20616,Thallium
+The Irons,pinned by symmetry,C-11207,Barium
+The Irons,pinned by symmetry,C-11208,Calcium-gamma
+The Irons,pinned by symmetry,C-11213,Europium
+The Irons,pinned by symmetry,C-11214,Iron-alpha
+The Irons,pinned by symmetry,C-11217,Potassium
+The Irons,pinned by symmetry,C-11223,Sodium
+The Irons,pinned by symmetry,C-11224,Niobium
+The Irons,pinned by symmetry,C-11225,Neptunium-gamma
+The Irons,pinned by symmetry,C-11226,Plutonium-epsilon
+The Irons,pinned by symmetry,C-11230,Tantalum
+The Irons,pinned by symmetry,C-11232,Titanium-beta
+The Irons,pinned by symmetry,C-11234,Uranium-gamma
+The Irons,pinned by symmetry,C-11235,Vanadium
+The Irons,pinned by symmetry,C-11269,Manganese-delta
+The Irons,pinned by symmetry,C-11491,Skaergaardite
+The Irons,pinned by symmetry,C-12170,Rubidium
+The Irons,pinned by symmetry,C-12650,Sylvite
+The Irons,pinned by symmetry,C-18090,Lafossaite
+The Irons,pinned by symmetry,C-19759,Hapkeite
+The Irons,pinned by symmetry,C-20218,Steinhardtite
+The Irons,pinned by symmetry,C-5254,Wairauite
+The Irons,pinned by symmetry,C-8068,Tungsten
+The Diamonds,pinned by symmetry,C-110,Sphalerite
+The Diamonds,pinned by symmetry,C-11246,Tin-alpha
+The Diamonds,pinned by symmetry,C-11512,Qingsongite
+The Diamonds,pinned by symmetry,C-11517,Hawleyite
+The Diamonds,pinned by symmetry,C-11520,Nantokite
+The Diamonds,pinned by symmetry,C-11526,Metacinnabar
+The Diamonds,pinned by symmetry,C-11527,Tiemannite
+The Diamonds,pinned by symmetry,C-11528,Coloradoite
+The Diamonds,pinned by symmetry,C-11532,Browneite
+The Diamonds,pinned by symmetry,C-11535,Stilleite
+The Diamonds,pinned by symmetry,C-12842,Diamond
+The Diamonds,pinned by symmetry,C-12843,Silicon
+The Diamonds,pinned by symmetry,C-12844,Germanium
+The Diamonds,pinned by symmetry,C-15224,Miersite
+The Diamonds,pinned by symmetry,C-17910,Moissanite 3C
+The Diamonds,pinned by symmetry,C-18369,Ice VII
+The Diamonds,pinned by symmetry,C-20262,Ishiharaite
+The Diamonds,pinned by symmetry,C-5529,Marshite
+The Fluorites,pinned by symmetry,C-18634,Fluorocronite
+The Fluorites,pinned by symmetry,C-19231,Tazheranite
+The Fluorites,pinned by symmetry,C-20106,Vorlanite
+The Fluorites,pinned by symmetry,C-11682,Frankdicksonite
+The Fluorites,pinned by symmetry,C-11686,Cerianite-(Ce)
+The Fluorites,pinned by symmetry,C-11725,Thorianite
+The Fluorites,pinned by symmetry,C-11728,Uraninite
+The Fluorites,pinned by symmetry,C-11730,Cubic zirconia
+The Fluorites,pinned by symmetry,C-11978,Damiaoite
+The Fluorites,pinned by symmetry,C-13161,Fluorite
+The Fluorites,pinned by symmetry,C-16155,Haleniusite-(La)
+The Fluorites,pinned by symmetry,C-18325,Strontiofluorite

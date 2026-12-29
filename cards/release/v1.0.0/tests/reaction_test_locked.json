@@ -1,0 +1,44 @@
+{
+"written": "2026-12-29, before any of these reactions was calculated",
+"question": "Given only the angles around the reacting atom before a reaction, does the map place the real finish closer than the finishes of other reactions?",
+"reactions": "25 textbook reactions where one new partner joins an atom. Two of them (carbon dioxide + hydroxide, boron trifluoride + ammonia) were already on the map.",
+"method": "Start and finish are each relaxed on their own with GFN2-xTB. Blueprint of the reacting atom only: all angles between partners, each weighted by the product of its two bond orders (capped at 1; partners with bond order above 0.02), 40-180 degrees in 2 degree steps, 9 degree Gaussian, normalised, square-rooted. Gap = straight-line distance between two blueprints.",
+"fakes": "The same starts with the finishes swapped, only within a group that has the same element and the same number of partners. So the map gets no help from neighbor counts.",
+"left_out_if": "The finished bond has a bond order under 0.3, or the reacting atom has the wrong number of partners (bond order above 0.3) at start or finish.",
+"main_measure": "Sum of the real gaps, compared with 100,000 random swaps inside the groups (seed 1). One-sided p = share of swaps with a sum as small or smaller.",
+"pass": "p < 0.01",
+"weak": "0.01 <= p < 0.05",
+"fail": "p >= 0.05",
+"also_reported": ["the same test using only the average angle, to see if the full blueprint adds anything", "how often the real finish is the closest one, against chance", "the same test using direction on the map"],
+"groups": {
+"carbon, 2 to 3 partners": [
+ ["Carbon dioxide + hydroxide", "O=[C:1]=O", "O=[C:1]([O-])[OH:2]"],
+ ["Carbon disulfide + methoxide", "S=[C:1]=S", "S=[C:1]([S-])[O:2]C"],
+ ["Carbonyl sulfide + hydroxide", "O=[C:1]=S", "O=[C:1]([S-])[OH:2]"],
+ ["Isocyanic acid + hydroxide", "N=[C:1]=O", "N=[C:1]([O-])[OH:2]"],
+ ["Acetonitrile + hydroxide", "C[C:1]#N", "C[C:1](=[N-])[OH:2]"],
+ ["Ketene + hydroxide", "C=[C:1]=O", "C=[C:1]([O-])[OH:2]"]],
+"carbon, 3 to 4 partners": [
+ ["Formaldehyde + hydroxide", "[CH2:1]=O", "[CH2:1]([O-])[OH:2]"],
+ ["Acetone + cyanide", "C[C:1](C)=O", "C[C:1](C)([O-])[C:2]#N"],
+ ["Acetaldehyde + cyanide", "C[CH:1]=O", "C[CH:1]([O-])[C:2]#N"],
+ ["Benzaldehyde + cyanide", "c1ccccc1[CH:1]=O", "c1ccccc1[CH:1]([O-])[C:2]#N"],
+ ["Carbonyl fluoride + fluoride", "F[C:1](F)=O", "F[C:1](F)([O-])[F:2]"],
+ ["tert-Butyl cation + chloride", "C[C+:1](C)C", "C[C:1](C)(C)[Cl:2]"]],
+"boron, 3 to 4 partners": [
+ ["Boron trifluoride + ammonia", "F[B:1](F)F", "F[B-:1](F)(F)[NH3+:2]"],
+ ["Borane + ammonia", "[BH3:1]", "[BH3-:1][NH3+:2]"],
+ ["Boron trichloride + trimethylamine", "Cl[B:1](Cl)Cl", "Cl[B-:1](Cl)(Cl)[N+:2](C)(C)C"],
+ ["Trimethylborane + ammonia", "C[B:1](C)C", "C[B-:1](C)(C)[NH3+:2]"],
+ ["Boric acid + hydroxide", "O[B:1](O)O", "O[B-:1](O)(O)[OH:2]"],
+ ["Boron trifluoride + fluoride", "F[B:1](F)F", "F[B-:1](F)(F)[F:2]"]],
+"aluminum, 3 to 4 partners": [
+ ["Aluminum chloride + chloride", "Cl[Al:1](Cl)Cl", "Cl[Al-:1](Cl)(Cl)[Cl:2]"],
+ ["Alane + trimethylamine", "[AlH3:1]", "[AlH3-:1][N+:2](C)(C)C"],
+ ["Trimethylaluminum + ammonia", "C[Al:1](C)C", "C[Al-:1](C)(C)[NH3+:2]"],
+ ["Aluminum fluoride + fluoride", "F[Al:1](F)F", "F[Al-:1](F)(F)[F:2]"]],
+"silicon, 4 to 5 partners": [
+ ["Silicon tetrafluoride + fluoride", "F[Si:1](F)(F)F", "F[Si-:1](F)(F)(F)[F:2]"],
+ ["Methyltrifluorosilane + fluoride", "C[Si:1](F)(F)F", "C[Si-:1](F)(F)(F)[F:2]"],
+ ["Trimethylfluorosilane + fluoride", "C[Si:1](C)(C)F", "C[Si-:1](C)(C)(F)[F:2]"]]}
+}

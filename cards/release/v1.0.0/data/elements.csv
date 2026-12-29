@@ -1,0 +1,119 @@
+card_id,band,kind,z,symbol,name,wave_step,wave_side,wave_shape,period,group,solved_last_wave,solved_closes,electrons,first_ionization_eV,electronegativity,electron_affinity_eV,shapes,shape_ids,charges,bond_radius_pm,outer_radius_pm,state,crystal,melts_K,boils_K,density_g_cm3,weight,commonest_mass_number,stable_forms,longest_half_life,found,phasing,magnetic_original
+E001,3,element,1,H,Hydrogen,15.0,-1.0,s,1,1.0,s,0,1s1,13.598434599702,2.2,0.754,1,S-H-single-single,+1;-1,31.0,120.0,gas,HEX,13.81,20.28,8.988e-05,1.008,1.0,2,,1766,Monad,Paramagnetic
+E002,3,element,2,He,Helium,16.0,0.0,s,1,18.0,s,1,1s2,24.587389011,,,0,,0,28.000000000000004,140.0,gas,HEX,0.95,4.22,0.0001785,4.0026,4.0,2,,1868,Monad,Diamagnetic
+E003,3,element,3,Li,Lithium,1.0,1.0,s,2,1.0,s,0,[He]2s1,5.391714996,0.98,0.618,2,S-Li-single-single;S-Li-crystal,+1,128.0,182.0,solid,BCC,453.65,1615.0,0.534,7.0,7.0,2,,1817,Monad,Paramagnetic
+E004,3,element,4,Be,Beryllium,2.0,2.0,s,2,2.0,s,0,[He]2s2,9.322699,1.57,,2,S-Be-single-single;S-Be-crystal,+2,96.0,153.0,solid,HEX,1560.0,2744.0,1.85,9.012183,9.0,1,,1798,Diad,Diamagnetic
+E005,3,element,5,B,Boron,3.0,3.0,p,2,13.0,p,0,[He]2s2 2p1,8.298019,2.04,0.277,3,S-B-double-double;S-B-double-single;S-B-single-single,+3,84.0,192.0,solid,TET,2348.0,4273.0,2.37,10.81,11.0,2,,1808,Triad,Paramagnetic
+E006,3,element,6,C,Carbon,4.0,4.0,p,2,14.0,p,0,[He]2s2 2p2,11.260288,2.55,1.263,7,S-C-aromatic-aromatic;S-C-aromatic-single;S-C-double-double;S-C-double-single;S-C-single-single;S-C-single-triple;S-C-crystal,+4;+2;-4,73.0,170.0,solid,DIA,3823.0,4098.0,2.267,12.011,12.0,2,,Ancient,Tetrad,Diamagnetic
+E007,3,element,7,N,Nitrogen,5.0,3.0,p,2,15.0,p,0,[He] 2s2 2p3,14.53413,3.04,,5,S-N-aromatic-aromatic;S-N-double-double;S-N-double-single;S-N-single-single;S-N-single-triple,+5;+4;+3;+2;+1;-1;-2;-3,71.0,155.0,gas,HEX,63.15,77.36,0.0012506,14.007,14.0,2,,1772,Triad,Paramagnetic
+E008,3,element,8,O,Oxygen,6.0,2.0,p,2,16.0,p,0,[He]2s2 2p4,13.618055,3.44,1.461,2,S-O-double-single;S-O-single-single,-2,66.0,152.0,gas,CUB,54.36,90.2,0.001429,15.999,16.0,3,,1774,Diad,Paramagnetic
+E009,3,element,9,F,Fluorine,7.0,1.0,p,2,17.0,p,0,[He]2s2 2p5,17.42282,3.98,3.339,1,S-F-single-single,-1,56.99999999999999,135.0,gas,MCL,53.53,85.03,0.001696,18.99840316,19.0,1,,1670,Monad,Paramagnetic
+E010,3,element,10,Ne,Neon,8.0,0.0,p,2,18.0,p,1,[He]2s2 2p6,21.564541,,,0,,0,57.99999999999999,154.0,gas,FCC,24.56,27.07,0.0008999,20.18,20.0,3,,1898,Monad,Diamagnetic
+E011,3,element,11,Na,Sodium,9.0,-1.0,s,3,1.0,s,0,[Ne]3s1,5.13907696,0.93,0.548,2,S-Na-single-single;S-Na-crystal,+1,166.0,227.0,solid,BCC,370.95,1156.0,0.97,22.9897693,23.0,1,,1807,Monad,Paramagnetic
+E012,3,element,12,Mg,Magnesium,10.0,-2.0,s,3,2.0,s,0,[Ne]3s2,7.646236,1.31,,1,S-Mg-crystal,+2,141.0,173.0,solid,HEX,923.0,1363.0,1.74,24.305,24.0,3,,1808,Diad,Diamagnetic
+E013,3,element,13,Al,Aluminum,11.0,-3.0,p,3,13.0,p,0,[Ne]3s2 3p1,5.985769,1.61,0.441,2,S-Al-single-single;S-Al-crystal,+3,121.0,184.0,solid,FCC,933.437,2792.0,2.7,26.981538,27.0,1,,Ancient,Triad,Paramagnetic
+E014,3,element,14,Si,Silicon,12.0,-4.0,p,3,14.0,p,0,[Ne]3s2 3p2,8.15168,1.9,1.385,2,S-Si-single-single;S-Si-crystal,+4;+2;-4,111.00000000000001,210.0,solid,DIA,1687.0,3538.0,2.3296,28.085,28.0,3,,1854,Tetrad,Diamagnetic
+E015,3,element,15,P,Phosphorus,13.0,-3.0,p,3,15.0,p,0,[Ne]3s2 3p3,10.486686,2.19,0.746,2,S-P-double-single;S-P-single-single,+5;+3;-3,107.0,180.0,solid,CUB,317.3,553.65,1.82,30.973762,31.0,1,,1669,Triad,Paramagnetic
+E016,3,element,16,S,Sulfur,14.0,-2.0,p,3,16.0,p,0,[Ne]3s2 3p4,10.3600167,2.58,2.077,4,S-S-double-double;S-S-double-single;S-S-single-single;S-S-single-triple,+6;+4;-2,105.0,180.0,solid,ORC,388.36,717.75,2.067,32.07,32.0,4,,Ancient,Diad,Paramagnetic
+E017,3,element,17,Cl,Chlorine,15.0,-1.0,p,3,17.0,p,0,[Ne]3s2 3p5,12.967633,3.16,3.617,3,S-Cl-double-double;S-Cl-double-single;S-Cl-single-single,+7;+5;+1;-1,102.0,175.0,gas,ORC,171.65,239.11,0.003214,35.45,35.0,2,,1774,Monad,Paramagnetic
+E018,3,element,18,Ar,Argon,16.0,0.0,p,3,18.0,p,1,[Ne]3s2 3p6,15.7596119,,,0,,0,106.0,188.0,gas,FCC,83.8,87.3,0.0017837,39.9,40.0,3,,1894,Monad,Diamagnetic
+E019,3,element,19,K,Potassium,1.0,1.0,s,4,1.0,s,0,[Ar]4s1,4.34066373,0.82,0.501,1,S-K-crystal,+1,202.99999999999997,275.0,solid,BCC,336.53,1032.0,0.89,39.0983,39.0,2,,1807,Monad,Paramagnetic
+E020,3,element,20,Ca,Calcium,2.0,2.0,s,4,2.0,s,0,[Ar]4s2,6.113154921,1.0,,2,S-Ca-single-single;S-Ca-crystal,+2,176.0,231.0,solid,FCC,1115.0,1757.0,1.54,40.08,40.0,5,,Ancient,Diad,Diamagnetic
+E021,3,element,21,Sc,Scandium,3.0,3.0,d,4,3.0,d,0,[Ar]4s2 3d1,6.56149,1.36,0.188,1,S-Sc-crystal,+3,170.0,211.0,solid,HEX,1814.0,3109.0,2.99,44.95591,45.0,1,,1879,Triad,Paramagnetic
+E022,3,element,22,Ti,Titanium,4.0,4.0,d,4,4.0,d,0,[Ar]4s2 3d2,6.82812,1.54,0.079,1,S-Ti-crystal,+4;+3;+2,160.0,187.0,solid,HEX,1941.0,3560.0,4.5,47.867,48.0,5,,1791,Tetrad,Paramagnetic
+E023,3,element,23,V,Vanadium,5.0,3.0,d,4,5.0,d,0,[Ar]4s2 3d3,6.746187,1.63,0.525,1,S-V-crystal,+5;+4;+3;+2,153.0,179.0,solid,BCC,2183.0,3680.0,6.0,50.9415,51.0,1,,1801,Triad,Paramagnetic
+E024,3,element,24,Cr,Chromium,6.0,2.0,d,4,6.0,d,0,[Ar]3d5 4s1,6.76651,1.66,0.666,1,S-Cr-crystal,+6;+3;+2,139.0,189.0,solid,BCC,2180.0,2944.0,7.15,51.996,52.0,3,,1797,Diad,Paramagnetic
+E025,3,element,25,Mn,Manganese,7.0,1.0,d,4,7.0,d,0,[Ar]4s2 3d5,7.434038,1.55,,0,,+7;+4;+3;+2,150.0,197.0,solid,CUB,1519.0,2334.0,7.3,54.93804,55.0,1,,1774,Monad,Paramagnetic
+E026,3,element,26,Fe,Iron,7.5,0.5,d,4,8.0,d,0,[Ar]4s2 3d6,7.9024681,1.83,0.163,1,S-Fe-crystal,+3;+2,142.0,194.0,solid,BCC,1811.0,3134.0,7.874,55.84,56.0,4,,Ancient,Tetrad,Paramagnetic
+E027,3,element,27,Co,Cobalt,8.0,0.0,d,4,9.0,d,0,[Ar]4s2 3d7,7.88101,1.88,0.661,1,S-Co-crystal,+3;+2,138.0,192.0,solid,HEX,1768.0,3200.0,8.86,58.93319,59.0,1,,1735,Triad,Paramagnetic
+E028,3,element,28,Ni,Nickel,8.5,-0.5,d,4,10.0,d,0,[Ar]4s2 3d8,7.639878,1.91,1.156,1,S-Ni-crystal,+3;+2,124.0,163.0,solid,FCC,1728.0,3186.0,8.912,58.693,58.0,5,,1751,Diad,Paramagnetic
+E029,3,element,29,Cu,Copper,9.0,-1.0,d,4,11.0,d,0,[Ar]4s1 3d10,7.72638,1.9,1.228,1,S-Cu-crystal,+2;+1,132.0,140.0,solid,FCC,1357.77,2835.0,8.933,63.55,63.0,2,,Ancient,Monad,Diamagnetic
+E030,3,element,30,Zn,Zinc,10.0,-2.0,d,4,12.0,s,0,[Ar]4s2 3d10,9.394197,1.65,,1,S-Zn-crystal,+2,122.0,139.0,solid,HEX,692.68,1180.0,7.134,65.4,64.0,4,,1746,Triad,Diamagnetic
+E031,3,element,31,Ga,Gallium,11.0,-3.0,p,4,13.0,p,0,[Ar]4s2 3d10 4p1,5.999302,1.81,0.3,0,,+3,122.0,187.0,solid,ORC,302.91,2477.0,5.91,69.723,69.0,2,,1875,Triad,Paramagnetic
+E032,3,element,32,Ge,Germanium,12.0,-4.0,p,4,14.0,p,0,[Ar]4s2 3d10 4p2,7.899435,2.01,1.35,2,S-Ge-single-single;S-Ge-crystal,+4;+2,120.0,211.0,solid,DIA,1211.4,3106.0,5.323,72.63,74.0,5,,1886,Tetrad,Diamagnetic
+E033,3,element,33,As,Arsenic,13.0,-3.0,p,4,15.0,p,0,[Ar]4s2 3d10 4p3,9.78855,2.18,0.81,1,S-As-single-single,+5;+3;-3,119.0,185.0,solid,RHL,1090.0,887.0,5.776,74.92159,75.0,1,,Ancient,Triad,Paramagnetic
+E034,3,element,34,Se,Selenium,14.0,-2.0,p,4,16.0,p,0,[Ar]4s2 3d10 4p4,9.752368,2.55,2.021,1,S-Se-single-single,+6;+4;-2,120.0,190.0,solid,HEX,493.65,958.0,4.809,78.97,80.0,5,,1817,Diad,Paramagnetic
+E035,3,element,35,Br,Bromine,15.0,-1.0,p,4,17.0,p,0,[Ar]4s2 3d10 4p5,11.81381,2.96,3.365,1,S-Br-single-single,+5;+1;-1,120.0,183.0,liquid,ORC,265.95,331.95,3.11,79.9,79.0,2,,1826,Monad,Paramagnetic
+E036,3,element,36,Kr,Krypton,16.0,0.0,p,4,18.0,p,1,[Ar]4s2 3d10 4p6,13.9996055,3.0,,1,S-Kr-single-single,0,115.99999999999999,202.0,gas,FCC,115.79,119.93,0.003733,83.8,84.0,6,,1898,Monad,Diamagnetic
+E037,3,element,37,Rb,Rubidium,1.0,1.0,s,5,1.0,s,0,[Kr]5s1,4.1771281,0.82,0.468,1,S-Rb-crystal,+1,220.00000000000003,303.0,solid,BCC,312.46,961.0,1.53,85.468,85.0,1,,1861,Monad,Paramagnetic
+E038,3,element,38,Sr,Strontium,2.0,2.0,s,5,2.0,s,0,[Kr]5s2,5.69486745,0.95,,1,S-Sr-crystal,+2,195.0,249.0,solid,FCC,1050.0,1655.0,2.64,87.62,88.0,4,,1790,Diad,Diamagnetic
+E039,3,element,39,Y,Yttrium,3.0,3.0,d,5,3.0,d,0,[Kr]5s2 4d1,6.21726,1.22,0.307,1,S-Y-crystal,+3,190.0,219.0,solid,HEX,1795.0,3618.0,4.47,88.90584,89.0,1,,1794,Triad,Paramagnetic
+E040,3,element,40,Zr,Zirconium,4.0,4.0,d,5,4.0,d,0,[Kr]5s2 4d2,6.634126,1.33,0.426,1,S-Zr-crystal,+4,175.0,186.0,solid,HEX,2128.0,4682.0,6.52,91.22,90.0,4,,1789,Tetrad,Paramagnetic
+E041,3,element,41,Nb,Niobium,5.0,3.0,d,5,5.0,d,0,[Kr]5s1 4d4,6.75885,1.6,0.893,1,S-Nb-crystal,+5;+3,164.0,207.0,solid,BCC,2750.0,5017.0,8.57,92.90637,93.0,1,,1801,Triad,Paramagnetic
+E042,3,element,42,Mo,Molybdenum,6.0,2.0,d,5,6.0,d,0,[Kr]5s1 4d5,7.09243,2.16,0.746,1,S-Mo-crystal,+6,154.0,209.0,solid,BCC,2896.0,4912.0,10.2,95.95,98.0,6,,1778,Diad,Paramagnetic
+E043,3,element,43,Tc,Technetium,7.0,1.0,d,5,7.0,d,0,[Kr]5s2 4d5,7.11938,1.9,0.55,1,S-Tc-crystal,+7;+6;+4,147.0,209.0,solid,HEX,2430.0,4538.0,11.0,96.90636,,0,4.21E+6 Y,1937,Monad,Paramagnetic
+E044,3,element,44,Ru,Ruthenium,7.5,0.5,d,5,8.0,d,0,[Kr]5s1 4d7,7.3605,2.2,1.05,1,S-Ru-crystal,+3,146.0,207.0,solid,HEX,2607.0,4423.0,12.1,101.1,102.0,7,,1827,Tetrad,Paramagnetic
+E045,3,element,45,Rh,Rhodium,8.0,0.0,d,5,9.0,d,0,[Kr]5s1 4d8,7.4589,2.28,1.137,1,S-Rh-crystal,+3,142.0,195.0,solid,FCC,2237.0,3968.0,12.4,102.9055,103.0,1,,1803,Triad,Paramagnetic
+E046,3,element,46,Pd,Palladium,8.5,-0.5,d,5,10.0,d,0,[Kr]4d10,8.336839,2.2,0.557,1,S-Pd-crystal,+3;+2,139.0,202.0,solid,FCC,1828.05,3236.0,12.0,106.42,106.0,6,,1803,Diad,Diamagnetic
+E047,3,element,47,Ag,Silver,9.0,-1.0,d,5,11.0,s,0,[Kr]5s1 4d10,7.576234,1.93,1.302,1,S-Ag-crystal,+1,145.0,172.0,solid,FCC,1234.93,2435.0,10.501,107.868,107.0,2,,Ancient,Monad,Diamagnetic
+E048,3,element,48,Cd,Cadmium,10.0,-2.0,d,5,12.0,s,0,[Kr]5s2 4d10,8.99382,1.69,,1,S-Cd-crystal,+2,144.0,158.0,solid,HEX,594.22,1040.0,8.69,112.41,114.0,6,,1817,Triad,Diamagnetic
+E049,3,element,49,In,Indium,11.0,-3.0,p,5,13.0,p,0,[Kr]5s2 4d10 5p1,5.7863558,1.78,0.3,0,,+3,142.0,193.0,solid,TET,429.75,2345.0,7.31,114.818,115.0,1,,1863,Triad,Paramagnetic
+E050,3,element,50,Sn,Tin,12.0,-4.0,p,5,14.0,p,0,[Kr]5s2 4d10 5p2,7.343918,1.96,1.2,0,,+4;+2,139.0,217.0,solid,TET,505.08,2875.0,7.287,118.71,120.0,10,,Ancient,Tetrad,Diamagnetic
+E051,3,element,51,Sb,Antimony,13.0,-3.0,p,5,15.0,p,0,[Kr]5s2 4d10 5p3,8.608389,2.05,1.07,1,S-Sb-single-single,+5;+3;-3,139.0,206.0,solid,RHL,903.78,1860.0,6.685,121.76,121.0,2,,Ancient,Triad,Paramagnetic
+E052,3,element,52,Te,Tellurium,14.0,-2.0,p,5,16.0,p,0,[Kr]5s2 4d10 5p4,9.009808,2.1,1.971,2,S-Te-double-double;S-Te-single-single,+6;+4;-2,138.0,206.0,solid,HEX,722.66,1261.0,6.232,127.6,130.0,5,,1782,Diad,Paramagnetic
+E053,3,element,53,I,Iodine,15.0,-1.0,p,5,17.0,p,0,[Kr]5s2 4d10 5p5,10.451236,2.66,3.059,0,,+7;+5;+1;-1,139.0,198.0,solid,ORC,386.85,457.55,4.93,126.9045,127.0,1,,1811,Monad,Paramagnetic
+E054,3,element,54,Xe,Xenon,16.0,0.0,p,5,18.0,p,1,[Kr]5s2 4d10 5p6,12.1298437,2.6,,1,S-Xe-single-single,0,140.0,216.0,gas,FCC,161.36,165.03,0.005887,131.29,132.0,6,,1898,Monad,Diamagnetic
+E055,3,element,55,Cs,Cesium,1.0,1.0,s,6,1.0,s,0,[Xe]6s1,3.89390572743,0.79,0.472,1,S-Cs-crystal,+1,244.0,343.0,solid,BCC,301.59,944.0,1.93,132.905452,133.0,1,,1860,Monad,Paramagnetic
+E056,3,element,56,Ba,Barium,2.0,2.0,s,6,2.0,s,0,[Xe]6s2,5.2116646,0.89,,1,S-Ba-crystal,+2,215.0,268.0,solid,BCC,1000.0,2170.0,3.62,137.33,138.0,6,,1808,Diad,Diamagnetic
+E057,3,element,57,La,Lanthanum,3.0,3.0,f,6,,f,0,[Xe]6s2 5d1,5.5769,1.1,0.5,1,S-La-crystal,+3,206.99999999999997,240.0,solid,HEX,1191.0,3737.0,6.15,138.9055,139.0,1,,1839,Triad,Paramagnetic
+E058,3,element,58,Ce,Cerium,,,f,6,,f,0,[Xe]6s2 4f1 5d1,5.5386,1.12,0.5,1,S-Ce-crystal,+4;+3,204.0,235.0,solid,FCC,1071.0,3697.0,6.77,140.116,140.0,2,,1803,Tetrad,Paramagnetic
+E059,3,element,59,Pr,Praseodymium,,,f,6,,f,0,[Xe]6s2 4f3,5.4702,1.13,,1,S-Pr-crystal,+3,202.99999999999997,239.0,solid,HEX,1204.0,3793.0,6.77,140.90766,141.0,1,,1885,Triad,Paramagnetic
+E060,3,element,60,Nd,Neodymium,,,f,6,,f,0,[Xe]6s2 4f4,5.52475,1.14,,1,S-Nd-crystal,+3,200.99999999999997,229.0,solid,HEX,1294.0,3347.0,7.01,144.24,142.0,5,,1885,Diad,Paramagnetic
+E061,3,element,61,Pm,Promethium,,,f,6,,f,0,[Xe]6s2 4f5,5.58187,,,0,,+3,199.0,236.0,solid,,1315.0,3273.0,7.26,144.91276,,0,17.7 Y,1945,Monad,Paramagnetic
+E062,3,element,62,Sm,Samarium,,,f,6,,f,0,[Xe]6s2 4f6,5.643722,1.17,,0,,+3;+2,198.0,229.0,solid,RHL,1347.0,2067.0,7.52,150.4,152.0,5,,1879,Tetrad,Paramagnetic
+E063,3,element,63,Eu,Europium,,,f,6,,f,0,[Xe]6s2 4f7,5.670385,,,1,S-Eu-crystal,+3;+2,198.0,233.0,solid,BCC,1095.0,1802.0,5.24,151.964,153.0,1,,1901,Triad,Paramagnetic
+E064,3,element,64,Gd,Gadolinium,,,f,6,,f,0,[Xe]6s2 4f7 5d1,6.1498,1.2,,1,S-Gd-crystal,+3,196.0,237.0,solid,HEX,1586.0,3546.0,7.9,157.25,158.0,6,,1880,Diad,Paramagnetic
+E065,3,element,65,Tb,Terbium,,,f,6,,f,0,[Xe]6s2 4f9,5.8638,,,1,S-Tb-crystal,+3,194.0,221.0,solid,HEX,1629.0,3503.0,8.23,158.92535,159.0,1,,1843,Monad,Paramagnetic
+E066,3,element,66,Dy,Dysprosium,,,f,6,,f,0,[Xe]6s2 4f10,5.939061,1.22,,1,S-Dy-crystal,+3,192.0,229.0,solid,HEX,1685.0,2840.0,8.55,162.5,164.0,7,,1886,Triad,Paramagnetic
+E067,3,element,67,Ho,Holmium,,,f,6,,f,0,[Xe]6s2 4f11,6.0215,1.23,,1,S-Ho-crystal,+3,192.0,216.0,solid,HEX,1747.0,2973.0,8.8,164.93033,165.0,1,,1878,Triad,Paramagnetic
+E068,3,element,68,Er,Erbium,,,f,6,,f,0,[Xe]6s2 4f12,6.1077,1.24,,1,S-Er-crystal,+3,189.0,235.0,solid,HEX,1802.0,3141.0,9.07,167.26,166.0,6,,1843,Tetrad,Paramagnetic
+E069,3,element,69,Tm,Thulium,,,f,6,,f,0,[Xe]6s2 4f13,6.184402,1.25,,1,S-Tm-crystal,+3,190.0,227.0,solid,HEX,1818.0,2223.0,9.32,168.93422,169.0,1,,1879,Triad,Paramagnetic
+E070,3,element,70,Yb,Ytterbium,,,f,6,,f,0,[Xe]6s2 4f14,6.25416,,,1,S-Yb-crystal,+3;+2,187.0,242.0,solid,FCC,1092.0,1469.0,6.9,173.05,174.0,7,,1878,Diad,Diamagnetic
+E071,3,element,71,Lu,Lutetium,,,d,6,3.0,d,0,[Xe]6s2 4f14 5d1,5.425871,1.27,,1,S-Lu-crystal,+3,187.0,221.0,solid,HEX,1936.0,3675.0,9.84,174.9667,175.0,1,,1907,Monad,Paramagnetic
+E072,3,element,72,Hf,Hafnium,4.0,4.0,d,6,4.0,d,0,[Xe]6s2 4f14 5d2,6.82507,1.3,,1,S-Hf-crystal,+4,175.0,212.0,solid,HEX,2506.0,4876.0,13.3,178.49,180.0,5,,1923,Tetrad,Paramagnetic
+E073,3,element,73,Ta,Tantalum,5.0,3.0,d,6,5.0,d,0,[Xe]6s2 4f14 5d3,7.549571,1.5,0.322,1,S-Ta-crystal,+5,170.0,217.0,solid,BCC,3290.0,5731.0,16.4,180.9479,181.0,1,,1802,Triad,Paramagnetic
+E074,3,element,74,W,Tungsten,6.0,2.0,d,6,6.0,d,0,[Xe]6s2 4f14 5d4,7.86403,2.36,0.815,1,S-W-crystal,+6,162.0,210.0,solid,BCC,3695.0,5828.0,19.3,183.84,184.0,3,,1783,Diad,Paramagnetic
+E075,3,element,75,Re,Rhenium,7.0,1.0,d,6,7.0,d,0,[Xe]6s2 4f14 5d5,7.83352,1.9,0.15,1,S-Re-crystal,+7;+6;+4,151.0,217.0,solid,HEX,3459.0,5869.0,20.8,186.207,187.0,1,,1925,Monad,Paramagnetic
+E076,3,element,76,Os,Osmium,7.5,0.5,d,6,8.0,d,0,[Xe]6s2 4f14 5d6,8.43823,2.2,1.1,1,S-Os-crystal,+4;+3,144.0,216.0,solid,HEX,3306.0,5285.0,22.57,190.2,192.0,5,,1803,Triad,Paramagnetic
+E077,3,element,77,Ir,Iridium,8.0,0.0,d,6,9.0,d,0,[Xe]6s2 4f14 5d7,8.96702,2.2,1.565,1,S-Ir-crystal,+4;+3,141.0,202.0,solid,FCC,2719.0,4701.0,22.42,192.22,193.0,2,,1803,Triad,Paramagnetic
+E078,3,element,78,Pt,Platinum,8.5,-0.5,d,6,10.0,d,0,[Xe]6s1 4f14 5d9,8.95883,2.28,2.128,1,S-Pt-crystal,+4;+2,136.0,209.0,solid,FCC,2041.55,4098.0,21.46,195.08,195.0,5,,1735,Tetrad,Diamagnetic
+E079,3,element,79,Au,Gold,9.0,-1.0,d,6,11.0,s,0,[Xe]6s1 4f14 5d10,9.225554,2.54,2.309,1,S-Au-crystal,+3;+1,136.0,166.0,solid,FCC,1337.33,3129.0,19.282,196.96657,197.0,1,,Ancient,Monad,Diamagnetic
+E080,3,element,80,Hg,Mercury,10.0,-2.0,d,6,12.0,s,0,[Xe]6s2 4f14 5d10,10.437504,2.0,,0,,+2;+1,132.0,209.0,liquid,RHL,234.32,629.88,13.5336,200.59,202.0,7,,Ancient,Diad,Diamagnetic
+E081,3,element,81,Tl,Thallium,11.0,-3.0,p,6,13.0,p,0,[Xe]6s2 4f14 5d10 6p1,6.1082873,1.62,0.2,1,S-Tl-crystal,+3;+1,145.0,196.0,solid,HEX,577.0,1746.0,11.8,204.383,205.0,2,,1861,Monad,Paramagnetic
+E082,3,element,82,Pb,Lead,12.0,-4.0,p,6,14.0,p,0,[Xe]6s2 4f14 5d10 6p2,7.4166799,2.33,0.36,1,S-Pb-crystal,+4;+2,146.0,202.0,solid,FCC,600.61,2022.0,11.342,207.0,208.0,3,,Ancient,Tetrad,Diamagnetic
+E083,3,element,83,Bi,Bismuth,13.0,-3.0,p,6,15.0,p,0,[Xe]6s2 4f14 5d10 6p3,7.285516,2.02,0.946,0,,+5;+3,148.0,207.0,solid,RHL,544.55,1837.0,9.807,208.9804,209.0,0,2.01E19 Y,1753,Triad,Paramagnetic
+E084,3,element,84,Po,Polonium,14.0,-2.0,p,6,16.0,p,0,[Xe]6s2 4f14 5d10 6p4,8.41807,2.0,1.9,0,,+4;+2,140.0,197.0,solid,SC,527.0,1235.0,9.32,208.98243,,0,124 Y,1898,Diad,Paramagnetic
+E085,3,element,85,At,Astatine,15.0,-1.0,p,6,17.0,p,0,[Xe]6s2 4f14 5d10 6p5,9.31751,2.2,2.8,0,,+7;+5;+3;+1;-1,150.0,202.0,solid,,575.0,,7.0,209.98715,,0,8.1 h,1940,Monad,Paramagnetic
+E086,3,element,86,Rn,Radon,16.0,0.0,p,6,18.0,p,1,[Xe]6s2 4f14 5d10 6p6,10.7485,,,0,,0,150.0,220.0,gas,FCC,202.0,211.45,0.00973,222.01758,,0,3.8235 d,1900,Monad,Diamagnetic
+E087,3,element,87,Fr,Francium,1.0,1.0,s,7,1.0,s,0,[Rn]7s1,4.0727411,0.7,0.47,1,S-Fr-crystal,+1,260.0,348.0,solid,BCC,300.0,,,223.01973,,0,22.00 m,1939,Monad,Paramagnetic
+E088,3,element,88,Ra,Radium,2.0,2.0,s,7,2.0,s,0,[Rn]7s2,5.2784239,0.9,,0,,+2,221.0,283.0,solid,,973.0,1413.0,5.0,226.02541,,0,1600 Y,1898,Diad,Diamagnetic
+E089,3,element,89,Ac,Actinium,3.0,3.0,f,7,,f,0,[Rn]7s2 6d1,5.380235,1.1,,1,S-Ac-crystal,+3,215.0,260.0,solid,FCC,1324.0,3471.0,10.07,227.02775,,0,21.772 Y,1899,Triad,Paramagnetic
+E090,3,element,90,Th,Thorium,,,f,7,,f,0,[Rn]7s2 6d2,6.3067,1.3,,1,S-Th-crystal,+4,206.0,237.0,solid,FCC,2023.0,5061.0,11.72,232.038,232.0,0,1.40E10 Y,1828,Tetrad,Paramagnetic
+E091,3,element,91,Pa,Protactinium,,,f,7,,f,0,[Rn]7s2 5f2 6d1,5.89,1.5,,0,,+5;+4,200.0,243.0,solid,TET,1845.0,,15.37,231.03588,231.0,0,32570 Y,1913,Triad,Paramagnetic
+E092,3,element,92,U,Uranium,,,f,7,,f,0,[Rn]7s2 5f3 6d1,6.19405,1.38,,0,,+6;+5;+4;+3,196.0,240.0,solid,ORC,1408.0,4404.0,18.95,238.0289,238.0,0,4.468E9 Y,1789,Diad,Paramagnetic
+E093,3,element,93,Np,Neptunium,,,f,7,,f,0,[Rn]7s2 5f4 6d1,6.265608,1.36,,0,,+6;+5;+4;+3,190.0,221.0,solid,ORC,917.0,4175.0,20.25,237.048172,,0,2.144E+6 Y,1940,Monad,Paramagnetic
+E094,3,element,94,Pu,Plutonium,,,f,7,,f,0,[Rn]7s2 5f6,6.02576,1.28,,0,,+6;+5;+4;+3,187.0,243.0,solid,MCL,913.0,3501.0,19.84,244.0642,,0,8.13E+7 Y,1940,Tetrad,Paramagnetic
+E095,3,element,95,Am,Americium,,,f,7,,f,0,[Rn]7s2 5f7,5.97381,1.3,,0,,+6;+5;+4;+3,180.0,244.0,solid,,1449.0,2284.0,13.69,243.06138,,0,7364 Y,1944,Triad,Paramagnetic
+E096,3,element,96,Cm,Curium,,,f,7,,f,0,[Rn]7s2 5f7 6d1,5.992241,1.3,,0,,+3,169.0,245.0,solid,,1618.0,3400.0,13.51,247.07035,,0,1.56E+7 Y,1944,Diad,Paramagnetic
+E097,3,element,97,Bk,Berkelium,,,f,7,,f,0,[Rn]7s2 5f9,6.19785,1.3,,0,,+4;+3,,244.0,solid,,1323.0,,14.0,247.07031,,0,1380 Y,1949,Monad,Paramagnetic
+E098,3,element,98,Cf,Californium,,,f,7,,f,0,[Rn]7s2 5f10,6.281878,1.3,,0,,+3,,245.0,solid,,1173.0,,,251.07959,,0,898 Y,1950,Triad,Paramagnetic
+E099,3,element,99,Es,Einsteinium,,,f,7,,f,0,[Rn]7s2 5f11,6.3684,1.3,,0,,+3,,245.0,solid,,1133.0,,,252.083,,0,471.7 d,1952,Triad,Paramagnetic
+E100,3,element,100,Fm,Fermium,,,f,7,,f,0,[Rn] 5f12 7s2,6.5,1.3,,0,,+3,,,solid,,1800.0,,,257.09511,,0,100.5 d,1952,Tetrad,Paramagnetic
+E101,3,element,101,Md,Mendelevium,,,f,7,,f,0,[Rn]7s2 5f13,6.58,1.3,,0,,+3;+2,,,solid,,1100.0,,,258.09843,,0,51.50 d,1955,Triad,Paramagnetic
+E102,3,element,102,No,Nobelium,,,f,7,,s,0,[Rn]7s2 5f14,6.62621,1.3,,0,,+3;+2,,,solid,,1100.0,,,259.101,,0,58 m,1957,Diad,Diamagnetic
+E103,3,element,103,Lr,Lawrencium,,,d,7,3.0,d,0,[Rn]7s2 5f14 6d1,4.96,1.3,,0,,+3,,,solid,,1900.0,,,266.12,,0,11 h,1961,Monad,Paramagnetic
+E104,3,element,104,Rf,Rutherfordium,4.0,4.0,d,7,4.0,d,0,[Rn]7s2 5f14 6d2,6.02,,,0,,+4,,,solid,,,,,267.122,,0,1.3 h,1964,Tetrad,Paramagnetic
+E105,3,element,105,Db,Dubnium,5.0,3.0,d,7,5.0,d,0,[Rn]7s2 5f14 6d3,6.8,,,0,,+5;+4;+3,,,solid,,,,,268.126,,0,28 h,1967,Triad,Paramagnetic
+E106,3,element,106,Sg,Seaborgium,6.0,2.0,d,7,6.0,d,0,[Rn]7s2 5f14 6d4,7.8,,,0,,+6;+5;+4;+3;0,,,solid,,,,,269.128,,0,1.3E2 s,1974,Diad,Paramagnetic
+E107,3,element,107,Bh,Bohrium,7.0,1.0,d,7,7.0,d,0,[Rn]7s2 5f14 6d5,7.7,,,0,,+7;+5;+4;+3,,,solid,,,,,270.133,,0,19 m,1976,Monad,Paramagnetic
+E108,3,element,108,Hs,Hassium,7.5,0.5,d,7,8.0,d,0,[Rn]7s2 5f14 6d6,7.6,,,0,,+8;+6;+5;+4;+3;+2,,,solid,,,,,269.1336,,0,19 m,1984,Triad,Paramagnetic
+E109,3,element,109,Mt,Meitnerium,8.0,0.0,d,7,9.0,d,0,[Rn]7s2 5f14 6d7 (calculated),,,,0,,+9;+8;+6;+4;+3;+1,,,solid,,,,,277.154,,0,1.1 m,1982,Triad,Paramagnetic
+E110,3,element,110,Ds,Darmstadtium,8.5,-0.5,d,7,10.0,d,0,[Rn]7s2 5f14 6d8,,,,0,,+8;+6;+4;+2;0,,,solid,,,,,282.166,,0,1.1 m,1994,Tetrad,Diamagnetic
+E111,3,element,111,Rg,Roentgenium,9.0,-1.0,d,7,11.0,s,0,[Rn]7s2 5f14 6d9,,,,0,,+5;+3;+1;-1,,,solid,,,,,282.169,,0,11 m,1994,Monad,Diamagnetic
+E112,3,element,112,Cn,Copernicium,10.0,-2.0,d,7,12.0,s,0,[Rn]7s2 5f14 6d10,,,,0,,+2;+1;0,,,solid,,,,,286.179,,0,11 m,1996,Diad,Diamagnetic
+E113,3,element,113,Nh,Nihonium,11.0,-3.0,p,7,13.0,p,0,[Rn]5f14 6d10 7s2 7p1,,,,0,,,,,solid,,,,,286.182,,0,9.5 s,2004,Monad,Paramagnetic
+E114,3,element,114,Fl,Flerovium,12.0,-4.0,p,7,14.0,p,0,[Rn]7s2 7p2 5f14 6d10,,,,0,,+6;+4;+2;+1;0,,,solid,,,,,290.192,,0,19 s,1998,Tetrad,Diamagnetic
+E115,3,element,115,Mc,Moscovium,13.0,-3.0,p,7,15.0,p,0,[Rn]7s2 7p3 5f14 6d10,,,,0,,+3;+1,,,solid,,,,,290.196,,0,0.65 s,2003,Triad,Paramagnetic
+E116,3,element,116,Lv,Livermorium,14.0,-2.0,p,7,16.0,p,0,[Rn]7s2 7p4 5f14 6d10,,,,0,,+4;+2;-2,,,solid,,,,,293.205,,0,95 ms,2000,Diad,Paramagnetic
+E117,3,element,117,Ts,Tennessine,15.0,-1.0,p,7,17.0,p,0,[Rn]7s2 7p5 5f14 6d10,,,,0,,+5;+3;+1;-1,,,solid,,,,,294.211,,0,51 ms,2010,Monad,Paramagnetic
+E118,3,element,118,Og,Oganesson,16.0,0.0,p,7,18.0,p,1,[Rn]7s2 7p6 5f14 6d10,,,,0,,+6;+4;+2;+1;0;-1,,,gas,,,,,295.216,,0,0.58 ms,2006,Monad,Diamagnetic

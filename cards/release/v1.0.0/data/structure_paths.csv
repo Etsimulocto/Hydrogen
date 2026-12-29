@@ -1,0 +1,96 @@
+name,changes,low,high,steps,moved,straightness,corner,corner_from,corner_to,same_neighbors,source
+Miersite,pressure_GPa,0.0,11.1,6,12.23,1.0,,,,False,Physical Review B59 (1999) 750
+Nantokite,pressure_GPa,0.0,10.49,4,12.23,0.87,,,,False,Physical Review B50 (1994) 5868
+Cristobalite,temperature_K,301.15,583.15,10,7.23,0.85,O-2-Si,146.4,148.8,False,Zeitschrift fur Kristallographie 138 (1973) 274
+Barioperovskite,temperature_K,190.0,270.0,5,4.29,0.96,Ti-6-O,90.1,90.0,False,Journal of Physical Chemistry 97 (1993) 2368
+Ulvospinel,pressure_GPa,5.58,50.0,4,5.86,0.64,O-4-Fe/Ti,108.3,97.1,False,American Mineralogist 98 (2013) 736
+Wairakite,temperature_K,443.15,873.15,4,3.02,0.98,Al-4-O,112.8,112.2,False,European Journal of Mineralogy 15 (2003) 475
+Potassium,pressure_GPa,0.0,16.8,20,2.93,1.0,,,,False,Journal of Physics and Chemistry of Solids 47 (1986) 1067
+Macedonite,temperature_K,90.15,823.15,4,2.7,1.0,,,,False,"Acta Crystallographica, Section B 34 (1978) 1065"
+Quartz,pressure_GPa,0.0,12.5,6,3.19,0.82,O-2-Si,143.6,124.2,True,Solid State Communications 72 (1989) 507
+Nitratine,temperature_K,293.15,563.15,7,3.5,0.7,O-3-N/Na,122.5,124.1,False,"Acta Crystallographica, Section B 28 (1972) 2700"
+Selenium,pressure_GPa,66.0,150.0,12,2.53,0.93,,,,False,Japanese Journal of Applied Physics 31 (1992) 1621
+Marshite,pressure_GPa,0.0,8.39,5,6.21,0.36,Cu-4-I,109.5,114.0,False,Physical Review B50 (1994) 5868
+Cristobalite,pressure_GPa,0.2,9.1,6,3.16,0.66,O-2-Si,145.0,127.7,True,Physics and Chemistry of Minerals 38 (2011) 517
+Cristobalite II,pressure_GPa,3.5,10.1,4,1.99,0.98,O-2-Si,135.7,129.2,True,Physics and Chemistry of Minerals 38 (2011) 517
+Chlormayenite,temperature_K,293.0,1323.0,4,1.84,0.98,Ca-7-O,87.9,89.0,False,"Acta Crystallographica, Section B 63 (2007) 675"
+Alarsite,pressure_GPa,0.0,4.87,4,1.57,0.99,O-2-Al/As,135.2,127.7,True,Zeitschrift fur Kristallographie 194 (1991) 291
+Cobalt,temperature_K,568.15,1460.15,8,1.47,1.0,Co-12-Co,90.0,90.0,True,Physical Review 49 (1936) 831
+Plattnerite,pressure_GPa,23.5,140.0,9,3.31,0.37,,,,False,American Mineralogist 99 (2014) 170
+Pyrope,temperature_K,96.7,972.9,20,0.87,0.89,Mg-8-O,93.6,93.1,False,American Mineralogist 96 (2011) 1593
+Fayalite,pressure_GPa,0.0,14.0,6,1.21,0.56,O-4-Fe/Si,106.6,107.6,False,Physica B 140 (1986) 333
+Selenium,pressure_GPa,2.58,8.64,6,1.05,0.56,Se-2-Se,104.8,106.5,True,Physical Review B16 (1977) 4404
+Eskolaite,pressure_GPa,0.0,70.4,13,0.57,0.99,O-4-Cr,107.2,109.0,True,American Mineralogist 97 (2012) 1764
+Calaverite,pressure_GPa,0.0,5.13,9,0.51,1.0,Te-3-Au,96.6,94.6,True,"Acta Crystallographica, Section B 49 (1993) 6"
+Rhodocrosite,pressure_GPa,0.0,46.79,39,2.83,0.18,O-3-C/Mn,120.4,107.1,False,American Mineralogist 100 (2015) 2625
+Karelianite,pressure_GPa,0.0,4.7,4,0.45,0.97,O-4-V,106.7,108.5,True,Journal of Applied Physics 51 (1980) 5362
+Lillianite,pressure_GPa,0.0,3.73,4,0.45,0.96,Pb-6-S,86.8,89.7,False,Inorganic Chemistry 47 (2008) 6756
+Berthierite,pressure_GPa,0.0,7.41,7,0.43,0.8,Sb-3-S,96.8,94.1,True,The Canadian Mineralogist 50 (2012) 201
+Kosmochlor,pressure_GPa,2.1,40.2,5,0.37,0.79,O-4-Na/Si,108.4,103.8,True,Physics and Chemistry of Minerals 41 (2014) 695
+Bohmite,temperature_K,296.15,513.15,7,0.76,0.34,O-2-Al,103.9,97.7,True,Journal of Solid State Chemistry 159 (2001) 32
+Wulfingite,temperature_K,5.0,298.0,4,0.24,1.0,O-2-Zn,120.5,121.1,True,Zeitschrift fur Anorganische und Allgemeine Chemie 631 (2005) 1247
+Jadeite,pressure_GPa,1.9,21.5,6,0.24,0.88,O-3-Al/Na/Si,94.5,97.3,True,Physics and Chemistry of Minerals 41 (2014) 695
+Arsenoflorencite-(La),pressure_GPa,1.6,7.4,4,0.24,0.87,O-3-Al/La,93.6,91.6,True,Mineralogical Magazine 76 (2012) 975
+Powellite,pressure_GPa,0.0,5.71,7,0.27,0.65,Ca-8-O,88.6,90.1,True,Journal of Physics and Chemistry of Solids 46 (1985) 253
+Carbonate-fluorapatite,temperature_K,299.15,1473.15,4,0.16,0.99,Ca-9-O,88.9,90.7,True,Materials Science Forum 79 (1991) 809
+Scheelite,pressure_GPa,0.0,4.09,5,0.31,0.5,O-3-Ca/W,120.1,118.0,True,Journal of Physics and Chemistry of Solids 46 (1985) 253
+Westerveldite,pressure_GPa,0.0,8.3,5,0.15,1.0,As-6-Fe,88.2,86.9,True,"Acta Crystallographica, Section B 40 (1984) 14"
+Anatase,temperature_K,298.15,1073.15,4,0.13,1.0,O-3-Ti,101.9,102.1,True,Zeitschrift fur Kristallographie 136 (1972) 273
+Modderite,pressure_GPa,0.0,4.9,4,0.13,0.98,As-6-Co,106.7,107.1,True,"Acta Crystallographica, Section B 40 (1984) 14"
+Antimony,pressure_GPa,6.3,7.7,4,0.12,1.0,Sb-6-Sb,90.6,90.4,True,"Acta Crystallographica, Section B 37 (1981) 807"
+Forsterite,pressure_GPa,3.1,14.9,7,0.24,0.5,O-4-Mg/Si,106.4,104.4,True,Zeitschrift fur Kristallographie 171 (1985) 291
+Forsterite,temperature_K,298.15,1873.15,9,0.13,0.93,O-4-Mg/Si,107.3,106.0,True,Materials Science of the Earth's Interior 1984 (1984) 191
+Realgar,pressure_GPa,0.0,5.4,8,0.24,0.48,S-2-As,101.2,100.4,True,Physics and Chemistry of Minerals 39 (2012) 399
+Aragonite,temperature_K,323.15,750.15,22,0.23,0.48,C-3-O,119.4,113.7,True,The Canadian Mineralogist 48 (2010) 1225
+Wadsleyite,temperature_K,297.0,1084.0,4,0.13,0.8,Mg-6-O,91.0,92.1,True,American Mineralogist 97 (2012) 1582
+Urea,temperature_K,60.0,293.0,4,0.09,1.0,C-3-O/N,121.4,121.9,True,Zeitschrift fur Kristallographie 153 (1980) 237
+Coccinite,temperature_K,10.0,293.0,6,0.08,1.0,I-2-Hg,102.8,103.0,True,"Acta Crystallographica, Section B 63 (2007) 828"
+Hematite,pressure_GPa,0.0,5.24,6,0.13,0.55,O-4-Fe,106.8,107.4,True,Journal of Applied Physics 51 (1980) 5362
+Megawite,pressure_GPa,0.0,6.73,8,0.1,0.71,O-4-Ca/Sn,103.9,104.3,True,Physics and Chemistry of Minerals 31 (2004) 299
+Aragonite,temperature_K,184.0,527.0,8,0.14,0.48,C-3-O,120.5,119.2,True,American Mineralogist 97 (2012) 707
+Brownmillerite,pressure_GPa,0.0,7.73,6,0.13,0.47,Ca-7-O,97.9,97.4,True,Physics and Chemistry of Minerals 35 (2008) 493
+Hercynite,temperature_K,298.0,1423.0,7,0.06,1.0,O-4-Al/Fe,108.5,108.5,True,American Mineralogist 83 (1998) 1092
+Pyrope,temperature_K,30.0,973.0,4,0.05,1.0,Mg-8-O,93.6,93.2,True,American Mineralogist 80 (1995) 457
+Natrojarosite,pressure_GPa,0.0,8.779,7,0.1,0.46,Na-12-O,109.6,113.8,True,Mineralogical Magazine 77 (2013) 3007
+Alunite,temperature_K,573.15,773.15,4,0.04,1.0,K-12-O,100.0,99.4,True,Mineralogical Magazine 76 (2012) 613
+Benitoite,pressure_GPa,0.0,4.28,6,0.11,0.34,O-3-Ba/Si/Ti,115.7,115.1,True,American Mineralogist 97 (2012) 1749
+Covellite,pressure_GPa,0.1,3.3,5,0.16,0.22,S-3-Cu,110.9,109.6,True,Zeitschrift fur Kristallographie 173 (1985) 119
+Ilmenite,pressure_GPa,0.0,8.2,4,0.05,0.65,Fe-6-O,90.1,89.1,True,Physics and Chemistry of Minerals 34 (2007) 307
+Kusachiite,temperature_K,1.5,290.0,4,0.05,0.65,Bi-4-O,87.9,88.1,True,Journal of Physics: Condensed Matter 2 (1990) 2205
+Beryllium,pressure_GPa,0.001,11.5,4,0.04,0.62,Be-12-Be,90.0,90.0,True,Journal of Physics F: Metal Physics 14 (1984) 1
+Diopside,temperature_K,298.15,893.15,4,0.04,0.63,Na-8-O,87.6,88.2,True,European Journal of Mineralogy 17 (2005) 297
+Lawrencite,pressure_GPa,0.104,0.64,5,0.06,0.35,Cl-3-Fe,92.6,92.4,True,Journal of Physics and Chemistry of Solids 36 (1975) 401
+Eskolaite,pressure_GPa,0.0,5.68,4,0.05,0.4,O-4-Cr,107.1,106.8,True,Journal of Applied Physics 51 (1980) 5362
+Corundum,pressure_GPa,0.0,8.0,7,0.05,0.35,Al-6-O,88.6,88.5,True,Journal of Applied Physics 49 (1978) 5823
+Beryllium,temperature_K,297.15,1286.15,25,0.02,0.98,Be-12-Be,90.0,90.0,True,Journal of Applied Physics 20 (1949) 908
+Srebrodolskite,pressure_GPa,0.0,9.73,11,0.08,0.19,Fe-4-O,106.9,107.5,True,Physics and Chemistry of Minerals 35 (2008) 493
+Xifengite,pressure_GPa,0.0,30.0,12,0.11,0.13,Si-9-Fe,75.6,76.7,True,Solid State Sciences 6 (2004) 673
+Mimetite,temperature_K,298.0,473.0,4,0.08,0.16,O-3-As/Pb,120.9,120.4,True,"Acta Crystallographica, Section B 64 (2008) 34"
+Calcite,temperature_K,570.15,975.15,21,0.02,0.52,O-3-C/Ca,120.4,121.4,True,The Canadian Mineralogist 48 (2010) 1225
+Phenakite,pressure_GPa,0.0,4.95,4,0.02,0.46,O-3-Be/Si,121.0,121.3,True,Physics and Chemistry of Minerals 13 (1986) 69
+Bromellite,temperature_K,543.0,1183.0,5,0.01,1.0,O-4-Be,109.5,109.5,True,Journal of Applied Physics 59 (1986) 3728
+Magnetite,pressure_GPa,0.0,21.1,17,0.05,0.13,O-4-Fe,108.0,107.9,True,American Mineralogist 97 (2012) 128
+Datolite,temperature_K,100.0,280.0,7,0.01,0.43,O-3-Ca/Si,126.5,126.7,True,American Mineralogist 95 (2010) 1413
+Cohenite,temperature_K,4.2,600.0,31,0.14,0.02,Fe-2-C,139.1,137.6,False,Journal of Applied Crystallography 37 (2004) 82
+Corundum,pressure_GPa,0.0,9.0,7,0.01,0.53,Al-6-O,88.6,88.5,True,Journal of Applied Physics 49 (1978) 4411
+Minium,temperature_K,5.0,240.0,5,0.02,0.12,O-3-Pb,114.1,114.9,True,Journal of Solid State Chemistry 23 (1978) 327
+Litharge,temperature_K,2.0,723.0,10,0.03,0.1,O-4-Pb,105.1,105.0,True,Journal of Solid State Chemistry 57 (1985) 343
+Ringwoodite,temperature_K,143.0,736.0,13,0.01,0.14,O-4-Mg/Si,107.2,107.2,True,American Mineralogist 97 (2012) 573
+Magnesium,temperature_K,283.15,870.15,9,0.0,0.98,Mg-12-Mg,90.0,90.0,True,Journal of the Institute of Metals 65 (1939) 477
+Archerite,temperature_K,127.0,295.0,4,0.01,0.13,O-3-K/P,98.6,98.9,True,Journal of Physics C: Solid State Physics 15 (1982) 59
+Jarosite,temperature_K,133.0,297.0,5,0.0,0.25,K-12-O,106.7,106.3,True,American Mineralogist 98 (2013) 1966
+Siderite,pressure_GPa,0.02,55.96,29,0.0,0.05,O-3-C/Fe,119.5,119.2,True,Physical Review B82 (2010) 064110
+Bromellite,pressure_GPa,1.1,5.0,5,0.0,0.03,O-4-Be,109.5,109.5,True,Journal of Applied Physics 59 (1986) 3728
+Nickel,temperature_K,293.0,1676.0,11,0.0,0.0,Ni-12-Ni,90.0,90.0,True,Journal of Materials Science 23 (1988) 757
+Gold,temperature_K,293.0,1324.0,10,0.0,0.0,Au-12-Au,90.0,90.0,True,Journal of Materials Science 23 (1988) 757
+Copper,temperature_K,293.0,1343.0,10,0.0,0.0,Cu-12-Cu,90.0,90.0,True,Journal of Materials Science 23 (1988) 757
+Iron,temperature_K,513.0,1775.0,25,0.0,0.0,,,,False,Proceedings of the Royal Society of London A229 (1955) 459
+Villiaumite,temperature_K,302.75,527.15,7,0.0,0.0,F-6-Na,90.0,90.0,True,Acta Crystallographica 14 (1961) 794
+Galena,temperature_K,120.0,298.0,5,0.0,0.0,Pb-6-S,90.0,90.0,True,"Acta Crystallographica, Section C 43 (1987) 1443"
+Silver,temperature_K,293.0,1228.0,9,0.0,0.0,Ag-12-Ag,90.0,90.0,True,Journal of Materials Science 23 (1988) 757
+Diamond,temperature_K,283.15,323.15,5,0.0,0.0,C-4-C,109.5,109.5,True,Journal of the American Chemical Society 73 (1951) 5643
+Nickel,temperature_K,285.15,881.15,43,0.0,0.0,Ni-12-Ni,90.0,90.0,True,Philosophical Magazine 21 (1936) 809
+Silicon,temperature_K,298.15,1151.15,7,0.0,0.0,Si-4-Si,109.5,109.5,True,Physica Status Solidi 2 (1962) 984
+Chlorargyrite,pressure_GPa,0.0,6.6,6,0.0,0.0,Ag-6-Cl,90.0,90.0,True,Physical Review B59 (1999) 750
+Bromargyrite,pressure_GPa,0.0,7.9,5,0.0,0.0,Ag-6-Br,90.0,90.0,True,Physical Review B59 (1999) 750
+Cobalt,temperature_K,793.15,1671.15,23,0.0,0.0,Co-12-Co,90.0,90.0,True,Zeitschrift fur Angewandte Physik 23 (1967) 245

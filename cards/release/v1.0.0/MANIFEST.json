@@ -1,0 +1,244 @@
+{
+ "name": "God's Palette data",
+ "version": "1.0.0",
+ "made": "2026-12-29",
+ "built_from_commit": "7e4ebbd2cc21a600841b3b19a8e499e070fa4482",
+ "counts": {
+  "crystal": 1723,
+  "molecule, angles measured": 525,
+  "molecule, shape calculated": 87,
+  "dots": 2800
+ },
+ "files": {
+  "README.md": {
+   "bytes": 3384,
+   "lines": 36,
+   "sha256": "418723a901828d6423b4894c73451d7f1d0fca9cebb697c2e85acdefabf1da4d"
+  },
+  "check.py": {
+   "bytes": 2187,
+   "lines": 20,
+   "sha256": "20a9bd838e0048df61beb385c51164e2d5ac20b32f3ef44d7037049cd6b20c55"
+  },
+  "corner_angles.jsonl": {
+   "bytes": 1345283,
+   "lines": 2335,
+   "sha256": "ac2a7b901111abb79d5adfa51b7cb1c0926fac454f112146fa1ae95f14ed35da"
+  },
+  "data/angles.csv": {
+   "bytes": 213173,
+   "lines": 1594,
+   "sha256": "b5178e5a01499f17848626bd6fb656271afad987de694604e3ee5c2578a9b520"
+  },
+  "data/blends.csv": {
+   "bytes": 573,
+   "lines": 2,
+   "sha256": "4368021a6163af6c416744fc587e9fef8d5e49d5deefa001895294cc15e17103"
+  },
+  "data/crystal_corners.csv": {
+   "bytes": 209890,
+   "lines": 3640,
+   "sha256": "31475d92692818cb2ba560b4b659faad900f6fa9a12cd59b67987b0dbbadb4a5"
+  },
+  "data/crystals.csv": {
+   "bytes": 320667,
+   "lines": 1730,
+   "sha256": "8db6b8070eb50b430e96b69a2d48f3c1969ea70159deea1d09e81069e2212b06"
+  },
+  "data/element_spin.csv": {
+   "bytes": 5018,
+   "lines": 119,
+   "sha256": "c4395c4b3adb59a21453bd2c5f2a33baaceb136f784f67eb72f3fe1c9d97ecc5"
+  },
+  "data/elements.csv": {
+   "bytes": 21360,
+   "lines": 119,
+   "sha256": "f068d5a3a0fbd308fbe78b0d969d364bc673cdede3e23eca8e5271f23ef99f40"
+  },
+  "data/famous.csv": {
+   "bytes": 12536,
+   "lines": 88,
+   "sha256": "392718674bc3695940c44ef17300c6559f743fadfbd29ef0e96db33e6af084a4"
+  },
+  "data/famous_shapes.json": {
+   "bytes": 99584,
+   "lines": 0,
+   "sha256": "d13e13fe47fd3fe5d284ea7df859f3255ef473d213e8ab67d52d329ea8f44efc"
+  },
+  "data/links.csv": {
+   "bytes": 82613,
+   "lines": 2325,
+   "sha256": "09bd8ec98c7a6e09742541cfddc673ff11563d7cac5dc3d6ad2b8710e1e02755"
+  },
+  "data/magnets.json": {
+   "bytes": 9890,
+   "lines": 0,
+   "sha256": "7bb929aa654753d8e975ac7f47f2fc9dc1603e1f628178db309a38c232a906ad"
+  },
+  "data/melting.csv": {
+   "bytes": 45459,
+   "lines": 659,
+   "sha256": "f06f29501062b5cf89b926682f1506a37b0db2f51d00d9036c0a55d2e1acad1c"
+  },
+  "data/mixes.txt": {
+   "bytes": 14799,
+   "lines": 62,
+   "sha256": "47c06a8b57e967a993966c8b7f1bbe16402b58082fc1edb9343cfef4972beb16"
+  },
+  "data/molecules.csv": {
+   "bytes": 70217,
+   "lines": 526,
+   "sha256": "ec985ae33b6cd8d5046085f4c14865f32192f68313d10cb1b303ca52670b32f5"
+  },
+  "data/particles.csv": {
+   "bytes": 65291,
+   "lines": 799,
+   "sha256": "fee234752cf40715d88fea664ddf15df0d8178bd73e15af335347aeffb0224c1"
+  },
+  "data/reaction_paths.json": {
+   "bytes": 62594,
+   "lines": 0,
+   "sha256": "81c6bd7a2dfa78e439a7d98ecc04f6f90fa6f69d9cdf27db928c9585769a9677"
+  },
+  "data/reaction_things.csv": {
+   "bytes": 17046,
+   "lines": 370,
+   "sha256": "707146a7ecdfcd5efb4e366dee37cef4f58345658005052a3446dd3511462311"
+  },
+  "data/reactions_known.txt": {
+   "bytes": 7756,
+   "lines": 77,
+   "sha256": "4d03bb2f16a01d6ed35a8f4b0444ca107015ba29ea345edd5449c96e6b852e0e"
+  },
+  "data/small_shapes.csv": {
+   "bytes": 44314,
+   "lines": 526,
+   "sha256": "e9df16668eb9b00ad263369792ef763801a58c47b5ad8703fe15bd374bec5b7e"
+  },
+  "data/small_shapes.json": {
+   "bytes": 171149,
+   "lines": 0,
+   "sha256": "e990800f133fa653ed99c3134147bd4562484f6b7e95a798c61afd1ee8a9c6f2"
+  },
+  "data/structure_paths.csv": {
+   "bytes": 10836,
+   "lines": 96,
+   "sha256": "f88f3ba76e7b541442a378305b3406f9cdb15e4a44a3a78bbc22661e10c14d4b"
+  },
+  "fingerprints.csv": {
+   "bytes": 1677880,
+   "lines": 2336,
+   "sha256": "8a2f680297c31521c645c04c05f367246d92249c8cdb3f965f06fd5cff87692f"
+  },
+  "placing.json": {
+   "bytes": 8719,
+   "lines": 399,
+   "sha256": "240e6e429385bccedaa68ec521cc7f1b4641f6587284fbc50e733b7bbf86d28a"
+  },
+  "seats.json": {
+   "bytes": 9170,
+   "lines": 0,
+   "sha256": "7c80e18db2451afa947a9c35f6fee5ae541007e66bd324d3f80a726a03a9ea64"
+  },
+  "tests/constellation_test_locked.json": {
+   "bytes": 1598,
+   "lines": 14,
+   "sha256": "b3b38f573efd4363ad1dd52a2d0f7161bcf444feaa951f431204bb88a5ef9650"
+  },
+  "tests/constellations.csv": {
+   "bytes": 14563,
+   "lines": 325,
+   "sha256": "aa39bdefd5a21e1f3430e34b69b465a6265407fda2916f260b6a5c91e82ea47a"
+  },
+  "tests/constellations_raw.json": {
+   "bytes": 7353,
+   "lines": 0,
+   "sha256": "2a81a5a42a4b5f2245d2cdbecabee591b7c6e2f39e3f3544dd673e4ebe08a9a6"
+  },
+  "tests/crystal_test.csv": {
+   "bytes": 636,
+   "lines": 12,
+   "sha256": "50c56a1256163d6507872ecd48451772a8b37b0633df04504c7bf0c2c1e8f79c"
+  },
+  "tests/cube_test.csv": {
+   "bytes": 254,
+   "lines": 3,
+   "sha256": "91a69b896402b14c69c40c64afb557b42e8a708896abf74e64b92a9aa309baa3"
+  },
+  "tests/energy_test.csv": {
+   "bytes": 4601,
+   "lines": 61,
+   "sha256": "cfa2db8de5e4d092e75cb1588770a915b0049779d4c6539b30f5dfd79d2e9aaf"
+  },
+  "tests/energy_test_locked.json": {
+   "bytes": 15046,
+   "lines": 824,
+   "sha256": "1e5efb42016b840a5fe3448c644599a1d95ec0bef72c69d0d569024dfd6fa224"
+  },
+  "tests/fair_haze.csv": {
+   "bytes": 93738,
+   "lines": 2913,
+   "sha256": "35f1360d7cd32a7dd905ee409a4e864b325f3d2c00874d4beb64510431288634"
+  },
+  "tests/fair_test.csv": {
+   "bytes": 1075,
+   "lines": 11,
+   "sha256": "2dc0774a1f126957ff33585b618f5f487e700dc8b80b4bdb13f3a772ee193410"
+  },
+  "tests/hump_test.csv": {
+   "bytes": 2764,
+   "lines": 69,
+   "sha256": "2f0326424ece0faa1f99269c5efcac65b2e7153478866e6697b4f63ce0bcf988"
+  },
+  "tests/magnet_bridges.csv": {
+   "bytes": 14253,
+   "lines": 256,
+   "sha256": "d6e50c379666f47de52e874ec64afe280d660a74bd101f4444fb307f7b03a5c9"
+  },
+  "tests/magnet_final_test.csv": {
+   "bytes": 266,
+   "lines": 6,
+   "sha256": "3155a114c3c0bed01ddef30c02577cc61821a2c13c530f037b71230263ef8fb7"
+  },
+  "tests/magnet_rule_locked.json": {
+   "bytes": 694,
+   "lines": 41,
+   "sha256": "a054937f5df9f26cecec4c0b58cb43a7098779bb2c0dd476b39a9ce8c08aab66"
+  },
+  "tests/magnet_test.csv": {
+   "bytes": 204,
+   "lines": 4,
+   "sha256": "a0f46fc798970fa02f8eb83d18a621b8934c87a6f22a0978fcc1035884fd6079"
+  },
+  "tests/reaction_test.csv": {
+   "bytes": 2455,
+   "lines": 26,
+   "sha256": "c77cb7da9ead4a5a6ee51c9d9cc42a65eb482ad5b9c5b7d590c2c0c29fdb2099"
+  },
+  "tests/reaction_test_locked.json": {
+   "bytes": 3541,
+   "lines": 44,
+   "sha256": "8725205dad88abea79431415f4a2db6820e97492030fc1dc5383e90edf8288e6"
+  },
+  "tests/structure_blur_test.csv": {
+   "bytes": 338,
+   "lines": 8,
+   "sha256": "4fc020d81875941ccb13711de8304f411c3e37e5ef6d4722b1865a6415b347e2"
+  },
+  "tests/structure_space_test.csv": {
+   "bytes": 356,
+   "lines": 7,
+   "sha256": "250375988bfad8ed07ffa66190502021b5e617a357d6e9006abda02bab828576"
+  },
+  "tests/structure_test.csv": {
+   "bytes": 123,
+   "lines": 5,
+   "sha256": "baacd1194d047c9910c9cd9e71bfffe6e222408e10b9ef436d79e96fa1a114cf"
+  },
+  "things.csv": {
+   "bytes": 519725,
+   "lines": 2801,
+   "sha256": "8f8585813b3622a1c2ce46bd5703d3720041406dd210abe68b9d14d8372d081c"
+  }
+ }
+}
