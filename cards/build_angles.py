@@ -47,9 +47,15 @@ for cas, g in a.groupby("casno"):
 fs = json.load(open(os.path.join(OUT, "famous_shapes.json")))
 for i, r in enumerate(rd("famous.csv").itertuples()):
     sh = [(e, n, "/".join(nb), g) for e, nb, n, g in famous_angles(fs[r.name])]; items.append(dict(id="F-"+re.sub(r"[^a-z0-9]+", "-", r.name.lower()).strip("-"), name=r.name, f=r.formula, kind="f", cs=[s[3] for s in sh], sh=sh, sg="", src="calculated, GFN2-xTB", note=r.note))
-X = np.array([blueprint(i["cs"]) for i in items]); pca = PCA(3).fit(X); Y = pca.transform(X); SC = 9/np.percentile(np.linalg.norm(Y, axis=1), 98); Y *= SC
-place = lambda b: pca.transform(np.atleast_2d(b))[0]*SC
-print(len(items), "things | three axes keep", (100*pca.explained_variance_ratio_).round(0), "% of the differences")
+X = np.array([blueprint(i["cs"]) for i in items])
+# The axes are frozen in data/axes.json, so adding things never moves the old ones. --refit fits them again and moves everything.
+AXES = os.path.join(OUT, "axes.json")
+if "--refit" in sys.argv or not os.path.exists(AXES):
+    p_ = PCA(3).fit(X); y_ = p_.transform(X); k_ = 9/np.percentile(np.linalg.norm(y_, axis=1), 98); y_ = y_*k_
+    json.dump(dict(fitted_on=len(X), crystals=sum(i["kind"] == "c" for i in items), kept=p_.explained_variance_ratio_.tolist(), mean=p_.mean_.tolist(), axes=p_.components_.tolist(), scale=float(k_), median=np.median(y_, 0).tolist(), spread=y_.std(0).tolist()), open(AXES, "w", newline="\n"))
+AX = json.load(open(AXES)); A_, M_, SC = np.array(AX["axes"]), np.array(AX["mean"]), AX["scale"]
+Y = (X-M_)@A_.T*SC; place = lambda b: (np.asarray(b)-M_)@A_.T*SC
+print(len(items), "things | axes frozen on", AX["fitted_on"], "| three axes keep", (100*Y.var(0)/SC**2/X.var(0).sum()).round(0), "% of the differences")
 
 # ---- where the live map puts the same things, for the switch
 SEAT = [None]
@@ -143,7 +149,7 @@ for k, i in enumerate(items):
     L.append([i["id"], i["name"], i["f"], "cmf".index(i["kind"]), rnd(Y[k]), rnd(M[k]), code(X[k]), [int(j) for j in DX[k]], [int(j) for j in sib], list(seen.values()), i["src"], i["note"], i.get("also", "")])
 RIM = [[int(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)]
 t = {x["map"]: x["neighbors_sharing_symmetry"] for x in T}
-js = json.dumps(dict(L=L, P=J, R=RIM, T=[t["angles, 3D map"], t["recipe, live map"], t["chance"]], K=round(float(pca.explained_variance_ratio_.sum()), 2)), ensure_ascii=False, separators=(",", ":"))
+js = json.dumps(dict(L=L, P=J, R=RIM, T=[t["angles, 3D map"], t["recipe, live map"], t["chance"]], K=round(float(sum(AX["kept"])), 2)), ensure_ascii=False, separators=(",", ":"))
 pd.DataFrame([dict(card_id=i["id"], name=i["name"], formula=i["f"], x=y[0], y=y[1], z=y[2]) for i, y in zip(items, Y.round(3))]).to_csv(os.path.join(OUT, "structure_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "angles", "index.html")
 if os.path.exists(page):

@@ -137,13 +137,13 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 `python cards/build_angles.py` writes `angles/index.html`: 2,261 crystals and molecules placed by bonding angles alone.
 
 - **Blueprint:** each corner's angles become a smooth curve (9 degree smear), averaged over the corners. Crystals include bends at oxygen-like atoms. Elements, lengths and recipes are not used.
-- **Map:** PCA on the square roots of the blueprints; three axes keep 79% of the differences. A fixed formula, so new things drop in without moving old ones.
+- **Map:** PCA on the square roots of the blueprints; three axes keep 79% of the differences. The axes are frozen in `data/axes.json`, so adding things never moves the old crystals and molecules. (Before 29 December 2026 each rebuild fitted them again and shifted the map a little.) `--refit` starts over. Elements and corners still move when they gain evidence, since they are averages.
 - **Test** (`data/structure_test.csv`): share of a crystal's five nearest neighbors with the same space group, which was not used to build it. Angle map 27%, full blueprint 32%, live recipe map 10%, chance 2%. Symmetry limits which angles are possible, so the two are related; this shows the map is organized, not that angles cause symmetry.
 - **Known families it finds:** corundum with hematite, eskolaite, karelianite and ilmenite; halite with bunsenite, alabandite and altaite; quartz with berlinite.
 - **Paths** (`data/structure_paths.csv`): 95 series where one paper measured one mineral at four or more heats or pressures. Median move is 0.13 on a map about 18 across; the big moves are changes of structure. Six are shown. Some large ones in the file come from disorder or a neighbor crossing the distance cut-off, so check before using.
 - **Bonding** (`bond_paths.py`): BF3 + NH3 and CO2 + OH-, relaxed with GFN2-xTB at fixed distances, angles weighted by bond order.
 - **Spiral check** (`structure_checks.py`, `data/structure_blur_test.csv`): between 60 and 130 degrees the single-angle curve is close to a growth spiral, but its growth per quarter turn moves between 1.33 and 1.48 as the blur goes from 3 to 22 degrees, with no trend toward 1.62. It is a product of the method. The placement of crystals holds up better: neighbors share symmetry 24% to 28% of the time at every blur.
-- **Space check** (`data/structure_space_test.csv`): 1,653 made-up crystals with real neighbor counts and minimum gaps but random directions. 36% of real crystals sit more than 10% of the map away from any random one; two random batches miss each other 3% of the time. 15% of the random ones land far from anything real. Random means geometry only: no energy or chemistry.
+- **Space check** (`data/structure_space_test.csv`): 1,653 made-up crystals with real neighbor counts and minimum gaps but random directions. 36% of real crystals sit more than 10% of the map away from any random one; two random batches miss each other 3% of the time. 15% of the random ones land far from anything real. Random means geometry only: no energy or chemistry. **This gap did not survive the fair test below.**
 - The curve of single angles is a product of the method. Which parts are crowded is data.
 
 ## Layered structure map (test page)
@@ -152,7 +152,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 
 - **Aim:** a corner (an element with a set number of neighbors) points along the average of every time it was seen; an element points along the average of its corners. 34 elements have no angles in the data and wait in a ring at the bottom. Quarks, electron and nucleons are placed by hand.
 - **Cost of the layers:** neighbors sharing symmetry drops from 27% (cloud) to 23%; chance is 2%.
-- **Haze:** 3,306 made-up crystals with real neighbor counts and gaps but random directions. Room only; stability not checked.
+- **Haze:** 2,912 fair random crystals from `fair_test.py` (`data/fair_haze.csv`). Stability not checked.
 - **Adjustments for seeing:** elements and corners are pushed apart where they overlap; molecules and crystals get a fixed nudge of up to 1 degree.
 - Stops at layer 6: there are no measured angles for cells or whole things.
 - **Getting around:** zoom goes to the pointer, right-drag or two fingers slide, W A S D Q E fly, tapping a picked dot flies to it.
@@ -173,6 +173,23 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Elements:** solid, liquid or gas from the melting and boiling points on their cards (1 atm).
 - **Small molecules:** `comes_apart_K_rough` in `molecules.csv` is the heat where the weakest listed bond would break about once a second, `k = 1e13 exp(-D/RT)`, with rounded average bond energies. Rough: many molecules have easier ways to break. 57 have a bond type with no energy in the table and stay faint.
 - **Big structures, cells and whole things:** `data/heat.csv`, rounded limits entered by hand and not individually sourced yet. Edit that file to change them.
+
+## The fair random test
+
+`fair_test.py` scrambles each real crystal but keeps its box, space group, recipe, kinds of sites and closest distances, then runs the same bond and blueprint code. 1,421 crystals could be scrambled in all 10 batches; 174 have nothing free to move, and 129 were left out (disordered, too crowded or too big). Results: `data/fair_test.csv`.
+
+- **The empty space was mostly symmetry.** Against randoms that ignore symmetry, 39% of these crystals sat far from any random one. Against fair ones, 4% do (random against random: 7%).
+- **Blank directions are mostly unsampled.** One fair batch leaves as much of the sphere blank as the real crystals do (22%). Ten batches reach 96% of the real blanks.
+- **Sharing symmetry with neighbors is partly automatic.** Full blueprints: real 28%, fair random 11%, chance 2%. Remove near-twins and the lead shrinks: 9% against 5% at a gap of 0.05, 4% against 4% at 0.1. So the score comes mostly from families of minerals built alike, which the map does find from angles alone.
+- **Not a fitting trick:** axes fitted on one half score 22% on the other half, the same as axes fitted on that half.
+
+## Spin and magnetism
+
+`build_spin.py` writes `data/element_spin.csv` from the open `mendeleev` package: unpaired electrons, core spin, core magnetic strength, turning rate and polarizability. Shown on element sheets. Magnetic order in crystals would need MAGNDATA.
+
+## Room left
+
+`build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.
 
 ## Extra crystals from the Crystallography Open Database
 

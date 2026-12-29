@@ -4,11 +4,11 @@
 
 Uses everything build_angles.py makes. Direction = the 3D angle map seen from its middle (medians removed, axes evened): one fixed formula.
 Corners point along the average of all their measured angles, elements along the average of their corners.
-Haze = made-up crystals with real neighbor counts and gaps but random directions. Writes data/layer_map.csv and layers/index.html.
+Haze = fair random crystals from fair_test.py: a real crystal's box, symmetry and recipe with the free atom positions scrambled. Writes data/layer_map.csv and layers/index.html.
 """
 from build_angles import *
-import hashlib
-MED, STD = np.median(Y, 0), Y.std(0); unit = lambda v: v/np.linalg.norm(v); aim = lambda b: unit((place(b)-MED)/STD)
+import gzip, hashlib
+MED, STD = np.array(AX["median"]), np.array(AX["spread"]); unit = lambda v: v/np.linalg.norm(v); aim = lambda b: unit((place(b)-MED)/STD)
 LR = [0, 1.2, 2.1, 3.6, 6.0, 8.2, 11.0]; N_ = []; at = {}; PER = lambda z: next(i for i, v in enumerate([2, 10, 18, 36, 54, 86, 118]) if v >= z)
 def add(id, name, f, layer, d, r, cloud, z="", par=(), cr=(), src="", note="", kind=3, also="", nn=(), sib=()):
     at[id] = len(N_); N_.append(dict(id=id, name=name, f=f, layer=layer, p=np.asarray(d, float)*r, cloud=cloud, z=z, par=list(par), cr=list(cr), src=src, note=note, kind=kind, also=also, nn=list(nn), sib=list(sib)))
@@ -60,7 +60,7 @@ for k, i in enumerate(items):
 BLD = {}
 for b in rd("blends.csv").itertuples():
     q = [at[next(i["id"] for i in items if i["name"] == x)] for x in b.parts.split(";")]; add(b.id, b.name, "", 5, unit(sum(unit(N_[j]["p"]) for j in q)), 9.3, None, "", q, note=b.note, kind=4, also=b.also, sib=q); BLD[b.id] = b.story
-# haze: room for it, but random
+# random corners with a real smallest gap, for the corner builder's sense of scale
 rng = np.random.default_rng(1)
 def rand(n, m):
     while True:
@@ -69,10 +69,9 @@ def rand(n, m):
             v = rng.normal(size=3); v /= np.linalg.norm(v)
             if all(np.degrees(np.arccos(np.clip(v@u, -1, 1))) >= m for u in P): P.append(v)
             if len(P) == n: P = np.array(P); return np.degrees(np.arccos(np.clip(P@P.T, -1, 1)))[np.triu_indices(n, 1)]
-hz = []
-for t in range(2):
-    for i in items:
-        if i["kind"] == "c": hz.append(aim(blueprint([rand(s[1], min(60 if s[1] < 9 else 45, float(np.min(s[3])))) for s in i["sh"]]))*(LR[6]+.42*(min(8, len(composition(i["f"])))-1)))
+far_ = {i["id"]: LR[6]+.42*(min(8, len(composition(i["f"])))-1) for i in items if i["kind"] == "c"}
+hz = [np.array([q.x, q.y, q.z], float)*far_[q.copies] for q in rd("fair_haze.csv").itertuples() if q.copies in far_]      # haze, made by fair_test.py
+SPIN = {int(q.z): [int(q.unpaired_electrons_lone_atom), int(q.natural_forms), [f.split("|") for f in q.forms_with_spin.split(";") if f][:4], float(q.polarizability_au), float(q.polarizability_unc), q.stops_being_a_magnet_K or None] for q in rd("element_spin.csv").itertuples()}
 D6 = np.array([unit(n["p"]) for n in N_ if n["layer"] == 6]); s3 = share(D6); print("neighbors sharing symmetry with layers:", round(s3, 3), "|", {l: sum(n["layer"] == l for n in N_) for l in range(7)}, "| no angle data:", " ".join(none))
 # ---- for the corner builder: the placing formula, finer blueprints, and every distinct real corner
 C36 = "0123456789abcdefghijklmnopqrstuvwxyz"
@@ -86,7 +85,7 @@ for k, i in sorted(enumerate(items), key=lambda q: (not q[1]["note"], q[1]["kind
         if len(same_n) and np.linalg.norm(same_n-v, axis=1).min() < .03: continue
         rv = np.vstack([rv, v]); rn = np.append(rn, n); reps.append([base+k, e, int(n), code2(v)])
 FX = np.array([fine(x) for x in X]); sig = lambda a: [float(f"{x:.5g}") for x in np.ravel(a)]
-B_ = dict(m=sig(pca.mean_), c=[sig(q*SC) for q in pca.components_], med=sig(MED), std=sig(STD), z=[code2(v) for v in FX], k=reps)
+B_ = dict(m=sig(M_), c=[sig(q*SC) for q in A_], med=sig(MED), std=sig(STD), z=[code2(v) for v in FX], k=reps)
 # how close is close? the usual gap from a random corner to its nearest real one
 rr = np.random.default_rng(5); gaps = {n: np.percentile([np.linalg.norm(rv[rn == n]-fine(np.sqrt(curve(rand(n, 60 if n < 9 else 50)))), axis=1).min() for _ in range(200)], [10, 25, 50]).round(3).tolist() for n in (3, 4, 5, 6, 8)} if "--look" in sys.argv else None
 if gaps: print("distinct corners", len(reps), {int(n): int((rn == n).sum()) for n in sorted(set(rn))}, "| random corner to nearest real one, 10/25/50%:", gaps, "| smallest real gap between neighbors, 1% and 5%:", np.percentile([q for _, q in rmin], [1, 5]).round(1))
@@ -209,6 +208,8 @@ for i in items:
 for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11], "melts", q[12], None, "element"]
 print("heat everything:", {l: (sum(N_[j]["layer"] == l for j in HW), sum(N_[j]["layer"] == l and v[1] is not None for j, v in HW.items())) for l in (3, 5, 6)}, "(all, limit known) | measured wobble:", sum(v[0] is not None for v in HW.values()))
 GR = dict(zip(rd('famous.csv')['name'], rd('famous.csv')['group']))
-js = json.dumps(dict(I=INF, W=HW, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
+js = json.dumps(dict(M=SPIN, I=INF, W=HW, B=B_, S=HS, Q={**{i['id']: GR[i['name']] for i in items if i['kind'] == 'f'}, **{b: 'stuff' for b in BLD}}, L=[[n["id"], n["name"], n["f"], n["layer"], n["kind"], rnd(n["p"]), None if n["cloud"] is None else rnd(n["cloud"]), n["z"], n["par"], n["nn"], n["sib"], n["cr"], n["src"], n["note"], n["also"]] for n in N_], P=MV, R=[[t, *fam(t), *rnd(place(np.sqrt(curve([t]))))] for t in range(50, 181, 2)], H=[round(float(v), 1) for p in hz for v in p], T=[round(float(s3), 3), T[1]["neighbors_sharing_symmetry"], T[3]["neighbors_sharing_symmetry"]]), ensure_ascii=False, separators=(",", ":"), default=lambda o: o.item())
 pd.DataFrame([dict(card_id=n["id"], name=n["name"], layer=n["layer"], x=round(n["p"][0], 3), y=round(n["p"][1], 3), z=round(n["p"][2], 3)) for n in N_]).to_csv(os.path.join(OUT, "layer_map.csv"), index=False, lineterminator="\n")
 page = os.path.join(HERE, "layers", "index.html"); h = open(page, encoding="utf-8").read(); h = re.sub(r"/\*MAP\*/.*?/\*ENDMAP\*/", lambda _: "/*MAP*/"+js+"/*ENDMAP*/", h, flags=re.S); open(page, "w", encoding="utf-8", newline="\n").write(h); print("layer page data", len(js)//1000, "KB")
+z_ = len(gzip.compress(open(os.path.join(HERE, "layers", "index.html"), "rb").read()))/1e6; r_ = os.path.getsize(os.path.join(HERE, "layers", "index.html"))/1e6
+print(f"ROOM: page {r_:.1f} MB of the 16 MB one page may hold; {z_:.1f} MB to download, aim to stay under 5 for phones ({100*z_/5:.0f}% used)"+("  <<< TIME TO SPLIT IT OR MOVE TO THE APP" if z_ > 4 or r_ > 12 else ""))
