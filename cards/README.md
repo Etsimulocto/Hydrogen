@@ -225,6 +225,18 @@ Five rules were fitted on the first 39 magnets. The one with the lowest leave-on
 
 Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, live line, buttons, names to label. Each stop drives the real map. First-time visitors are asked if they want it; the Tour button replays it; a link ending in `#tour` starts it right away. Arrow keys and Escape work.
 
+## Particles
+
+`build_particles.py` reads the Particle Data Group's 2026 database (`pip install pdg`, CC BY 4.0; F. Takahashi et al., Int. J. Mod. Phys. A 41, 2630011, 2026) and writes `data/particles.csv`, then puts `layers/particles.part.html` and its data into `layers/index.html`. Edit the view in the part file, never in index.html. It runs on its own; `build_layers.py` leaves it alone.
+
+- 798 dots. Across = isospin, front to back = strangeness, height = mass (log scale), round a column = spin and parity, dot size = how long it lasts. The six groups, and the order of leptons and force carriers, are placed by hand.
+- Baryons, leptons and quarks share a dot with their antimatter twin. Mesons keep both, because the pattern needs both.
+- Isospin comes from charge = I3 + (baryon number + strangeness + charm + bottomness + topness)/2. Quark make-up comes from name and charge; it agrees with the standard ID number for all 434 that can be compared (neutral light mesons only count as "a matching pair").
+- 707 masses are listed, 86 are read from the name and marked. 5 particles with no mass at all are left out.
+- 1,566 decay ways are drawn. General names ("N pi") are turned into real particles that keep charge, baryon number and lepton number balanced. 2,956 listed ways are not drawn (loose wording like "anything", or past the top seven), and 1,810 were looked for and not seen. Cards count both.
+- Following the commonest drawn way each time, 597 of 619 end as only electrons, protons, neutrinos and light, or their antiparticles.
+- The blank spot: with today's masses the ten step 1232, 1385, 1533; one more step gives 1684 and the Omega-minus is 1672.5.
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.
@@ -292,3 +304,4 @@ The map also has hand-placed parts that are not in these files yet: the large la
     python cards/build_famous.py --solve
     python cards/bond_paths.py
     python cards/build_layers.py      (runs build_angles.py too)
+    python cards/build_particles.py
