@@ -1,0 +1,42 @@
+{
+ "locked": "2026-12-29 16:47 UTC",
+ "chosen": "bend + electron count",
+ "by": "lowest leave-one-magnet-out log loss on the first 39 magnets",
+ "trained_on": 38,
+ "features": "1, (bend-120)/30, share of the two metals with 3..9 outer electrons",
+ "coefficients": {
+  "bend + electron count": [
+   0.88729,
+   1.25627,
+   0.41581,
+   -0.17,
+   0.81852,
+   -0.42592,
+   -0.74294,
+   0.29942,
+   -0.19489
+  ],
+  "bend": [
+   0.99451,
+   1.35376
+  ],
+  "electrons only": [
+   0.82065,
+   0.73524,
+   -0.04129,
+   0.73818,
+   -0.41444,
+   -1.0857,
+   0.33255,
+   -0.26454
+  ],
+  "always opposite": [
+   0.88685
+  ],
+  "bend + distance from half full": [
+   1.40393,
+   1.34304,
+   -0.28397
+  ]
+ }
+}
