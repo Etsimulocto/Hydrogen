@@ -1,0 +1,370 @@
+name,formula,state_at_25C,heat_of_formation_kJ_mol,source,card_id
+(E)-3-methylpent-2-ene,C6H12,liquid,-94.6,CRC,M-616126
+1-Butene,CH2CHCH2CH3,gas,0.0,ATcT,M-106989
+1-Butyne,CHCCH2CH3,gas,165.4,ATcT,M-107006
+1-Fluoropropane,CH2FCH2CH3,gas,-285.9,CRC,M-460139
+1-Propanethiol,C3H7SH,liquid,-99.9,CRC,M-107039
+1H-Imidazole,C3H4N2,solid,49.8,CRC,M-288324
+1H-Pyrazole,C3H4N2,solid,105.4,CRC,M-288131
+2-Butanone,CH3COCH2CH3,liquid,-273.3,CRC,M-78933
+2-Butyne,CH3CCCH3,liquid,119.1,CRC,M-503173
+2-Fluoropropane,CH3CHFCH3,gas,-293.5,CRC,M-420268
+2-Propanethiol,CH3CHSHCH3,liquid,-105.9,CRC,M-75332
+2-Propen-1-ol,C3H6O,liquid,-171.8,CRC,M-107186
+Acetaldehyde,CH3CHO,gas,-165.4,ATcT,M-75070
+Acetamide,CH3CONH2,solid,-317.0,CRC,M-60355
+Acetic acid,CH3COOH,liquid,-484.3,CRC,M-64197
+Acetone,CH3COCH3,liquid,-248.4,CRC,M-67641
+Acetyl Chloride,CH3COCl,liquid,-272.9,CRC,M-75365
+Acetyl fluoride,CH3COF,gas,-442.1,CRC,M-557993
+Acetylene,C2H2,gas,228.3,ATcT,M-74862
+Alanine,CH3CH(NH2)COOH,solid,-604.0,CRC,M-56417
+Allene,CH2CCH2,gas,190.2,ATcT,M-463490
+Aluminum,Al,solid,0.0,zero by definition,E-Al
+Aluminum chloride,AlCl3,solid,-704.2,CRC,
+Aluminum fluoride,AlF3,solid,-1510.4,CRC,C-13259
+Aluminum nitride,AlN,solid,-318.0,CRC,
+Aluminum sulfide,Al2S3,solid,-724.0,CRC,
+Ammonia,NH3,gas,-45.6,ATcT,M-7664417
+Ammonium chloride,NH4Cl,solid,-314.4,CRC,
+Ammonium sulfate,(NH4)2SO4,solid,-1180.9,CRC,
+Anhydrite,CaSO4,solid,-1434.5,CRC,C-13866
+Aniline,C6H5NH2,liquid,31.6,CRC,M-62533
+Anisole,C6H5OCH3,liquid,-114.8,CRC,M-100663
+Antifreeze,C2H6O2,liquid,-460.0,CRC,F-antifreeze
+Antimony,Sb,solid,0.0,zero by definition,E-Sb
+Aspirin,C9H8O4,solid,-815.6,CRC,F-aspirin
+Azulene,C10H8,solid,212.3,CRC,M-275514
+Baking soda,NaHCO3,solid,-950.8,CRC,C-9267
+Barium,Ba,solid,0.0,zero by definition,E-Ba
+Barium carbonate,BaCO3,solid,-1213.0,CRC,C-6305
+Barium chloride,BaCl2,solid,-855.0,CRC,
+Barium fluoride,BaF2,solid,-1207.1,CRC,C-11682
+Barium oxide,BaO,solid,-548.0,CRC,
+Barium sulfate,BaSO4,solid,-1473.2,CRC,C-5559
+Benzene,C6H6,liquid,49.1,CRC,M-71432
+Beryllium,Be,solid,0.0,zero by definition,E-Be
+Bismuth,Bi,solid,0.0,zero by definition,E-Bi
+Boric acid,H3BO3,solid,-1094.3,CRC,
+Boron,B,solid,0.0,zero by definition,E-B
+Boron nitride,BN,solid,-254.4,CRC,C-11512
+Bromine,Br2,liquid,0.0,zero by definition,E-Br
+Bromobenzene,C6H5Br,liquid,60.9,CRC,M-108861
+Bromoform,CHBr3,liquid,-22.3,CRC,M-75252
+Bromotrifluoromethane,CF3Br,gas,-652.2,ATcT,M-75638
+Butadiene,CH2CHCHCH2,gas,110.0,CRC,M-106990
+Butane,CH3CH2CH2CH3,gas,-125.8,ATcT,M-106978
+Butter smell (butyric acid),C4H8O2,liquid,-533.8,CRC,F-butter-smell-butyric-acid
+Cadmium,Cd,solid,0.0,zero by definition,E-Cd
+Calcium,Ca,solid,0.0,zero by definition,E-Ca
+Calcium carbide,CaC2,solid,-59.8,CRC,
+Calcium chloride,CaCl2,solid,-795.4,CRC,C-11763
+Calcium oxalate,CaC2O4,solid,-1360.6,CRC,
+Calcium phosphate,Ca3P2O8,solid,-4120.8,CRC,C-7447
+Calcium sulfide,CaS,solid,-482.4,CRC,C-11284
+Carbon dioxide,CO2,gas,-393.5,ATcT,M-124389
+Carbon disulfide,CS2,liquid,89.0,CRC,M-75150
+Carbon monoxide,CO,gas,-110.5,ATcT,
+Carbon tetrafluoride,CF4,gas,-933.4,ATcT,M-75730
+Carbonyl sulfide,OCS,gas,-142.0,CRC,M-463581
+Cerium,Ce,solid,0.0,zero by definition,E-Ce
+Cesium,Cs,solid,0.0,zero by definition,E-Cs
+Chlorine,Cl2,gas,0.0,zero by definition,E-Cl
+Chlorobenzene,C6H5Cl,liquid,11.1,CRC,M-108907
+Chloroform,CHCl3,liquid,-134.1,CRC,M-67663
+Chromium,Cr,solid,0.0,zero by definition,E-Cr
+Chromium oxide,Cr2O3,solid,-1139.7,CRC,C-17802
+Cinnabar (mercury ore),HgS,solid,-58.2,CRC,C-12137
+Citric acid,C6H8O7,solid,-1543.8,CRC,F-citric-acid
+Cobalt,Co,solid,0.0,zero by definition,E-Co
+Copper,Cu,solid,0.0,zero by definition,E-Cu
+Copper chloride,CuCl2,solid,-220.1,CRC,C-1544
+Copper hydroxide,Cu(OH)2,solid,-449.8,CRC,C-10212
+Copper oxide (black),CuO,solid,-157.3,CRC,C-18813
+Copper oxide (red),Cu2O,solid,-168.6,CRC,C-9326
+Copper sulfate,CuSO4,solid,-771.4,CRC,C-14619
+Copper sulfide,CuS,solid,-53.1,CRC,C-10979
+Copper sulfide (chalcocite),Cu2S,solid,-79.5,CRC,
+Creatine,C4H9N3O2,solid,-537.2,CRC,F-creatine
+Cyclobutane,C4H8,gas,27.7,CRC,M-287230
+Cyclobutene,C4H6,gas,156.9,ATcT,M-822355
+Cyclohexane,C6H12,liquid,-156.4,CRC,M-110827
+Cyclohexanone,C6H10O,liquid,-271.2,CRC,M-108941
+Cyclohexene,C6H10,liquid,-38.5,CRC,M-110838
+Cyclopentane,C5H10,liquid,-105.1,CRC,M-287923
+Cyclopentanone,C5H8O,liquid,-235.9,CRC,M-120923
+Cyclopentene,C5H8,liquid,4.3,CRC,M-142290
+Cyclopropane,C3H6,gas,53.6,ATcT,M-75194
+Cyclopropylamine,C3H7N,liquid,45.8,CRC,M-765300
+Diamond,C,solid,1.9,CRC,C-12842
+Diboron tetrafluoride,B2F4,gas,-1440.1,CRC,M-13965736
+Diesel (cetane),C16H34,liquid,-456.1,CRC,F-diesel-cetane
+Difluorochloromethane,CHF2Cl,gas,-482.8,ATcT,M-75456
+Difluorodichloromethane,CF2Cl2,gas,-495.8,ATcT,M-75718
+Diiodomethane,CH2I2,liquid,68.5,CRC,M-75116
+Dimethyl ether,CH3OCH3,gas,-184.0,ATcT,M-115106
+Dimethyl sulfide,CH3SCH3,liquid,-65.3,CRC,M-75183
+Dimethyl sulfone,C2H6O2S,solid,-450.1,CRC,M-67710
+Dimethyl sulfoxide,CH3SOCH3,liquid,-204.2,CRC,M-67685
+Dimethylamine,CH3NHCH3,gas,-15.9,ATcT,M-124403
+Dimethylformamide,C3H7NO,liquid,-239.3,CRC,M-68122
+Dinitrogen tetroxide,N2O4,gas,10.8,ATcT,M-10544726
+Dinitrogen trioxide,N2O3,gas,86.1,ATcT,M-10544737
+DNA letter A (adenine),C5H5N5,solid,96.9,CRC,F-dna-letter-a-adenine
+DNA letter C (cytosine),C4H5N3O,solid,-221.3,CRC,F-dna-letter-c-cytosine
+DNA letter G (guanine),C5H5N5O,solid,-183.9,CRC,F-dna-letter-g-guanine
+DNA letter T (thymine),C5H6N2O2,solid,-462.8,CRC,F-dna-letter-t-thymine
+Dysprosium,Dy,solid,0.0,zero by definition,E-Dy
+Erbium,Er,solid,0.0,zero by definition,E-Er
+Ethane,C2H6,gas,-83.8,ATcT,M-74840
+Ethanethioamide,CH3CSNH2,solid,-71.7,CRC,M-62555
+Ethanethiol,CH3CH2SH,liquid,-73.6,CRC,M-75081
+Ethanol,CH3CH2OH,liquid,-277.6,CRC,M-64175
+Ether (diethyl ether),C4H10O,liquid,-279.5,CRC,M-60297
+Ethyl acetate,C4H8O2,liquid,-479.3,CRC,M-141786
+Ethyl chloride,CH3CH2Cl,gas,-111.2,ATcT,M-75003
+Ethyl iodide,C2H5I,liquid,-40.0,CRC,M-75036
+Ethylamine,CH3CH2NH2,gas,-47.5,CRC,M-75047
+Ethylbenzene,C6H5CH2CH3,liquid,-12.3,CRC,M-100414
+Ethylene,C2H4,gas,52.6,ATcT,M-74851
+Ethylene oxide,C2H4O,gas,-52.7,ATcT,M-75218
+Ethylenediamine,C2H8N2,liquid,-63.0,CRC,M-107153
+Europium,Eu,solid,0.0,zero by definition,E-Eu
+Fluorine,F2,gas,0.0,zero by definition,E-F
+Fluorite,CaF2,solid,-1228.0,CRC,C-13161
+Fluorobenzene,C6H5F,liquid,-150.6,CRC,M-462066
+Fluorochloromethane,CH2FCl,gas,-263.7,ATcT,M-593704
+Fluoroethane,C2H5F,gas,-272.5,ATcT,M-353366
+Fool's gold (pyrite),FeS2,solid,-178.2,CRC,C-12728
+Formaldehyde,H2CO,gas,-109.2,ATcT,M-50000
+Formamide,CHONH2,liquid,-254.0,CRC,M-75127
+Formic acid,HCOOH,liquid,-425.0,CRC,M-64186
+Formyl fluoride,HFCO,gas,-382.5,ATcT,M-1493023
+Forsterite,Mg2SiO4,solid,-2174.0,CRC,C-8970
+Fruit sugar (fructose),C6H12O6,solid,-1265.6,CRC,F-fruit-sugar-fructose
+Furan,C4H4O,liquid,-62.3,CRC,M-110009
+Gadolinium,Gd,solid,0.0,zero by definition,E-Gd
+Gallium,Ga,solid,0.0,zero by definition,E-Ga
+Gasoline (isooctane),C8H18,liquid,-259.2,CRC,F-gasoline-isooctane
+Germanium,Ge,solid,0.0,zero by definition,E-Ge
+Glucose (blood sugar),C6H12O6,solid,-1273.3,CRC,
+Glycerin,C3H8O3,liquid,-669.6,CRC,F-glycerin
+Glycine,H2NCH2COOH,solid,-528.5,CRC,M-56406
+Gold,Au,solid,0.0,zero by definition,E-Au
+Graphite,C,solid,0.0,CRC,C-14675
+Hafnium,Hf,solid,0.0,zero by definition,E-Hf
+Heptane,C7H16,liquid,-224.2,CRC,M-142825
+Hexafluorobenzene,C6F6,liquid,-991.3,CRC,M-392563
+Hexafluoroethane,C2F6,gas,-1350.5,ATcT,M-76164
+Hexane,C6H14,liquid,-198.7,CRC,M-110543
+Holmium,Ho,solid,0.0,zero by definition,E-Ho
+Hydrogen,H2,gas,0.0,zero by definition,E-H
+Hydrogen bromide,HBr,gas,-35.8,ATcT,
+Hydrogen chloride,HCl,gas,-92.2,ATcT,
+Hydrogen fluoride,HF,gas,-272.7,ATcT,
+Hydrogen iodide,HI,gas,26.5,ATcT,
+Hydrogen peroxide,H2O2,liquid,-187.8,CRC,M-7722841
+Hydrogen sulfide,H2S,gas,-20.6,CRC,M-7783064
+Indium,In,solid,0.0,zero by definition,E-In
+Iodine,I2,solid,0.0,zero by definition,E-I
+Iridium,Ir,solid,0.0,zero by definition,E-Ir
+Iron,Fe,solid,0.0,zero by definition,E-Fe
+Iron carbonate (siderite),FeCO3,solid,-740.6,CRC,C-101
+Iron chloride,FeCl3,solid,-399.5,CRC,C-12857
+Iron monoxide,FeO,solid,-272.0,CRC,C-13893
+Iron sulfate,FeSO4,solid,-928.4,CRC,
+Iron sulfide,FeS,solid,-100.0,CRC,C-4158
+Isobutane,CH3CH(CH3)CH3,gas,-135.4,ATcT,M-75285
+Isobutylene,CH2C(CH3)CH3,gas,-17.6,ATcT,M-115117
+Isoxazole,C3H3NO,liquid,42.1,CRC,M-288142
+Lanthanum,La,solid,0.0,zero by definition,E-La
+Lead,Pb,solid,0.0,zero by definition,E-Pb
+Lead carbonate,PbCO3,solid,-699.1,CRC,C-6304
+Lead chloride,PbCl2,solid,-359.4,CRC,C-11874
+Lead dioxide,PbO2,solid,-277.4,CRC,C-19244
+Lead ore (galena),PbS,solid,-100.4,CRC,C-10046
+Lead oxide,PbO,solid,-219.0,CRC,C-13539
+Lead sulfate,PbSO4,solid,-920.0,CRC,C-18845
+Limestone (calcite),CaCO3,solid,-1207.6,CRC,C-18895
+Lithium,Li,solid,0.0,zero by definition,E-Li
+Lithium carbonate,Li2CO3,solid,-1215.9,CRC,C-13246
+Lithium chloride,LiCl,solid,-408.6,CRC,
+Lithium fluoride,LiF,solid,-616.0,CRC,C-11345
+Lithium hydride,LiH,solid,-90.5,CRC,
+Lithium hydroxide,LiOH,solid,-487.5,CRC,
+Lithium oxide,Li2O,solid,-597.9,CRC,
+Lutetium,Lu,solid,0.0,zero by definition,E-Lu
+Lye (sodium hydroxide),NaOH,solid,-425.8,CRC,
+Magnesium,Mg,solid,0.0,zero by definition,E-Mg
+Magnesium carbonate,MgCO3,solid,-1095.8,CRC,C-9893
+Magnesium chloride,MgCl2,solid,-641.3,CRC,C-11808
+Magnesium fluoride,MgF2,solid,-1124.2,CRC,C-9407
+Magnesium hydroxide,Mg(OH)2,solid,-924.5,CRC,C-14731
+Magnesium oxide,MgO,solid,-601.6,CRC,C-8643
+Magnesium sulfate,MgSO4,solid,-1284.9,CRC,
+Magnetite,Fe3O4,solid,-1118.4,CRC,C-4815
+Maleic Anhydride,C4H2O3,solid,-469.8,CRC,M-108316
+Manganese,Mn,solid,0.0,zero by definition,E-Mn
+Manganese carbonate,MnCO3,solid,-894.1,CRC,C-9891
+Manganese dioxide,MnO2,solid,-520.0,CRC,C-11760
+Manganese oxide,MnO,solid,-385.2,CRC,C-7528
+Mercury,Hg,liquid,0.0,zero by definition,E-Hg
+Mercury oxide,HgO,solid,-90.8,CRC,C-11897
+Methane,CH4,gas,-74.5,ATcT,M-74828
+Methanethiol,CH3SH,gas,-22.9,CRC,M-74931
+Methanol,CH3OH,liquid,-239.2,CRC,M-67561
+Methyl chloride,CH3Cl,gas,-82.6,ATcT,M-74873
+Methyl fluoride,CH3F,gas,-236.6,ATcT,M-593533
+Methyl formate,CH3OCHO,liquid,-386.1,CRC,M-107313
+Methyl iodide,CH3I,liquid,-13.6,CRC,M-74884
+Methyl propyl ether,C4H10O,liquid,-266.0,CRC,M-557175
+Methylamine,CH3NH2,gas,-20.9,ATcT,M-74895
+Methylene chloride,CH2Cl2,liquid,-124.2,CRC,M-75092
+Milk sugar (lactose),C12H22O11,solid,-2236.7,CRC,F-milk-sugar-lactose
+Molybdenum,Mo,solid,0.0,zero by definition,E-Mo
+Molybdenum oxide,MoO3,solid,-745.1,CRC,C-18893
+Molybdenum sulfide,MoS2,solid,-235.1,CRC,C-9788
+MSG taste (glutamic acid),C5H9NO4,solid,-1009.7,CRC,F-msg-taste-glutamic-acid
+Naphthalene,C10H8,solid,78.5,CRC,M-91203
+Neodymium,Nd,solid,0.0,zero by definition,E-Nd
+Nickel,Ni,solid,0.0,zero by definition,E-Ni
+Nickel chloride,NiCl2,solid,-305.3,CRC,
+Nickel sulfide,NiS,solid,-82.0,CRC,C-5097
+Niobium,Nb,solid,0.0,zero by definition,E-Nb
+Nitric acid,HNO3,liquid,-174.1,CRC,M-7697372
+Nitric oxide,NO,gas,91.1,ATcT,
+Nitrobenzene,C6H5NO2,liquid,12.5,CRC,M-98953
+Nitrogen,N2,gas,0.0,zero by definition,E-N
+Nitrogen dioxide,NO2,gas,34.0,ATcT,M-10102440
+Nitrous acid,HNO2,gas,-78.7,ATcT,M-7782776
+Nitrous oxide,N2O,gas,82.6,ATcT,M-10024972
+Norbornane,C7H12,solid,-95.1,CRC,M-279232
+Orange peel (limonene),C10H16,liquid,-54.5,CRC,F-orange-peel-limonene
+Osmium,Os,solid,0.0,zero by definition,E-Os
+Oxalic Acid,C2H2O4,solid,-829.9,CRC,M-144627
+Oxazole,C3H3NO,liquid,-48.0,CRC,M-288426
+Oxetane,C3H6O,liquid,-110.8,CRC,M-503300
+Oxygen,O2,gas,0.0,zero by definition,E-O
+Ozone,O3,gas,141.7,ATcT,M-10028156
+Palladium,Pd,solid,0.0,zero by definition,E-Pd
+Pentane,C5H12,liquid,-173.5,CRC,M-109660
+Perfluoropropane,C3F8,gas,-1783.2,CRC,M-76197
+Phenol,C6H5OH,solid,-165.1,CRC,M-108952
+Phosphoric acid,H3PO4,solid,-1284.4,CRC,
+Phosphorus,P,solid,0.0,zero by definition,E-P
+Phosphorus pentachloride,PCl5,solid,-443.5,CRC,
+Pine smell (pinene),C10H16,liquid,-16.4,CRC,F-pine-smell-pinene
+Piperidine,C5H11N,liquid,-86.4,CRC,M-110894
+Plant oil (palmitic acid),C16H32O2,solid,-891.5,CRC,F-plant-oil-palmitic-acid
+Plant wax oil (stearic acid),C18H36O2,solid,-947.7,CRC,F-plant-wax-oil-stearic-acid
+Platinum,Pt,solid,0.0,zero by definition,E-Pt
+Potassium,K,solid,0.0,zero by definition,E-K
+Potassium bromide,KBr,solid,-393.8,CRC,
+Potassium carbonate,K2CO3,solid,-1151.0,CRC,
+Potassium chloride,KCl,solid,-436.5,CRC,C-12650
+Potassium fluoride,KF,solid,-567.3,CRC,C-11330
+Potassium hydroxide,KOH,solid,-424.6,CRC,
+Potassium iodide,KI,solid,-327.9,CRC,
+Potassium sulfate,K2SO4,solid,-1437.8,CRC,C-9456
+Praseodymium,Pr,solid,0.0,zero by definition,E-Pr
+Propanal,CH3CH2CHO,liquid,-215.6,CRC,M-123386
+Propane,C3H8,gas,-104.4,ATcT,M-74986
+Propylene,CH2CHCH3,gas,20.4,ATcT,M-115071
+Propylene glycol,C3H8O2,liquid,-501.0,CRC,M-57556
+Propyne,CH3CCH,gas,185.8,ATcT,M-74997
+Pyrazine,C4H4N2,solid,139.8,CRC,M-290379
+Pyridazine,C4H4N2,liquid,224.9,CRC,M-289805
+Pyridine,C5H5N,liquid,100.2,CRC,M-110861
+Pyrrole,C4H5N,liquid,63.1,CRC,M-109977
+Pyrrolidine,C4H9N,liquid,-41.1,CRC,M-123751
+Quartz (sand),SiO2,solid,-910.7,CRC,C-6212
+Quicklime,CaO,solid,-634.9,CRC,C-8276
+Rhenium,Re,solid,0.0,zero by definition,E-Re
+Rhodium,Rh,solid,0.0,zero by definition,E-Rh
+Rubbing alcohol,C3H8O,liquid,-318.1,CRC,F-rubbing-alcohol
+Rubidium,Rb,solid,0.0,zero by definition,E-Rb
+Ruby stuff (aluminum oxide),Al2O3,solid,-1675.7,CRC,C-14072
+Rust (iron oxide),Fe2O3,solid,-824.2,CRC,C-17806
+Ruthenium,Ru,solid,0.0,zero by definition,E-Ru
+Samarium,Sm,solid,0.0,zero by definition,E-Sm
+Scandium,Sc,solid,0.0,zero by definition,E-Sc
+Selenium,Se,solid,0.0,zero by definition,E-Se
+Silane,SiH4,gas,34.3,CRC,M-7803625
+Silicon,Si,solid,0.0,zero by definition,E-Si
+Silicon carbide,SiC,solid,-62.8,CRC,C-4279
+Silicon nitride,Si3N4,solid,-743.5,CRC,C-12185
+Silicon tetrafluoride,SiF4,gas,-1615.0,CRC,M-7783611
+Silver,Ag,solid,0.0,zero by definition,E-Ag
+Silver bromide,AgBr,solid,-100.4,CRC,C-11274
+Silver chloride,AgCl,solid,-127.0,CRC,C-11275
+Silver iodide,AgI,solid,-61.8,CRC,C-11537
+Silver oxide,Ag2O,solid,-31.1,CRC,
+Silver tarnish,Ag2S,solid,-32.6,CRC,C-10584
+Slaked lime,Ca(OH)2,solid,-985.2,CRC,C-9874
+Soap (lauric acid),C12H24O2,solid,-774.6,CRC,F-soap-lauric-acid
+Sodium,Na,solid,0.0,zero by definition,E-Na
+Sodium acetate,NaC2H3O2,solid,-708.8,CRC,
+Sodium bromide,NaBr,solid,-361.1,CRC,
+Sodium fluoride,NaF,solid,-576.6,CRC,C-11357
+Sodium iodide,NaI,solid,-287.8,CRC,
+Sodium oxide,Na2O,solid,-414.2,CRC,
+Sodium sulfate,Na2SO4,solid,-1387.1,CRC,C-5113
+Strontium,Sr,solid,0.0,zero by definition,E-Sr
+Styrene,C8H8,liquid,103.8,CRC,F-styrene
+Sulfur,S,solid,0.0,zero by definition,E-S
+Sulfur dioxide,SO2,gas,-296.8,CRC,M-7446095
+Sulfur Hexafluoride,SF6,gas,-1220.5,CRC,M-2551624
+Sulfur trioxide,SO3,solid,-454.5,CRC,M-7446119
+Sulfuric acid,H2SO4,liquid,-814.0,CRC,M-7664939
+Table salt,NaCl,solid,-411.2,CRC,C-9295
+Table sugar (sucrose),C12H22O11,solid,-2226.1,CRC,F-table-sugar-sucrose
+Tantalum,Ta,solid,0.0,zero by definition,E-Ta
+Tellurium,Te,solid,0.0,zero by definition,E-Te
+Terbium,Tb,solid,0.0,zero by definition,E-Tb
+Tetrachloroethylene,C2Cl4,liquid,-50.6,CRC,M-127184
+Tetrafluoroethylene,C2F4,gas,-675.3,ATcT,M-116143
+Tetramethylsilane,Si(CH3)4,liquid,-264.0,CRC,M-75763
+Thallium,Tl,solid,0.0,zero by definition,E-Tl
+Thiirane,C2H4S,liquid,51.6,CRC,M-420122
+Thiophene,C4H4S,liquid,80.2,CRC,M-110021
+Thorium,Th,solid,0.0,zero by definition,E-Th
+Thulium,Tm,solid,0.0,zero by definition,E-Tm
+Tin oxide,SnO2,solid,-577.6,CRC,C-19242
+Titanium,Ti,solid,0.0,zero by definition,E-Ti
+Titanium dioxide,TiO2,solid,-944.0,CRC,C-19092
+Titanium trichloride,TiCl3,solid,-720.9,CRC,
+Toluene,C6H5CH3,liquid,12.4,CRC,M-108883
+Trichloroethylene,CHClCCl2,liquid,-43.6,CRC,M-79016
+Trichloromonofluoromethane,CFCl3,gas,-290.7,ATcT,M-75694
+Trichlorosilane,SiHCl3,liquid,-539.3,CRC,M-10025782
+Trifluoroethylene,C2HF3,gas,-490.5,CRC,M-359115
+Trifluoroiodomethane,CF3I,gas,-590.5,ATcT,M-2314978
+Trimethylamine,N(CH3)3,gas,-24.0,ATcT,M-75503
+Tryptophan,C11H12N2O2,solid,-415.3,CRC,F-tryptophan
+Tungsten,W,solid,0.0,zero by definition,E-W
+Tungsten oxide,WO3,solid,-842.9,CRC,
+Uracil,C4H4N2O2,solid,-429.4,CRC,M-66228
+Uranium,U,solid,0.0,zero by definition,E-U
+Uranium oxide,UO2,solid,-1085.0,CRC,C-11728
+Urea,NH2CONH2,solid,-333.1,CRC,M-57136
+Uric acid,C5H4N4O3,solid,-618.8,CRC,F-uric-acid
+Vanadium,V,solid,0.0,zero by definition,E-V
+Vanadium oxide,V2O5,solid,-1550.6,CRC,
+Vinyl chloride,C2H3Cl,gas,22.1,ATcT,M-75014
+Vinyl ether,CH2CHOCHCH2,liquid,-39.8,CRC,M-109933
+Vinylene carbonate,C3H2O3,liquid,-459.9,CRC,M-872366
+Vitamin B3 (niacin),C6H5NO2,solid,-344.9,CRC,F-vitamin-b3-niacin
+Vitamin C,C6H8O6,solid,-1164.6,CRC,F-vitamin-c
+Washing soda,Na2CO3,solid,-1130.7,CRC,C-9928
+Water,H2O,liquid,-285.8,CRC,M-7732185
+Ytterbium,Yb,solid,0.0,zero by definition,E-Yb
+Yttrium,Y,solid,0.0,zero by definition,E-Y
+Zinc,Zn,solid,0.0,zero by definition,E-Zn
+Zinc carbonate,ZnCO3,solid,-812.8,CRC,C-102
+Zinc chloride,ZnCl2,solid,-415.1,CRC,
+Zinc hydroxide,Zn(OH)2,solid,-641.9,CRC,C-15824
+Zinc oxide,ZnO,solid,-350.5,CRC,C-15176
+Zinc sulfate,ZnSO4,solid,-982.8,CRC,C-14620
+Zinc sulfide,ZnS,solid,-206.0,CRC,C-110
+Zirconium,Zr,solid,0.0,zero by definition,E-Zr
+Zirconium silicate (zircon),ZrSiO4,solid,-2033.4,CRC,C-2643

@@ -266,6 +266,18 @@ Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, li
 - Tested on H, C, N, O, F and Cl, with a little S and P in the humps. Not tested: boron, aluminum, silicon, or how much energy is given off by reactions of charged pieces, which most of the 25 roads have.
 - `data/energy_test.csv`, `data/hump_test.csv`: every reaction. `.energy_cache.json`: the finished energies and shapes, so the script scores in a second; delete it to calculate everything again (about 40 minutes).
 
+## Reactions section
+
+`build_reactions.py` puts 369 things and 76 known reactions into the page (29 KB). Pick one or two things; the page works out in the browser every way the atoms balance with one or two products.
+
+- **Heat:** measured heats of formation at 25 C, each thing in its everyday form (solid, liquid or gas). Gases from the Active Thermochemical Tables 1.112 where listed (51), the rest from the CRC Handbook (243), elements zero by definition (75).
+- **Known reactions:** `data/reactions_known.txt`, typed from general chemistry. The build stops if one does not balance or uses something not on the list.
+- **Solids:** `data/reaction_solids.txt`, typed by hand with CAS numbers, because formula matching was not safe: many crystal cards leave out hydrogen, and some looked-up formulas are wrong. Each formula is checked against its map card, hydrogen aside.
+- **On paper** means balanced only. Products must be on the list, so real products can be missing.
+- **Slots for the Julia app:** the hump and any calculated energy. The card says "hump: not known yet". `data/reaction_things.csv` and `data/reactions_known.txt` are plain files that both can read.
+- Left out on purpose: explosives, chemical weapon ingredients, and most very toxic gases.
+- Noticed on the way: the Baryte and Celestine crystal cards have no oxygen in their recipe (BaS, SrS), which looks like a gap in the source files. Barite is fine.
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.
@@ -334,4 +346,5 @@ The map also has hand-placed parts that are not in these files yet: the large la
     python cards/bond_paths.py
     python cards/build_layers.py      (runs build_angles.py too)
     python cards/build_particles.py
+    python cards/build_reactions.py
     python cards/reaction_test.py     (before build_layers.py)

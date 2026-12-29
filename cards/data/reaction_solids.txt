@@ -1,0 +1,113 @@
+# name | formula | CAS number in the CRC table | card on the map (blank if none)
+Rust (iron oxide) | Fe2O3 | 1309-37-1 | Hematite
+Magnetite | Fe3O4 | 1317-61-9 | Magnetite
+Fool's gold (pyrite) | FeS2 | 1317-66-4 | Pyrite
+Iron sulfide | FeS | 1317-37-9 | Troilite
+Iron carbonate (siderite) | FeCO3 | 563-71-3 | Siderite
+Iron monoxide | FeO | 1345-25-1 | Wustite
+Iron chloride | FeCl3 | 7705-08-0 | Molysite
+Iron sulfate | FeSO4 | 7720-78-7 | 
+Table salt | NaCl | 7647-14-5 | Halite
+Baking soda | NaHCO3 | 144-55-8 | Nahcolite
+Washing soda | Na2CO3 | 497-19-8 | Natrite
+Lye (sodium hydroxide) | NaOH | 1310-73-2 | 
+Sodium oxide | Na2O | 1313-59-3 | 
+Sodium fluoride | NaF | 7681-49-4 | Villiaumite
+Sodium sulfate | Na2SO4 | 7757-82-6 | Thenardite
+Sodium acetate | NaC2H3O2 | 127-09-3 | 
+Sodium iodide | NaI | 7681-82-5 | 
+Sodium bromide | NaBr | 7647-15-6 | 
+Limestone (calcite) | CaCO3 | 471-34-1 | Calcite
+Quicklime | CaO | 1305-78-8 | Lime
+Slaked lime | Ca(OH)2 | 1305-62-0 | Portlandite
+Anhydrite | CaSO4 | 7778-18-9 | Anhydrite
+Fluorite | CaF2 | 7789-75-5 | Fluorite
+Calcium chloride | CaCl2 | 10043-52-4 | Hydrophilite
+Calcium phosphate | Ca3P2O8 | 7758-87-4 | Tuite
+Calcium carbide | CaC2 | 75-20-7 | 
+Calcium sulfide | CaS | 20548-54-3 | Oldhamite
+Calcium oxalate | CaC2O4 | 563-72-4 | 
+Magnesium oxide | MgO | 1309-48-4 | Periclase
+Magnesium hydroxide | Mg(OH)2 | 1309-42-8 | Brucite
+Magnesium carbonate | MgCO3 | 546-93-0 | Magnesite
+Magnesium chloride | MgCl2 | 7786-30-3 | Chloromagnesite
+Magnesium sulfate | MgSO4 | 7487-88-9 | 
+Magnesium fluoride | MgF2 | 7783-40-6 | Sellaite
+Forsterite | Mg2SiO4 | 26686-77-1 | Forsterite
+Ruby stuff (aluminum oxide) | Al2O3 | 1344-28-1 | Corundum
+Aluminum chloride | AlCl3 | 7446-70-0 | 
+Aluminum fluoride | AlF3 | 7784-18-1 | Oskarssonite
+Aluminum sulfide | Al2S3 | 1302-81-4 | 
+Aluminum nitride | AlN | 24304-00-5 | 
+Quartz (sand) | SiO2 | 14808-60-7 | Quartz
+Silicon carbide | SiC | 409-21-2 | Moissanite
+Silicon nitride | Si3N4 | 12033-89-5 | Nierite
+Graphite | C | 7782-42-5 | Graphite
+Diamond | C | 7782-40-3 | Diamond
+Potassium chloride | KCl | 7447-40-7 | Sylvite
+Potassium carbonate | K2CO3 | 584-08-7 | 
+Potassium hydroxide | KOH | 1310-58-3 | 
+Potassium fluoride | KF | 7789-23-3 | Carobbiite
+Potassium iodide | KI | 7681-11-0 | 
+Potassium sulfate | K2SO4 | 7778-80-5 | Arcanite
+Potassium bromide | KBr | 7758-02-3 | 
+Lithium oxide | Li2O | 12057-24-8 | 
+Lithium hydroxide | LiOH | 1310-65-2 | 
+Lithium carbonate | Li2CO3 | 554-13-2 | Zabuyelite
+Lithium fluoride | LiF | 7789-24-4 | Griceite
+Lithium chloride | LiCl | 7447-41-8 | 
+Lithium hydride | LiH | 7580-67-8 | 
+Copper oxide (black) | CuO | 1317-38-0 | Tenorite
+Copper oxide (red) | Cu2O | 1317-39-1 | Cuprite
+Copper sulfide | CuS | 1317-40-4 | Covellite
+Copper sulfide (chalcocite) | Cu2S | 22205-45-4 | 
+Copper chloride | CuCl2 | 7447-39-4 | Tolbachite
+Copper sulfate | CuSO4 | 7758-98-7 | Chalcocyanite
+Copper hydroxide | Cu(OH)2 | 20427-59-2 | Spertiniite
+Silver tarnish | Ag2S | 21548-73-2 | Acanthite
+Silver chloride | AgCl | 7783-90-6 | Chlorargyrite
+Silver bromide | AgBr | 7785-23-1 | Bromargyrite
+Silver iodide | AgI | 7783-96-2 | Iodargyrite
+Silver oxide | Ag2O | 20667-12-3 | 
+Zinc oxide | ZnO | 1314-13-2 | Zincite
+Zinc sulfide | ZnS | 1314-98-3 | Sphalerite
+Zinc carbonate | ZnCO3 | 3486-35-9 | Smithsonite
+Zinc chloride | ZnCl2 | 7646-85-7 | 
+Zinc sulfate | ZnSO4 | 7733-02-0 | Zinkosite
+Zinc hydroxide | Zn(OH)2 | 20427-58-1 | Wulfingite
+Lead ore (galena) | PbS | 1314-87-0 | Galena
+Lead oxide | PbO | 1317-36-8 | Litharge
+Lead dioxide | PbO2 | 1309-60-0 | Plattnerite
+Lead sulfate | PbSO4 | 7446-14-2 | Anglesite
+Lead carbonate | PbCO3 | 598-63-0 | Cerussite
+Lead chloride | PbCl2 | 7758-95-4 | Cotunnite
+Tin oxide | SnO2 | 18282-10-5 | Cassiterite
+Titanium dioxide | TiO2 | 1317-80-2 | Rutile
+Titanium trichloride | TiCl3 | 7705-07-9 | 
+Zirconium silicate (zircon) | ZrSiO4 | 10101-52-7 | Zircon
+Manganese dioxide | MnO2 | 1313-13-9 | Pyrolusite
+Manganese oxide | MnO | 1344-43-0 | Manganosite
+Manganese carbonate | MnCO3 | 598-62-9 | Rhodochrosite
+Nickel sulfide | NiS | 16812-54-7 | Millerite
+Nickel chloride | NiCl2 | 7718-54-9 | 
+Barium sulfate | BaSO4 | 7727-43-7 | Barite
+Barium carbonate | BaCO3 | 513-77-9 | Witherite
+Barium oxide | BaO | 1304-28-5 | 
+Barium chloride | BaCl2 | 10361-37-2 | 
+Barium fluoride | BaF2 | 7787-32-8 | Frankdicksonite
+Boric acid | H3BO3 | 10043-35-3 | 
+Boron nitride | BN | 10043-11-5 | Qingsongite
+Tungsten oxide | WO3 | 1314-35-8 | 
+Molybdenum sulfide | MoS2 | 1317-33-5 | Molybdenite
+Molybdenum oxide | MoO3 | 1313-27-5 | Molybdite
+Cinnabar (mercury ore) | HgS | 1344-48-5 | Cinnabar
+Mercury oxide | HgO | 21908-53-2 | Montroydite
+Uranium oxide | UO2 | 1344-57-6 | Uraninite
+Vanadium oxide | V2O5 | 1314-62-1 | 
+Chromium oxide | Cr2O3 | 1308-38-9 | Eskolaite
+Phosphoric acid | H3PO4 | 7664-38-2 | 
+Phosphorus pentachloride | PCl5 | 10026-13-8 | 
+Ammonium chloride | NH4Cl | 12125-02-9 | 
+Ammonium sulfate | (NH4)2SO4 | 7783-20-2 | 
+Glucose (blood sugar) | C6H12O6 | 26655-34-5 | 
+Fruit sugar (fructose) | C6H12O6 | 53188-23-1 | *Fruit sugar (fructose)
