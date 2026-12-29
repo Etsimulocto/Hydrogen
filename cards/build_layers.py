@@ -60,6 +60,24 @@ for k, i in enumerate(items):
 BLD = {}
 for b in rd("blends.csv").itertuples():
     q = [at[next(i["id"] for i in items if i["name"] == x)] for x in b.parts.split(";")]; add(b.id, b.name, "", 5, unit(sum(unit(N_[j]["p"]) for j in q)), 9.3, None, "", q, note=b.note, kind=4, also=b.also, sib=q); BLD[b.id] = b.story
+# alloys and mixes with a recipe (data/mixes.txt). An alloy whose metal keeps a crystal pattern sits where that pattern points; the rest sit between their parts, weighted by share.
+MIX_, WT_ = {}, {x.symbol: float(x.weight) for x in E.itertuples() if x.weight == x.weight}; first = {}
+for n in N_:
+    if n["kind"] != 4 and n["layer"] in (3, 5, 6): first.setdefault(n["name"].lower(), n["id"])
+cry = {n["name"]: n["id"] for n in N_ if n["layer"] == 6}
+for ln in open(os.path.join(HERE, "data", "mixes.txt"), encoding="utf-8"):
+    if ln[0] == "#" or not ln.strip(): continue
+    kind, name, also, like, by, parts, note, story = [x.strip() for x in ln.rstrip("\n").split("|")]; q = []
+    for x in parts.split(";"):
+        x, _, v = x.partition(":"); off = x[0] == "~"; pid = None if off else first.get(x.lower()); assert off or pid, (name, x); q.append([None if off else at[pid], x.strip("~"), float(v) if v else None])
+    if q[0][2] is not None: assert all(v[2] is not None for v in q) and abs(sum(v[2] for v in q)-100) < .7, (name, sum(v[2] for v in q))
+    if kind == "alloy":            # a recipe by weight, counted in atoms
+        k = [v[2]/WT_[N_[v[0]]["f"]] for v in q]; q = [v+[round(100*w/sum(k), 2)] for v, w in zip(q, k)]
+    par = [v[0] for v in q if v[0] is not None]; w = [(v[3] if len(v) > 3 else v[2]) or 1 for v in q if v[0] is not None]; id = "A-"+re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    h = N_[at[cry[like]]] if like else None; metal = kind == "alloy"; lay = 6 if metal else 5; r = LR[6]+.42*(min(8, len(q))-1) if metal else 9.3
+    add(id, name, "", lay, jitter(unit(h["p"]), id) if h else jitter(unit(sum(unit(N_[j]["p"])*math.sqrt(x) for j, x in zip(par, w))), id), r, h["cloud"] if h else None, "", par, note=note, kind=4, also=also.replace(",", ", "), sib=par)
+    MIX_[id] = [story, kind, by, q, at[cry[like]] if like else None]
+print("mixes:", len(MIX_), "| alloys", sum(m[1] == "alloy" for m in MIX_.values()), "| placed by their own pattern", sum(m[4] is not None for m in MIX_.values()))
 # random corners with a real smallest gap, for the corner builder's sense of scale
 rng = np.random.default_rng(1)
 def rand(n, m):
@@ -72,7 +90,7 @@ def rand(n, m):
 far_ = {i["id"]: LR[6]+.42*(min(8, len(composition(i["f"])))-1) for i in items if i["kind"] == "c"}
 hz = [np.array([q.x, q.y, q.z], float)*far_[q.copies] for q in rd("fair_haze.csv").itertuples() if q.copies in far_]      # haze, made by fair_test.py
 SPIN = {int(q.z): [int(q.unpaired_electrons_lone_atom), int(q.natural_forms), [f.split("|") for f in q.forms_with_spin.split(";") if f][:4], float(q.polarizability_au), float(q.polarizability_unc), q.stops_being_a_magnet_K or None] for q in rd("element_spin.csv").itertuples()}
-D6 = np.array([unit(n["p"]) for n in N_ if n["layer"] == 6]); s3 = share(D6); print("neighbors sharing symmetry with layers:", round(s3, 3), "|", {l: sum(n["layer"] == l for n in N_) for l in range(7)}, "| no angle data:", " ".join(none))
+D6 = np.array([unit(n["p"]) for n in N_ if n["layer"] == 6 and n["kind"] != 4]); s3 = share(D6); print("neighbors sharing symmetry with layers:", round(s3, 3), "|", {l: sum(n["layer"] == l for n in N_) for l in range(7)}, "| no angle data:", " ".join(none))
 # ---- for the corner builder: the placing formula, finer blueprints, and every distinct real corner
 C36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 def fine(b): v = np.sqrt((b**2)[::2]/(b**2)[::2].sum()); return v
@@ -193,8 +211,9 @@ for k_ in cK:
 sh_ = rd("shapes.csv"); sh_ = sh_[sh_.source.str.contains("CCCBDB")]; nn_ = lambda v: None if v in ("", None) or v != v else float(v)
 for x in E.itertuples():
     INF[at["E-"+x.symbol]] = [int(x.z), x.wave_shape, int(x.solved_closes), x.electrons, nn_(x.first_ionization_eV), nn_(x.electronegativity), nn_(x.electron_affinity_eV), x.charges, nn_(x.bond_radius_pm), nn_(x.outer_radius_pm), x.state, nn_(x.melts_K), nn_(x.boils_K), nn_(x.density_g_cm3), nn_(x.weight), nn_(x.commonest_mass_number), x.stable_forms, x.longest_half_life, str(x.found), [[q.bonds, float(q.typical_angle_deg), float(q.lowest_deg), float(q.highest_deg), int(float(q.measurements))] for q in sh_[sh_.symbol == x.symbol].itertuples()]]
-print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: sum(1 for n in N_ if n["layer"] == 6 and INF[at[n["id"]]][0] == k) for k in ("cubic", "hexagonal", "trigonal", "tetragonal", "orthorhombic", "monoclinic", "triclinic")})
+print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: sum(1 for n in N_ if n["layer"] == 6 and n["kind"] != 4 and INF[at[n["id"]]][0] == k) for k in ("cubic", "hexagonal", "trigonal", "tetragonal", "orthorhombic", "monoclinic", "triclinic")})
 for b, t in BLD.items(): INF[at[b]] = [t]
+for b, t in MIX_.items(): INF[at[b]] = t
 # ---- heat everything: [wobble in Å, lets go at K, what happens, boils at K]
 from heat_all import wobble, LIMIT, snaps
 SMI = {q.split("|")[0]: q.split("|")[1] for q in open(os.path.join(HERE, "data", "famous_list.txt"), encoding="utf-8").read().splitlines() if q and q[0] != "#"}; HW = {}; MP = rd("melting.csv").set_index("card_id"); HS_ = {"OPEN_NTBKM": "Bradley open melting point set", "CRC_ORG": "CRC Handbook", "CRC_INORG": "CRC Handbook", "WEBBOOK": "NIST WebBook", "COMMON_CHEMISTRY": "CAS Common Chemistry", "WIKIDATA": "Wikidata", "HEOS": "CoolProp equations of state", "YAWS": "Yaws handbook"}

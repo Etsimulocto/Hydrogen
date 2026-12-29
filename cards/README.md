@@ -278,6 +278,15 @@ Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, li
 - Left out on purpose: explosives, chemical weapon ingredients, and most very toxic gases.
 - Noticed on the way: the Baryte and Celestine crystal cards have no oxygen in their recipe (BaS, SrS), which looks like a gap in the source files. Barite is fine.
 
+## Alloys and mixes
+
+`data/mixes.txt`: 60 recipes (31 alloys, 10 gases, 19 drinks, foods, rocks and more), plus petrichor in `data/blends.csv`. Add a line to add one; the build stops if a part is not on the map or the shares do not add up to 100.
+
+- **Alloys sit by their own angles.** 27 of 31 keep a crystal pattern that is already on the map (brass has copper's, stainless steel has hot iron's), so the dot points where that crystal points. The other 4, and all other mixes, sit between their parts, weighted by share.
+- **Counts:** alloy recipes are by weight and are turned into atoms with the element weights. Gases are by volume, which is the same as counting molecules. Everything else is by weight.
+- **Source:** typical recipes, typed from general knowledge. Checked on the web: Galinstan, Field's and Wood's metal, Inconel 718, the mercury share of fillings (FDA), Mars and Venus air (NASA, MIT). The rest were not checked against a source.
+- Mixes are left out of the crystal and molecule counts, the heat tool and the filters by kind.
+
 ## Room left
 
 `build_layers.py` prints a ROOM line. One page may hold 16 MB; past about 5 MB of download, phones suffer. On 29 December 2026 it is 2.9 MB, 1.1 MB to download. Each crystal costs about 1.0 KB (0.4 KB to download), so about 10,000 more fit this way. After that: load info sheets on tap, then the app.

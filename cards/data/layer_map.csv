@@ -2740,3 +2740,63 @@ F-plant-wax-oil-stearic-acid,Plant wax oil (stearic acid),5,7.133,5.156,3.515
 F-musty-earth-smell-2-methylisoborneol,Musty earth smell (2-methylisoborneol),5,6.64,5.814,2.931
 F-fresh-soil-smell-ipmp,Fresh soil smell (IPMP),5,8.743,-0.302,2.832
 B-petrichor,Petrichor,5,7.881,3.49,3.493
+A-brass,Brass,6,-5.02,-10.149,-1.49
+A-bronze,Bronze,6,-5.006,-10.128,-1.665
+A-steel,Steel,6,-9.368,-0.609,7.215
+A-cast-iron,Cast iron,6,-9.323,-0.362,7.289
+A-stainless-steel,Stainless steel,6,-5.158,-11.021,-1.498
+A-sterling-silver,Sterling silver,6,-4.801,-10.208,-1.78
+A-18-karat-gold,18 karat gold,6,-5.1,-10.585,-1.459
+A-rose-gold,Rose gold,6,-5.143,-10.558,-1.507
+A-white-gold,White gold,6,-4.983,-10.61,-1.67
+A-electrum,Electrum,6,-4.816,-10.266,-1.351
+A-platinum-ring-metal,Platinum ring metal,6,-4.939,-10.131,-1.842
+A-nickel-coin-metal,Nickel coin metal,6,-4.947,-10.179,-1.524
+A-pewter,Pewter,6,-10.777,2.236,-4.365
+A-solder-old-kind-with-lead,"Solder (old kind, with lead)",6,-10.425,2.152,-4.135
+A-solder-lead-free,Solder (lead-free),6,-10.797,2.304,-4.279
+A-memory-metal-nitinol,Memory metal (nitinol),6,-9.142,-0.366,6.834
+A-airplane-titanium,Airplane titanium,6,-3.403,-9.39,-6.358
+A-airplane-aluminum,Airplane aluminum,6,-5.265,-11.39,-1.821
+A-soda-can-aluminum,Soda can aluminum,6,-5.233,-10.483,-1.707
+A-toaster-wire-nichrome,Toaster wire (nichrome),6,-4.78,-10.241,-1.636
+A-invar,Invar,6,-4.889,-10.209,-1.515
+A-jet-engine-metal-inconel-718,Jet engine metal (Inconel 718),6,-5.743,-12.036,-2.222
+A-artificial-hip-metal-cobalt-chrome,Artificial hip metal (cobalt chrome),6,-4.892,-10.669,-1.556
+A-silver-tooth-filling,Silver tooth filling,6,-3.674,-9.756,-6.452
+A-zinc-casting-metal-zamak,Zinc casting metal (zamak),6,-3.756,-9.224,-5.588
+A-meteorite-iron,Meteorite iron,6,-9.439,-0.507,7.129
+A-five-metal-alloy-cantor,Five-metal alloy (Cantor),6,-5.38,-11.296,-2.058
+A-wood-s-metal,Wood’s metal,6,-10.72,3.752,-4.615
+A-field-s-metal,Field’s metal,6,-9.618,6.893,0.4
+A-liquid-metal-galinstan,Liquid metal (galinstan),6,0.729,10.155,6.044
+A-super-magnet-neodymium,Super magnet (neodymium),6,-7.995,8.09,-3.29
+A-air,Air,5,7.255,-5.441,2.064
+A-your-breath,Your breath,5,7.71,-3.327,3.997
+A-mars-air,Mars air,5,-0.706,-4.211,8.262
+A-venus-air,Venus air,5,-1.077,-3.202,8.665
+A-titan-air,Titan air,5,8.017,-1.293,4.533
+A-jupiter-s-air,Jupiter’s air,5,-5.134,2.829,-7.22
+A-the-sun,The Sun,5,-5.121,2.997,-7.161
+A-natural-gas,Natural gas,5,6.526,5.094,4.236
+A-volcano-gas,Volcano gas,5,3.138,5.889,6.478
+A-smog,Smog,5,7.381,-5.25,2.108
+A-seawater,Seawater,5,1.525,8.777,2.669
+A-vinegar,Vinegar,5,5.335,7.212,2.452
+A-peroxide-bottle,Peroxide bottle,5,2.784,8.691,1.792
+A-honey,Honey,5,5.377,6.888,3.183
+A-cola,Cola,5,3.935,7.822,3.134
+A-coffee,Coffee,5,3.659,8.211,2.382
+A-milk,Milk,5,4.136,7.945,2.503
+A-wine,Wine,5,4.03,7.948,2.661
+A-dark-chocolate,Dark chocolate,5,8.411,2.773,2.839
+A-olive-oil,Olive oil,5,7.047,5.111,3.273
+A-toothpaste,Toothpaste,5,4.449,6.099,5.431
+A-sweat,Sweat,5,5.323,5.563,5.216
+A-comet-ice,Comet ice,5,4.411,3.23,7.523
+A-granite,Granite,5,5.733,-6.647,-3.072
+A-basalt,Basalt,5,-4.043,4.224,-7.232
+A-window-glass-what-goes-in,Window glass (what goes in),5,2.843,-8.799,0.991
+A-cement-powder,Cement powder,5,-5.157,2.368,-7.368
+A-bone,Bone,5,3.058,1.135,-8.709
+A-real-rust,Real rust,5,-4.56,7.667,-2.629
