@@ -37,9 +37,9 @@ def full(r):
     try: return corners(r, p, True)[0]
     except (ValueError, TypeError): return None
 items = []
-notes = {q.mineral: q.note for q in rd("crystal_notes.csv").itertuples()}
+notes = {q.mineral: q.note for q in rd("crystal_notes.csv").itertuples()}; names2 = {q.mineral: q.also for q in rd("crystal_notes.csv").itertuples()}
 for c in rd("crystals.csv").itertuples():
-    r = recs[int(c.card_id[2:])]; res = full(r); items.append(dict(id=c.card_id, name=c.name, f=c.formula, kind="c", cs=[x[3] for x in res], sh=[(x[0], x[2], "/".join(x[1]), x[3]) for x in res], sg=c.space_group, src=c.source, note=notes.get(c.name, "")))
+    r = recs[int(c.card_id[2:])]; res = full(r); items.append(dict(id=c.card_id, name=c.name, f=c.formula, kind="c", cs=[x[3] for x in res], sh=[(x[0], x[2], "/".join(x[1]), x[3]) for x in res], sg=c.space_group, src=c.source, note=notes.get(c.name, ""), also=names2.get(c.name, "")))
 a = rd("angles.csv"); a = a[a.check == ""]; al = {q._1 if hasattr(q, "_1") else q[1]: (q[2], q[3]) for q in rd("famous_notes.csv").itertuples()}
 for cas, g in a.groupby("casno"):
     sh = [(b, 0, "", q.angle_deg.to_numpy()) for b, q in g.groupby("b")]; n = g.molecule.iloc[0]

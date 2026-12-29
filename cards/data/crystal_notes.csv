@@ -1,200 +1,257 @@
-mineral,note
-Halite,Table salt.
-Quartz,Most beach sand is this. Purple quartz is amethyst.
-Calcite,"Limestone, marble, chalk and many seashells."
-Aragonite,"Mother-of-pearl and coral. Same recipe as calcite, packed differently."
-Diamond,"Pure carbon, every corner a tetrahedron."
-Graphite,"Pencil lead. The same carbon as diamond, laid flat."
-Corundum,Ruby and sapphire are this with a pinch of other metals.
-Beryl,Emerald and aquamarine.
-Pyrite,Fool's gold.
-Hematite,"Iron ore. Its red powder colours rust, red paint and Mars."
-Magnetite,Naturally magnetic. The first compasses used it.
-Goethite,Yellow-brown rust. Used in cave paintings.
-Galena,The main ore of lead. Breaks into tiny cubes.
-Sphalerite,The main ore of zinc.
-Cinnabar,The main ore of mercury. Bright red and poisonous.
-Gypsum,The white stuff inside drywall. Also plaster.
-Anhydrite,Gypsum with the water taken out.
-Fluorite,"Gave its name to fluorescence, because some of it glows under black light."
-Fluorapatite,A close cousin of what your teeth and bones are made of.
-Hydroxylapatite,What your teeth and bones are made of.
-Rutile,Titanium oxide. White paint and sunscreen use it.
-Ilmenite,A main ore of titanium.
-Zircon,"The oldest known bits of Earth are zircon grains, about 4.4 billion years old."
-Malachite,"Green copper mineral, once ground up for paint and eye makeup."
-Azurite,"Deep blue copper mineral, once ground up for paint."
-Chalcopyrite,The most common ore of copper.
-Cuprite,Red copper oxide.
-Uraninite,The main ore of uranium.
-Topaz,A gemstone.
-Spinel,"A gem often mistaken for ruby, even in crown jewels."
-Pyrope,Deep red garnet.
-Almandine,"Common red garnet, used on sandpaper."
-Forsterite,The magnesium kind of olivine. Gem-quality olivine is called peridot.
-Bridgmanite,"Thought to be the most common mineral in the whole Earth, deep below our feet."
-Perovskite,The crystal pattern behind a new kind of solar cell.
-Muscovite,"Mica. Peels into clear sheets, once used as window glass."
-Kaolinite,The clay in porcelain and glossy paper.
-Lazurite,The blue in lapis lazuli.
-Turquoise,The blue-green gemstone.
-Stibnite,"The main ore of antimony, and ancient eyeliner."
-Bauxite,Aluminum ore.
-Gibbsite,Part of the ore that aluminum comes from.
-Sylvite,"Potassium chloride, used as fertilizer and salt substitute."
-Barite,A heavy white mineral used in oil drilling.
-Dolomite,A cousin of limestone with magnesium in it. Whole mountains are made of it.
-Periclase,Magnesium oxide.
-Spodumene,A main ore of lithium for batteries.
-Cassiterite,The main ore of tin.
-Molybdenite,Slippery like graphite. Used in grease.
-Realgar,"Red arsenic sulfide, once used in fireworks. Poisonous."
-Orpiment,"Golden yellow arsenic sulfide, once used as paint. Poisonous."
-Borax,Laundry booster.
-Epsomite,Epsom salt.
-Struvite,A common kind of bladder stone in cats and dogs.
-Whewellite,The most common stuff in human kidney stones.
-Moissanite,"Silicon carbide. Sparkles like diamond, first found in a meteorite."
-Troilite,Iron sulfide found in meteorites.
-Wurtzite,Zinc sulfide stacked a second way.
-Portlandite,Forms when cement sets.
-Brucite,Magnesium hydroxide. Milk of magnesia is this in water.
-Acanthite,The black tarnish on silverware.
-Aluminum,"Foil, cans and airplanes."
-Anatase,"A second form of titanium oxide. White pigment, and it can break down grime in sunlight."
-Andalusite,Used to make spark plugs and furnace bricks.
-Andradite,A garnet. The green kind is called demantoid.
-Anglesite,A lead ore. Also forms inside car batteries.
-Arsenic,"The famous poison, as a pure metal-like solid."
-Arsenopyrite,The main ore of arsenic. Smells like garlic when struck.
-Baddeleyite,"Zirconium oxide, the natural cousin of fake diamonds."
-Baryte,"Another spelling of barite, a heavy white mineral used in oil drilling."
-Bassanite,Plaster of Paris. Add water and it sets into gypsum.
-Benitoite,California's state gem. Glows blue under black light.
-Berlinite,"Quartz's look-alike, made with aluminum and phosphorus."
-Bismuth,Grows rainbow staircase crystals. Pepto-Bismol is made with bismuth.
-Bismuthinite,The main ore of bismuth.
-Bohmite,"Part of bauxite, the ore aluminum comes from."
-Bornite,Peacock ore. A copper ore that tarnishes to purple and blue.
-Boron,Used in tough glass and in fertilizer.
-Bromellite,"Beryllium oxide. Moves heat well for something that is not a metal, but the dust is toxic."
-Brownmillerite,One of the parts of cement.
-Calaverite,A gold ore that does not look like gold.
-Calcium,The pure metal. In your bones it is joined to phosphorus and oxygen.
-Carbonate-fluorapatite,Phosphate rock and fossil bones. Mined for fertilizer.
-Carnotite,A bright yellow uranium ore.
-Celestine,Strontium ore. Strontium makes the red in fireworks.
-Cementite,The hard part of steel and cast iron.
-Cerussite,A lead ore. It was also used as white paint and makeup.
-Chalcocite,A rich copper ore.
-Chlorargyrite,"Silver chloride. Darkens in light, which is how early photographs worked."
-Chromite,"The main ore of chromium, for chrome and stainless steel."
-Chromium,Chrome plating.
-Chrysoberyl,A gem. The kind that changes color is called alexandrite.
-Cobalt,In rechargeable batteries. Its compounds make blue glass.
-Coesite,Quartz squeezed hard. Found at meteor craters.
-Cohenite,"Iron carbide, found in meteorites."
-Copper,"Wires, pipes and the outside of a penny."
-Covellite,A deep blue copper mineral.
-Cristobalite,"The quartz recipe, built for high heat. Found in volcanic rock."
-Cristobalite high,The quartz recipe at high heat.
-Crocoite,Bright orange-red crystals. Chromium was discovered in it.
-Cryolite,Melted to help make aluminum.
-Cubic zirconia,Fake diamond.
-Datolite,A boron mineral. Some pieces are cut as gems.
-Diopside,A green gem.
-Dioptase,A bright green copper mineral.
-Enstatite,Common in Earth's mantle and in meteorites.
-Eskolaite,"Chromium oxide, a green pigment. Swap a little of it into corundum and you get ruby."
-Ettringite,Helps cement set.
-Fayalite,The iron kind of olivine.
-Gallium,A metal that melts in your hand.
-Germanium,The first transistors were made of it.
-Gold,"Jewelry, and the thin plating on computer connectors."
-Greenockite,"Cadmium sulfide, the bright yellow in cadmium paint."
-Grossular,A garnet. The green kind is called tsavorite.
-Hausmannite,A manganese ore.
-Hemimorphite,"A zinc ore, often sky blue."
-Illite,A common clay in mud and shale.
-Indium,"In the clear, conductive layer of touch screens."
-Iodargyrite,Silver iodide. Used to seed clouds to make rain.
-Iridium,A very rare metal. A thin layer of it marks the asteroid that hit when the dinosaurs died out.
-Iron,"Steel, cast iron and Earth's core."
-Iron-alpha,"Everyday iron, the kind a magnet grabs."
-Jadeite,One of the two kinds of jade.
-Lawsonite,Forms where one ocean plate slides under another.
-Lazulite,"A blue mineral, not the same as lapis lazuli."
-Lead,Fishing weights and car batteries. Poisonous.
-Lepidocrocite,A kind of rust.
-Leucite,Common in lava from Italian volcanoes.
-Lime,Quicklime. Made from limestone to make cement and mortar.
-Litharge,"Lead oxide, once used in pottery glaze. Poisonous."
-Lithium,The metal behind rechargeable batteries.
-Lonsdaleite,"A six-sided cousin of diamond, found at meteor craters."
-Maghemite,The brown magnetic powder on cassette tapes.
-Magnesite,Magnesium ore. Also a chalky white bead stone.
-Magnesium,"A light metal that burns bright white, as in sparklers."
-Marcasite,"Pyrite's sister. Same recipe, built differently."
-Metacinnabar,The black form of mercury sulfide.
-Minium,Red lead. The old red paint on bridges. Poisonous.
-Mullite,In porcelain and bricks after firing.
-Nahcolite,"Baking soda, as a natural mineral."
-Natrite,Washing soda.
-Nickel,"Coins, plating and stainless steel."
-Niter,Saltpeter. Used in fertilizer and for curing meat.
-Nitratine,"Sodium nitrate, mined in Chile for fertilizer."
-Oldhamite,Found in meteorites. Too reactive to last on wet ground.
-Olivine,The green in some beach sand in Hawaii. The gem kind is peridot.
-Orthoclase,Feldspar. The pink in granite.
-Osmium,The densest metal there is.
-Oxygen,"The air you breathe, frozen solid."
-Nitrogen,"Most of the air, frozen solid."
-Palladium,In a car's catalytic converter.
-Phenakite,A clear gem that gets mistaken for quartz.
-Phlogopite,A brown mica that handles heat.
-Platinum,Jewelry and catalytic converters.
-Plutonium,A radioactive metal made in reactors.
-Potassium,A metal so soft you can cut it with a butter knife. It bursts into flame in water.
-Prehnite,A pale green gemstone.
-Pyrochlore,The main ore of niobium.
-Pyrolusite,"Manganese ore. The black stuff inside ordinary batteries, and in cave paintings."
-Pyrrhotite,A magnetic iron sulfide.
-Rhodochrosite,"A pink gem, Colorado's state mineral."
-Rhodocrosite,"Another spelling of rhodochrosite, a pink gem."
-Ringwoodite,Deep-Earth olivine that can hold water in its crystal.
-Scheelite,A tungsten ore that glows blue under black light.
-Selenium,In small amounts your body needs it. Also used in old light meters.
-Siderite,An iron ore.
-Silicon,Computer chips and solar panels.
-Sillimanite,Forms when clay-rich rock gets very hot.
-Silver,"Jewelry, silverware and mirrors."
-Smithsonite,"A zinc ore, named for the man whose money started the Smithsonian."
-Sodalite,A royal blue stone.
-Sodium,A soft metal that explodes in water. Joined with chlorine it is table salt.
-Spessartine,An orange garnet.
-Stishovite,Quartz squeezed so hard that silicon gets six neighbors. Found at meteor craters.
-Strontianite,Strontium mineral. Strontium makes the red in fireworks.
-Sugilite,A purple gemstone.
-Sulfur,The yellow crystals around volcanoes. Also in matches and gunpowder.
-Tetrahedrite,A copper ore that often carries silver.
-Tin,"Solder, and the coating inside tin cans."
-Tin-alpha,"Gray tin. In deep cold, shiny tin can crumble into this. It is called tin pest."
-Titanite,"A gem with more sparkle than diamond, but softer."
-Titanium,"Strong, light metal for airplanes and hip replacements."
-Tridymite,"The quartz recipe, found in volcanic rock."
-Tungsten,The glowing wire in old light bulbs. It melts at a higher temperature than any other metal.
-Uvarovite,"A bright green garnet, colored by chromium."
-Vanadinite,Bright red six-sided crystals. An ore of vanadium.
-Vaterite,A rare third way to build chalk's recipe. Found in some snail shells.
-Villiaumite,"Sodium fluoride, the same thing used in some toothpaste."
-Vivianite,"Clear when dug up, then turns blue in light."
-Wadsleyite,Olivine rebuilt by the pressure deep in the Earth.
-Hauyne,"A bright blue gemstone, part of some lapis lazuli."
-Hydrotalcite,Used in some antacids.
-Jarosite,"Found on Mars, where it was a sign of past water."
-Kieserite,"A cousin of Epsom salt, also found on Mars."
-Greigite,Bacteria that follow magnetism grow tiny crystals of this or magnetite.
-Hydrohalite,Salt with water in it. Forms when salt water freezes.
-Monazite,"A main ore of rare earth metals, for magnets and screens."
-Natrojarosite,A sulfate mineral that forms in acidic mine water.
-Pentlandite,The main ore of nickel.
+mineral,note,also
+Halite,Table salt.,
+Quartz,Most beach sand is this. Purple quartz is amethyst.,
+Calcite,"Limestone, marble, chalk and many seashells.",
+Aragonite,"Mother-of-pearl and coral. Same recipe as calcite, packed differently.",
+Diamond,"Pure carbon, every corner a tetrahedron.",
+Graphite,"Pencil lead. The same carbon as diamond, laid flat.",
+Corundum,Ruby and sapphire are this with a pinch of other metals.,
+Beryl,Emerald and aquamarine.,
+Pyrite,Fool's gold.,
+Hematite,"Iron ore. Its red powder colours rust, red paint and Mars.",
+Magnetite,Naturally magnetic. The first compasses used it.,
+Goethite,Yellow-brown rust. Used in cave paintings.,
+Galena,The main ore of lead. Breaks into tiny cubes.,
+Sphalerite,The main ore of zinc.,
+Cinnabar,The main ore of mercury. Bright red and poisonous.,
+Gypsum,The white stuff inside drywall. Also plaster.,
+Anhydrite,Gypsum with the water taken out.,
+Fluorite,"Gave its name to fluorescence, because some of it glows under black light.",
+Fluorapatite,A close cousin of what your teeth and bones are made of.,
+Hydroxylapatite,What your teeth and bones are made of.,
+Rutile,Titanium oxide. White paint and sunscreen use it.,
+Ilmenite,A main ore of titanium.,
+Zircon,"The oldest known bits of Earth are zircon grains, about 4.4 billion years old.",
+Malachite,"Green copper mineral, once ground up for paint and eye makeup.",
+Azurite,"Deep blue copper mineral, once ground up for paint.",
+Chalcopyrite,The most common ore of copper.,
+Cuprite,Red copper oxide.,
+Uraninite,The main ore of uranium.,
+Topaz,A gemstone.,
+Spinel,"A gem often mistaken for ruby, even in crown jewels.",
+Pyrope,Deep red garnet.,
+Almandine,"Common red garnet, used on sandpaper.",
+Forsterite,The magnesium kind of olivine. Gem-quality olivine is called peridot.,
+Bridgmanite,"Thought to be the most common mineral in the whole Earth, deep below our feet.",
+Perovskite,The crystal pattern behind a new kind of solar cell.,
+Muscovite,"Mica. Peels into clear sheets, once used as window glass.",mica
+Kaolinite,The clay in porcelain and glossy paper.,"clay, china clay, porcelain clay"
+Lazurite,The blue in lapis lazuli.,"lapis lazuli, lapis, ultramarine"
+Turquoise,The blue-green gemstone.,
+Stibnite,"The main ore of antimony, and ancient eyeliner.",
+Bauxite,Aluminum ore.,
+Gibbsite,Part of the ore that aluminum comes from.,
+Sylvite,"Potassium chloride, used as fertilizer and salt substitute.",
+Barite,A heavy white mineral used in oil drilling.,
+Dolomite,A cousin of limestone with magnesium in it. Whole mountains are made of it.,
+Periclase,Magnesium oxide.,
+Spodumene,A main ore of lithium for batteries.,
+Cassiterite,The main ore of tin.,
+Molybdenite,Slippery like graphite. Used in grease.,
+Realgar,"Red arsenic sulfide, once used in fireworks. Poisonous.",
+Orpiment,"Golden yellow arsenic sulfide, once used as paint. Poisonous.",
+Borax,Laundry booster.,laundry booster
+Epsomite,Epsom salt.,"epsom salt, bath salt"
+Struvite,A common kind of bladder stone in cats and dogs.,"kidney stone, bladder stone"
+Whewellite,The most common stuff in human kidney stones.,kidney stone
+Moissanite,"Silicon carbide. Sparkles like diamond, first found in a meteorite.",
+Troilite,Iron sulfide found in meteorites.,
+Wurtzite,Zinc sulfide stacked a second way.,
+Portlandite,Forms when cement sets.,
+Brucite,Magnesium hydroxide. Milk of magnesia is this in water.,
+Acanthite,The black tarnish on silverware.,
+Aluminum,"Foil, cans and airplanes.",
+Anatase,"A second form of titanium oxide. White pigment, and it can break down grime in sunlight.",
+Andalusite,Used to make spark plugs and furnace bricks.,
+Andradite,A garnet. The green kind is called demantoid.,
+Anglesite,A lead ore. Also forms inside car batteries.,
+Arsenic,"The famous poison, as a pure metal-like solid.",
+Arsenopyrite,The main ore of arsenic. Smells like garlic when struck.,
+Baddeleyite,"Zirconium oxide, the natural cousin of fake diamonds.",
+Baryte,"Another spelling of barite, a heavy white mineral used in oil drilling.",
+Bassanite,Plaster of Paris. Add water and it sets into gypsum.,
+Benitoite,California's state gem. Glows blue under black light.,
+Berlinite,"Quartz's look-alike, made with aluminum and phosphorus.",
+Bismuth,Grows rainbow staircase crystals. Pepto-Bismol is made with bismuth.,
+Bismuthinite,The main ore of bismuth.,
+Bohmite,"Part of bauxite, the ore aluminum comes from.",
+Bornite,Peacock ore. A copper ore that tarnishes to purple and blue.,
+Boron,Used in tough glass and in fertilizer.,
+Bromellite,"Beryllium oxide. Moves heat well for something that is not a metal, but the dust is toxic.",
+Brownmillerite,One of the parts of cement.,
+Calaverite,A gold ore that does not look like gold.,
+Calcium,The pure metal. In your bones it is joined to phosphorus and oxygen.,
+Carbonate-fluorapatite,Phosphate rock and fossil bones. Mined for fertilizer.,
+Carnotite,A bright yellow uranium ore.,
+Celestine,Strontium ore. Strontium makes the red in fireworks.,
+Cementite,The hard part of steel and cast iron.,
+Cerussite,A lead ore. It was also used as white paint and makeup.,
+Chalcocite,A rich copper ore.,
+Chlorargyrite,"Silver chloride. Darkens in light, which is how early photographs worked.",
+Chromite,"The main ore of chromium, for chrome and stainless steel.",
+Chromium,Chrome plating.,
+Chrysoberyl,A gem. The kind that changes color is called alexandrite.,
+Cobalt,In rechargeable batteries. Its compounds make blue glass.,
+Coesite,Quartz squeezed hard. Found at meteor craters.,
+Cohenite,"Iron carbide, found in meteorites.",
+Copper,"Wires, pipes and the outside of a penny.",
+Covellite,A deep blue copper mineral.,
+Cristobalite,"The quartz recipe, built for high heat. Found in volcanic rock.",
+Cristobalite high,The quartz recipe at high heat.,
+Crocoite,Bright orange-red crystals. Chromium was discovered in it.,
+Cryolite,Melted to help make aluminum.,
+Cubic zirconia,Fake diamond.,
+Datolite,A boron mineral. Some pieces are cut as gems.,
+Diopside,A green gem.,
+Dioptase,A bright green copper mineral.,
+Enstatite,Common in Earth's mantle and in meteorites.,
+Eskolaite,"Chromium oxide, a green pigment. Swap a little of it into corundum and you get ruby.",
+Ettringite,Helps cement set.,
+Fayalite,The iron kind of olivine.,
+Gallium,A metal that melts in your hand.,
+Germanium,The first transistors were made of it.,
+Gold,"Jewelry, and the thin plating on computer connectors.",
+Greenockite,"Cadmium sulfide, the bright yellow in cadmium paint.",
+Grossular,A garnet. The green kind is called tsavorite.,
+Hausmannite,A manganese ore.,
+Hemimorphite,"A zinc ore, often sky blue.",
+Illite,A common clay in mud and shale.,
+Indium,"In the clear, conductive layer of touch screens.",
+Iodargyrite,Silver iodide. Used to seed clouds to make rain.,
+Iridium,A very rare metal. A thin layer of it marks the asteroid that hit when the dinosaurs died out.,
+Iron,"Steel, cast iron and Earth's core.",
+Iron-alpha,"Everyday iron, the kind a magnet grabs.",
+Jadeite,One of the two kinds of jade.,
+Lawsonite,Forms where one ocean plate slides under another.,
+Lazulite,"A blue mineral, not the same as lapis lazuli.",
+Lead,Fishing weights and car batteries. Poisonous.,
+Lepidocrocite,A kind of rust.,
+Leucite,Common in lava from Italian volcanoes.,
+Lime,Quicklime. Made from limestone to make cement and mortar.,
+Litharge,"Lead oxide, once used in pottery glaze. Poisonous.",
+Lithium,The metal behind rechargeable batteries.,
+Lonsdaleite,"A six-sided cousin of diamond, found at meteor craters.",
+Maghemite,The brown magnetic powder on cassette tapes.,
+Magnesite,Magnesium ore. Also a chalky white bead stone.,
+Magnesium,"A light metal that burns bright white, as in sparklers.",
+Marcasite,"Pyrite's sister. Same recipe, built differently.",
+Metacinnabar,The black form of mercury sulfide.,
+Minium,Red lead. The old red paint on bridges. Poisonous.,
+Mullite,In porcelain and bricks after firing.,
+Nahcolite,"Baking soda, as a natural mineral.",
+Natrite,Washing soda.,
+Nickel,"Coins, plating and stainless steel.",
+Niter,Saltpeter. Used in fertilizer and for curing meat.,
+Nitratine,"Sodium nitrate, mined in Chile for fertilizer.",
+Oldhamite,Found in meteorites. Too reactive to last on wet ground.,
+Olivine,The green in some beach sand in Hawaii. The gem kind is peridot.,
+Orthoclase,Feldspar. The pink in granite.,
+Osmium,The densest metal there is.,
+Oxygen,"The air you breathe, frozen solid.",
+Nitrogen,"Most of the air, frozen solid.",
+Palladium,In a car's catalytic converter.,
+Phenakite,A clear gem that gets mistaken for quartz.,
+Phlogopite,A brown mica that handles heat.,
+Platinum,Jewelry and catalytic converters.,
+Plutonium,A radioactive metal made in reactors.,
+Potassium,A metal so soft you can cut it with a butter knife. It bursts into flame in water.,
+Prehnite,A pale green gemstone.,
+Pyrochlore,The main ore of niobium.,
+Pyrolusite,"Manganese ore. The black stuff inside ordinary batteries, and in cave paintings.",
+Pyrrhotite,A magnetic iron sulfide.,
+Rhodochrosite,"A pink gem, Colorado's state mineral.",
+Rhodocrosite,"Another spelling of rhodochrosite, a pink gem.",
+Ringwoodite,Deep-Earth olivine that can hold water in its crystal.,
+Scheelite,A tungsten ore that glows blue under black light.,
+Selenium,In small amounts your body needs it. Also used in old light meters.,
+Siderite,An iron ore.,
+Silicon,Computer chips and solar panels.,
+Sillimanite,Forms when clay-rich rock gets very hot.,
+Silver,"Jewelry, silverware and mirrors.",
+Smithsonite,"A zinc ore, named for the man whose money started the Smithsonian.",
+Sodalite,A royal blue stone.,
+Sodium,A soft metal that explodes in water. Joined with chlorine it is table salt.,
+Spessartine,An orange garnet.,
+Stishovite,Quartz squeezed so hard that silicon gets six neighbors. Found at meteor craters.,
+Strontianite,Strontium mineral. Strontium makes the red in fireworks.,
+Sugilite,A purple gemstone.,
+Sulfur,The yellow crystals around volcanoes. Also in matches and gunpowder.,
+Tetrahedrite,A copper ore that often carries silver.,
+Tin,"Solder, and the coating inside tin cans.",
+Tin-alpha,"Gray tin. In deep cold, shiny tin can crumble into this. It is called tin pest.",
+Titanite,"A gem with more sparkle than diamond, but softer.",
+Titanium,"Strong, light metal for airplanes and hip replacements.",
+Tridymite,"The quartz recipe, found in volcanic rock.",
+Tungsten,The glowing wire in old light bulbs. It melts at a higher temperature than any other metal.,
+Uvarovite,"A bright green garnet, colored by chromium.",
+Vanadinite,Bright red six-sided crystals. An ore of vanadium.,
+Vaterite,A rare third way to build chalk's recipe. Found in some snail shells.,
+Villiaumite,"Sodium fluoride, the same thing used in some toothpaste.",
+Vivianite,"Clear when dug up, then turns blue in light.",
+Wadsleyite,Olivine rebuilt by the pressure deep in the Earth.,
+Hauyne,"A bright blue gemstone, part of some lapis lazuli.",
+Hydrotalcite,Used in some antacids.,
+Jarosite,"Found on Mars, where it was a sign of past water.",
+Kieserite,"A cousin of Epsom salt, also found on Mars.",
+Greigite,Bacteria that follow magnetism grow tiny crystals of this or magnetite.,
+Hydrohalite,Salt with water in it. Forms when salt water freezes.,
+Monazite,"A main ore of rare earth metals, for magnets and screens.",
+Natrojarosite,A sulfate mineral that forms in acidic mine water.,
+Pentlandite,The main ore of nickel.,
+Talc,"The softest mineral there is. Its flat sheets barely hold on to each other, so it feels slippery.","baby powder, soapstone, French chalk"
+Biotite,"Black mica, the dark shiny flakes in granite.","mica, black mica"
+Lepidolite,"Purple mica that holds lithium, the battery metal.","mica, lithium mica"
+Antigorite,"A green serpentine. Its sheets curl one way, then the other, in waves.",serpentine
+Chrysotile,White asbestos. Its sheets roll up into tiny tubes. Breathing in the fibers harms lungs.,"asbestos, white asbestos, serpentine"
+Elbaite,"The colorful tourmaline. Watermelon tourmaline, pink inside and green outside, is one of these.",tourmaline
+Schorl,"Black tourmaline, the most common kind.","tourmaline, black tourmaline"
+Dravite,"Brown tourmaline, rich in magnesium.","tourmaline, brown tourmaline"
+Albite,"White feldspar, one of the main minerals in Earth's crust.","feldspar, moonstone"
+Microcline,A common feldspar in granite. The blue-green kind is called amazonite.,"feldspar, amazonite"
+Sanidine,"Feldspar that cooled fast, found in volcanic rock.",feldspar
+Anorthite,A calcium feldspar. Much of the Moon's bright highland rock is made of it.,"feldspar, moon rock"
+Nepheline,A mineral of lava that was short on silica. Used in making glass and ceramics.,
+Cordierite,Looks violet from one side and pale from another. The gem kind is called iolite.,iolite
+Kyanite,Blue blades that are much harder to scratch across than along their length.,
+Staurolite,"Often grows as two crystals crossed, sold as fairy crosses.","fairy cross, fairy stone"
+Epidote,A pistachio-green mineral common in changed rock.,
+Zoisite,The blue-violet gem kind is tanzanite.,tanzanite
+Actinolite,A green mineral. Nephrite jade is a tough tangle of this and tremolite.,"jade, nephrite"
+Tremolite,"White to pale green needles. Packed into a tough tangle, it makes nephrite jade.","jade, nephrite"
+Glaucophane,"Makes the blue in blueschist, rock pushed deep and squeezed while still fairly cool.",
+Rhodonite,"A pink manganese stone, often with black veins.",
+Wollastonite,"White needles used in ceramics, paint and plastics.",
+Vesuvianite,"Named for Mount Vesuvius, where it was first described.",idocrase
+Charoite,A swirling purple stone from Siberia.,
+Stilbite,A zeolite that grows in bundles shaped like bow ties.,zeolite
+Heulandite,"A zeolite, with tiny tunnels that hold water.",zeolite
+Clinoptilolite,"The most common natural zeolite, used in odor control and water filters.","zeolite, cat litter"
+Natrolite,A zeolite that grows as sprays of fine needles.,zeolite
+Chabazite,A zeolite that forms near-cube crystals. Its cages trap gases.,zeolite
+Vermiculite,Puffs up like an accordion when heated. The gold flakes in potting soil.,potting soil
+Clinochlore,"A green, flaky mineral of the chlorite family.",chlorite
+Dickite,"A clay with the same recipe as kaolinite, stacked a different way.",clay
+Halloysite,A clay like kaolinite that often rolls into tiny tubes.,clay
+Palygorskite,"A fiber-like clay, used in Maya blue paint and in oil absorbents.","attapulgite, fuller's earth, clay"
+Sepiolite,"Called meerschaum when massive, carved into tobacco pipes.",meerschaum
+Ulexite,TV rock. Its fibers carry a picture from the bottom to the top.,"TV rock, television stone"
+Colemanite,A boron ore from dried-up desert lakes.,
+Kernite,A boron ore. In water it turns into borax.,
+Carnallite,"A salt that holds potassium and magnesium, left behind by drying seas.",
+Kainite,A potassium salt mined for fertilizer.,
+Mirabilite,Glauber's salt. It turns to powder as it dries out.,glauber's salt
+Trona,Mined in Wyoming and turned into baking soda and glass.,"washing soda, baking soda ore"
+Chalcanthite,"Bright blue copper sulfate, a favorite for growing crystals. Poisonous if eaten.","bluestone, copper sulfate"
+Melanterite,A pale green iron salt that grows on the walls of old mines.,green vitriol
+Autunite,A uranium mineral that glows yellow-green under black light. Radioactive.,
+Torbernite,"Bright green, square-looking uranium and copper plates. Radioactive.",
+Erythrite,Called cobalt bloom. Miners followed its pink crust to cobalt.,cobalt bloom
+Weddellite,"Another kidney stone mineral, named for the Weddell Sea in Antarctica.",kidney stone
+Brushite,"A calcium phosphate found in caves with bats, and in some kidney stones.",kidney stone
+Monetite,Brushite without its water. Used in some bone cements.,
+Whitlockite,A calcium phosphate found in bone and in some meteorites.,"bone, tooth"
+Tobermorite,Close to the glue that holds concrete together. It helps old Roman sea concrete last.,"cement, concrete"
+Xonotlite,A heat-proof mineral used in insulating boards.,insulation
+Thaumasite,Can grow inside concrete and turn it to mush.,concrete
+Hornblende,A common black mineral in granite and lava rock.,
+Tantalite,"The ore of tantalum, a metal used in phone parts.",

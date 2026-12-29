@@ -15,7 +15,7 @@ One card per thing, one file per kind, one index over all of it. The map draws w
 | `data/gaps.csv` | What is missing or needs checking |
 | `wave/` | The electron wave solver (Julia, plus a Python twin) |
 | `snap/` | Snap Lab, the self-assembly toy, and its ring test |
-| `data/crystals.csv`, `crystal_corners.csv` | 1,653 measured crystals and their corners |
+| `data/crystals.csv`, `crystal_corners.csv` | 1,719 measured crystals and their corners |
 | `data/famous.csv` | 83 famous molecules with calculated shapes |
 | `data/layer_map.csv`, `structure_map.csv` | Where every dot sits, with and without layers |
 | `data/structure_paths.csv`, `bond_paths.json`, `path_neighbors.csv` | Things moving with heat, pressure and bonding, and what they pass |
@@ -110,7 +110,7 @@ That covers the ideal shapes: line, flat three, tetrahedron, octahedron, and fcc
 
 ## Minerals and crystals
 
-`python cards/build_crystals.py` (needs `pip install larixite`) makes 1,653 crystal cards from measured atom positions.
+`python cards/build_crystals.py` (needs `pip install larixite`) makes 1,653 crystal cards (1,719 with the COD files below) from measured atom positions.
 
 - **Source:** American Mineralogist Crystal Structure Database (Downs and Hall-Wallace 2003, American Mineralogist 88, 247-250), using the trimmed copy packaged with larixite. It has 1,704 named minerals with a structure; 51 were left out (theory only, no angles, or unreadable). Some common ones are missing from that copy, such as talc, kaolinite, malachite and borax.
 - **One structure per name:** room conditions first, then the cleanest formula, then the most recent. 43 have only high-pressure or off-room-temperature data and say so.
@@ -174,11 +174,21 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Small molecules:** `comes_apart_K_rough` in `molecules.csv` is the heat where the weakest listed bond would break about once a second, `k = 1e13 exp(-D/RT)`, with rounded average bond energies. Rough: many molecules have easier ways to break. 57 have a bond type with no energy in the table and stay faint.
 - **Big structures, cells and whole things:** `data/heat.csv`, rounded limits entered by hand and not individually sourced yet. Edit that file to change them.
 
+## Extra crystals from the Crystallography Open Database
+
+`data/cod/` holds 66 public-domain structure files for well-known minerals the packaged database lacks (talc, malachite, borax, turquoise, epidote...). `list.csv` names them. All were measured at room conditions.
+
+1. `python cards/add_cod.py amcsd_cif1.db merged.db` (needs `pip install gemmi`)
+2. `build_crystals.py merged.db` (this also rewrites the older `map/index.html`)
+3. `build_layers.py merged.db`, then `build_melting.py`, then `build_layers.py merged.db` again
+
+To add one: put its CIF in `data/cod/`, add a line to `list.csv`, and rebuild. Fetch single files slowly, one connection with a few seconds between files, as the site asks. For everything, use their 18 GB archive. Ice is not in: hydrogens are left out here, so nothing is left to bond its oxygens.
+
 ## Heat everything (layered map)
 
 Heat & squeeze opens on **Heat everything**: all elements, corners, molecules and crystals, or your own picks.
 
-- **Wobble:** `heat_all.py` reads the measured atom displacements in each crystal's own study (1,155 of 1,653 have them). It grows with the square root of temperature, and lighter things shake faster.
+- **Wobble:** `heat_all.py` reads the measured atom displacements in each crystal's own study (1,203 of 1,719 have them). It grows with the square root of temperature, and lighter things shake faster.
 - **Letting go:** `data/melting.csv`, written by `build_melting.py` from the open `chemicals` package (CRC Handbook, Bradley open melting point set, NIST WebBook and others; every row names its source). Crystals match by recipe, so forms of one recipe share a number. `data/crystal_heat.csv` holds the ones that break down first, plus a few typed melting points; those are rounded and from general knowledge. Elements use their own points. A molecule also comes apart when its weakest bond would snap (a rough upper guess).
 - **Left out:** estimated values, boiling points from lists that mix in vacuum values, plastics (we only draw a short piece), and melting points that clash with the boiling point.
 - **Unknown:** crystals with no number stay gray and only shake.

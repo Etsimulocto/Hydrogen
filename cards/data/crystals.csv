@@ -5,6 +5,8 @@ C-10584,6,crystal,Acanthite,Ag2 S,P 1 21/n 1,4.23,6.91,7.87,90,99.58,90,8.91,roo
 C-9394,6,crystal,Acetamide,C2 O N H5,R 3 c,11.526,11.526,13.589,90,90,120,2.54,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 27 (1971) 1094"
 C-19171,6,crystal,Achavalite,Fe Se,P 63 m c,3.636,3.636,5.946,90,90,120,0.04,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1972 (1972) 276"
 C-11134,6,crystal,Actinium,Ac,F m 3 m,5.311,5.311,5.311,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
+C-9001920,6,crystal,Actinolite,"Al0.122 Ca1.802 Fe0.575 H1.94 K0.014 Mg4.479 Mn0.016 Na0.124 O24 Si7.94
+ Ti0.002",C 1 2/m 1,9.834,18.078,5.283,90,104.63,90,5.56,room,"measured positions, angles worked out from them","American Mineralogist 83 (1998) 458, COD 9001920"
 C-10999,6,crystal,Acuminite,Sr Al F4 (O2 H3),C 1 2/c 1,13.223,5.175,14.251,90,111.61,90,6.81,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 194 (1991) 221
 C-9308,6,crystal,Adamantane,C5 H8,P -4 21 c,6.60,6.60,8.81,90,90,90,0.46,room,"measured positions, angles worked out from them",Acta Crystallographica 22 (1967) 352
 C-17648,6,crystal,Adamite,As Zn2 O5,P n n m,8.31,8.51,6.06,90,90,90,3.19,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 96 (1937) 417
@@ -23,6 +25,7 @@ C-870,6,crystal,Akimotoite,Si Mg O3,R -3,4.7284,4.7284,13.5591,90,90,120,7.48,ro
 C-18891,6,crystal,Aktashite,Cu6 Hg3 As4 S12,R 3,13.730,13.730,9.329,90,90,120,3.77,room,"measured positions, angles worked out from them",Soviet Physics Crystallography 27 (1982) 26
 C-11353,6,crystal,Alabandite,Mn S,F m 3 m,5.2236,5.2236,5.2236,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
 C-10554,6,crystal,Alarsite,Al As O4,P 31 2 1,5.03,5.03,11.22,90,90,120,4.16,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 94 (1936) 222
+C-9009663,6,crystal,Albite,Al1.02 Ca0.02 Na0.98 O8 Si2.98,C -1,8.14588,12.7973,7.15775,94.2451,116.6,87.8,4.92,room,"measured positions, angles worked out from them","Journal of Applied Crystallography 33 (2000) 267, COD 9009663"
 C-9691,6,crystal,Alforsite,Ba5 P3 O12 Cl,P 63/m,10.284,10.284,7.651,90,90,120,7.98,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 35 (1979) 2382"
 C-2898,6,crystal,Allabogdanite,(Fe1.5 Ni.5) P,P n m a,5.792,3.564,6.691,90,90,90,7.42,room,"measured positions, angles worked out from them",American Mineralogist 87 (2002) 1245
 C-5134,6,crystal,Alloclasite,Co As S,P 1 21 1,4.661,5.602,3.411,90,90.2,90,2.24,room,"measured positions, angles worked out from them",The Canadian Mineralogist 14 (1976) 561
@@ -55,8 +58,10 @@ C-9376,6,crystal,Anilite,Cu7 S4,P n m a,7.89,7.84,11.01,90,90,90,4.8,room,"measu
 C-1273,6,crystal,Ankerite,Ca1.007 Fe.542 Mg.451 C2 O6,R -3,4.8240,4.8240,16.1217,90,90,120,1.55,room,"measured positions, angles worked out from them",American Mineralogist 74 (1989) 1159
 C-2392,6,crystal,Annite,(Si3 Al) Fe3 K.956 O12,C 1 2/m 1,5.3899,9.3367,10.3086,90,100.16,90,4.89,room,"measured positions, angles worked out from them",American Mineralogist 85 (2000) 449
 C-5541,6,crystal,Annite-(Cs),Cs Fe3 (Si3 Al) O12,C 1 2/m 1,5.4065,9.3829,10.7993,90,99.637,90,4.03,room,"measured positions, angles worked out from them",The Canadian Mineralogist 36 (1998) 755
+C-9005309,6,crystal,Anorthite,Al1.911 Ca0.716 Mn0.196 Na0.045 O8 Si2.089,C -1,8.131,12.847,7.069,94.03,115.9,90.72,6.46,room,"measured positions, angles worked out from them","European Journal of Mineralogy 9 (1997) 333, COD 9005309"
 C-10027,6,crystal,Antarcticite,Ca Cl2 O6 H12,P 3 2 1,7.8759,7.8758,3.9545,90,90,120,6.79,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 42 (1986) 141"
 C-18193,6,crystal,Antarcticite (Sr),Sr Cl2 O6,P 3 2 1,7.94,7.94,4.108,90,90,120,6.28,room,"measured positions, angles worked out from them","Kongelige Danske Videnskabernes Selskab, Matematisk-Fysike Meddelelser 17 (1940) 1"
+C-9003999,6,crystal,Antigorite,H58 Mg45 O138 Si32,C 1 2/m 1,81.664,9.255,7.261,90,91.409,90,5.37,room,"measured positions, angles worked out from them","American Mineralogist 91 (2006) 394, COD 9003999"
 C-9196,6,crystal,Antimonselite,Sb2 Se3,P b n m,11.62,11.77,3.962,90,90,90,3.75,room,"measured positions, angles worked out from them",Acta Crystallographica 10 (1957) 99
 C-13080,6,crystal,Antimony,Sb,P m 3 m,3.16,3.16,3.16,90,90,90,0.0,room,"measured positions, angles worked out from them",Journal of Materials Science 14 (1979) 988
 C-11802,6,crystal,Anyuiite,Au Pb2,I 4/m c m,7.31,7.31,5.644,90,90,90,7.17,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 239
@@ -98,6 +103,7 @@ C-11894,6,crystal,Auricupride,Au Cu3,P m 3 m,3.74,3.74,3.74,90,90,90,0.0,room,"m
 C-19050,6,crystal,Aurivilliusite,Hg2 I O,C 1 2/c 1,17.603,6.981,6.701,90,101.61,90,9.08,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 41 (1985) 167"
 C-17680,6,crystal,Aurostibite,Au Sb2,P a 3,6.6583,6.6583,6.6583,90,90,90,4.1,room,"measured positions, angles worked out from them",Acta Chemica Scandinavica 21 (1967) 527
 C-14530,6,crystal,Austinite,As Zn Ca O5 H,P 21 21 21,7.5092,9.0438,5.9343,90,90,90,7.24,room,"measured positions, angles worked out from them",Mineralogical Magazine 61 (1997) 677
+C-9002888,6,crystal,Autunite,Ca0.86 H22 O23 P2 U2,P n m a,14.0135,20.7121,6.9959,90,90,90,7.38,room,"measured positions, angles worked out from them","American Mineralogist 88 (2003) 240, COD 9002888"
 C-15057,6,crystal,Avicennite,Tl2 O3,I a 3,10.5344,10.5344,10.5344,90,90,90,7.8,room,"measured positions, angles worked out from them",Physica C 215 (1993) 205
 C-9363,6,crystal,Avogadrite,K B F4,P n m a,8.6588,5.4800,7.0299,90,90,90,7.84,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 25 (1969) 2161"
 C-14474,6,crystal,Awaruite,Fe Ni3,P m -3 m,3.545,3.545,3.545,90,90,90,0.0,room,"measured positions, angles worked out from them",Mineralogical Magazine 44 (1981) 225
@@ -163,6 +169,7 @@ C-11087,6,crystal,Biehlite,(Sb1.79 As.21) Mo O6,C 1 2/c 1,18.0760,5.920,5.083,90
 C-5718,6,crystal,Bigcreekite,Ba Si2 O9 H8,P n m a,5.0453,9.044,18.366,90,90,90,5.05,room,"measured positions, angles worked out from them",The Canadian Mineralogist 39 (2001) 761
 C-13828,6,crystal,Billingsleyite,Ag7 As S6,P 21 3,10.475,10.475,10.475,90,90,90,3.56,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 112 (1994) 170
 C-12250,6,crystal,Bindheimite,Sb2 Pb2 O7,F d -3 m,10.40,10.40,10.40,90,90,90,4.82,room,"measured positions, angles worked out from them",Comptes Rendus Hebdomadaires des Seances de l'Academie des Sciences 240 (1955) 2340
+C-9002301,6,crystal,Biotite,Al1.62 F0.04 Fe1.5 H1.8 K0.96 Mg0.76 Na0.04 O11.96 Si2.72 Ti0.22,C 1 2/m 1,5.352,9.268,10.255,90,100.27,90,5.25,room,"measured positions, angles worked out from them","American Mineralogist 85 (2000) 436, COD 9002301"
 C-9493,6,crystal,Biphosphammite,P N O4 H6,I -4 2 d,7.4997,7.4997,7.5494,90,90,90,1.13,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 29 (1973) 2721"
 C-4947,6,crystal,Birnessite,Mn O4.054,C -1,5.1342,2.8469,7.4815,90.310,101.559,89.944,5.32,room,"measured positions, angles worked out from them",American Mineralogist 94 (2009) 816
 C-18111,6,crystal,Bischofite,Mg Cl2 O6,C 1 2/m 1,9.90,7.15,6.10,90,94.00,90,0.51,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 87 (1934) 345
@@ -183,6 +190,7 @@ C-9217,6,crystal,Bohdanowiczite,Ag Bi Se2,P -3 m 1,4.18,4.18,19.67,90,90,120,3.0
 C-13997,6,crystal,Bohmite,Al O2 H,C m c m,2.851,12.12,3.736,90,90,90,5.29,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 159 (2001) 32
 C-19017,6,crystal,Bonazziite,As S,C 1 2/c 1,9.967,9.355,8.921,90,102.520,90,5.37,room,"measured positions, angles worked out from them",American Mineralogist 97 (2012) 890
 C-18134,6,crystal,Boracite,Mg3 B7 O13 Cl,F -4 3 c,12.1,12.1,12.1,90,90,90,9.72,room,"measured positions, angles worked out from them",Fortschritte der Mineralogie 17 (1932) 436
+C-1008812,6,crystal,Borax,B4 H20 Na2 O17,C 1 2/c 1,11.885,10.654,12.206,90,106.623,90,2.68,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 34 (1978) 3502, COD 1008812"
 C-3822,6,crystal,Bornite,Cu2 Fe S2,F -4 3 m,10.70,10.70,10.70,90,90,90,0.0,room,"measured positions, angles worked out from them",American Mineralogist 90 (2005) 1265
 C-5446,6,crystal,Boromuscovite,Al.82 (Si3 B) K.2 (O12 H2),C 1 2/m 1,5.102,8.788,10.076,90,101.23,90,6.38,room,"measured positions, angles worked out from them",The Canadian Mineralogist 33 (1995) 859
 C-20599,6,crystal,Boron,B25,P 42/n n m,8.708,8.708,5.0750,90,90,90,3.81,room,"measured positions, angles worked out from them",High Pressure Research 33 (2013) 673
@@ -211,6 +219,7 @@ C-15313,6,crystal,Brownleeite,Mn Si,P 21 3,4.5559,4.5559,4.5559,90,90,90,6.41,ro
 C-9418,6,crystal,Brownmillerite,Ca2 (Fe Al) O5,I b m 2,5.584,14.60,5.374,90,90,90,4.9,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 27 (1971) 2311"
 C-14731,6,crystal,Brucite,Mg O2 H2,P -3 m 1,3.142,3.142,4.766,90,90,120,5.53,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1967 (1967) 137"
 C-14558,6,crystal,Brunogeierite,Ge Fe2 O4,F d 3 m,8.4127,8.4127,8.4127,90,90,90,0.87,room,"measured positions, angles worked out from them",Mineralogical Magazine 65 (2001) 441
+C-9007305,6,crystal,Brushite,Ca H5 O6 P,I 1 a 1,5.8105,15.1758,6.2337,90,116.405,90,7.96,room,"measured positions, angles worked out from them","Physics and Chemistry of Minerals 31 (2004) 606, COD 9007305"
 C-11084,6,crystal,Buckhornite,Au (Pb2 Bi) Te2 S3,P m m n,4.108,12.308,9.331,90,90,90,6.8,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 215 (2000) 10
 C-9329,6,crystal,Buckminsterfullerene,C5,F m 3,14.26,14.26,14.26,90,90,90,1.27,room,"measured positions, angles worked out from them","Acta Crystallographica, Section A 50 (1994) 344"
 C-18803,6,crystal,Bukovite,Tl (Cu1.55 Fe.45) Se2,I 4/m m m,3.976,3.976,13.70,90,90,90,0.17,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Abhandlungen 138 (1980) 122"
@@ -245,6 +254,7 @@ C-14733,6,crystal,Caracolite,Na3 Pb2 S3 O12 Cl,P 63/m,9.81,9.81,7.14,90,90,120,8
 C-14385,6,crystal,Carbonate-fluorapatite,Ca2.019 P1.182 O8.832 F.165,P 63/m,9.3207,9.3207,6.8947,90,90,120,7.53,room,"measured positions, angles worked out from them",Materials Science Forum 79 (1991) 809
 C-684,6,crystal,Carlfriesite,Te3 Ca O8,C 1 2/c 1,12.576,5.662,9.994,90,115.56,90,6.42,room,"measured positions, angles worked out from them",American Mineralogist 63 (1978) 847
 C-19174,6,crystal,Carlsbergite,Cr N,F m 3 m,4.148,4.148,4.148,90,90,90,0.0,room,"measured positions, angles worked out from them",Mineralogical Magazine 70 (2006) 373
+C-5000211,6,crystal,Carnallite,Cl3 H12 K Mg O6,P n n a,16.119,22.472,9.551,90,90,90,2.7,room,"measured positions, angles worked out from them","American Mineralogist 70 (1985) 1309, COD 5000211"
 C-17677,6,crystal,Carnegieite,Na Al Si O4,P 21 3,7.37,7.37,7.37,90,90,90,3.7,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 81 (1932) 135
 C-17673,6,crystal,Carnegieite high,Si Al Na O4,P 21 3,7.37,7.37,7.37,90,90,90,3.64,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 81 (1932) 376
 C-12038,6,crystal,Carnotite,K U V O6,P 1 21/c 1,6.59,8.403,10.43,90,104.2,90,7.41,room,"measured positions, angles worked out from them",Arkiv for Kemi 1 (1949) 337
@@ -266,7 +276,10 @@ C-5153,6,crystal,Cernyite,(Cd.37 Zn.33 Fe.29 Mn.01) Sn Cu2 S4,I -4 2 m,5.487,5.4
 C-6304,6,crystal,Cerussite,Pb C O3,P m c n,5.18324,8.49920,6.14746,90,90,90,7.28,room,"measured positions, angles worked out from them",The Canadian Mineralogist 47 (2009) 1245
 C-12697,6,crystal,Cervantite,Sb O2,P n a 21,5.434,4.8091,11.779,90,90,90,4.74,room,"measured positions, angles worked out from them",Inorganic Chemistry 27 (1988) 1367
 C-13140,6,crystal,Cesium,Cs,F m 3 m,6.465,6.465,6.465,90,90,90,0.0,room,"measured positions, angles worked out from them",Journal of Physical Chemistry 54 (1971) 2768
+C-1011269,6,crystal,Chabazite,Al4 Ca2 H24 O36 Si8,R -3 m :R,9.39,9.39,9.39,94.4,94.4,94.4,7.19,room,"measured positions, angles worked out from them","
+Bulletin de la Societe Francaise de Mineralogie (-71,1948) 56 (1933) 81, COD 1011269"
 C-17695,6,crystal,Chabazite-Ca,(Al.32 Si.68) O2,R -3 m,9.4,9.4,9.4,94.3,94.3,94.3,3.63,room,"measured positions, angles worked out from them",Nature 181 (1958) 1794
+C-9008253,6,crystal,Chalcanthite,Cu H10 O9 S,P -1,6.141,10.736,5.986,82.27,107.43,102.67,0.72,room,"measured positions, angles worked out from them","Zeitschrift fur Kristallographie 141 (1975) 330, COD 9008253"
 C-864,6,crystal,Chalcocite,Bi.138 Cu1.344 S,F m 3 m,5.563,5.563,5.563,90,90,90,1.42,room,"measured positions, angles worked out from them",American Mineralogist 67 (1982) 360
 C-14619,6,crystal,Chalcocyanite,Cu S O4,P n m a,8.409,6.709,4.833,90,90,90,1.5,room,"measured positions, angles worked out from them",Mineralogy and Petrology 39 (1988) 201
 C-1204,6,crystal,Chalcophanite,Mn3 Zn O10 H6,R -3,7.533,7.533,20.794,90,90,120,5.54,room,"measured positions, angles worked out from them",American Mineralogist 73 (1988) 1401
@@ -277,6 +290,7 @@ C-18892,6,crystal,Changbaiite,Pb Nb2 O6,R 3 m,10.501,10.501,11.555,90,90,120,5.4
 C-9212,6,crystal,Changoite,Zn Na2 S2 O12 H8,P 1 21/a 1,11.05,8.23,5.54,90,100.58,90,4.48,room,"measured positions, angles worked out from them",Acta Crystallographica 11 (1958) 789
 C-10811,6,crystal,Chantalite,Ca Al2 Si O8 H4,I 41/a,4.952,4.952,23.275,90,90,90,8.18,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 150 (1979) 53
 C-15317,6,crystal,Chapmanite,Sb Fe2 Si2 O9 H,C 1 m 1,5.225,8.997,7.780,90,101.71,90,4.66,room,"measured positions, angles worked out from them",Powder Diffraction 13 (1998) 44
+C-9015238,6,crystal,Charoite,Ca12 F H1.82 K6.58 Na3.66 O91.41 Si35 Sr0.69,P 1 21/m 1,32.11,19.77,7.23,90,95.85,90,5.4,room,"measured positions, angles worked out from them","Mineralogical Magazine 75 (2011) 2833, COD 9015238"
 C-11977,6,crystal,Chengdeite,(Ir2.913 Pt.072 Rh.012 Os.003) (Fe.91 Cu.08 Ni.005 Co.005),P m 3 m,3.792,3.792,3.792,90,90,90,0.0,room,"measured positions, angles worked out from them",Acta Geologica Sinica 69 (1995) 215
 C-20514,6,crystal,Cherepanovite,Rh As,P n m a,5.62,3.58,6.00,90,90,90,7.33,room,"measured positions, angles worked out from them",Canadian Journal of Chemistry 39 (1961) 955
 C-19269,6,crystal,Chernikovite,U P O10 H8,P 4/n c c,6.995,6.995,17.491,90,90,90,0.75,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 34 (1978) 3732"
@@ -299,6 +313,7 @@ C-17660,6,crystal,Chromatite,Ca Cr O4,I 41/a m d,7.25,7.25,6.34,90,90,90,8.96,ro
 C-8918,6,crystal,Chromite,Fe Cr2 O4,F d -3 m,8.3765,8.3765,8.3765,90,90,90,3.57,room,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 31 (2004) 633
 C-14168,6,crystal,Chromium,Cr4,P m 3,4.588,4.588,4.588,90,90,90,3.69,room,"measured positions, angles worked out from them",Journal of the Physical Society of Japan 22 (1967) 744
 C-7428,6,crystal,Chrysoberyl,Al2 Be O4,P b n m,4.428,9.415,5.481,90,90,90,5.25,room,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 14 (1987) 13
+C-1552115,6,crystal,Chrysotile,H4 Mg3 O9 Si2,C 1 c 1,5.34,9.241,14.689,90,93.66,90,4.83,room,"measured positions, angles worked out from them","Chemistry - European Journal 10 (2004) 3043, COD 1552115"
 C-20153,6,crystal,Chukanovite,Fe2 C O5 H2,P 1 21/a 1,12.5,9.5,3.2,90,97.6,90,5.27,room,"measured positions, angles worked out from them",European Journal of Mineralogy 26 (2014) 221
 C-12445,6,crystal,Chukhrovite-(Y),(Ca3 Y) Al2 S O15.004 F12.996 H22.008,F d 3,16.80,16.80,16.80,90,90,90,5.1,room,"measured positions, angles worked out from them",Doklady Akademii Nauk SSSR 163 (1965) 92
 C-10295,6,crystal,Churchite-(Y),(Y.947 Dy.028 Er.018 Gd.007) P O6 H4,I 1 2/a 1,5.578,15.006,6.275,90,117.83,90,7.8,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 50 (1994) 1651"
@@ -317,8 +332,10 @@ C-5478,6,crystal,Clinoatacamite,Cu2 O3 Cl,P 1 21/n 1,6.144,6.805,9.112,90,99.55,
 C-14280,6,crystal,Clinobisvanite,Bi V O4,I 1 1 2/b,5.1935,5.0898,11.6972,90,90,90.387,8.62,room,"measured positions, angles worked out from them",Materials Research Bulletin 14 (1979) 1571
 C-6763,6,crystal,Clinocervantite,Sb O2,C 1 2/c 1,12.061,4.836,5.383,90,104.60,90,3.87,room,"measured positions, angles worked out from them",European Journal of Mineralogy 11 (1999) 95
 C-18480,6,crystal,Clinochalcomenite,Cu Se O5 H4,P 1 21/n 1,8.177,8.611,6.290,90,97.27,90,4.66,room,"measured positions, angles worked out from them",Kexue Tongbao 29 (1984) 352
+C-9013852,6,crystal,Clinochlore,Al0.721 Fe0.219 H4 Mg2.782 O9 Si1.279,C -1,5.327,9.233,14.381,90.2,97.2,89.97,4.81,room,"measured positions, angles worked out from them","European Journal of Mineralogy 21 (2009) 581, COD 9013852"
 C-459,6,crystal,Clinoferrosilite,Fe1.6 Ca.4 Si2 O6,C 1 2/c 1,9.760,9.057,5.234,90,106.3,90,3.38,room,"measured positions, angles worked out from them",American Mineralogist 60 (1975) 423
 C-426,6,crystal,Clinohypersthene,Mg.636 Fe1.332 Ca.032 Si2 O6,C 1 2/c 1,9.870,9.054,5.328,90,110.15,90,3.75,not room temperature,"measured positions, angles worked out from them",American Mineralogist 59 (1974) 1069
+C-9005427,6,crystal,Clinoptilolite,Ca0.86 H20.423 K0.64 Mg0.26 Na0.66 O49.42 Si18,C 1 2/m 1,17.675,17.9572,7.4091,90,116.304,90,5.81,room,"measured positions, angles worked out from them","European Journal of Mineralogy 11 (1999) 1051, COD 9005427"
 C-2569,6,crystal,Clinopyroxene,Fe Ge O3,C 1 2/c 1,9.798,9.140,5.205,90,101.80,90,4.22,high pressure,"measured positions, angles worked out from them",American Mineralogist 85 (2000) 1485
 C-11927,6,crystal,Clinosafflorite,Co As2,P 1 21/c 1,5.9106,5.8680,5.9587,90,116.432,90,4.11,room,"measured positions, angles worked out from them",Acta Chemica Scandinavica 25 (1971) 411
 C-9236,6,crystal,Clintonite,Ca Mg2 Al4 Si O12 H2,C 1 2/m 1,5.19,9.00,9.74,90,100.1,90,3.26,room,"measured positions, angles worked out from them",Acta Crystallographica 12 (1959) 945
@@ -332,6 +349,7 @@ C-15305,6,crystal,Cochromite,Co Cr2 O4,F d 3 m,8.3346,8.3346,8.3346,90,90,90,3.0
 C-4264,6,crystal,Coesite,Si O2,C 1 2/c 1,7.140,12.371,7.175,90,120.34,90,0.61,room,"measured positions, angles worked out from them",American Mineralogist 92 (2007) 57
 C-83,6,crystal,Coffinite,U Si O4,I 41/a m d,6.995,6.995,6.263,90,90,90,8.7,room,"measured positions, angles worked out from them",American Mineralogist 43 (1958) 243
 C-19112,6,crystal,Cohenite,Fe3 C,P n m a,5.082,6.753,4.514,90,90,90,13.57,room,"measured positions, angles worked out from them",Journal of Applied Crystallography 37 (2004) 82
+C-9004262,6,crystal,Colemanite,B3 Ca0.94 H5 O8,P 1 21/a 1,8.712,11.247,6.091,90,110.12,90,6.59,room,"measured positions, angles worked out from them","The Canadian Mineralogist 31 (1993) 297, COD 9004262"
 C-20059,6,crystal,Colinowensite,Ba Cu Si2 O6,I 41/a c d,9.97511,9.97511,22.2887,90,90,90,7.11,room,"measured positions, angles worked out from them",Dyes and Pigments 105 (2014) 167
 C-11528,6,crystal,Coloradoite,Hg Te,F -4 3 m,6.429,6.429,6.429,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
 C-12340,6,crystal,Colquiriite,Ca Li Al F6,P -3 1 c,5.007,5.007,9.642,90,90,120,3.52,room,"measured positions, angles worked out from them",Crystallography Reports 38 (1993) 446
@@ -344,6 +362,7 @@ C-18175,6,crystal,Cooperite,Pt S,P 42/m m c,3.47,3.47,6.1,90,90,90,4.91,room,"me
 C-19533,6,crystal,Coparsite,Cu4 (As.54 V.46) O6 Cl,P b c m,5.440,11.154,10.333,90,90,90,5.48,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 213 (1998) 650
 C-13087,6,crystal,Copper,Cu,F m 3 m,3.613,3.613,3.613,90,90,90,0.0,room,"measured positions, angles worked out from them",Journal of Materials Science 23 (1988) 757
 C-9337,6,crystal,Corderoite,Hg3 S2 Cl2,I 21 3,8.949,8.949,8.949,90,90,90,4.93,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 24 (1968) 156"
+C-9015384,6,crystal,Cordierite,Al3.8 Be0.16 Fe0.3 H1.292 Li0.06 Mg1.66 Mn0.02 Na0.235 O18.646 Si5,C c c m,17.0046,9.73133,9.31989,90,90,90,3.08,room,"measured positions, angles worked out from them","European Journal of Mineralogy 22 (2010) 565, COD 9015384"
 C-1964,6,crystal,Cordylite-(Ce),Ba Ce2 Na F C4 O12,P 63/m m c,5.1011,5.1011,23.096,90,90,120,7.16,room,"measured positions, angles worked out from them",American Mineralogist 83 (1998) 178
 C-14811,6,crystal,Corkite,Pb Fe3 (S P) O14 H6,R -3 m,7.280,7.280,16.821,90,90,120,1.46,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1987 (1987) 71"
 C-1262,6,crystal,Coronadite,Mn2 Pb.268 O4,I 1 2/m 1,9.938,2.8678,9.834,90,90.39,90,7.04,room,"measured positions, angles worked out from them",American Mineralogist 74 (1989) 913
@@ -400,6 +419,7 @@ C-18458,6,crystal,Despujolsite,Ca3 Mn S2 O17 H12,P -6 2 c,8.5405,8.5405,10.8094,
 C-5469,6,crystal,Diaboleite,Pb2 Cu Cl2 O4 H4,P 4 m m,5.880,5.880,5.500,90,90,90,6.43,room,"measured positions, angles worked out from them",The Canadian Mineralogist 33 (1995) 1125
 C-12842,6,crystal,Diamond,C,F d 3 m,3.566986,3.566986,3.55986,90,90,90,0.07,room,"measured positions, angles worked out from them",Journal of Applied Crystallography 8 (1975) 457
 C-16646,6,crystal,Diaspore,Al O2,P b n m,4.4031,9.4252,2.8452,90,90,90,6.57,room,"measured positions, angles worked out from them",Materials Science Forum 79 (1991) 821
+C-9013939,6,crystal,Dickite,Al2 H4 O9 Si2,C 1 c 1,5.1375,8.9178,14.389,90,96.74,90,5.77,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1986 (1986) 19, COD 9013939"
 C-19150,6,crystal,Digenite,Cu1.84 S,F m 3 m,5.564,5.564,5.564,90,90,90,0.03,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 93 (1991) 202
 C-14106,6,crystal,Dimorphite,As4 S3,P n m a,11.21,9.90,6.58,90,90,90,8.64,room,"measured positions, angles worked out from them","Journal of the Chemical Society, Dalton Transactions, Inorganic Chemistry 1973 (1973) 1737"
 C-9268,6,crystal,Diomignite,Li2 B4 O7,I 41 c d,9.47,9.47,10.26,90,90,90,1.93,room,"measured positions, angles worked out from them",Acta Crystallographica 15 (1962) 190
@@ -415,6 +435,7 @@ C-10794,6,crystal,Domeykite,Cu3 As,I -4 3 d,9.619,9.619,9.619,90,90,90,2.26,room
 C-17898,6,crystal,Domeykite-beta,Cu3 As,P -3 c 1,7.088,7.088,7.232,90,90,120,2.4,room,"measured positions, angles worked out from them","Arkiv for Kemi, Mineralogi och Geologi A12 (1938) 1"
 C-6535,6,crystal,Dorallcharite,(Tl.8 K.2) Fe3 S2 O14 H6,R -3 m,7.3301,7.3301,17.6631,90,90,120,3.15,room,"measured positions, angles worked out from them",European Journal of Mineralogy 6 (1994) 255
 C-11028,6,crystal,Downeyite,Se O2,P 42/m b c,8.3622,8.3622,5.0612,90,90,90,5.73,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 202 (1992) 99
+C-9017234,6,crystal,Dravite,Al5.7 B3 Ca0.06 Cr0.72 Fe0.18 H3.96 Mg2.52 Na0.64 O31 Si5.88,R 3 m :H,15.926,15.926,7.21,90,90,120,5.64,room,"measured positions, angles worked out from them","European Journal of Mineralogy 26 (2014) 309, COD 9017234"
 C-14769,6,crystal,Dreyerite,Bi V O4,I 41/a m d,7.303,7.303,6.584,90,90,90,9.0,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1981 (1981) 151"
 C-14532,6,crystal,Duftite,Pb Cu As O5 H,P 21 21 21,7.768,9.211,5.999,90,90,90,7.13,room,"measured positions, angles worked out from them",Mineralogical Magazine 62 (1998) 121
 C-5548,6,crystal,Dugganite,Te As6 Pb3 Zn3 O18,P 3 2 1,8.460,8.460,5.206,90,90,120,4.77,room,"measured positions, angles worked out from them",The Canadian Mineralogist 36 (1998) 823
@@ -433,6 +454,7 @@ C-18775,6,crystal,Effenbergerite,Ba Cu Si4 O10,P 4/n c c,7.43602,7.43602,16.1302
 C-13387,6,crystal,Eifelite,K Na Mg5 Si12 O30,P 6/m c c,10.152,10.152,14.28,90,90,120,6.93,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 34 (1980) 1
 C-14765,6,crystal,Eitelite,Na2 Mg C2 O6,R -3,4.946,4.946,16.422,90,90,120,5.77,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1980 (1980) 230"
 C-5184,6,crystal,Ekanite,(Th.95 U.05) (Ca1.92 Fe.06 Mn.02) Si8 O20,I 4 2 2,7.483,7.483,14.893,90,90,90,7.19,room,"measured positions, angles worked out from them",The Canadian Mineralogist 20 (1982) 65
+C-9016956,6,crystal,Elbaite,Al7.65 B3 Ca0.03 Cu0.348 F0.06 Fe0.03 H6 Li0.75 Mn0.18 Na0.9 O30.8 Si5.7 Zn0.342,R 3 m :H,15.881,15.881,7.112,90,90,120,5.18,room,"measured positions, angles worked out from them","American Mineralogist 98 (2013) 1610, COD 9016956"
 C-15528,6,crystal,Ellestadite-(Cl),Ca5 (Si1.5 S1.5) O12 Cl,P 63/m,9.6773,9.6773,6.8585,90,90,120,7.36,room,"measured positions, angles worked out from them",Solid State Sciences 7 (2005) 97
 C-15323,6,crystal,Ellestadite-(F),Ca5 (Si1.5 S1.5) O12 F,P 63/m,9.44174,9.44174,6.93964,90,90,120,7.45,room,"measured positions, angles worked out from them",Powder Diffraction 17 (2002) 281
 C-10824,6,crystal,Ellisite,Tl3 As S3,R 3 m,5.9967,5.9967,5.9967,105.87,105.87,105.87,5.63,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 151 (1980) 249
@@ -441,6 +463,8 @@ C-3674,6,crystal,Emplectite,Cu Bi S2,P n m a,6.134,3.9111,14.548,90,90,90,2.91,r
 C-3585,6,crystal,Empressite,Ag Te,P m n b,8.882,20.100,4.614,90,90,90,2.66,room,"measured positions, angles worked out from them",American Mineralogist 89 (2004) 1043
 C-11108,6,crystal,Enargite,As Cu3 S4,P m n 21,7.399,6.428,6.145,90,90,90,1.35,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 219 (2004) 20
 C-14680,6,crystal,Enstatite,Si Mg O3,C 1 2/c 1,9.201,8.621,4.908,90,101.50,90,3.78,high pressure,"measured positions, angles worked out from them",Nature 358 (1992) 322
+C-9014101,6,crystal,Epidote,Al2.08 Ca2 Fe0.39 H Mn0.53 O13 Si3,P 1 21/m 1,8.8817,5.6543,10.163,90,115.435,90,5.06,room,"measured positions, angles worked out from them","American Mineralogist 95 (2010) 1237, COD 9014101"
+C-9017892,6,crystal,Epsomite,Fe0.17 H14 Mg0.83 O11 S,P 21 21 21,11.8664,12.015,6.8598,90,90,90,1.51,room,"measured positions, angles worked out from them","Atti della Societa Toscana di Scienze Naturali, Memorie, Serie A 126 (2019) 33, COD 9017892"
 C-20419,6,crystal,Erazoite,Sn.661 Cu2.652 S4,R -3 m,3.739,3.739,32.941,90,90,120,1.27,room,"measured positions, angles worked out from them",Materials Research Bulletin 34 (1999) 239
 C-11174,6,crystal,Erbium,Er,P 63/m m c,3.5588,3.5588,5.5874,90,90,120,2.89,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-785,6,crystal,Erdite,Na Fe S2 (O2 H4),C 1 2/c 1,10.693,9.115,5.507,90,92.17,90,4.9,room,"measured positions, angles worked out from them",American Mineralogist 65 (1980) 516
@@ -448,6 +472,7 @@ C-4189,6,crystal,Eringaite,Ca3 Sc2 Si3 O12,I a -3 d,12.2500,12.2500,12.2500,90,9
 C-17922,6,crystal,Eriochalcite,Cu O2 Cl2,P b m n,7.38,8.04,3.72,90,90,90,0.0,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 93 (1936) 136
 C-11029,6,crystal,Erlichmanite,Os S2,P a 3,5.6194,5.6194,5.6194,90,90,90,3.4,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 202 (1992) 161
 C-15406,6,crystal,Erniggliite,Sn Tl2 As2 S6,P -3,6.680,6.680,7.164,90,90,120,5.23,room,"measured positions, angles worked out from them",Schweizerische Mineralogische und Petrographische Mitteilungen 72 (1992) 293
+C-9005271,6,crystal,Erythrite,As2 Co2.01 Fe0.74 H16 Ni0.25 O16,C 1 2/m 1,10.251,13.447,4.764,90,104.98,90,2.09,room,"measured positions, angles worked out from them","European Journal of Mineralogy 8 (1996) 187, COD 9005271"
 C-13271,6,crystal,Erythrosiderite,K2 Fe Cl5 O H2,P n m a,13.5795,9.7024,7.0147,90,90,90,6.21,room,"measured positions, angles worked out from them",Journal of Physics: Condensed Matter 7 (1995) 4725
 C-14365,6,crystal,Eskebornite,Cu Fe Se2,P -4 2 c,5.530,5.530,11.049,90,90,90,1.12,room,"measured positions, angles worked out from them",Materials Research Bulletin 27 (1992) 367
 C-17802,6,crystal,Eskolaite,Cr2 O3,R -3 c,4.953,4.953,13.578,90,90,120,6.99,room,"measured positions, angles worked out from them",Russian Journal of Inorganic Chemistry 48 (2003) 861
@@ -570,6 +595,7 @@ C-5233,6,crystal,Gittinsite,Zr Ca Si2 O7,C 1 2 1,6.852,8.659,4.686,90,101.69,90,
 C-6077,6,crystal,Gladite,Cu.33 Pb.338 Bi1.662 S3,P m c n,4.0044,11.198,11.4795,90,90,90,6.8,room,"measured positions, angles worked out from them",The Canadian Mineralogist 44 (2006) 189
 C-158,6,crystal,Glauberite,Ca Na2 S2 O8,C 1 2/c 1,10.129,8.306,8.533,90,112.19,90,6.73,room,"measured positions, angles worked out from them",American Mineralogist 52 (1967) 1272
 C-650,6,crystal,Glaucochroite,Mn.87 Mg.1 Zn.05 Ca.98 Si O4,P b n m,4.913,11.151,6.488,90,90,90,5.38,room,"measured positions, angles worked out from them",American Mineralogist 63 (1978) 365
+C-9000177,6,crystal,Glaucophane,Al1.82 Ca0.04 Fe0.79 H2 Mg2.39 Na1.96 O24 Si8,C 1 2/m 1,9.541,17.74,5.295,90,103.67,90,5.5,room,"measured positions, angles worked out from them","American Mineralogist 53 (1968) 1156, COD 9000177"
 C-7184,6,crystal,Glaukosphaerite,Cu1.5 Ni.5 C O5 H2,P 1 21/a 1,12.0613,9.3653,3.1361,90,98.085,90,5.19,room,"measured positions, angles worked out from them",European Journal of Mineralogy 18 (2006) 787
 C-16643,6,crystal,Goethite,Fe O2,P b n m,4.6188,9.9528,3.0236,90,90,90,6.82,room,"measured positions, angles worked out from them",Materials Science Forum 79 (1991) 821
 C-13108,6,crystal,Gold,Au,F m 3 m,4.072,4.072,4.072,90,90,90,0.0,room,"measured positions, angles worked out from them",Journal of Materials Science 23 (1988) 757
@@ -611,6 +637,9 @@ C-9421,6,crystal,Haidingerite,Ca As O5 H2,P c n b,6.904,16.161,7.935,90,90,90,7.
 C-20019,6,crystal,Halamishite,Ni5 P4,P 63 m c,6.7921,6.7921,10.9922,90,90,120,8.44,room,"measured positions, angles worked out from them","Acta Crystallographica, Section E 63 (2007) i158"
 C-16155,6,crystal,Haleniusite-(La),La (O F),F m 3 m,5.756,5.756,5.756,90,90,90,0.0,room,"measured positions, angles worked out from them",Zeitschrift fur Anorganische und Allgemeine Chemie 248 (1941) 167
 C-9295,6,crystal,Halite,Na Cl,F m 3 m,5.62,5.62,5.62,90,90,90,0.0,room,"measured positions, angles worked out from them",Acta Crystallographica 18 (1965) 926
+C-1011246,6,crystal,Halloysite,Al2 H8 O11 Si2,C 1 m 1,5.2,8.92,10.25,90,100,90,6.6,room,"measured positions, angles worked out from them","
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik,
+Kristallchemie (-144,1977) 90 (1935) 35, COD 1011246"
 C-18094,6,crystal,Halloysite-10A,Al2 Si2 (O11 H8),C 1 m 1,5.20,8.92,10.25,90,100.,90,3.11,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 90 (1935) 35
 C-18093,6,crystal,Halloysite-7A,Al2 Si2 (O9 H4),C 1 m 1,5.15,8.9,7.57,90,100.,90,1.73,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 90 (1935) 35
 C-18127,6,crystal,Hambergite,Be2 B O4,P b c a,9.75,12.204,4.429,90,90,90,6.27,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 76 (1931) 289
@@ -650,6 +679,7 @@ C-11030,6,crystal,Hessite,Ag2 Te,P 1 21/c 1,8.16160,4.46651,8.97335,90,124.1528,
 C-12015,6,crystal,Hetaerolite,Zn Mn2 O4,I 41/a m d,5.722,5.722,9.236,90,90,90,4.56,room,"measured positions, angles worked out from them",Annales de Chimie 1972 (1972) 301
 C-14459,6,crystal,Heterogenite,Co O2 H,P 63/m m c,2.855,2.855,8.805,90,90,120,5.84,room,"measured positions, angles worked out from them",Mineralogical Magazine 39 (1973) 152
 C-269,6,crystal,Heterosite,(Fe.65 Mn.35) P O4,P m n b,5.83,9.79,4.769,90,90,90,4.68,room,"measured positions, angles worked out from them",American Mineralogist 57 (1972) 45
+C-9002183,6,crystal,Heulandite,Al0.33 H28.74 Na0.39 O25.14 Si9,C 1 2/m 1,17.649,17.98,7.412,90,116.22,90,5.96,room,"measured positions, angles worked out from them","American Mineralogist 84 (1999) 1126, COD 9002183"
 C-13253,6,crystal,Hexacelsian,(Ba.99 Eu.01) (Si2 Al2) O8,P 63/m c m,5.2920,5.2920,15.557,90,90,120,5.67,room,"measured positions, angles worked out from them",Journal of Physics and Chemistry of Solids 64 (2003) 2253
 C-20235,6,crystal,Hexaferrum,Fe.49 Ru.34 Os.1 Ir.05,P 63/m m c,2.64,2.64,4.20,90,90,120,2.73,room,"measured positions, angles worked out from them",Zapiski Vserossijskogo Mineralogicheskogo Obshchestva 127 (1998) 41
 C-9397,6,crystal,Hexahydroborite,Ca B2 (O10 H12),C 1 2/c 1,16.07999,6.69,7.95,90,104.9,90,5.99,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 27 (1971) 1532"
@@ -663,6 +693,7 @@ C-6789,6,crystal,Hinsdalite,Pb Al3 (P1.38 S.62) O14 H6,R -3 m,7.029,7.029,16.789
 C-9955,6,crystal,Hollandite,K.778 Ti3.612 Mg.388 O8,I 4/m,10.1541,10.1541,2.9735,90,90,90,5.78,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 63 (2007) 577"
 C-14012,6,crystal,Hollingworthite,Pd As S,P 21 3,5.9507,5.9507,5.9507,90,90,90,3.87,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 162 (2001) 69
 C-11179,6,crystal,Holmium,Ho,P 63/m m c,3.5773,3.5773,5.6158,90,90,120,2.89,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
+C-9004433,6,crystal,Hornblende,Al Ca1.66 F0.2 Fe1.33 H2 K0.015 Mg3.49 Mn0.02 Na0.625 O23.8 Si7.28 Ti0.06,C 1 2/m 1,9.857,18.112,5.309,90,104.81,90,5.27,room,"measured positions, angles worked out from them","The Canadian Mineralogist 34 (1996) 835, COD 9004433"
 C-5523,6,crystal,Horvathite-(Y),Na Y C O3 F2,P m c n,6.959,9.170,6.301,90,90,90,7.64,room,"measured positions, angles worked out from them",The Canadian Mineralogist 35 (1997) 743
 C-14866,6,crystal,Huanghoite-(Ce),Ba Ce C2 O6 F,R -3 m,5.072,5.072,38.46,90,90,120,5.26,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1993 (1993) 163"
 C-12564,6,crystal,Huanghoite-(Sm),Sm Ba F O6 C2,R -3 m,5.016,5.016,37.94398,90,90,120,5.17,room,"measured positions, angles worked out from them",European Journal of Solid State and Inorganic Chemistry 30 (1993) 195
@@ -742,6 +773,7 @@ C-4930,6,crystal,Johnbaumite,Ca5 As3 O13 H,P 63/m,9.7156,9.7156,6.9857,90,90,120
 C-14010,6,crystal,Jolliffeite,Ni As Se,P 21 3,5.8469,5.8469,5.8469,90,90,90,4.84,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 162 (2001) 69
 C-9808,6,crystal,Juangodoyite,Na2 Cu C2 O6,P 1 21/a 1,6.170,8.171,5.648,90,116.24,90,5.9,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 42 (1986) 430"
 C-19356,6,crystal,Junitoite,Ca Zn2 Si2 O8 H2,A b a 2,12.5302,6.3056,8.5617,90,90,90,4.3,room,"measured positions, angles worked out from them","Acta Crystallographica, Section E 68 (2012) i73"
+C-9000282,6,crystal,Kainite,Cl4 H22 K4 Mg4 O27 S4,C 1 2/m 1,19.72,16.23,9.53,90,94.92,90,5.27,room,"measured positions, angles worked out from them","American Mineralogist 57 (1972) 1325, COD 9000282"
 C-20524,6,crystal,Kalgoorlieite,As2 Te3,C 1 2/m 1,14.337,4.015,9.887,90,95.06,90,3.81,room,"measured positions, angles worked out from them",Inorganic Chemistry 54 (2015) 9936
 C-9158,6,crystal,Kalicinite,K C O3,P 1 21/a 1,15.176,5.630,3.708,90,104.52,90,9.17,room,"measured positions, angles worked out from them",Acta Crystallographica 7 (1954) 140
 C-12908,6,crystal,Kalininite,Zn Cr2 S4,F d -3 m,9.986,9.986,9.986,90,90,90,2.55,room,"measured positions, angles worked out from them",Journal of Applied Physics 37 (1966) 1436
@@ -752,6 +784,7 @@ C-6765,6,crystal,Kanemite,Si2 O8 Na H6,P b c n,4.946,20.510,7.277,90,90,90,7.42,
 C-10634,6,crystal,Kangite,Sc2 O3,I a 3,9.810,9.810,9.810,90,90,90,8.36,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 124 (1967) 136
 C-6699,6,crystal,Kanoite,Mg1.123 Mn.807 Ca.07 Si2 O6,C 1 2/c 1,9.796,8.880,5.315,90,109.26,90,5.22,not room temperature,"measured positions, angles worked out from them",European Journal of Mineralogy 9 (1997) 953
 C-833,6,crystal,Kanonaite,(Mn.86 Al1.14) Si O5,P n n m,7.959,8.047,5.616,90,90,90,4.6,room,"measured positions, angles worked out from them",American Mineralogist 66 (1981) 561
+C-9017766,6,crystal,Kaolinite,Al1.992 Ca0.012 Fe0.016 H4 Mg0.008 O9 Si1.956 Ti0.018,C 1,5.1546,8.9425,7.4033,91.704,104.735,89.852,5.72,room,"measured positions, angles worked out from them","Minerals 10 (2020) , COD 9017766"
 C-14577,6,crystal,Kapellasite,Cu3 Zn Cl2.18 O5.82 H5.82,P -3 m 1,6.300,6.300,5.733,90,90,120,4.49,room,"measured positions, angles worked out from them",Mineralogical Magazine 70 (2006) 329
 C-10595,6,crystal,Karelianite,V2 O3,R -3 c,4.952,4.952,14.002,90,90,120,5.82,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 117 (1962) 235
 C-19819,6,crystal,Karenwebberite,Na.68 (Fe.67 Mn.33) P O4,P b n m,4.882,10.387,6.091,90,90,90,5.29,room,"measured positions, angles worked out from them",American Mineralogist 98 (2013) 767
@@ -764,6 +797,7 @@ C-4274,6,crystal,Keilite,Fe.437 Mn.356 Mg.16 Ca.017 Cr.019 Zn.001 S,F m 3 m,5.17
 C-9370,6,crystal,Keiviite-(Yb),Yb2 Si2 O7,C 1 2/m 1,6.802,8.875,4.703,90,102.12,90,6.96,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 26 (1970) 484"
 C-9347,6,crystal,Kenhsuite,Hg1.5 S Cl,A 2 m m,4.664,16.82,9.081,90,90,90,6.71,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 24 (1968) 1661"
 C-14052,6,crystal,Kerimasite,Ca3 Zr2 Fe1.95 Si.93 O12,I a 3 d,12.6164,12.6164,12.6164,90,90,90,3.98,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 180 (2007) 785
+C-9000290,6,crystal,Kernite,B4 Na2 O11,P 1 21/c 1,7.0172,9.1582,15.6774,90,108.861,90,4.91,room,"measured positions, angles worked out from them","American Mineralogist 58 (1973) 21, COD 9000290"
 C-5843,6,crystal,Kesterite,Cu2 Zn Sn S4,I -4 2 m,5.434,5.434,10.856,90,90,90,0.9,room,"measured positions, angles worked out from them",The Canadian Mineralogist 41 (2003) 639
 C-7224,6,crystal,Kettnerite,Ca Bi F C O4,P b a a,5.3641,5.3641,13.5771,90,90,90,4.5,room,"measured positions, angles worked out from them",European Journal of Mineralogy 19 (2007) 411
 C-19201,6,crystal,Khaidarkanite,Cu Al (O4 F) H5,C 1 2/m 1,12.346,2.907,10.369,90,97.90,90,3.99,room,"measured positions, angles worked out from them",The Canadian Mineralogist 47 (2009) 635
@@ -815,6 +849,7 @@ C-1069,6,crystal,Kutnohorite,(Ca.51 Mn.49) C O3,R -3,4.8732,4.8732,16.349,90,90,
 C-14757,6,crystal,Kuzelite,Ca2 Al O11 H12 S.5,R -3,5.7586,5.7586,26.7946,90,90,120,7.08,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1977 (1977) 136"
 C-17969,6,crystal,Kuzminite,Hg Br,I 4/m m m,4.66,4.66,11.12,90,90,90,5.53,room,"measured positions, angles worked out from them",American Journal of Science 10 (1925) 15
 C-15847,6,crystal,Kuznetsovite,Hg3 As O4 Cl,P 21 3,8.3983,8.3983,8.3983,90,90,90,3.24,room,"measured positions, angles worked out from them",Zeitschrift fur Naturforschung B56 (2001) 753
+C-9000720,6,crystal,Kyanite,Al2 O5 Si,P -1,7.1262,7.852,5.5724,89.99,101.11,106.03,5.24,room,"measured positions, angles worked out from them","American Mineralogist 64 (1979) 573, COD 9000720"
 C-996,6,crystal,Lacroixite,Na Al F P O4,C 1 2/c 1,6.414,8.207,6.885,90,115.47,90,3.79,room,"measured positions, angles worked out from them",American Mineralogist 70 (1985) 849
 C-889,6,crystal,Laffittite,Ag Hg As S3,A 1 a 1,7.732,11.285,6.643,90,115.16,90,8.47,room,"measured positions, angles worked out from them",American Mineralogist 68 (1983) 235
 C-18090,6,crystal,Lafossaite,Tl Cl,P m 3 m,3.83,3.83,3.83,90,90,90,0.0,room,"measured positions, angles worked out from them",Naturwissenschaften 21 (1933) 223
@@ -836,6 +871,7 @@ C-10484,6,crystal,Lautite,Cu As S,P n m a,11.347,3.7533,5.453,90,90,90,2.22,room
 C-11807,6,crystal,Lawrencite,Fe Cl2,R -3 m,3.579,3.579,17.536,90,90,120,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 239
 C-6433,6,crystal,Lawsonite,Sr Mn2 Si2 O10 H4,C m c m,6.255,9.034,13.397,90,90,90,3.15,room,"measured positions, angles worked out from them",European Journal of Mineralogy 4 (1992) 17
 C-9233,6,crystal,Lazulite,Mg Al2 P2 O10 H2,P 1 21/c 1,7.16,7.26,7.24,90,120.67,90,5.51,room,"measured positions, angles worked out from them",Acta Crystallographica 12 (1959) 695
+C-9012653,6,crystal,Lazurite,Al3 Ca0.828 Cl0.048 Na3.172 O13.76 S1.022 Si3,P 2 3,9.077,9.077,9.077,90,90,90,2.75,room,"measured positions, angles worked out from them","Crystallography Reports 47 (2002) 404, COD 9012653"
 C-11154,6,crystal,Lead,Pb,F m 3 m,4.9505,4.9505,4.9505,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-5525,6,crystal,Leisingite,Te Cu2 Mg O12,P -3 1 m,5.316,5.316,9.719,90,90,120,3.84,room,"measured positions, angles worked out from them",The Canadian Mineralogist 35 (1997) 759
 C-1093,6,crystal,Leiteite,As2 Zn O4,P 1 21/c 1,4.542,5.022,17.597,90,90.81,90,4.95,room,"measured positions, angles worked out from them",American Mineralogist 72 (1987) 629
@@ -843,6 +879,7 @@ C-6082,6,crystal,Lenaite,Ag Fe S2,I -4 2 d,5.4371,5.4371,10.8479,90,90,90,2.56,r
 C-6144,6,crystal,Leningradite,Pb Cu3 V2 O8 Cl2,I b a m,9.005,11.046,9.349,90,90,90,8.13,room,"measured positions, angles worked out from them",The Canadian Mineralogist 45 (2007) 445
 C-20046,6,crystal,Leonardsenite,Mg Al F5 O2 H4,I m m a,7.0637,10.1308,6.7745,90,90,90,1.19,room,"measured positions, angles worked out from them",Monatshefte fur Chemie 132 (2001) 769
 C-17932,6,crystal,Lepidocrocite,Fe O2,A m a m,3.87,12.51,3.06,90,90,90,9.46,room,"measured positions, angles worked out from them",Journal of Chemical Physics 3 (1935) 420
+C-9000628,6,crystal,Lepidolite,Al1.107 F H1.334 K0.667 Li1.153 Mn0.037 O7.004 Si2.334,P 31 1 2,5.2,5.2,29.76,90,90,120,5.46,room,"measured positions, angles worked out from them","American Mineralogist 63 (1978) 332, COD 9000628"
 C-17354,6,crystal,Leucite,K (Al.99 Si2.01) O6,I a 3 d,13.40,13.40,13.40,90,90,90,9.24,room,"measured positions, angles worked out from them",Bulletin de la Societe Francaise de Mineralogie 63 (1940) 5
 C-17982,6,crystal,Leucite high,K (Al Si2) O6,I a 3 d,13.43,13.43,13.43,90,90,90,8.37,room,"measured positions, angles worked out from them",Bulletin de la Societe Francaise de Mineralogie 63 (1940) 5
 C-19986,6,crystal,Leverettite,Co.42 Cu3.33 Mn.17 Ni.07 Mg.01 Cl2 O6 H6,R -3 m,6.8436,6.8436,14.0637,90,90,120,4.72,room,"measured positions, angles worked out from them",Mineralogical Magazine 77 (2013) 3047
@@ -898,6 +935,9 @@ C-11183,6,crystal,Magnesium,Mg,P 63/m m c,3.20927,3.20927,5.21033,90,90,120,2.48
 C-4815,6,crystal,Magnetite,Fe3 O4,F d 3 m,8.3967,8.3967,8.3967,90,90,90,1.28,room,"measured positions, angles worked out from them",American Mineralogist 94 (2009) 181
 C-5221,6,crystal,Magnolite,Hg2 Te O3,P b m 2,5.958,10.576,3.749,90,90,90,5.46,room,"measured positions, angles worked out from them",The Canadian Mineralogist 27 (1989) 133
 C-14389,6,crystal,Majakite,Pd1.192 Ni.808 As,P -6 2 c,6.3165,6.3165,7.4278,90,90,120,7.87,room,"measured positions, angles worked out from them",Materials Science Forum 321 (2000) 700
+C-5000043,6,crystal,Malachite,C H2 Cu2 O5,P 1 21/a 1,9.502,11.974,3.24,90,98.75,90,5.29,room,"measured positions, angles worked out from them","
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik,
+Kristallchemie (145,1977-148,1979) 145 (1977) 412, COD 5000043"
 C-8233,6,crystal,Malayaite,Ca Sn Si O5,A 1 2/a 1,7.156,8.875,6.660,90,113.38,90,5.27,room,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 26 (1999) 546
 C-10552,6,crystal,Maldonite,Bi Au2,F d 3 m,7.942,7.942,7.942,90,90,90,2.37,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 90 (1935) 322
 C-5928,6,crystal,Maleevite,Ba B2 Si2 O8,P n m a,8.141,8.176,9.038,90,90,90,4.69,room,"measured positions, angles worked out from them",The Canadian Mineralogist 42 (2004) 107
@@ -937,6 +977,7 @@ C-18625,6,crystal,Megawite,Ca Sn O3,P b n m,5.532,5.681,7.906,90,90,90,4.59,room
 C-4493,6,crystal,Melanophlogite,Si23 O46 C3.44,P m 3 n,13.399,13.399,13.399,90,90,90,0.69,room,"measured positions, angles worked out from them",American Mineralogist 93 (2008) 88
 C-178,6,crystal,Melanostibite,Mn (Fe.5 Sb.5) O3,R -3,5.226,5.226,14.325,90,90,120,7.52,room,"measured positions, angles worked out from them",American Mineralogist 53 (1968) 1104
 C-5787,6,crystal,Melanothallite,Cu2 Cl2 O,F d d d,7.4691,9.5969,9.700,90,90,90,2.1,room,"measured positions, angles worked out from them",The Canadian Mineralogist 40 (2002) 1185
+C-9017799,6,crystal,Melanterite,Fe0.925 H14 Mg0.075 O11 S,P 1 21/c 1,14.0751,6.5014,11.0426,90,105.632,90,1.37,room,"measured positions, angles worked out from them","Periodico di Mineralogia 87 (2018) 89, COD 9017799"
 C-1314,6,crystal,Melilite,Ca2 Zn Ge2 O7,P -4 21 m,7.950,7.950,5.186,90,90,90,6.71,room,"measured positions, angles worked out from them",American Mineralogist 75 (1990) 847
 C-4124,6,crystal,Melliniite,(Ni2.32 Fe1.68) P,P 21 3,6.025,6.025,6.025,90,90,90,7.9,room,"measured positions, angles worked out from them",American Mineralogist 91 (2006) 451
 C-11792,6,crystal,Melonite,Ni Te2,P -3 m 1,3.861,3.861,5.297,90,90,120,4.99,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 239
@@ -954,6 +995,7 @@ C-11097,6,crystal,Metazeunerite,Cu.5 U As O10 H8,P 4/n c c,7.1065,7.1065,17.4195
 C-2822,6,crystal,Miargyrite,Ag Sb S2,C 1 2/c 1,12.862,4.409,13.218,90,98.48,90,6.48,room,"measured positions, angles worked out from them",American Mineralogist 87 (2002) 753
 C-8757,6,crystal,Mica,Rb.99 Fe4.07 Si2.96 O12 H2,C 1 2/m 1,5.476,9.493,10.514,90,99.95,90,5.11,high pressure,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 30 (2003) 198
 C-5092,6,crystal,Michenerite,Pd Te Bi.88 Sb.11,P 21 3,6.642,6.642,6.642,90,90,90,6.72,room,"measured positions, angles worked out from them",The Canadian Mineralogist 12 (1973) 61
+C-9004191,6,crystal,Microcline,Al K0.95 Na0.05 O8 Si3,C -1,8.5714,12.9646,7.2217,90.6,115.9,87.7,5.91,room,"measured positions, angles worked out from them","The Canadian Mineralogist 25 (1987) 527, COD 9004191"
 C-12246,6,crystal,Microlite,Ca2 Ta2 O7,F d -3 m,10.37,10.37,10.37,90,90,90,4.82,room,"measured positions, angles worked out from them",Comptes Rendus Hebdomadaires des Seances de l'Academie des Sciences 240 (1955) 2340
 C-15224,6,crystal,Miersite,Ag I,F -4 3 m,6.4991,6.4991,6.4991,90,90,90,0.0,high pressure,"measured positions, angles worked out from them",Physical Review B59 (1999) 750
 C-10786,6,crystal,Mikasaite,Fe2 S3 O12,R -3,8.2362,8.2362,22.1786,90,90,120,2.8,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 144 (1976) 341
@@ -962,6 +1004,7 @@ C-11035,6,crystal,Millosevichite,Al2 S3 O12,R -3,8.0246,8.0246,21.357,90,90,120,
 C-6003,6,crystal,Milotaite,Pd Sb Se,P 21 3,6.3181,6.3181,6.3181,90,90,90,5.64,room,"measured positions, angles worked out from them",The Canadian Mineralogist 43 (2005) 689
 C-5264,6,crystal,Mimetite,Pb5 As3 O12 Cl,P 63/m,10.211,10.211,7.4185,90,90,120,7.81,room,"measured positions, angles worked out from them",The Canadian Mineralogist 29 (1991) 369
 C-13330,6,crystal,Minium,Pb3 O4,P 42/m b c,8.811,8.811,6.563,90,90,90,6.65,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 13 (1975) 252
+C-1008758,6,crystal,Mirabilite,H20 Na2 O14 S,P 1 21/c 1,11.512,10.37,12.847,90,107.789,90,2.99,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 34 (1978) 3502, COD 1008758"
 C-17964,6,crystal,Mitscherlichite,Cu K2 Cl4 O2,P 42/m n m,7.45,7.45,7.88,90,90,90,3.09,room,"measured positions, angles worked out from them",Journal of the American Chemical Society 49 (1927) 2149
 C-9791,6,crystal,Modderite,Co As,P n a m,5.2857,5.8675,3.4883,90,90,90,6.48,high pressure,"measured positions, angles worked out from them","Acta Crystallographica, Section B 40 (1984) 14"
 C-2737,6,crystal,Moganite,Si O2,I 1 2/a 1,8.7371,4.8692,10.7217,90,90.193,90,2.22,room,"measured positions, angles worked out from them",American Mineralogist 86 (2001) 1358
@@ -979,6 +1022,7 @@ C-1699,6,crystal,Monazite-(La),La P O4,P 1 21/n 1,6.8313,7.0705,6.5034,90,103.27
 C-1702,6,crystal,Monazite-(Nd),Nd P O4,P 1 21/n 1,6.7352,6.9500,6.4049,90,103.68,90,7.39,room,"measured positions, angles worked out from them",American Mineralogist 80 (1995) 21
 C-1703,6,crystal,Monazite-(Sm),Sm P O4,P 1 21/n 1,6.6818,6.8877,6.3653,90,103.86,90,7.45,room,"measured positions, angles worked out from them",American Mineralogist 80 (1995) 21
 C-11795,6,crystal,Moncheite,Pt Te2,P -3 m 1,4.010,4.010,5.201,90,90,120,6.45,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 239
+C-9007619,6,crystal,Monetite,Ca4 H4 O16 P4,P -1,6.91,6.627,6.998,96.34,103.82,88.33,7.38,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 33 (1977) 1223, COD 9007619"
 C-9604,6,crystal,Monipite,Ni Mo P,P -6 2 m,5.861,5.861,3.704,90,90,120,8.14,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 33 (1977) 2820"
 C-14665,6,crystal,Monohydrocalcite,Ca C O4 H2,P 31 2 1,6.0931,6.0931,7.5446,90,90,120,4.17,room,"measured positions, angles worked out from them",Monatshefte fur Chemie 112 (1981) 899
 C-11287,6,crystal,Monteponite,Cd O,F m 3 m,4.6953,4.6953,4.6953,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
@@ -1000,6 +1044,7 @@ C-11005,6,crystal,Mullite-Ge,Al2.383 Ge.617 O4.809,P b a m,7.644,7.760,2.923,90,
 C-9198,6,crystal,Murchisite,Cr5 S6,P -3 1 c,5.982,5.982,11.509,90,90,120,0.62,room,"measured positions, angles worked out from them",Acta Crystallographica 10 (1957) 620
 C-9907,6,crystal,Murdochite,Pb Cu6 O8,F m 3 m,9.314,9.314,9.314,90,90,90,0.16,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 56 (2000) 22"
 C-14368,6,crystal,Murunskite,K (Cu Fe) S2,I 4/m m m,3.837,3.837,13.384,90,90,90,1.07,room,"measured positions, angles worked out from them",Materials Research Bulletin 29 (1994) 263
+C-9017156,6,crystal,Muscovite,Al2.842 F0.054 Fe0.07 H1.946 K0.865 Mg0.036 Na0.135 O11.946 Si3.044 Ti0.006,C 1 2/c 1,5.1969,9.0138,20.0835,90,95.763,90,5.46,room,"measured positions, angles worked out from them","The Canadian Mineralogist 51 (2013) 5, COD 9017156"
 C-13333,6,crystal,Mushistonite,Cu Sn (O6 H6),P 42/n n m,7.586,7.586,8.103,90,90,90,3.18,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 17 (1976) 399
 C-3649,6,crystal,Muthmannite,Au Ag Te2,P 1 2/m 1,5.124,4.419,7.437,90,89.96,90,3.41,room,"measured positions, angles worked out from them",American Mineralogist 89 (2004) 1505
 C-14937,6,crystal,Nadorite,Pb Sb O2 Cl,C m c m,5.603,12.245,5.448,90,90,90,4.23,room,"measured positions, angles worked out from them",Periodico di Mineralogia 42 (1973) 335
@@ -1019,6 +1064,7 @@ C-9928,6,crystal,Natrite,Na2 C O3,C 1 2/m 1,8.920,5.245,6.050,90,101.35,90,6.24,
 C-14771,6,crystal,Natroalunite,(Na.58 K.42) Al3 S2 O14 H6,R -3 m,6.990,6.990,16.905,90,90,120,2.59,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1982 (1982) 534"
 C-11040,6,crystal,Natrochalcite,Na Cu2 S2 O10 H3,C 1 2/m 1,8.809,6.187,7.509,90,118.74,90,1.55,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 206 (1993) 7
 C-4576,6,crystal,Natrojarosite,Na Fe3 S2 O14 H6,R -3 m,7.31525,7.31525,16.5868,90,90,120,1.38,room,"measured positions, angles worked out from them",American Mineralogist 93 (2008) 853
+C-9010485,6,crystal,Natrolite,Al2 Na2 O10 Si3,F d d 2,17.574,18.161,6.3674,90,90,90,1.93,room,"measured positions, angles worked out from them","American Mineralogist 93 (2008) 1191, COD 9010485"
 C-292,6,crystal,Natrophilite,Na (Mn.93 Fe.07) P O4,P n a m,10.523,4.987,6.312,90,90,90,5.07,room,"measured positions, angles worked out from them",American Mineralogist 57 (1972) 1333
 C-9344,6,crystal,Natrosilite,Na2 Si2 O5,P 1 21/a 1,12.329,4.848,8.133,90,104.24,90,5.67,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 24 (1968) 1077"
 C-12086,6,crystal,Natrotantite,Na2 Ta4 O11,R -3 c,6.2092,6.2092,36.6190,90,90,120,5.13,room,"measured positions, angles worked out from them",Bulletin de Mineralogie 108 (1985) 541
@@ -1029,6 +1075,7 @@ C-12676,6,crystal,Negevite,Ni P2,P a 3,5.4706,5.4706,5.4706,90,90,90,3.27,room,"
 C-9113,6,crystal,Neighborite,Na Mg F3,P b n m,5.3622,5.4885,7.6694,90,90,90,4.26,room,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 34 (2007) 705
 C-6420,6,crystal,Neltnerite,Ca.95 Mn6.05 Si O12,I 41/a c d,9.468,9.468,18.862,90,90,90,4.35,room,"measured positions, angles worked out from them",European Journal of Mineralogy 3 (1991) 567
 C-11185,6,crystal,Neodymium,Nd,P 63/m m c,3.657,3.657,5.902,90,90,120,2.55,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
+C-4002835,6,crystal,Nepheline,Al4 Na3.49 O16 Si4,P 63,9.9762,9.9762,8.34957,90,90,120,7.19,room,"measured positions, angles worked out from them","Chemistry of Materials 29 (2017) 6552, COD 4002835"
 C-11263,6,crystal,Neptunium-alpha,Np,P m c n,4.723,4.887,6.663,90,90,90,4.81,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-11264,6,crystal,Neptunium-beta,Np,P 4 21 2,4.897,4.897,3.388,90,90,90,6.53,not room temperature,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-11225,6,crystal,Neptunium-gamma,Np,I m 3 m,3.52,3.52,3.52,90,90,90,0.0,not room temperature,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
@@ -1100,6 +1147,7 @@ C-14146,6,crystal,Palladium,Pd,F m 3 m,3.893,3.893,3.893,90,90,90,0.0,room,"meas
 C-100005,6,crystal,Palladosilicide,Pd2 Si,P -6 2 m,6.496,6.496,3.433,90,90,120,7.33,room,"measured positions, angles worked out from them",Acta Chemica Scandinavica 20 (1966) 2381
 C-9271,6,crystal,Palladseite,Pd17 Se15,P m 3 m,10.606,10.606,10.606,90,90,90,1.45,room,"measured positions, angles worked out from them",Acta Crystallographica 15 (1962) 713
 C-15320,6,crystal,Palmierite,K2 Pb S2 O8,R -3 m,5.497,5.497,20.864,90,90,120,5.68,room,"measured positions, angles worked out from them",Powder Diffraction 16 (2001) 92
+C-9010432,6,crystal,Palygorskite,Al2.2 H22 Mg2.14 O30 Si7.8,C 1 2/m 1,13.2858,17.8476,5.2419,90,107.56,90,3.89,room,"measured positions, angles worked out from them","American Mineralogist 93 (2008) 667, COD 9010432"
 C-6286,6,crystal,Panichiite,Sn Cl6 N2 H8,F m 3 m,10.064,10.064,10.064,90,90,90,0.0,room,"measured positions, angles worked out from them",The Canadian Mineralogist 47 (2009) 367
 C-5115,6,crystal,Paracostibite,Co Sb S,P b c a,5.842,5.951,11.666,90,90,90,2.75,room,"measured positions, angles worked out from them",The Canadian Mineralogist 13 (1975) 188
 C-780,6,crystal,Paradamite,Zn2 As O5,P -1,5.830,6.711,5.648,104.7,92.3,76.8,4.81,room,"measured positions, angles worked out from them",American Mineralogist 65 (1980) 353
@@ -1247,6 +1295,7 @@ C-11159,6,crystal,Rhodium,Rh,F m 3 m,3.8031,3.8031,3.8031,90,90,90,0.0,room,"mea
 C-15418,6,crystal,Rhodizite,Cs Al4 Be4 B12 O28,P -4 3 m,7.319,7.319,7.319,90,90,90,4.78,room,"measured positions, angles worked out from them",Science 152 (1966) 500
 C-9891,6,crystal,Rhodochrosite,Mn C O3,R -3 c,4.772,4.772,15.637,90,90,120,1.16,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 51 (1995) 929"
 C-20341,6,crystal,Rhodocrosite,(Mn.96 Ca.04) C O3,R -3 c,4.7903,4.7903,15.72,90,90,120,1.06,high pressure,"measured positions, angles worked out from them",American Mineralogist 100 (2015) 2625
+C-9014906,6,crystal,Rhodonite,Ca0.51 Fe0.33 Mg0.35 Mn3.81 O15 Si5,P -1,6.6818,7.633,11.795,105.49,92.49,94.01,5.8,room,"measured positions, angles worked out from them","The Mineralogical Record 39 (2008) 125, COD 9014906"
 C-9688,6,crystal,Rhodostannite,Cu (Fe.5 Sn1.5) S4,I 41/a,7.305,7.305,10.330,90,90,90,1.25,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 35 (1979) 2195"
 C-47,6,crystal,Rickardite,Cu1.4 Te,P 4/n m m,3.98,3.98,6.12,90,90,90,2.95,room,"measured positions, angles worked out from them",American Mineralogist 34 (1949) 441
 C-1624,6,crystal,Ringwoodite,Si Mg2 O4,F d 3 m,8.0709,8.0709,8.0709,90,90,90,1.49,room,"measured positions, angles worked out from them",American Mineralogist 78 (1993) 1320
@@ -1282,6 +1331,7 @@ C-9181,6,crystal,Samarium,Sm,R -3 m,8.996,8.996,8.996,23.22,23.22,23.22,1.4,room
 C-10764,6,crystal,Samsonite,Mn Sb2 Ag4 S6,P 1 21/n 1,10.362,8.101,6.647,90,92.63,90,3.93,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 140 (1974) 87
 C-15374,6,crystal,Sanbornite,Ba Si2 O5,P c m n,4.634,7.69,13.512,90,90,90,6.41,room,"measured positions, angles worked out from them",Revue de Chimie Minerale 11 (1974) 207
 C-19972,6,crystal,Sanguite,K Cu Cl3,P 21/c,4.029,13.785,8.736,90.,97.33,90.,7.41,room,"measured positions, angles worked out from them",Journal of Chemical Physics 38 (1963) 2429
+C-9017213,6,crystal,Sanidine,Al Cs0.02 K0.83 Na0.15 O8 Si3,C 1 2/m 1,8.5497,13.0216,7.1843,90,115.988,90,6.71,room,"measured positions, angles worked out from them","European Journal of Mineralogy 25 (2013) 597, COD 9017213"
 C-6599,6,crystal,Sanmartinite,(Cu.45 Zn.55) W O4,P -1,4.689,5.77,4.899,90.84,91.52,85.87,6.88,room,"measured positions, angles worked out from them",European Journal of Mineralogy 7 (1995) 1019
 C-9389,6,crystal,Santarosaite,Cu B2 O4,I -4 2 d,11.484,11.484,5.620,90,90,90,1.58,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 27 (1971) 677"
 C-956,6,crystal,Sarcopside,(Ni.89 Fe2.11) P2 O8,P 1 21/a 1,10.363,4.732,5.990,90,90.91,90,5.11,room,"measured positions, angles worked out from them",American Mineralogist 69 (1984) 889
@@ -1297,6 +1347,7 @@ C-6854,6,crystal,Schiavinatoite,(Nb.52 Ta.48) B O4,I 41/a m d,6.219,6.219,5.487,
 C-9637,6,crystal,Schmitterite,U Te O5,P b c m,5.363,10.161,7.862,90,90,90,9.76,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 34 (1978) 1335"
 C-5565,6,crystal,Schoenfliesite,Mg Sn H6 O6,P n 3,7.7449,7.7449,7.7449,90,90,90,0.86,room,"measured positions, angles worked out from them",The Canadian Mineralogist 36 (1998) 1203
 C-14746,6,crystal,Scholzite,Ca.5 Zn P O5 H2,P b c n,17.16399,7.415,6.673,90,90,90,4.64,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1973 (1973) 1"
+C-9016721,6,crystal,Schorl,Al7.872 B3 Ca0.01 F0.26 Fe3.258 H3.74 K0.01 Li0.06 Mg0.318 Mn0.222 Na0.61 O39.74 Si5.652 Ti0.24 Zn0.078,R 3 m :H,15.9783,15.9783,7.1507,90,90,120,4.94,room,"measured positions, angles worked out from them","European Journal of Mineralogy 24 (2012) 695, COD 9016721"
 C-10710,6,crystal,Schreibersite,Fe2 Ni P,I -4,9.040,9.040,4.462,90,90,90,8.38,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 131 (1970) 222
 C-2221,6,crystal,Schubnelite,Fe V H2 O5,P -1,5.466,5.675,6.610,101.02,95.10,107.31,3.15,room,"measured positions, angles worked out from them",American Mineralogist 84 (1999) 665
 C-10366,6,crystal,Schuetteite,Hg5 S2 O9,P 31 2 1,7.0429,7.0429,10.0166,90,90,120,9.03,room,"measured positions, angles worked out from them","Acta Crystallographica, Section E 57 (2001) i98"
@@ -1313,6 +1364,7 @@ C-12739,6,crystal,Selenium,Se,R -3,11.362,11.362,4.429,90,90,120,8.38,room,"meas
 C-10715,6,crystal,Seligmannite,Pb As Cu S3,P n 21 m,8.076,8.737,7.634,90,90,90,8.18,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 131 (1970) 397
 C-9407,6,crystal,Sellaite,Mg F2,P 42/m n m,4.6213,4.6213,3.0159,90,90,90,2.39,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 27 (1971) 2133"
 C-12430,6,crystal,Senarmontite,Sb2 O3,F d 3 m,11.1160,11.1160,11.1160,90,90,90,5.87,room,"measured positions, angles worked out from them",Dalton Transactions 2004 (2004) 23
+C-9014723,6,crystal,Sepiolite,H12 Mg3.592 O22 Si6,P n c n,13.3067,26.972,5.2664,90,90,90,5.67,room,"measured positions, angles worked out from them","American Mineralogist 96 (2011) 1443, COD 9014723"
 C-12696,6,crystal,Serrabrancaite,Mn P O5 H2,C 1 2/c 1,6.912,7.470,7.357,90,112.3,90,1.59,room,"measured positions, angles worked out from them",Inorganic Chemistry 26 (1987) 3544
 C-15689,6,crystal,Shakhovite,Hg4 Sb O6 H3,I 1 m 1,4.871,15.098,5.433,90,98.86,90,2.86,room,"measured positions, angles worked out from them",Tschermaks Mineralogische und Petrographische Mitteilungen 30 (1982) 227
 C-51,6,crystal,Shandite,Pb2 Ni3 S2,R -3 m,5.576,5.576,5.576,60,60,60,2.77,room,"measured positions, angles worked out from them",American Mineralogist 35 (1950) 425
@@ -1368,6 +1420,7 @@ C-3425,6,crystal,Srebrodolskite,Ca2 Fe2 O5,P n m a,5.4268,14.7631,5.5969,90,90,9
 C-8983,6,crystal,Srilankite,(Zr.575 Ti.425) O2,P b c n,4.8495,5.4635,5.0462,90,90,90,9.68,room,"measured positions, angles worked out from them",Physics and Chemistry of Minerals 32 (2005) 504
 C-15409,6,crystal,Stalderite,Tl Cu (Zn1.16 Fe.46 Hg.38) As2 S6,I -4 2 m,9.865,9.865,10.938,90,90,90,2.99,room,"measured positions, angles worked out from them",Schweizerische Mineralogische und Petrographische Mitteilungen 75 (1995) 337
 C-5838,6,crystal,Stannite,Cu2 Fe Sn S4,I -4 2 m,5.4495,5.4495,10.726,90,90,90,1.23,room,"measured positions, angles worked out from them",The Canadian Mineralogist 41 (2003) 639
+C-9002795,6,crystal,Staurolite,Al4.87 Fe1.72 Li0.06 Mg0.21 Mn0.02 O12 Si1.88 Zn0.02,C c m m,7.886,16.659,5.671,90,90,90,4.54,room,"measured positions, angles worked out from them","American Mineralogist 87 (2002) 1164, COD 9002795"
 C-20218,6,crystal,Steinhardtite,Al,I m -3 m,2.866,2.866,2.866,90,90,90,0.0,room,"measured positions, angles worked out from them",Nature Communications 2 (2011) 445
 C-18101,6,crystal,Steklite,K Al S2 O8,P 3 2 1,4.706,4.706,7.96,90,90,120,9.57,room,"measured positions, angles worked out from them",Skrifter utgitt av det Norske Videnskaps-Akademi i Oslo 1928 (1928) 1
 C-14585,6,crystal,Stephanite,Sb Ag5 S4,C m c 21,7.8329,12.458,8.5272,90,90,90,6.57,room,"measured positions, angles worked out from them",Mineralogical Magazine 73 (2009) 17
@@ -1384,6 +1437,7 @@ C-15749,6,crystal,Stibiotantalite,Sb Ta O4,P b n 21,4.916,5.542,11.78,90,90,90,6
 C-5232,6,crystal,Stibivanite,Sb2 V O5,P m c n,17.916,4.790,5.509,90,90,90,3.81,room,"measured positions, angles worked out from them",The Canadian Mineralogist 27 (1989) 625
 C-3549,6,crystal,Stibnite,Sb2 S3,P n m a,11.282,3.8296,11.225,90,90,90,4.44,room,"measured positions, angles worked out from them",American Mineralogist 89 (2004) 932
 C-18330,6,crystal,Stichtite,(Mg.77 Cr.23) O2.966 H3.224 C.118,R -3 m,3.09552,3.09552,23.5042,90,90,120,7.13,room,"measured positions, angles worked out from them",American Mineralogist 96 (2011) 179
+C-9005145,6,crystal,Stilbite,Al2.34 Ca0.945 H22.98 Mg0.107 Na0.188 O25.28 Si6.66,F m m m,13.616,18.238,17.835,90,90,90,1.54,room,"measured positions, angles worked out from them","European Journal of Mineralogy 5 (1993) 839, COD 9005145"
 C-11535,6,crystal,Stilleite,Zn Se,F -4 3 m,5.6676,5.6676,5.6676,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
 C-18728,6,crystal,Stillwellite-(Ce),Ce B Si O5,P 31,6.844,6.844,6.700,90,90,120,7.56,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1992 (1992) 49"
 C-18730,6,crystal,Stillwellite-(La),La B Si O5,P 31,6.874,6.874,6.717,90,90,120,5.34,room,"measured positions, angles worked out from them",Journal of Alloys and Compounds 252 (1997) L12
@@ -1401,6 +1455,7 @@ C-18325,6,crystal,Strontiofluorite,Sr F2,F m 3 m,5.713,5.713,5.713,90,90,90,0.0,
 C-11161,6,crystal,Strontium,Sr,F m 3 m,6.0847,6.0847,6.0847,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-15268,6,crystal,Strontium-III,Sr,I m m a,5.62,5.72,3.05,90,90,90,7.35,high pressure,"measured positions, angles worked out from them",Physical Review B53 (1996) 2151
 C-9466,6,crystal,Strontium-apatite,Sr4.894 P3 O12.886 H.886,P 63/m,9.745,9.745,7.265,90,90,120,6.33,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 28 (1972) 3668"
+C-9007674,6,crystal,Struvite,H16 Mg N O10 P,P m n 21,6.955,6.142,11.218,90,90,90,1.24,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 42 (1986) 253, COD 9007674"
 C-3153,6,crystal,Studtite,U O8 H8,C 1 2/c 1,14.068,6.721,8.428,90,123.356,90,0.0,room,"measured positions, angles worked out from them",American Mineralogist 88 (2003) 1165
 C-11590,6,crystal,Stumpflite,Pt Sb,P 63 m c,4.130,4.130,5.472,90,90,120,5.91,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
 C-15551,6,crystal,Stutzite,Ag35 Te20,P 6/m m m,13.48,13.48,8.49,90,90,120,5.1,room,"measured positions, angles worked out from them",Soviet Physics Crystallography 11 (1966) 182
@@ -1424,6 +1479,7 @@ C-14851,6,crystal,Szmikite,Mn S O5 H2,C 1 2/c 1,7.116,7.667,7.920,90,118.11,90,2
 C-14852,6,crystal,Szomolnokite,Fe S O5 H2,C 1 2/c 1,7.078,7.549,7.773,90,118.65,90,2.2,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1991 (1991) 296"
 C-9719,6,crystal,Tachyhydrite,Ca Cl6 Mg2 O12 H24,R -3,8.215,8.215,8.215,76.04,76.04,76.04,0.92,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 36 (1980) 2734"
 C-9534,6,crystal,Takedaite,Ca3 B2 O6,R -3 c,8.6377,8.6377,11.849,90,90,120,5.78,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 31 (1975) 1416"
+C-9017403,6,crystal,Talc,H2 Mg3 O12 Si4,C -1,5.1848,8.923,9.19,90.69,90.9,90,2.99,room,"measured positions, angles worked out from them","Clays and Clay Minerals 60 (2012) 574, COD 9017403"
 C-12065,6,crystal,Talmessite,Ca2 (Mg.65 Co.35) As2 O10 H4,P -1,5.874,6.943,5.537,97.3,108.7,108.1,6.14,room,"measured positions, angles worked out from them",Bulletin de Mineralogie 100 (1977) 230
 C-18924,6,crystal,Tantalaeschynite-(Ce),Ce (Ta Ti) O6,P n m a,10.9694,7.5288,5.3829,90,90,90,7.61,room,"measured positions, angles worked out from them",Solid State Sciences 12 (2010) 1263
 C-18933,6,crystal,Tantalaeschynite-(Eu),Eu Ta2 O6,P n m a,11.02,7.640,5.610,90,90,90,7.58,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 211 (1996) 547
@@ -1432,6 +1488,7 @@ C-18926,6,crystal,Tantalaeschynite-(Nd),Nd (Ta Ti) O6,P n m a,10.9771,7.5051,5.3
 C-18925,6,crystal,Tantalaeschynite-(Pr),Pr (Ta Ti) O6,P n m a,10.9511,7.5288,5.3829,90,90,90,7.61,room,"measured positions, angles worked out from them",Solid State Sciences 12 (2010) 1263
 C-18927,6,crystal,Tantalaeschynite-(Tb),Tb (Ta Ti) O6,P n m a,10.977,7.414,5.2380,90,90,90,7.59,room,"measured positions, angles worked out from them",Solid State Sciences 12 (2010) 1263
 C-11409,6,crystal,Tantalcarbide,Ta C,F m 3 m,4.4540,4.4540,4.4540,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
+C-9014279,6,crystal,Tantalite,Fe0.09 Mn0.88 Nb0.28 O6 Ta1.72,P b c n,14.3196,5.7413,5.0624,90,90,90,6.91,room,"measured positions, angles worked out from them","Brazilian Journal of Physics 31 (2001) 616, COD 9014279"
 C-9323,6,crystal,Tantalite-(Mn),Mn (Nb Ta) O6,P b c n,14.418,5.76,5.099,90,90,90,7.88,room,"measured positions, angles worked out from them","Acta Crystallographica, Section A 32 (1976) 587"
 C-11230,6,crystal,Tantalum,Ta,I m 3 m,3.3058,3.3058,3.3058,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7
 C-18928,6,crystal,Tanteuxenite-(Ho),Ho (Ti Ta) O6,P b c n,14.6236,5.5637,5.2030,90,90,90,8.25,room,"measured positions, angles worked out from them",Solid State Sciences 12 (2010) 1263
@@ -1466,6 +1523,7 @@ C-9135,6,crystal,Tetrarooseveltite,Bi As O4,I 41/a,5.08,5.08,11.70,90,90,90,8.71
 C-787,6,crystal,Tetrataenite,Fe Ni,P 4/m m m,2.533,2.533,3.582,90,90,90,0.0,room,"measured positions, angles worked out from them",American Mineralogist 65 (1980) 624
 C-14164,6,crystal,Thalcusite,Tl Cu2 S2,I 4/m m m,3.7771,3.7771,13.3791,90,90,90,0.84,room,"measured positions, angles worked out from them",Journal of the Less-Common Metals 147 (1989) 141
 C-20616,6,crystal,Thallium,Tl,P 63/m m c,3.463,3.463,5.539,90,90,120,2.66,room,"measured positions, angles worked out from them",Journal of Applied Crystallography 27 (1994) 1002
+C-9016482,6,crystal,Thaumasite,C H30 Ca3 O25 S Si,P 63,11.0545,11.0545,10.4131,90,90,120,6.25,room,"measured positions, angles worked out from them","American Mineralogist 97 (2012) 1060, COD 9016482"
 C-5113,6,crystal,Thenardite,Na2 S O4,F d d d,9.829,12.302,5.868,90,90,90,5.88,room,"measured positions, angles worked out from them",The Canadian Mineralogist 13 (1975) 181
 C-12036,6,crystal,Theoparacelsite,Cu As.667 O3 H.667,P m m a,8.3212,2.9377,4.6644,90,90,90,4.2,room,"measured positions, angles worked out from them","Archives des Sciences, Geneve 54 (2001) 7"
 C-18023,6,crystal,Theophrastite,Ni O2,P -3 m 1,3.114,3.114,4.617,90,90,120,2.85,room,"measured positions, angles worked out from them",Journal of the American Chemical Society 55 (1933) 527
@@ -1493,13 +1551,16 @@ C-11232,6,crystal,Titanium-beta,Ti,I m 3 m,3.3065,3.3065,3.3065,90,90,90,0.0,not
 C-1136,6,crystal,Titanomaghemite,Fe2.18 Ti.42 O4,P 43 3 2,8.341,8.341,8.341,90,90,90,3.14,room,"measured positions, angles worked out from them",American Mineralogist 73 (1988) 153
 C-953,6,crystal,Titanomagnetite,Fe2 Ti O4,F d 3 m,8.5348,8.5348,8.5348,90,90,90,2.89,room,"measured positions, angles worked out from them",American Mineralogist 69 (1984) 754
 C-845,6,crystal,Tivanite,Ti V O4 H,P 1 21/c 1,7.494,4.552,10.005,90,129.79,90,6.26,room,"measured positions, angles worked out from them",American Mineralogist 66 (1981) 866
+C-9005497,6,crystal,Tobermorite,Ca2 H3 O11 Si3,F 2 d d,11.265,7.386,44.97,90,90,90,6.22,room,"measured positions, angles worked out from them","European Journal of Mineralogy 13 (2001) 577, COD 9005497"
 C-1544,6,crystal,Tolbachite,Cu Cl2,C 1 2/m 1,6.9038,3.2995,6.824,90,122.197,90,2.43,room,"measured positions, angles worked out from them",American Mineralogist 78 (1993) 187
 C-1275,6,crystal,Tolovkite,Ir Sb S,P c a 21,6.025,6.025,6.025,90,90,90,5.59,room,"measured positions, angles worked out from them",American Mineralogist 74 (1989) 1168
 C-20438,6,crystal,Tondiite,Cu3.296 Mg.704 Cl2 O6 H6,R -3 m,6.8345,6.8345,14.0022,90,90,120,5.06,room,"measured positions, angles worked out from them",Mineralogical Magazine 78 (2014) 583
 C-11913,6,crystal,Tongbaite,Cr3 C2,P n m a,5.5329,2.8290,11.4719,90,90,90,6.53,room,"measured positions, angles worked out from them",Acta Chemica Scandinavica 23 (1969) 1191
 C-4243,6,crystal,Topaz,Al2 Si O4 F2,P b n m,4.6601,8.8260,8.3778,90,90,90,2.9,room,"measured positions, angles worked out from them",American Mineralogist 91 (2006) 1839
+C-9004737,6,crystal,Torbernite,Cu H24 O24 P2 U2,P 4/n n c :2,7.0267,7.0267,20.807,90,90,90,0.53,room,"measured positions, angles worked out from them","The Canadian Mineralogist 41 (2003) 489, COD 9004737"
 C-7066,6,crystal,Trattnerite,K.05 (Fe2.44 Mg2.56) Si12 O30,P 6/m c c,10.050,10.050,14.338,90,90,120,7.26,room,"measured positions, angles worked out from them",European Journal of Mineralogy 16 (2004) 375
 C-10682,6,crystal,Trechmannite,Ag As S2,R -3,13.98,13.98,9.12,90,90,120,6.81,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 129 (1969) 163
+C-2108839,6,crystal,Tremolite,Al0.68 Ca1.98 F0.34 H1.66 K0.265 Mg5.045 O23.66 Si7.32,C 1 2/m 1,9.84053,18.0234,5.28475,90,104.956,90,5.5,room,"measured positions, angles worked out from them","Acta Crystallographica Section B 77 (2021) , COD 2108839"
 C-15511,6,crystal,Trevorite,Ni1.43 Fe1.7 O4,F d -3 m,8.3473,8.3473,8.3473,90,90,90,1.47,room,"measured positions, angles worked out from them",Solid State Ionics 63 (1993) 429
 C-17746,6,crystal,Tricalcium aluminate,Ca3 Al2 O6,P m 3 m,7.624,7.624,7.624,90,90,90,2.51,room,"measured positions, angles worked out from them",Journal of the American Chemical Society 51 (1929) 2283
 C-6616,6,crystal,Tridymite,Si O2,C 1 c 1,5.007,8.6004,8.2169,90,91.512,90,1.58,room,"measured positions, angles worked out from them",European Journal of Mineralogy 8 (1996) 103
@@ -1510,6 +1571,7 @@ C-14565,6,crystal,Tripuhyite,(Fe.47 Sb.53) O2,P 42/m n m,4.625,4.625,3.059,90,90
 C-11915,6,crystal,Trogtalite,Co Se2,P a 3,5.8593,5.8593,5.8593,90,90,90,3.85,room,"measured positions, angles worked out from them",Acta Chemica Scandinavica 23 (1969) 2325
 C-4158,6,crystal,Troilite,Fe S,P -6 2 c,5.9650,5.9650,11.7570,90,90,120,6.36,room,"measured positions, angles worked out from them",American Mineralogist 91 (2006) 917
 C-16904,6,crystal,Troilite 2H,Fe S,P -6 2 c,5.968,5.968,11.74,90,90,120,5.24,room,"measured positions, angles worked out from them",Journal de Physique et du Radium 15 (1954) 775
+C-9007656,6,crystal,Trona,C2 H5 Na3 O8,C 1 2/c 1,20.36,3.48,10.29,90,106.48,90,6.96,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 38 (1982) 2874, COD 9007656"
 C-12489,6,crystal,Tsaregorodtsevite,N C8 Si5 Al O12,I 4 2 2,8.908,8.908,8.925,90,90,90,3.05,not room temperature,"measured positions, angles worked out from them",Doklady Akademii Nauk SSSR 332 (1993) 309
 C-19048,6,crystal,Tschermigite,N Al S2 O20 H24,P a 3,12.240,12.240,12.240,90,90,90,0.38,room,"measured positions, angles worked out from them",Acta Crystallographica 22 (1967) 793
 C-9660,6,crystal,Tsumoite,Bi Te,P -3 m 1,4.423,4.423,24.002,90,90,120,2.98,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 35 (1979) 147"
@@ -1522,10 +1584,12 @@ C-8068,6,crystal,Tungsten,W,I m 3 m,3.1648,3.1648,3.1648,90,90,90,0.0,room,"meas
 C-13601,6,crystal,Tungstenite,W S2,P 63/m m c,3.1532,3.1532,12.323,90,90,120,11.11,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 70 (1987) 207
 C-5199,6,crystal,Tungstite,W O4 H2,P m n b,5.249,10.711,5.133,90,90,90,8.2,room,"measured positions, angles worked out from them",The Canadian Mineralogist 22 (1984) 681
 C-10311,6,crystal,Turneaureite,Ca5 As3 O12 Cl,P 63/m,10.076,10.076,6.807,90,90,120,7.95,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 52 (1996) 2959"
+C-9009517,6,crystal,Turquoise,Al3 Cu0.452 H8 O14 P2,P -1,7.41,7.633,9.904,68.42,69.65,65.05,3.7,room,"measured positions, angles worked out from them","Mineralogical Magazine 64 (2000) 905, COD 9009517"
 C-5417,6,crystal,Tusionite,Mn Sn B2 O6,R -3,4.781,4.781,15.381,90,90,120,1.57,room,"measured positions, angles worked out from them",The Canadian Mineralogist 32 (1994) 903
 C-6159,6,crystal,Tvalchrelidzeite,Hg3 Sb As S3,P 1 21/n 1,11.5526,4.3852,15.6373,90,91.845,90,5.61,room,"measured positions, angles worked out from them",The Canadian Mineralogist 45 (2007) 1529
 C-10470,6,crystal,Tychite,S Mg2 C4 Na6 O16,F d 3,13.9038,13.9038,13.9038,90,90,90,4.03,room,"measured positions, angles worked out from them","Acta Crystallographica, Section E 62 (2006) i207"
 C-10334,6,crystal,Tyrrellite,Cu (Co1.36 Ni.64) Se4,F d 3 m,9.98850,9.98850,9.98850,90,90,90,3.35,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 63 (2007) i73"
+C-9000600,6,crystal,Ulexite,B5 Ca H16 Na O17,P -1,8.816,12.87,6.678,90.36,109.05,104.98,5.35,room,"measured positions, angles worked out from them","American Mineralogist 63 (1978) 160, COD 9000600"
 C-14009,6,crystal,Ullmannite,Ni Sb S,P 21 3,5.9341,5.9341,5.9341,90,90,90,9.64,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 162 (2001) 69
 C-6568,6,crystal,Ulvospinel,Ti Fe2 O4,F d 3 m,8.5439,8.5439,8.5439,90,90,90,2.84,room,"measured positions, angles worked out from them",European Journal of Mineralogy 6 (1994) 873
 C-20091,6,crystal,Ulvospinel1,Fe2.134 Ti.864 O4,F d -3 m,8.5139,8.5139,8.5139,90,90,90,2.77,room,"measured positions, angles worked out from them",American Mineralogist 99 (2014) 255
@@ -1552,7 +1616,9 @@ C-19138,6,crystal,Vaterite,Ca C O3,C 1 2/c 1,12.170,7.120,9.470,90,118.37,90,6.8
 C-6154,6,crystal,Vavrinite,Ni2 Sb Te2,P 63/m m c,3.9090,3.9090,15.6820,90,90,120,9.98,room,"measured positions, angles worked out from them",The Canadian Mineralogist 45 (2007) 1213
 C-10590,6,crystal,Vayrynenite,(Mn.85 Fe.15) Be P O5 H,P 1 21/a 1,5.411,14.49,4.730,90,102.75,90,5.84,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 117 (1962) 16
 C-15574,6,crystal,Velikite,Cu1.6 Zn.28 Hg.875 Sn S4,I -4 2 m,5.542,5.542,10.908,90,90,90,4.76,room,"measured positions, angles worked out from them",Soviet Physics Crystallography 22 (1977) 99
+C-9016797,6,crystal,Vermiculite,Al2.936 Ca0.06 Fe0.438 H17.6 Mg5.68 Na0.04 O30.8 Si5.664 Ti0.042,P 1,5.3434,9.254,14.34,90.0002,97.0909,90.0002,4.48,room,"measured positions, angles worked out from them","American Mineralogist 95 (2010) 126, COD 9016797"
 C-11973,6,crystal,Vesignieite,Cu3 Ba V2 O10 H2,C 1 2/m 1,10.270,5.911,7.711,90,116.42,90,2.41,room,"measured positions, angles worked out from them",Acta Geologica Sinica 4 (1991) 145
+C-9016909,6,crystal,Vesuvianite,Al5.608 Bi0.496 Ca8.701 Ce0.043 Fe0.612 Mg0.156 Mn0.344 O39 Si8.66,P 4/n n c :2,15.7018,15.7018,11.8648,90,90,90,6.22,room,"measured positions, angles worked out from them","American Mineralogist 98 (2013) 566, COD 9016909"
 C-14844,6,crystal,Vigezzite,(Ca.75 Ce.25) (Nb.95 Ta.63 Ti.42) O6,P n m a,11.065,7.527,5.343,90,90,90,7.78,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1990 (1990) 301"
 C-755,6,crystal,Villamaninite,Cu S2,P a 3,5.7891,5.7891,5.7891,90,90,90,2.62,room,"measured positions, angles worked out from them",American Mineralogist 64 (1979) 1265
 C-11357,6,crystal,Villiaumite,Na F,F m 3 m,4.620,4.620,4.620,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 85
@@ -1582,6 +1648,7 @@ C-417,6,crystal,Warwickite,(Mg1.58 Ti.42) B O4,P n a m,9.197,9.358,3.085,90,90,9
 C-18877,6,crystal,Wassonite,Ti S,R -3 m,3.417,3.417,26.455,90,90,120,4.1,room,"measured positions, angles worked out from them",Zeitschrift fur Anorganische und Allgemeine Chemie 288 (1956) 241
 C-5429,6,crystal,Wattersite,Hg5 Cr O6,C 1 2/c 1,11.274,11.669,6.603,90,98.19,90,2.28,room,"measured positions, angles worked out from them",The Canadian Mineralogist 33 (1995) 41
 C-13477,6,crystal,Weberite,Na2 Mg Al F7,I m m a,7.051,9.968,7.285,90,90,90,2.54,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 43 (1982) 213
+C-9016974,6,crystal,Weddellite,C2 H4.27 Ca O6.135,I 4/m,12.3363,12.3363,7.3448,90,90,90,9.84,room,"measured positions, angles worked out from them","American Mineralogist 99 (2014) 2, COD 9016974"
 C-839,6,crystal,Weeksite,U Si O7,A m m 2,7.106,17.900,7.087,90,90,90,7.53,room,"measured positions, angles worked out from them",American Mineralogist 66 (1981) 610
 C-14132,6,crystal,Weishanite,(Au.75 Hg.25),P 63/m m c,2.9180,2.9180,4.8113,90,90,120,2.56,room,"measured positions, angles worked out from them",Journal of the Less-Common Metals 13 (1967) 1
 C-9980,6,crystal,Weissbergite,Tl Sb S2,P -1,6.123,6.293,11.838,101.34,98.39,103.21,6.34,room,"measured positions, angles worked out from them","Acta Crystallographica, Section C 39 (1983) 971"
@@ -1589,6 +1656,8 @@ C-12047,6,crystal,Welinite,Mn2.81 W.4 Mg.3 Si O7,P 63,8.155,8.155,4.785,90,90,12
 C-18767,6,crystal,Wesselsite,Sr Cu Si4 O10,P 4/n c c,7.36657,7.36657,15.5844,90,90,90,5.84,room,"measured positions, angles worked out from them",European Journal of Mineralogy 22 (2010) 411
 C-18135,6,crystal,Westerveldite,Fe As,P b n m,6.016,5.428,3.366,90,90,90,5.58,room,"measured positions, angles worked out from them","Arkiv for Kemi, Mineralogi och Geologi B11 (1934) 1"
 C-9715,6,crystal,Wheatleyite,Na2 Cu C4 O10 H4,P -1,3.583,9.649,7.549,109.07,76.38,103.32,7.38,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 36 (1980) 2145"
+C-9000763,6,crystal,Whewellite,C4 H2.57 Ca2 O10,P 1 21/c 1,6.29,14.583,10.116,90,109.46,90,6.9,room,"measured positions, angles worked out from them","American Mineralogist 65 (1980) 327, COD 9000763"
+C-9015248,6,crystal,Whitlockite,Al0.02 Ca9 Fe0.35 H Mg0.62 Mn0.02 O28 P7,R 3 c :H,10.359,10.359,37.0857,90,90,120,6.67,room,"measured positions, angles worked out from them","The Canadian Mineralogist 49 (2011) 1065, COD 9015248"
 C-5566,6,crystal,Wickmanite,Mn Sn H6 O6,P n 3,7.8744,7.8744,7.8744,90,90,90,1.31,room,"measured positions, angles worked out from them",The Canadian Mineralogist 36 (1998) 1203
 C-11085,6,crystal,Wilhelmkleinite,Zn Fe2 As2 O10 H2,P 1 21/n 1,6.631,7.611,7.377,90,91.80,90,5.14,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 215 (2000) 96
 C-14699,6,crystal,Wilkmanite,Ni3 Se4,C 1 2/m 1,12.15,3.633,10.45,90,149.37,90,3.48,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Abhandlungen 94 (1960) 1147"
@@ -1597,6 +1666,7 @@ C-5922,6,crystal,Winstanleyite,Ti Te3 O8,I 21/a -3,10.965,10.965,10.965,90,90,90
 C-6305,6,crystal,Witherite,Ba C O3,P m c n,5.31459,8.90428,6.43409,90,90,90,7.6,room,"measured positions, angles worked out from them",The Canadian Mineralogist 47 (2009) 1245
 C-9490,6,crystal,Wittichenite,Cu3 Bi S3,P 21 21 21,7.723,10.395,6.716,90,90,90,4.62,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 29 (1973) 2528"
 C-18063,6,crystal,Wolfsbergite,Cu Sb S2,P n m a,6.008,3.784,14.456,90,90,90,2.46,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 84 (1932) 177
+C-9005777,6,crystal,Wollastonite,Ca O3 Si,P -1,7.9258,7.3202,7.0653,90.055,95.217,103.426,5.57,room,"measured positions, angles worked out from them","Physics and Chemistry of Minerals 10 (1984) 217, COD 9005777"
 C-14741,6,crystal,Woodhouseite,Ca Al3 (P S) O14 H6,R -3 m,6.976,6.976,16.235,90,90,120,1.78,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1971 (1971) 241"
 C-14900,6,crystal,Wulfenite,Pb Mo O4,I 41/a,5.434,5.434,12.107,90,90,90,8.7,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1999 (1999) 281"
 C-15824,6,crystal,Wulfingite,Zn O2 D2,P 21 21 21,4.90855,5.14641,8.4880,90,90,90,3.56,room,"measured positions, angles worked out from them",Zeitschrift fur Anorganische und Allgemeine Chemie 631 (2005) 1247
@@ -1614,6 +1684,7 @@ C-1712,6,crystal,Xenotime-(Yb),Yb P O4,I 41/a m d,6.8093,6.8093,5.9639,90,90,90,
 C-20400,6,crystal,Xieite,Fe Cr2 O4,C m c m,2.88445,9.5207,9.7532,90,90,90,6.72,room,"measured positions, angles worked out from them",American Mineralogist 99 (2014) 1788
 C-14672,6,crystal,Xifengite,Fe5 Si3,P 63/m c m,6.7416,6.7416,4.7079,90,90,120,6.9,room,"measured positions, angles worked out from them",Nature 152 (1943) 413
 C-10600,6,crystal,Ximengite,Bi P O4,P 31 2 1,6.966,6.966,6.460,90,90,120,6.84,room,"measured positions, angles worked out from them",Zeitschrift fur Kristallographie 117 (1962) 371
+C-9008437,6,crystal,Xonotlite,Ca6 O19 Si6,A 1 2/a 1,17.032,7.363,14.023,90,90.36,90,4.49,room,"measured positions, angles worked out from them","Zeitschrift fur Kristallographie 216 (2001) 396, COD 9008437"
 C-14623,6,crystal,Yafsoanite,Ca3 Te2 Zn3 O12,I a 3 d,12.632,12.632,12.632,90,90,90,5.75,room,"measured positions, angles worked out from them",Mineralogy and Petrology 40 (1989) 111
 C-295,6,crystal,Yavapaiite,Fe K S2 O8,C 1 2/m 1,8.150,5.162,7.855,90,94.87,90,3.36,room,"measured positions, angles worked out from them",American Mineralogist 57 (1972) 1546
 C-428,6,crystal,Yedlinite,Pb6 Cl6 Cr O8 H4,R -3,12.868,12.868,9.821,90,90,120,2.1,room,"measured positions, angles worked out from them",American Mineralogist 59 (1974) 1160
@@ -1650,5 +1721,6 @@ C-11201,6,crystal,Zirconium,Zr,P 63/m m c,3.232,3.232,5.147,90,90,120,2.72,room,
 C-9235,6,crystal,Zircosulfate,Zr S2 O12 H8,F d d d,25.92,11.62,5.532,90,90,90,8.22,room,"measured positions, angles worked out from them",Acta Crystallographica 12 (1959) 719
 C-12464,6,crystal,Zirsinalite,Na6 Ca Zr Si6 O18,R -3 c,10.593,10.593,10.593,58.13,58.13,58.13,4.77,room,"measured positions, angles worked out from them",Doklady Akademii Nauk SSSR 250 (1980) 865
 C-18698,6,crystal,Zlatogorite,Cu Ni Sb2,P -3 m 1,4.0510,4.051,5.1382,90,90,120,5.78,room,"measured positions, angles worked out from them",Doklady Akademii Nauk 335 (1994) 709
+C-9002767,6,crystal,Zoisite,Al2.965 Ca2 Fe0.035 H O13 Si3,P n m a,16.19,5.5511,10.0332,90,90,90,3.53,room,"measured positions, angles worked out from them","American Mineralogist 87 (2002) 909, COD 9002767"
 C-12458,6,crystal,Zwieselite,Fe2 P O4 F,I 1 1 2/a,11.999,9.890,6.489,90,90,107.72,5.35,room,"measured positions, angles worked out from them",Doklady Akademii Nauk SSSR 238 (1978) 576
 C-20414,6,crystal,h-Magnetite,Fe2.15 Cr.3 Al.22 Si.08 Mg.26 O4,A m a m,9.8,9.6,2.87,90,90,90,6.01,room,"measured positions, angles worked out from them",American Mineralogist 99 (2014) 2405
