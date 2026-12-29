@@ -357,3 +357,14 @@ The map also has hand-placed parts that are not in these files yet: the large la
     python cards/build_particles.py
     python cards/build_reactions.py
     python cards/reaction_test.py     (before build_layers.py)
+
+## Constellations (the view from the center)
+
+The **Sky** button puts you at the zero point looking out. Direction on the map means angles, so crystals with the same angles line up from there. The slider backs you out, or walks you around to the side of a chosen constellation.
+
+- `constellation_test.py` looks for clumps in the real sky and in 20 scrambled skies. Rules were locked first in `data/constellation_test_locked.json`.
+- **The locked test failed.** The real sky has 24 clumps and luck makes 12.4 on average. The rule asked for 5 times luck.
+- **Chosen after seeing that result**, so weaker evidence: `build_sky.py` keeps only clumps whose lead over luck is more than 6 stars. Six remain. Garnets (lead 16) and spinels (15) beat every scrambled sky, whose best lead was 10. Stacked Sheets (10), Zircons (9), Four Arms (9) and Jades (7) beat 19 of the 20 (each sky's own best lead).
+- Six more groups (metals, salt, diamond, fluorite) are pinned by symmetry, so scrambling cannot test them. They are drawn in yellow.
+- Names, words and which members the lines go through are picked by hand. The lines are the shortest web between those members as seen from the center.
+- Run order: `build_layers.py`, then `build_sky.py`. Members are in `data/constellations.csv`.
