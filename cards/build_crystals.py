@@ -4,6 +4,7 @@
   python cards/build_crystals.py            (or give the path to amcsd_cif1.db)
 
 Source: American Mineralogist Crystal Structure Database, the copy packaged with larixite.
+Left out by hand: Baryte (another spelling of Barite) and record 17448 (Celestine, 1925), which lists strontium and sulfur but no oxygen.
 One measured structure is kept per named mineral: room conditions first, then the cleanest recipe, then the most recent.
 For every atom, find the neighbours it bonds to and measure the angles between them.
 Writes data/crystals.csv, data/crystal_corners.csv, data/crystal_test.csv and the CRY block in map/index.html.
@@ -123,7 +124,7 @@ if __name__ == "__main__":
         DB = os.path.join(os.path.dirname(importlib.util.find_spec("larixite").origin), "amcsd_cif1.db")
     db = sqlite3.connect(DB); db.row_factory = sqlite3.Row
     rows = [dict(r) for r in db.execute("""select c.*, m.name, s.symmetry_xyz, s.hm_notation, p.journalname, p.volume, p.year, p.page_first from cif c join minerals m on m.id=c.mineral_id
-        join spacegroups s on s.id=c.spacegroup_id join publications p on p.id=c.publication_id where m.name not in ('<missing>', 'Ice Ih', 'Ice Ih deuterated') and c.id != 17962""")]
+        join spacegroups s on s.id=c.spacegroup_id join publications p on p.id=c.publication_id where m.name not in ('<missing>', 'Ice Ih', 'Ice Ih deuterated', 'Baryte') and c.id not in (17962, 17448)""")]
     groups = defaultdict(list); why = defaultdict(int)
     for r in rows:
         if r["name"].startswith("Ice"): r["formula"] = "H2 O"

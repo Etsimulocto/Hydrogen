@@ -125,7 +125,6 @@ C-20634,6,crystal,Barlowite,Cu3.99 Br.95 Cl.09 F O5.85 H5.85,P 63/m m c,6.6786,6
 C-16695,6,crystal,Barringerite,Fe2 P,P -6 2 m,5.69,5.69,3.458,90,90,120,8.06,room,"measured positions, angles worked out from them",Annales de Chimie 23 (1998) 177
 C-19463,6,crystal,Barylite,Ba Be2 Si2 O7,P m n 21,11.6491,4.9175,4.6746,90,90,90,7.2,room,"measured positions, angles worked out from them","Acta Crystallographica, Section E 68 (2012) i78"
 C-9300,6,crystal,Barysilite,Pb8 Mn Si6 O21,R -3 c,9.821,9.821,38.38,90,90,120,6.87,room,"measured positions, angles worked out from them",Acta Crystallographica 20 (1965) 357
-C-17447,6,crystal,Baryte,Ba S,P n m a,8.85,5.43,7.13,90,90,90,9.49,room,"measured positions, angles worked out from them",Proceedings of the Royal Society of London A109 (1925) 598
 C-13289,6,crystal,Barytocalcite,Ba Ca C2 O6,P 1 21/m 1,8.092,5.2344,6.544,90,106.05,90,7.72,room,"measured positions, angles worked out from them",Journal of Research of the National Bureau of Standards - Physics and Chemistry 75A (1971) 197
 C-17644,6,crystal,Bassanite,Ca4 S2 O9,P 32 2 1,6.86,6.86,12.7,90,90,120,7.56,room,"measured positions, angles worked out from them",Periodico di Mineralogia 4 (1933) 132
 C-1553,6,crystal,Bastnasite-(Ce),Ce C O3 F,P -6 2 c,7.1175,7.1175,9.7619,90,90,120,6.85,room,"measured positions, angles worked out from them",American Mineralogist 78 (1993) 415
@@ -268,7 +267,7 @@ C-18182,6,crystal,Catapleite,Zr Si3 Na2 O11.001,P 63/m m c,7.39,7.39,10.05,90,90
 C-9852,6,crystal,Cattierite,Co S2,P a 3,5.5385,5.5385,5.5385,90,90,90,3.16,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 47 (1991) 650"
 C-9473,6,crystal,Cavoite,Ca V3 O7,P n a m,10.459,5.295,10.382,90,90,90,8.95,room,"measured positions, angles worked out from them","Acta Crystallographica, Section B 29 (1973) 269"
 C-14834,6,crystal,Cechite,Pb (Fe.8 Mn.2) V O5 H,P n a m,7.605,9.435,6.099,90,90,90,5.77,room,"measured positions, angles worked out from them","Neues Jahrbuch fur Mineralogie, Monatshefte 1989 (1989) 34"
-C-17448,6,crystal,Celestine,Sr S,P n m a,8.36,5.36,6.84,90,90,90,8.68,room,"measured positions, angles worked out from them",Proceedings of the Royal Society of London A109 (1925) 598
+C-5557,6,crystal,Celestine,Sr S O4,P b n m,6.8671,8.3545,5.3458,90,90,90,7.47,room,"measured positions, angles worked out from them",The Canadian Mineralogist 36 (1998) 1053
 C-13523,6,crystal,Cementite,Fe3 C,P n m a,5.092,6.741,4.527,90,90,90,15.75,room,"measured positions, angles worked out from them",Journal of Solid State Chemistry 51 (1984) 246
 C-11686,6,crystal,Cerianite-(Ce),Ce O2,F m 3 m,5.4110,5.4110,5.4110,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 239
 C-11142,6,crystal,Cerium,Ce,F m 3 m,5.1612,5.1612,5.1612,90,90,90,0.0,room,"measured positions, angles worked out from them",Crystal Structures 1 (1963) 7

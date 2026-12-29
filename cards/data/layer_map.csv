@@ -5,101 +5,101 @@ d,Down quark,1,-0.588,0.235,1.019
 e,Electron,1,-0.589,0.235,-1.019
 N-p,Proton,2,1.807,-0.412,0.987
 N-n,Neutron,2,-1.809,-0.412,-0.984
-E-H,Hydrogen,3,-2.045,1.971,-2.211
+E-H,Hydrogen,3,-2.028,1.992,-2.209
 E-He,Helium,3,1.394,-3.319,0.0
-E-Li,Lithium,3,-3.586,-0.908,0.725
-E-Be,Beryllium,3,2.672,1.637,2.096
-E-B,Boron,3,3.604,-0.588,0.935
-E-C,Carbon,3,3.28,-0.074,1.857
-E-N,Nitrogen,3,3.14,-1.159,1.735
-E-O,Oxygen,3,1.663,-3.063,-1.437
-E-F,Fluorine,3,2.169,-2.181,2.18
+E-Li,Lithium,3,-3.58,-0.942,0.716
+E-Be,Beryllium,3,2.673,1.619,2.108
+E-B,Boron,3,3.602,-0.6,0.938
+E-C,Carbon,3,3.284,-0.075,1.85
+E-N,Nitrogen,3,3.134,-1.171,1.737
+E-O,Oxygen,3,1.664,-3.063,-1.437
+E-F,Fluorine,3,2.177,-2.177,2.177
 E-Ne,Neon,3,1.435,-3.476,0.268
-E-Na,Sodium,3,-3.296,-1.041,-1.891
-E-Mg,Magnesium,3,-3.195,1.523,1.732
-E-Al,Aluminum,3,-2.745,2.46,1.393
-E-Si,Silicon,3,2.79,2.6,0.992
-E-P,Phosphorus,3,3.068,2.442,-0.384
-E-S,Sulfur,3,0.333,3.411,-1.943
-E-Cl,Chlorine,3,-3.83,0.026,0.922
+E-Na,Sodium,3,-3.358,-1.106,-1.738
+E-Mg,Magnesium,3,-3.189,1.535,1.732
+E-Al,Aluminum,3,-2.762,2.447,1.381
+E-Si,Silicon,3,2.794,2.598,0.984
+E-P,Phosphorus,3,3.069,2.439,-0.393
+E-S,Sulfur,3,0.355,3.436,-1.896
+E-Cl,Chlorine,3,-3.834,0.04,0.909
 E-Ar,Argon,3,1.423,-3.633,0.551
-E-K,Potassium,3,-3.472,-1.829,-1.221
-E-Ca,Calcium,3,-2.256,-2.146,-2.683
-E-Sc,Scandium,3,-3.973,0.336,-0.996
-E-Ti,Titanium,3,-3.733,1.718,0.031
-E-V,Vanadium,3,-0.147,3.962,1.083
-E-Cr,Chromium,3,-2.526,2.131,2.443
-E-Mn,Manganese,3,-3.86,1.037,0.957
-E-Fe,Iron,3,-3.119,2.654,0.34
-E-Co,Cobalt,3,-2.341,3.288,0.774
-E-Ni,Nickel,3,-2.975,1.043,2.637
-E-Cu,Copper,3,-2.068,1.047,3.394
-E-Zn,Zinc,3,-0.609,3.48,2.101
-E-Ga,Gallium,3,2.196,2.761,2.109
-E-Ge,Germanium,3,0.764,3.622,1.785
-E-As,Arsenic,3,1.436,3.567,-1.452
-E-Se,Selenium,3,-1.592,3.585,-1.225
-E-Br,Bromine,3,-2.521,3.22,-0.408
-E-Kr,Krypton,3,-1.146,-1.197,3.761
-E-Rb,Rubidium,3,-2.968,-2.967,0.839
-E-Sr,Strontium,3,-1.976,-1.651,-3.419
-E-Y,Yttrium,3,-2.357,-2.956,-2.006
-E-Zr,Zirconium,3,-4.213,0.752,-0.014
-E-Nb,Niobium,3,-3.699,1.002,-1.905
-E-Mo,Molybdenum,3,-1.639,3.166,-2.369
+E-K,Potassium,3,-3.434,-1.922,-1.186
+E-Ca,Calcium,3,-2.434,-1.692,-2.847
+E-Sc,Scandium,3,-3.964,0.368,-1.022
+E-Ti,Titanium,3,-3.732,1.722,0.041
+E-V,Vanadium,3,-0.165,3.964,1.074
+E-Cr,Chromium,3,-2.545,2.134,2.421
+E-Mn,Manganese,3,-3.865,1.028,0.946
+E-Fe,Iron,3,-3.113,2.663,0.328
+E-Co,Cobalt,3,-2.342,3.286,0.781
+E-Ni,Nickel,3,-2.973,1.032,2.643
+E-Cu,Copper,3,-2.054,1.027,3.409
+E-Zn,Zinc,3,-0.615,3.485,2.091
+E-Ga,Gallium,3,2.189,2.768,2.107
+E-Ge,Germanium,3,0.783,3.625,1.771
+E-As,Arsenic,3,1.437,3.572,-1.437
+E-Se,Selenium,3,-1.608,3.588,-1.196
+E-Br,Bromine,3,-2.519,3.221,-0.413
+E-Kr,Krypton,3,-1.146,-1.187,3.764
+E-Rb,Rubidium,3,-2.955,-2.998,0.771
+E-Sr,Strontium,3,-1.83,-2.468,-2.979
+E-Y,Yttrium,3,-2.389,-2.773,-2.218
+E-Zr,Zirconium,3,-4.209,0.773,-0.043
+E-Nb,Niobium,3,-3.69,0.987,-1.931
+E-Mo,Molybdenum,3,-1.631,3.176,-2.361
 E-Tc,Technetium,3,1.409,-3.946,0.872
-E-Ru,Ruthenium,3,-4.034,-1.413,-0.226
-E-Rh,Rhodium,3,-3.917,1.429,-0.968
-E-Pd,Palladium,3,-3.752,0.5,1.999
-E-Ag,Silver,3,-3.568,-2.002,1.256
-E-Cd,Cadmium,3,-1.385,3.852,1.251
-E-In,Indium,3,-2.094,3.156,1.992
-E-Sn,Tin,3,-3.417,2.472,-0.728
-E-Sb,Antimony,3,-2.997,1.317,-2.757
-E-Te,Tellurium,3,-2.628,2.988,-1.576
-E-I,Iodine,3,1.046,2.979,2.89
-E-Xe,Xenon,3,-2.084,-0.309,3.726
-E-Cs,Cesium,3,-3.139,-2.209,-2.251
-E-Ba,Barium,3,-2.182,-3.729,-1.068
-E-La,Lanthanum,3,-1.587,-3.702,-1.892
-E-Ce,Cerium,3,-0.175,-1.34,-4.24
-E-Pr,Praseodymium,3,0.43,-3.766,-2.331
-E-Nd,Neodymium,3,0.79,-2.075,-3.857
+E-Ru,Ruthenium,3,-4.031,-1.415,-0.257
+E-Rh,Rhodium,3,-3.901,1.458,-0.986
+E-Pd,Palladium,3,-3.748,0.511,2.002
+E-Ag,Silver,3,-3.546,-2.051,1.239
+E-Cd,Cadmium,3,-1.372,3.859,1.243
+E-In,Indium,3,-2.088,3.154,2.003
+E-Sn,Tin,3,-3.415,2.476,-0.726
+E-Sb,Antimony,3,-2.993,1.368,-2.736
+E-Te,Tellurium,3,-2.612,2.997,-1.584
+E-I,Iodine,3,1.022,2.981,2.896
+E-Xe,Xenon,3,-2.095,-0.299,3.72
+E-Cs,Cesium,3,-3.129,-2.146,-2.325
+E-Ba,Barium,3,-2.218,-3.637,-1.286
+E-La,Lanthanum,3,-1.199,-4.043,-1.422
+E-Ce,Cerium,3,-0.536,-1.384,-4.195
+E-Pr,Praseodymium,3,0.578,-3.644,-2.488
+E-Nd,Neodymium,3,1.019,-2.881,-3.235
 E-Pm,Promethium,3,1.273,-4.103,1.161
-E-Sm,Samarium,3,0.639,-3.059,-3.168
-E-Eu,Europium,3,-3.6,-2.598,-0.311
-E-Gd,Gadolinium,3,-2.785,-3.457,-0.302
-E-Tb,Terbium,3,-1.321,-0.801,-4.173
-E-Dy,Dysprosium,3,0.13,-4.269,-1.25
-E-Ho,Holmium,3,-1.38,-2.613,-3.327
-E-Er,Erbium,3,-0.651,-3.882,-2.077
-E-Tm,Thulium,3,-0.524,-3.272,-2.971
-E-Yb,Ytterbium,3,-2.39,-0.749,-3.678
-E-Lu,Lutetium,3,-1.586,-3.175,-2.685
-E-Hf,Hafnium,3,-1.101,-1.862,-3.889
-E-Ta,Tantalum,3,-3.785,2.118,0.996
-E-W,Tungsten,3,-3.417,2.14,-1.884
-E-Re,Rhenium,3,-1.033,-4.216,-0.979
-E-Os,Osmium,3,-4.438,-0.32,-0.087
-E-Ir,Iridium,3,-4.227,-0.752,-1.17
-E-Pt,Platinum,3,-3.894,-0.738,2.024
-E-Au,Gold,3,-3.267,-1.761,2.456
-E-Hg,Mercury,3,-3.165,-0.629,3.064
-E-Tl,Thallium,3,-3.207,-0.033,-3.085
-E-Pb,Lead,3,-3.058,-1.278,-2.97
-E-Bi,Bismuth,3,-3.904,-0.04,-2.136
+E-Sm,Samarium,3,-0.089,-3.056,-3.233
+E-Eu,Europium,3,-3.573,-2.635,-0.313
+E-Gd,Gadolinium,3,-2.758,-3.469,-0.4
+E-Tb,Terbium,3,-1.418,-0.665,-4.165
+E-Dy,Dysprosium,3,0.089,-4.184,-1.513
+E-Ho,Holmium,3,-1.651,-1.74,-3.748
+E-Er,Erbium,3,-0.581,-3.751,-2.322
+E-Tm,Thulium,3,-1.161,-3.082,-2.993
+E-Yb,Ytterbium,3,-2.454,-0.848,-3.614
+E-Lu,Lutetium,3,-1.689,-3.466,-2.222
+E-Hf,Hafnium,3,-0.8,-2.356,-3.689
+E-Ta,Tantalum,3,-3.798,2.1,0.983
+E-W,Tungsten,3,-3.427,2.136,-1.869
+E-Re,Rhenium,3,-0.488,-4.391,-0.532
+E-Os,Osmium,3,-4.438,-0.311,-0.089
+E-Ir,Iridium,3,-4.258,-0.665,-1.109
+E-Pt,Platinum,3,-3.905,-0.754,1.997
+E-Au,Gold,3,-3.276,-1.771,2.435
+E-Hg,Mercury,3,-3.16,-0.623,3.071
+E-Tl,Thallium,3,-3.167,0.134,-3.123
+E-Pb,Lead,3,-3.305,-0.982,-2.814
+E-Bi,Bismuth,3,-3.877,-0.089,-2.183
 E-Po,Polonium,3,1.038,-4.103,1.375
 E-At,Astatine,3,0.768,-4.103,1.543
 E-Rn,Radon,3,0.472,-4.103,1.657
 E-Fr,Francium,3,0.165,-4.26,1.781
 E-Ra,Radium,3,-0.165,-4.26,1.781
-E-Ac,Actinium,3,-1.794,-4.257,0.09
-E-Th,Thorium,3,-3.195,-3.042,-1.372
+E-Ac,Actinium,3,-1.762,-4.267,-0.186
+E-Th,Thorium,3,-3.151,-3.058,-1.436
 E-Pa,Protactinium,3,-0.49,-4.26,1.721
-E-U,Uranium,3,-2.434,-1.692,3.543
-E-Np,Neptunium,3,-2.321,0.45,-3.969
-E-Pu,Plutonium,3,-0.237,-2.559,-3.839
-E-Am,Americium,3,-1.794,-4.257,0.09
+E-U,Uranium,3,-2.436,-1.7,3.539
+E-Np,Neptunium,3,-2.226,0.325,-4.035
+E-Pu,Plutonium,3,0.415,-2.168,-4.059
+E-Am,Americium,3,-1.762,-4.267,-0.186
 E-Cm,Curium,3,-0.797,-4.26,1.601
 E-Bk,Berkelium,3,-1.078,-4.26,1.428
 E-Cf,Californium,3,-1.322,-4.26,1.205
@@ -123,286 +123,286 @@ E-Mc,Moscovium,3,1.322,-4.26,-1.205
 E-Lv,Livermorium,3,1.521,-4.26,-0.942
 E-Ts,Tennessine,3,1.668,-4.26,-0.646
 E-Og,Oganesson,3,1.759,-4.26,-0.329
-K-Na-9,"Sodium, 9 neighbors",4,-1.432,-4.191,-4.689
-K-Pb-7,"Lead, 7 neighbors",4,-3.033,-2.878,-4.779
-K-C-3,"Carbon, 3 neighbors",4,5.348,-2.746,1.298
-K-O-5,"Oxygen, 5 neighbors",4,-5.273,1.023,-3.196
-K-O-4,"Oxygen, 4 neighbors",4,3.126,2.683,-4.634
-K-O-2,"Oxygen, 2 neighbors",4,0.885,-5.943,1.055
-K-U-2,"Uranium, 2 neighbors",4,-1.913,-2.14,5.382
-K-As-4,"Arsenic, 4 neighbors",4,4.42,3.966,1.78
-K-Ag-2,"Silver, 2 neighbors",4,-1.549,-2.5,5.344
-K-Ag-4,"Silver, 4 neighbors",4,2.624,3.765,-4.169
-K-S-6,"Sulfur, 6 neighbors",4,-6.067,0.105,-1.696
-K-C-2,"Carbon, 2 neighbors",4,2.351,-4.575,3.279
-K-Fe-6,"Iron, 6 neighbors",4,-5.632,2.148,1.833
-K-Se-6,"Selenium, 6 neighbors",4,-6.14,0.465,-1.332
-K-Si-4,"Silicon, 4 neighbors",4,4.411,4.16,1.297
-K-Mg-6,"Magnesium, 6 neighbors",4,-5.428,2.569,1.904
-K-Ca-6,"Calcium, 6 neighbors",4,-6.019,-0.411,-1.813
-K-Na-2,"Sodium, 2 neighbors",4,-3.958,-3.631,2.892
-K-O-3,"Oxygen, 3 neighbors",4,4.258,-2.261,-3.818
-K-Sr-9,"Strontium, 9 neighbors",4,-1.831,-3.551,-5.063
-K-Al-6,"Aluminum, 6 neighbors",4,-5.421,2.828,1.519
-K-F-3,"Fluorine, 3 neighbors",4,5.413,-2.81,0.793
-K-F-2,"Fluorine, 2 neighbors",4,-0.764,-4.696,3.817
-K-Zn-5,"Zinc, 5 neighbors",4,-5.769,1.934,-1.43
-K-Zn-6,"Zinc, 6 neighbors",4,-4.988,2.831,2.606
-K-Na-6,"Sodium, 6 neighbors",4,-6.15,-0.267,-1.342
-K-Ni-6,"Nickel, 6 neighbors",4,-4.977,3.38,1.869
-K-As-6,"Arsenic, 6 neighbors",4,-4.419,-2.253,-3.885
-K-O-6,"Oxygen, 6 neighbors",4,-6.2,0.924,-0.634
-K-La-8,"Lanthanum, 8 neighbors",4,-2.714,-4.195,-4.0
-K-Nb-6,"Niobium, 6 neighbors",4,-6.081,1.611,-0.344
-K-Cu-4,"Copper, 4 neighbors",4,-2.473,3.169,4.72
-K-Ce-9,"Cerium, 9 neighbors",4,-1.078,-4.021,-4.927
-K-Bi-6,"Bismuth, 6 neighbors",4,-6.119,1.49,0.16
-K-S-5,"Sulfur, 5 neighbors",4,-4.418,-0.309,-4.41
-K-Fe-5,"Iron, 5 neighbors",4,-5.611,2.405,-1.339
-K-Al-4,"Aluminum, 4 neighbors",4,3.221,4.391,2.964
-K-Mg-4,"Magnesium, 4 neighbors",4,4.367,4.367,-0.551
-K-Ca-8,"Calcium, 8 neighbors",4,-3.535,-3.248,-4.232
-K-Mn-6,"Manganese, 6 neighbors",4,-5.841,2.193,0.877
-K-Si-6,"Silicon, 6 neighbors",4,-6.213,1.0,0.302
-K-Hg-4,"Mercury, 4 neighbors",4,1.932,4.463,-3.846
-K-As-3,"Arsenic, 3 neighbors",4,0.557,5.498,-2.699
-K-S-4,"Sulfur, 4 neighbors",4,4.257,4.38,-1.065
-K-Na-4,"Sodium, 4 neighbors",4,-3.655,-2.377,-4.409
-K-Ba-9,"Barium, 9 neighbors",4,-2.41,-4.572,-3.859
-K-Ba-6,"Barium, 6 neighbors",4,-5.278,-3.169,-1.339
-K-P-4,"Phosphorus, 4 neighbors",4,4.714,3.35,2.235
-K-Fe-4,"Iron, 4 neighbors",4,3.639,4.186,2.77
-K-P-9,"Phosphorus, 9 neighbors",4,-1.048,-4.748,-4.238
-K-Co-3,"Cobalt, 3 neighbors",4,-1.962,5.584,-1.669
-K-S-3,"Sulfur, 3 neighbors",4,1.608,5.358,-2.555
-K-Fe-8,"Iron, 8 neighbors",4,-5.714,-2.883,0.002
-K-Pb-6,"Lead, 6 neighbors",4,-4.741,-3.136,-2.717
-K-Te-6,"Tellurium, 6 neighbors",4,-5.988,1.959,0.038
-K-Al-12,"Aluminum, 12 neighbors",4,-3.183,-5.703,-0.953
-K-Ta-6,"Tantalum, 6 neighbors",4,-5.638,2.586,1.105
-K-K-12,"Potassium, 12 neighbors",4,-3.559,-4.602,-3.117
-K-Ca-7,"Calcium, 7 neighbors",4,-3.839,-2.832,-4.191
-K-Ti-6,"Titanium, 6 neighbors",4,-5.431,3.12,0.678
-K-Ce-10,"Cerium, 10 neighbors",4,-1.505,-2.947,-5.595
-K-Pb-8,"Lead, 8 neighbors",4,-2.878,-4.392,-3.658
-K-Sb-5,"Antimony, 5 neighbors",4,-5.62,2.652,0.667
-K-Cr-5,"Chromium, 5 neighbors",4,-5.074,3.647,-0.131
-K-Ru-6,"Ruthenium, 6 neighbors",4,-4.873,2.62,3.013
-K-Cu-3,"Copper, 3 neighbors",4,4.784,-3.545,1.538
-K-Cs-12,"Cesium, 12 neighbors",4,-3.525,-3.794,-4.092
-K-Ca-5,"Calcium, 5 neighbors",4,-2.78,-2.125,-5.178
-K-Ca-9,"Calcium, 9 neighbors",4,-1.773,-3.953,-4.778
-K-Sb-3,"Antimony, 3 neighbors",4,-0.944,5.365,-2.854
-K-Se-3,"Selenium, 3 neighbors",4,0.859,6.086,-0.218
-K-Se-2,"Selenium, 2 neighbors",4,-2.917,5.225,1.184
-K-Sb-6,"Antimony, 6 neighbors",4,-6.195,1.134,-0.182
-K-Cl-3,"Chlorine, 3 neighbors",4,0.744,4.364,-4.269
-K-K-7,"Potassium, 7 neighbors",4,-2.803,-3.563,-4.446
-K-K-8,"Potassium, 8 neighbors",4,-3.63,-3.831,-3.62
-K-F-4,"Fluorine, 4 neighbors",4,4.02,4.56,1.219
-K-K-10,"Potassium, 10 neighbors",4,-3.057,-4.663,-3.341
-K-K-9,"Potassium, 9 neighbors",4,-2.277,-3.369,-5.006
-K-Ag-6,"Silver, 6 neighbors",4,-5.234,2.667,2.277
-K-Ge-6,"Germanium, 6 neighbors",4,-4.442,3.461,2.826
-K-La-12,"Lanthanum, 12 neighbors",4,-2.386,-6.072,-0.998
-K-Ni-4,"Nickel, 4 neighbors",4,1.131,5.05,3.415
-K-Bi-4,"Bismuth, 4 neighbors",4,-4.705,-0.544,-4.001
-K-Fe-3,"Iron, 3 neighbors",4,-3.303,2.808,-4.362
-K-V-4,"Vanadium, 4 neighbors",4,4.12,4.324,1.664
-K-Hg-2,"Mercury, 2 neighbors",4,-3.664,-0.868,4.799
-K-Hg-3,"Mercury, 3 neighbors",4,-4.331,2.243,-3.747
-K-I-4,"Iodine, 4 neighbors",4,1.665,3.391,4.916
-K-Be-4,"Beryllium, 4 neighbors",4,4.692,3.802,1.402
-K-Pb-4,"Lead, 4 neighbors",4,-3.426,-1.345,-4.989
-K-Bi-5,"Bismuth, 5 neighbors",4,-6.044,1.021,-1.223
-K-Y-8,"Yttrium, 8 neighbors",4,-3.126,-3.22,-4.563
-K-Pd-4,"Palladium, 4 neighbors",4,-3.437,2.439,4.547
-K-Pd-5,"Palladium, 5 neighbors",4,-3.417,3.251,-4.101
-K-As-9,"Arsenic, 9 neighbors",4,-1.012,-4.41,-4.597
-K-Pd-12,"Palladium, 12 neighbors",4,-2.492,-5.949,-1.4
-K-Sn-12,"Tin, 12 neighbors",4,-3.506,-5.554,-0.645
-K-Al-5,"Aluminum, 5 neighbors",4,-5.781,1.46,-1.873
-K-Cu-6,"Copper, 6 neighbors",4,-4.8,3.43,2.209
-K-Au-12,"Gold, 12 neighbors",4,-2.618,-5.665,-2.149
-K-Cu-12,"Copper, 12 neighbors",4,-2.689,-6.024,-0.209
-K-Au-6,"Gold, 6 neighbors",4,-5.671,1.749,2.115
-K-Tl-6,"Thallium, 6 neighbors",4,-6.113,1.373,0.66
-K-B-4,"Boron, 4 neighbors",4,4.942,3.598,1.034
-K-Fe-12,"Iron, 12 neighbors",4,-2.8,-5.726,-1.712
-K-Ni-12,"Nickel, 12 neighbors",4,-3.205,-5.575,-1.486
-K-Te-3,"Tellurium, 3 neighbors",4,-1.513,5.417,-2.489
-K-Ba-8,"Barium, 8 neighbors",4,-4.848,-3.677,-1.984
-K-Ti-4,"Titanium, 4 neighbors",4,-2.329,4.123,4.002
-K-Ba-2,"Barium, 2 neighbors",4,-1.575,-1.826,5.603
-K-Ba-12,"Barium, 12 neighbors",4,-3.056,-5.394,-2.265
-K-Ba-11,"Barium, 11 neighbors",4,-2.336,-4.363,-4.291
-K-Ba-7,"Barium, 7 neighbors",4,-3.318,-2.465,-4.821
-K-S-7,"Sulfur, 7 neighbors",4,-2.695,-3.241,-4.75
-K-Ca-2,"Calcium, 2 neighbors",4,-2.44,-3.748,-4.149
-K-Ca-4,"Calcium, 4 neighbors",4,-5.207,-2.77,-1.911
-K-Zr-6,"Zirconium, 6 neighbors",4,-5.615,2.434,1.494
-K-Sc-6,"Scandium, 6 neighbors",4,-5.849,2.309,0.384
-K-Na-8,"Sodium, 8 neighbors",4,-4.468,-3.594,-2.842
-K-Sr-10,"Strontium, 10 neighbors",4,-1.001,-3.667,-5.273
-K-Nb-8,"Niobium, 8 neighbors",4,-3.825,-3.394,-3.849
-K-U-8,"Uranium, 8 neighbors",4,-4.44,-3.278,-3.241
-K-Cu-10,"Copper, 10 neighbors",4,-1.934,-5.548,-2.779
-K-Cu-9,"Copper, 9 neighbors",4,-1.555,-6.145,-1.195
-K-B-3,"Boron, 3 neighbors",4,5.376,-2.452,1.705
-K-V-6,"Vanadium, 6 neighbors",4,-5.17,3.426,1.106
-K-Sn-6,"Tin, 6 neighbors",4,-5.809,2.019,1.367
-K-Ce-8,"Cerium, 8 neighbors",4,-2.968,-3.861,-4.153
-K-Nb-4,"Niobium, 4 neighbors",4,1.766,5.785,1.364
-K-Pb-3,"Lead, 3 neighbors",4,-3.153,2.151,-4.822
-K-Cl-2,"Chlorine, 2 neighbors",4,-4.903,-3.097,1.891
-K-Mo-4,"Molybdenum, 4 neighbors",4,3.312,5.241,0.043
-K-Ag-3,"Silver, 3 neighbors",4,2.0,-3.86,-4.35
-K-Bi-3,"Bismuth, 3 neighbors",4,-2.403,3.919,-4.085
-K-Bi-8,"Bismuth, 8 neighbors",4,-2.478,-3.619,-4.661
-K-Mn-8,"Manganese, 8 neighbors",4,-4.101,-3.865,-3.034
-K-As-2,"Arsenic, 2 neighbors",4,0.578,5.915,-1.374
-K-S-2,"Sulfur, 2 neighbors",4,1.104,5.36,-2.695
-K-Mg-8,"Magnesium, 8 neighbors",4,-3.747,-4.072,-3.216
-K-S-8,"Sulfur, 8 neighbors",4,-4.262,-4.007,-2.596
-K-B-5,"Boron, 5 neighbors",4,2.727,-2.521,-5.027
-K-Rh-6,"Rhodium, 6 neighbors",4,-5.424,3.003,1.118
-K-Cr-6,"Chromium, 6 neighbors",4,-4.669,3.769,1.92
-K-Pt-4,"Platinum, 4 neighbors",4,-5.069,1.674,3.153
-K-U-6,"Uranium, 6 neighbors",4,-5.419,2.248,2.295
-K-Li-4,"Lithium, 4 neighbors",4,4.538,2.433,-3.454
-K-Ge-4,"Germanium, 4 neighbors",4,4.123,4.113,2.127
-K-Br-6,"Bromine, 6 neighbors",4,-5.174,2.37,2.703
-K-Mn-4,"Manganese, 4 neighbors",4,-1.241,3.735,4.791
-K-Si-7,"Silicon, 7 neighbors",4,0.045,-3.79,-5.095
-K-Au-4,"Gold, 4 neighbors",4,-4.507,1.883,3.819
-K-Pb-5,"Lead, 5 neighbors",4,-3.968,-1.986,-4.402
-K-Te-2,"Tellurium, 2 neighbors",4,-1.052,5.556,-2.289
-K-Tl-8,"Thallium, 8 neighbors",4,-5.016,-0.431,3.951
-K-K-6,"Potassium, 6 neighbors",4,-6.108,-1.292,-0.847
-K-Cd-6,"Cadmium, 6 neighbors",4,-4.912,3.65,1.496
-K-Cu-2,"Copper, 2 neighbors",4,-1.147,-2.261,5.548
-K-Cd-4,"Cadmium, 4 neighbors",4,4.079,3.614,2.956
-K-In-6,"Indium, 6 neighbors",4,-4.201,3.848,2.689
-K-Se-4,"Selenium, 4 neighbors",4,4.257,3.451,-2.9
-K-Ca-12,"Calcium, 12 neighbors",4,-2.306,-5.905,-1.837
-K-Sn-4,"Tin, 4 neighbors",4,1.486,3.156,-5.125
-K-Te-4,"Tellurium, 4 neighbors",4,-4.407,1.711,-4.011
-K-N-6,"Nitrogen, 6 neighbors",4,-4.339,3.241,3.218
-K-Na-3,"Sodium, 3 neighbors",4,3.91,-2.228,-4.192
-K-F-6,"Fluorine, 6 neighbors",4,-4.753,3.235,2.575
-K-Co-6,"Cobalt, 6 neighbors",4,-5.22,2.975,1.896
-K-W-4,"Tungsten, 4 neighbors",4,3.781,4.472,2.037
-K-Sr-7,"Strontium, 7 neighbors",4,-3.444,-2.845,-4.513
-K-Fe-2,"Iron, 2 neighbors",4,0.334,-5.307,2.989
-K-C-8,"Carbon, 8 neighbors",4,-1.846,-3.155,-5.254
-K-Ce-12,"Cerium, 12 neighbors",4,-2.214,-6.218,-0.029
-K-Pb-9,"Lead, 9 neighbors",4,-2.128,-3.74,-4.805
-K-Sb-4,"Antimony, 4 neighbors",4,-3.981,0.314,-4.742
-K-Ca-3,"Calcium, 3 neighbors",4,3.892,1.874,-4.377
-K-Si-3,"Silicon, 3 neighbors",4,3.734,-0.607,-4.849
-K-Cl-4,"Chlorine, 4 neighbors",4,-4.174,3.911,-2.392
-K-Cl-5,"Chlorine, 5 neighbors",4,-5.617,2.717,-0.367
-K-Na-5,"Sodium, 5 neighbors",4,-3.851,-1.111,-4.796
-K-Ir-12,"Iridium, 12 neighbors",4,-3.116,-5.803,-0.419
-K-F-5,"Fluorine, 5 neighbors",4,-5.036,3.511,-1.171
-K-P-3,"Phosphorus, 3 neighbors",4,5.327,2.691,1.486
-K-Cl-6,"Chlorine, 6 neighbors",4,-5.029,3.068,2.233
-K-Ag-5,"Silver, 5 neighbors",4,-4.342,-0.813,-4.421
-K-Tl-4,"Thallium, 4 neighbors",4,-4.278,-1.388,-4.268
-K-Cr-4,"Chromium, 4 neighbors",4,2.493,4.311,3.693
-K-Zn-4,"Zinc, 4 neighbors",4,4.969,3.392,1.498
-K-Co-4,"Cobalt, 4 neighbors",4,4.09,3.891,2.564
-K-Ba-10,"Barium, 10 neighbors",4,-1.958,-4.62,-4.131
-K-Li-6,"Lithium, 6 neighbors",4,-5.975,1.712,1.031
-K-Nb-5,"Niobium, 5 neighbors",4,-4.891,3.819,-0.746
-K-Ca-10,"Calcium, 10 neighbors",4,-1.594,-5.797,-2.469
-K-Na-7,"Sodium, 7 neighbors",4,-3.169,-3.492,-4.253
-K-Zr-8,"Zirconium, 8 neighbors",4,-4.044,-3.589,-3.425
-K-Al-8,"Aluminum, 8 neighbors",4,-3.408,-4.938,-2.227
-K-Ir-6,"Iridium, 6 neighbors",4,-5.191,3.23,1.52
-K-W-5,"Tungsten, 5 neighbors",4,-4.851,3.577,-1.654
-K-Cu-5,"Copper, 5 neighbors",4,-5.628,2.713,0.163
-K-Pt-8,"Platinum, 8 neighbors",4,-6.07,-1.155,1.667
-K-In-4,"Indium, 4 neighbors",4,4.411,3.475,2.628
-K-Pt-3,"Platinum, 3 neighbors",4,-4.765,3.762,0.982
-K-C-4,"Carbon, 4 neighbors",4,4.413,3.743,2.226
-K-V-5,"Vanadium, 5 neighbors",4,-5.127,2.915,-2.069
-K-As-10,"Arsenic, 10 neighbors",4,-1.537,-5.484,-3.132
-K-Pb-2,"Lead, 2 neighbors",4,-3.712,-4.148,2.495
-K-Sb-10,"Antimony, 10 neighbors",4,-1.608,-5.193,-3.564
-K-Th-8,"Thorium, 8 neighbors",4,-3.177,-4.044,-3.809
-K-Tl-3,"Thallium, 3 neighbors",4,-0.457,3.843,-4.779
-K-Te-7,"Tellurium, 7 neighbors",4,-1.992,-4.817,-3.627
-K-Os-6,"Osmium, 6 neighbors",4,-4.674,3.03,2.943
-K-Eu-8,"Europium, 8 neighbors",4,-3.868,-4.278,-2.774
-K-Mn-5,"Manganese, 5 neighbors",4,-5.802,2.125,-0.939
-K-Tl-5,"Thallium, 5 neighbors",4,-3.776,-1.613,-4.712
-K-Mg-5,"Magnesium, 5 neighbors",4,-5.952,1.834,0.527
-K-W-6,"Tungsten, 6 neighbors",4,-5.907,0.129,-2.186
-K-Pt-12,"Platinum, 12 neighbors",4,-2.768,-5.948,-0.723
-K-Au-2,"Gold, 2 neighbors",4,-1.575,-1.826,5.603
-K-Se-7,"Selenium, 7 neighbors",4,-2.444,-2.539,-5.282
-K-Ti-5,"Titanium, 5 neighbors",4,-5.291,3.228,-0.805
-K-La-9,"Lanthanum, 9 neighbors",4,-1.49,-4.516,-4.357
-K-Nd-8,"Neodymium, 8 neighbors",4,-2.164,-3.994,-4.509
-K-Pr-8,"Praseodymium, 8 neighbors",4,-1.845,-4.245,-4.42
-K-Sn-3,"Tin, 3 neighbors",4,-2.291,5.056,-2.648
-K-Pd-7,"Palladium, 7 neighbors",4,-2.885,-2.56,-5.044
-K-Ga-4,"Gallium, 4 neighbors",4,4.698,3.601,1.842
-K-Bi-7,"Bismuth, 7 neighbors",4,-2.805,-1.399,-5.522
-K-Co-8,"Cobalt, 8 neighbors",4,-5.437,-3.27,-0.836
-K-C-6,"Carbon, 6 neighbors",4,-5.521,-1.336,-2.724
-K-Ni-3,"Nickel, 3 neighbors",4,1.262,5.576,-2.265
-K-Pt-6,"Platinum, 6 neighbors",4,-4.339,3.996,2.211
-K-Sr-12,"Strontium, 12 neighbors",4,-2.325,-6.154,-0.533
-K-Se-5,"Selenium, 5 neighbors",4,-3.254,-1.949,-4.967
-K-Si-14,"Silicon, 14 neighbors",4,-2.129,-5.8,-2.321
-K-Nd-10,"Neodymium, 10 neighbors",4,-1.443,-3.409,-5.343
-K-Ni-5,"Nickel, 5 neighbors",4,-2.894,1.853,-5.22
-K-Si-8,"Silicon, 8 neighbors",4,-3.115,-4.811,-2.848
-K-Te-8,"Tellurium, 8 neighbors",4,-2.468,-4.833,-3.393
-K-K-4,"Potassium, 4 neighbors",4,-1.645,3.211,-5.042
-K-Pd-3,"Palladium, 3 neighbors",4,0.248,6.132,-0.393
-K-Sm-10,"Samarium, 10 neighbors",4,-1.053,-3.212,-5.552
-K-Y-6,"Yttrium, 6 neighbors",4,-6.094,0.486,1.523
-K-In-12,"Indium, 12 neighbors",4,-2.844,-5.836,-1.191
-K-Mo-6,"Molybdenum, 6 neighbors",4,-5.978,0.569,-1.906
-K-Na-12,"Sodium, 12 neighbors",4,-1.844,-6.041,-1.914
-K-Pt-2,"Platinum, 2 neighbors",4,-2.033,-1.654,5.508
-K-Hg-5,"Mercury, 5 neighbors",4,-6.183,0.427,-0.804
-K-Mg-3,"Magnesium, 3 neighbors",4,5.113,-2.841,1.898
-K-N-3,"Nitrogen, 3 neighbors",4,5.81,-1.601,1.226
-K-Pd-6,"Palladium, 6 neighbors",4,-4.537,3.644,2.414
-K-Cl-8,"Chlorine, 8 neighbors",4,-5.115,0.067,3.847
-K-Pb-12,"Lead, 12 neighbors",4,-1.848,-6.323,-0.4
-K-Li-3,"Lithium, 3 neighbors",4,1.112,-1.79,-5.778
-K-Ta-5,"Tantalum, 5 neighbors",4,-4.843,3.945,0.224
-K-Mn-12,"Manganese, 12 neighbors",4,-2.3,-5.339,-3.125
-K-Si-9,"Silicon, 9 neighbors",4,-0.626,-4.168,-4.883
-K-Sb-8,"Antimony, 8 neighbors",4,-5.777,-0.47,2.714
-K-Ag-12,"Silver, 12 neighbors",4,-2.033,-6.117,-1.42
-K-O-7,"Oxygen, 7 neighbors",4,-5.787,-1.011,-2.41
-K-Nd-12,"Neodymium, 12 neighbors",4,-1.384,-6.218,-1.728
-K-Np-4,"Neptunium, 4 neighbors",4,-2.173,-0.225,-5.802
-K-Ni-2,"Nickel, 2 neighbors",4,-1.011,-1.808,5.738
-K-N-2,"Nitrogen, 2 neighbors",4,5.663,-0.708,2.155
-K-As-8,"Arsenic, 8 neighbors",4,-1.486,-4.813,-3.948
-K-Pd-2,"Palladium, 2 neighbors",4,-1.684,-3.699,4.549
-K-V-8,"Vanadium, 8 neighbors",4,-5.188,-2.697,-2.602
-K-Pu-4,"Plutonium, 4 neighbors",4,0.233,-1.165,-6.085
-K-Rh-5,"Rhodium, 5 neighbors",4,-2.207,2.116,-5.451
-K-Ba-4,"Barium, 4 neighbors",4,-2.249,-1.268,-5.637
-K-Tl-2,"Thallium, 2 neighbors",4,-4.82,0.073,-3.738
-K-Sm-12,"Samarium, 12 neighbors",4,-2.47,-5.522,-2.641
-K-Cu-8,"Copper, 8 neighbors",4,-5.917,-0.797,2.305
-K-Pd-8,"Palladium, 8 neighbors",4,-5.322,-0.311,3.541
-K-Sr-8,"Strontium, 8 neighbors",4,-3.347,-4.231,-3.443
-K-Tb-8,"Terbium, 8 neighbors",4,-1.975,-2.696,-5.458
-K-Yb-8,"Ytterbium, 8 neighbors",4,-2.626,-2.956,-5.033
-K-Y-9,"Yttrium, 9 neighbors",4,-1.445,-3.782,-5.021
-K-Th-12,"Thorium, 12 neighbors",4,-1.956,-6.241,-0.885
-K-Ti-8,"Titanium, 8 neighbors",4,-4.925,-2.701,-3.068
-K-C-7,"Carbon, 7 neighbors",4,-2.234,-2.949,-5.161
+K-Na-9,"Sodium, 9 neighbors",4,-1.23,-4.142,-4.789
+K-Pb-7,"Lead, 7 neighbors",4,-3.058,-3.058,-4.65
+K-C-3,"Carbon, 3 neighbors",4,5.341,-2.763,1.289
+K-O-5,"Oxygen, 5 neighbors",4,-5.273,1.004,-3.201
+K-O-4,"Oxygen, 4 neighbors",4,3.15,2.656,-4.633
+K-O-2,"Oxygen, 2 neighbors",4,0.859,-5.949,1.043
+K-U-2,"Uranium, 2 neighbors",4,-1.898,-2.143,5.387
+K-As-4,"Arsenic, 4 neighbors",4,4.407,3.972,1.8
+K-Ag-2,"Silver, 2 neighbors",4,-1.521,-2.495,5.355
+K-Ag-4,"Silver, 4 neighbors",4,2.607,3.787,-4.159
+K-S-6,"Sulfur, 6 neighbors",4,-6.063,0.126,-1.705
+K-C-2,"Carbon, 2 neighbors",4,2.372,-4.561,3.284
+K-Fe-6,"Iron, 6 neighbors",4,-5.63,2.151,1.835
+K-Se-6,"Selenium, 6 neighbors",4,-6.142,0.443,-1.33
+K-Si-4,"Silicon, 4 neighbors",4,4.408,4.16,1.304
+K-Mg-6,"Magnesium, 6 neighbors",4,-5.424,2.586,1.892
+K-Ca-6,"Calcium, 6 neighbors",4,-6.016,-0.439,-1.817
+K-Na-2,"Sodium, 2 neighbors",4,-3.958,-3.654,2.862
+K-O-3,"Oxygen, 3 neighbors",4,4.249,-2.278,-3.818
+K-Sr-9,"Strontium, 9 neighbors",4,-1.802,-3.539,-5.083
+K-Al-6,"Aluminum, 6 neighbors",4,-5.419,2.835,1.512
+K-F-3,"Fluorine, 3 neighbors",4,5.404,-2.825,0.798
+K-F-2,"Fluorine, 2 neighbors",4,-0.79,-4.681,3.83
+K-Zn-5,"Zinc, 5 neighbors",4,-5.763,1.942,-1.441
+K-Zn-6,"Zinc, 6 neighbors",4,-4.99,2.843,2.59
+K-Na-6,"Sodium, 6 neighbors",4,-6.155,-0.251,-1.319
+K-Ni-6,"Nickel, 6 neighbors",4,-4.963,3.392,1.885
+K-As-6,"Arsenic, 6 neighbors",4,-4.401,-2.263,-3.898
+K-O-6,"Oxygen, 6 neighbors",4,-6.196,0.948,-0.632
+K-La-8,"Lanthanum, 8 neighbors",4,-2.763,-4.177,-3.984
+K-Nb-6,"Niobium, 6 neighbors",4,-6.078,1.629,-0.313
+K-Cu-4,"Copper, 4 neighbors",4,-2.483,3.166,4.717
+K-Ce-9,"Cerium, 9 neighbors",4,-0.903,-3.934,-5.031
+K-Bi-6,"Bismuth, 6 neighbors",4,-6.113,1.512,0.189
+K-S-5,"Sulfur, 5 neighbors",4,-4.414,-0.311,-4.414
+K-Fe-5,"Iron, 5 neighbors",4,-5.629,2.377,-1.313
+K-Al-4,"Aluminum, 4 neighbors",4,3.216,4.391,2.969
+K-Mg-4,"Magnesium, 4 neighbors",4,4.366,4.366,-0.561
+K-Ca-8,"Calcium, 8 neighbors",4,-3.596,-3.339,-4.109
+K-Mn-6,"Manganese, 6 neighbors",4,-5.839,2.197,0.879
+K-Si-6,"Silicon, 6 neighbors",4,-6.212,1.004,0.314
+K-Hg-4,"Mercury, 4 neighbors",4,1.923,4.466,-3.846
+K-As-3,"Arsenic, 3 neighbors",4,0.555,5.491,-2.714
+K-S-4,"Sulfur, 4 neighbors",4,4.259,4.382,-1.049
+K-Na-4,"Sodium, 4 neighbors",4,-3.609,-2.427,-4.418
+K-Ba-9,"Barium, 9 neighbors",4,-2.388,-4.517,-3.936
+K-Ba-6,"Barium, 6 neighbors",4,-5.293,-3.15,-1.323
+K-P-4,"Phosphorus, 4 neighbors",4,4.715,3.35,2.233
+K-Fe-4,"Iron, 4 neighbors",4,3.634,4.189,2.772
+K-P-9,"Phosphorus, 9 neighbors",4,-0.839,-4.649,-4.391
+K-Co-3,"Cobalt, 3 neighbors",4,-1.965,5.587,-1.658
+K-S-3,"Sulfur, 3 neighbors",4,1.598,5.348,-2.582
+K-Fe-8,"Iron, 8 neighbors",4,-5.711,-2.888,0.0
+K-Pb-6,"Lead, 6 neighbors",4,-4.731,-3.154,-2.713
+K-Te-6,"Tellurium, 6 neighbors",4,-5.989,1.954,0.063
+K-Al-12,"Aluminum, 12 neighbors",4,-3.185,-5.706,-0.929
+K-Ta-6,"Tantalum, 6 neighbors",4,-5.628,2.593,1.138
+K-K-12,"Potassium, 12 neighbors",4,-3.639,-4.499,-3.175
+K-Ca-7,"Calcium, 7 neighbors",4,-3.879,-2.862,-4.133
+K-Ti-6,"Titanium, 6 neighbors",4,-5.413,3.147,0.692
+K-Ce-10,"Cerium, 10 neighbors",4,-1.567,-2.873,-5.616
+K-Pb-8,"Lead, 8 neighbors",4,-2.752,-4.48,-3.648
+K-Sb-5,"Antimony, 5 neighbors",4,-5.629,2.627,0.688
+K-Cr-5,"Chromium, 5 neighbors",4,-5.081,3.638,-0.125
+K-Ru-6,"Ruthenium, 6 neighbors",4,-4.852,2.646,3.024
+K-Cu-3,"Copper, 3 neighbors",4,4.78,-3.554,1.532
+K-Cs-12,"Cesium, 12 neighbors",4,-3.496,-3.892,-4.024
+K-Ca-5,"Calcium, 5 neighbors",4,-2.952,-2.261,-5.024
+K-Ca-9,"Calcium, 9 neighbors",4,-1.615,-3.94,-4.845
+K-Sb-3,"Antimony, 3 neighbors",4,-0.927,5.375,-2.842
+K-Se-3,"Selenium, 3 neighbors",4,0.86,6.085,-0.246
+K-Se-2,"Selenium, 2 neighbors",4,-2.919,5.23,1.155
+K-Sb-6,"Antimony, 6 neighbors",4,-6.194,1.138,-0.19
+K-Cl-3,"Chlorine, 3 neighbors",4,0.74,4.378,-4.255
+K-K-7,"Potassium, 7 neighbors",4,-2.669,-3.812,-4.321
+K-K-8,"Potassium, 8 neighbors",4,-3.716,-3.652,-3.716
+K-F-4,"Fluorine, 4 neighbors",4,4.01,4.565,1.234
+K-K-10,"Potassium, 10 neighbors",4,-3.19,-4.492,-3.45
+K-K-9,"Potassium, 9 neighbors",4,-2.268,-3.304,-5.054
+K-Ag-6,"Silver, 6 neighbors",4,-5.242,2.653,2.274
+K-Ge-6,"Germanium, 6 neighbors",4,-4.453,3.449,2.822
+K-La-12,"Lanthanum, 12 neighbors",4,-2.378,-6.077,-0.991
+K-Ni-4,"Nickel, 4 neighbors",4,1.121,5.045,3.425
+K-Bi-4,"Bismuth, 4 neighbors",4,-4.693,-0.556,-4.014
+K-Fe-3,"Iron, 3 neighbors",4,-3.309,2.819,-4.351
+K-V-4,"Vanadium, 4 neighbors",4,4.095,4.343,1.675
+K-Hg-2,"Mercury, 2 neighbors",4,-3.653,-0.852,4.81
+K-Hg-3,"Mercury, 3 neighbors",4,-4.323,2.223,-3.767
+K-I-4,"Iodine, 4 neighbors",4,1.674,3.411,4.899
+K-Be-4,"Beryllium, 4 neighbors",4,4.706,3.777,1.424
+K-Pb-4,"Lead, 4 neighbors",4,-3.426,-1.37,-4.983
+K-Bi-5,"Bismuth, 5 neighbors",4,-6.043,0.997,-1.246
+K-Y-8,"Yttrium, 8 neighbors",4,-2.933,-3.443,-4.528
+K-Pd-4,"Palladium, 4 neighbors",4,-3.432,2.433,4.555
+K-Pd-5,"Palladium, 5 neighbors",4,-3.423,3.236,-4.108
+K-As-9,"Arsenic, 9 neighbors",4,-1.224,-4.51,-4.446
+K-Pd-12,"Palladium, 12 neighbors",4,-2.51,-5.944,-1.387
+K-Sn-12,"Tin, 12 neighbors",4,-3.504,-5.554,-0.661
+K-Al-5,"Aluminum, 5 neighbors",4,-5.79,1.432,-1.868
+K-Cu-6,"Copper, 6 neighbors",4,-4.808,3.416,2.214
+K-Au-12,"Gold, 12 neighbors",4,-2.629,-5.652,-2.169
+K-Cu-12,"Copper, 12 neighbors",4,-2.71,-6.015,-0.198
+K-Au-6,"Gold, 6 neighbors",4,-5.659,1.76,2.138
+K-Tl-6,"Thallium, 6 neighbors",4,-6.113,1.386,0.63
+K-B-4,"Boron, 4 neighbors",4,4.947,3.587,1.051
+K-Fe-12,"Iron, 12 neighbors",4,-2.771,-5.739,-1.715
+K-Ni-12,"Nickel, 12 neighbors",4,-3.236,-5.548,-1.519
+K-Te-3,"Tellurium, 3 neighbors",4,-1.54,5.42,-2.464
+K-Ba-8,"Barium, 8 neighbors",4,-4.867,-3.651,-1.985
+K-Ti-4,"Titanium, 4 neighbors",4,-2.353,4.087,4.025
+K-Ba-2,"Barium, 2 neighbors",4,-1.583,-1.826,5.601
+K-Ba-12,"Barium, 12 neighbors",4,-3.037,-5.413,-2.244
+K-Ba-11,"Barium, 11 neighbors",4,-2.486,-4.252,-4.318
+K-Ca-2,"Calcium, 2 neighbors",4,-2.256,-3.658,-4.329
+K-Ca-4,"Calcium, 4 neighbors",4,-5.197,-2.784,-1.918
+K-Zr-6,"Zirconium, 6 neighbors",4,-5.602,2.455,1.511
+K-Sc-6,"Scandium, 6 neighbors",4,-5.843,2.325,0.377
+K-Na-8,"Sodium, 8 neighbors",4,-4.486,-3.589,-2.82
+K-Sr-10,"Strontium, 10 neighbors",4,-0.974,-3.505,-5.387
+K-Nb-8,"Niobium, 8 neighbors",4,-3.983,-3.276,-3.79
+K-U-8,"Uranium, 8 neighbors",4,-4.48,-3.264,-3.2
+K-Cu-10,"Copper, 10 neighbors",4,-1.953,-5.532,-2.799
+K-Cu-9,"Copper, 9 neighbors",4,-1.551,-6.139,-1.228
+K-B-3,"Boron, 3 neighbors",4,5.363,-2.466,1.726
+K-V-6,"Vanadium, 6 neighbors",4,-5.175,3.408,1.136
+K-Sn-6,"Tin, 6 neighbors",4,-5.804,2.019,1.388
+K-Ce-8,"Cerium, 8 neighbors",4,-3.021,-3.792,-4.178
+K-Nb-4,"Niobium, 4 neighbors",4,1.743,5.79,1.37
+K-Pb-3,"Lead, 3 neighbors",4,-3.151,2.162,-4.819
+K-Cl-2,"Chlorine, 2 neighbors",4,-4.889,-3.117,1.895
+K-Mo-4,"Molybdenum, 4 neighbors",4,3.28,5.261,0.062
+K-Ba-7,"Barium, 7 neighbors",4,-3.3,-2.602,-4.76
+K-Ag-3,"Silver, 3 neighbors",4,2.02,-3.855,-4.345
+K-S-7,"Sulfur, 7 neighbors",4,-2.168,-3.571,-4.782
+K-Bi-3,"Bismuth, 3 neighbors",4,-2.402,3.941,-4.064
+K-Bi-8,"Bismuth, 8 neighbors",4,-2.566,-3.528,-4.683
+K-Mn-8,"Manganese, 8 neighbors",4,-4.153,-3.833,-3.003
+K-As-2,"Arsenic, 2 neighbors",4,0.548,5.911,-1.402
+K-S-2,"Sulfur, 2 neighbors",4,1.098,5.367,-2.683
+K-Mg-8,"Magnesium, 8 neighbors",4,-3.831,-3.959,-3.257
+K-S-8,"Sulfur, 8 neighbors",4,-4.276,-4.02,-2.553
+K-B-5,"Boron, 5 neighbors",4,2.759,-2.508,-5.016
+K-Rh-6,"Rhodium, 6 neighbors",4,-5.412,3.02,1.133
+K-Cr-6,"Chromium, 6 neighbors",4,-4.668,3.785,1.892
+K-Pt-4,"Platinum, 4 neighbors",4,-5.07,1.669,3.153
+K-U-6,"Uranium, 6 neighbors",4,-5.421,2.269,2.269
+K-Li-4,"Lithium, 4 neighbors",4,4.529,2.42,-3.474
+K-Ge-4,"Germanium, 4 neighbors",4,4.119,4.119,2.122
+K-Br-6,"Bromine, 6 neighbors",4,-5.162,2.392,2.707
+K-Mn-4,"Manganese, 4 neighbors",4,-1.244,3.733,4.791
+K-Si-7,"Silicon, 7 neighbors",4,0.063,-3.81,-5.08
+K-Au-4,"Gold, 4 neighbors",4,-4.51,1.853,3.83
+K-Pb-5,"Lead, 5 neighbors",4,-3.918,-2.052,-4.416
+K-Te-2,"Tellurium, 2 neighbors",4,-1.036,5.547,-2.316
+K-Tl-8,"Thallium, 8 neighbors",4,-4.998,-0.449,3.973
+K-K-6,"Potassium, 6 neighbors",4,-6.105,-1.322,-0.818
+K-Cd-6,"Cadmium, 6 neighbors",4,-4.908,3.65,1.51
+K-Cu-2,"Copper, 2 neighbors",4,-1.158,-2.256,5.548
+K-Cd-4,"Cadmium, 4 neighbors",4,4.087,3.592,2.972
+K-In-6,"Indium, 6 neighbors",4,-4.209,3.832,2.701
+K-Se-4,"Selenium, 4 neighbors",4,4.256,3.454,-2.899
+K-Ca-12,"Calcium, 12 neighbors",4,-2.318,-5.895,-1.855
+K-Sn-4,"Tin, 4 neighbors",4,1.483,3.152,-5.129
+K-Te-4,"Tellurium, 4 neighbors",4,-4.391,1.732,-4.02
+K-N-6,"Nitrogen, 6 neighbors",4,-4.355,3.219,3.219
+K-Na-3,"Sodium, 3 neighbors",4,3.933,-2.212,-4.179
+K-F-6,"Fluorine, 6 neighbors",4,-4.747,3.228,2.595
+K-Co-6,"Cobalt, 6 neighbors",4,-5.23,2.961,1.89
+K-W-4,"Tungsten, 4 neighbors",4,3.783,4.465,2.047
+K-Fe-2,"Iron, 2 neighbors",4,0.305,-5.308,2.99
+K-C-8,"Carbon, 8 neighbors",4,-1.918,-3.132,-5.241
+K-Ce-12,"Cerium, 12 neighbors",4,-2.245,-6.206,-0.0
+K-Pb-9,"Lead, 9 neighbors",4,-2.076,-4.153,-4.477
+K-Sb-4,"Antimony, 4 neighbors",4,-3.989,0.312,-4.736
+K-Ca-3,"Calcium, 3 neighbors",4,3.892,1.853,-4.386
+K-Si-3,"Silicon, 3 neighbors",4,3.74,-0.613,-4.844
+K-Cl-4,"Chlorine, 4 neighbors",4,-4.158,3.91,-2.421
+K-Cl-5,"Chlorine, 5 neighbors",4,-5.629,2.69,-0.375
+K-Na-5,"Sodium, 5 neighbors",4,-3.856,-1.12,-4.789
+K-Ir-12,"Iridium, 12 neighbors",4,-3.104,-5.811,-0.396
+K-F-5,"Fluorine, 5 neighbors",4,-5.048,3.49,-1.184
+K-P-3,"Phosphorus, 3 neighbors",4,5.329,2.695,1.47
+K-Cl-6,"Chlorine, 6 neighbors",4,-5.033,3.083,2.202
+K-Ag-5,"Silver, 5 neighbors",4,-4.319,-0.814,-4.444
+K-Tl-4,"Thallium, 4 neighbors",4,-4.277,-1.364,-4.277
+K-Cr-4,"Chromium, 4 neighbors",4,2.468,4.318,3.702
+K-Zn-4,"Zinc, 4 neighbors",4,4.96,3.41,1.488
+K-Co-4,"Cobalt, 4 neighbors",4,4.091,3.905,2.541
+K-Ba-10,"Barium, 10 neighbors",4,-2.079,-4.483,-4.223
+K-Li-6,"Lithium, 6 neighbors",4,-5.982,1.7,1.007
+K-Nb-5,"Niobium, 5 neighbors",4,-4.887,3.822,-0.752
+K-Ca-10,"Calcium, 10 neighbors",4,-1.565,-5.802,-2.477
+K-Na-7,"Sodium, 7 neighbors",4,-3.233,-3.36,-4.311
+K-Zr-8,"Zirconium, 8 neighbors",4,-4.11,-3.532,-3.404
+K-Al-8,"Aluminum, 8 neighbors",4,-3.398,-4.937,-2.244
+K-Ir-6,"Iridium, 6 neighbors",4,-5.192,3.229,1.52
+K-W-5,"Tungsten, 5 neighbors",4,-4.873,3.561,-1.624
+K-Cu-5,"Copper, 5 neighbors",4,-5.637,2.693,0.188
+K-Pt-8,"Platinum, 8 neighbors",4,-6.072,-1.151,1.662
+K-In-4,"Indium, 4 neighbors",4,4.415,3.482,2.612
+K-Pt-3,"Platinum, 3 neighbors",4,-4.758,3.769,0.989
+K-C-4,"Carbon, 4 neighbors",4,4.416,3.732,2.239
+K-V-5,"Vanadium, 5 neighbors",4,-5.119,2.934,-2.06
+K-As-10,"Arsenic, 10 neighbors",4,-1.491,-5.509,-3.111
+K-Pb-2,"Lead, 2 neighbors",4,-3.716,-4.143,2.498
+K-Sb-10,"Antimony, 10 neighbors",4,-1.691,-5.202,-3.511
+K-Th-8,"Thorium, 8 neighbors",4,-3.139,-4.101,-3.78
+K-Tl-3,"Thallium, 3 neighbors",4,-0.431,3.817,-4.803
+K-Te-7,"Tellurium, 7 neighbors",4,-1.962,-4.747,-3.734
+K-Os-6,"Osmium, 6 neighbors",4,-4.665,3.026,2.963
+K-Eu-8,"Europium, 8 neighbors",4,-3.901,-4.221,-2.814
+K-Mn-5,"Manganese, 5 neighbors",4,-5.804,2.122,-0.936
+K-Tl-5,"Thallium, 5 neighbors",4,-3.808,-1.623,-4.682
+K-Mg-5,"Magnesium, 5 neighbors",4,-5.958,1.819,0.502
+K-W-6,"Tungsten, 6 neighbors",4,-5.903,0.126,-2.198
+K-Pt-12,"Platinum, 12 neighbors",4,-2.774,-5.944,-0.727
+K-Au-2,"Gold, 2 neighbors",4,-1.583,-1.826,5.601
+K-Se-7,"Selenium, 7 neighbors",4,-2.539,-2.475,-5.268
+K-Ti-5,"Titanium, 5 neighbors",4,-5.287,3.234,-0.809
+K-La-9,"Lanthanum, 9 neighbors",4,-1.61,-4.636,-4.185
+K-Nd-8,"Neodymium, 8 neighbors",4,-1.98,-3.833,-4.727
+K-Pr-8,"Praseodymium, 8 neighbors",4,-1.659,-4.274,-4.466
+K-Sn-3,"Tin, 3 neighbors",4,-2.282,5.058,-2.652
+K-Pd-7,"Palladium, 7 neighbors",4,-2.864,-2.736,-4.963
+K-Ga-4,"Gallium, 4 neighbors",4,4.703,3.589,1.856
+K-Bi-7,"Bismuth, 7 neighbors",4,-2.796,-1.398,-5.528
+K-Co-8,"Cobalt, 8 neighbors",4,-5.441,-3.265,-0.832
+K-C-6,"Carbon, 6 neighbors",4,-5.535,-1.321,-2.704
+K-Ni-3,"Nickel, 3 neighbors",4,1.286,5.571,-2.265
+K-Pt-6,"Platinum, 6 neighbors",4,-4.357,3.978,2.21
+K-Sr-12,"Strontium, 12 neighbors",4,-2.317,-6.157,-0.53
+K-Se-5,"Selenium, 5 neighbors",4,-3.311,-1.936,-4.935
+K-Si-14,"Silicon, 14 neighbors",4,-2.113,-5.81,-2.311
+K-Nd-10,"Neodymium, 10 neighbors",4,-1.486,-3.36,-5.362
+K-Ni-5,"Nickel, 5 neighbors",4,-2.865,1.868,-5.231
+K-Si-8,"Silicon, 8 neighbors",4,-3.123,-4.716,-2.995
+K-Te-8,"Tellurium, 8 neighbors",4,-2.361,-4.849,-3.446
+K-K-4,"Potassium, 4 neighbors",4,-1.675,3.225,-5.024
+K-Pd-3,"Palladium, 3 neighbors",4,0.245,6.134,-0.368
+K-Sm-10,"Samarium, 10 neighbors",4,-1.106,-3.122,-5.593
+K-Y-6,"Yttrium, 6 neighbors",4,-6.096,0.503,1.508
+K-In-12,"Indium, 12 neighbors",4,-2.85,-5.832,-1.193
+K-Mo-6,"Molybdenum, 6 neighbors",4,-5.983,0.567,-1.889
+K-Na-12,"Sodium, 12 neighbors",4,-1.84,-6.045,-1.906
+K-Pt-2,"Platinum, 2 neighbors",4,-2.021,-1.654,5.513
+K-Hg-5,"Mercury, 5 neighbors",4,-6.182,0.437,-0.812
+K-Mg-3,"Magnesium, 3 neighbors",4,5.113,-2.834,1.91
+K-N-3,"Nitrogen, 3 neighbors",4,5.807,-1.606,1.235
+K-Pd-6,"Palladium, 6 neighbors",4,-4.538,3.655,2.395
+K-Cl-8,"Chlorine, 8 neighbors",4,-5.12,0.064,3.84
+K-Pb-12,"Lead, 12 neighbors",4,-1.845,-6.325,-0.395
+K-Li-3,"Lithium, 3 neighbors",4,1.107,-1.783,-5.781
+K-Ta-5,"Tantalum, 5 neighbors",4,-4.833,3.955,0.251
+K-Mn-12,"Manganese, 12 neighbors",4,-2.311,-5.347,-3.103
+K-Si-9,"Silicon, 9 neighbors",4,-0.775,-4.262,-4.779
+K-Sb-8,"Antimony, 8 neighbors",4,-5.785,-0.45,2.7
+K-Ag-12,"Silver, 12 neighbors",4,-2.036,-6.109,-1.445
+K-O-7,"Oxygen, 7 neighbors",4,-5.784,-1.017,-2.415
+K-Nd-12,"Neodymium, 12 neighbors",4,-1.389,-6.219,-1.72
+K-Np-4,"Neptunium, 4 neighbors",4,-2.162,-0.247,-5.806
+K-Ni-2,"Nickel, 2 neighbors",4,-1.036,-1.828,5.727
+K-N-2,"Nitrogen, 2 neighbors",4,5.668,-0.731,2.133
+K-As-8,"Arsenic, 8 neighbors",4,-1.219,-4.811,-4.041
+K-Pd-2,"Palladium, 2 neighbors",4,-1.697,-3.697,4.546
+K-V-8,"Vanadium, 8 neighbors",4,-5.182,-2.687,-2.623
+K-Sr-7,"Strontium, 7 neighbors",4,-3.425,-2.981,-4.439
+K-Pu-4,"Plutonium, 4 neighbors",4,0.248,-1.179,-6.082
+K-Rh-5,"Rhodium, 5 neighbors",4,-2.193,2.13,-5.451
+K-Ba-4,"Barium, 4 neighbors",4,-2.235,-1.241,-5.648
+K-Tl-2,"Thallium, 2 neighbors",4,-4.828,0.061,-3.728
+K-Sm-12,"Samarium, 12 neighbors",4,-2.439,-5.537,-2.637
+K-Cu-8,"Copper, 8 neighbors",4,-5.916,-0.772,2.315
+K-Pd-8,"Palladium, 8 neighbors",4,-5.328,-0.321,3.531
+K-Sr-8,"Strontium, 8 neighbors",4,-3.45,-4.088,-3.514
+K-Tb-8,"Terbium, 8 neighbors",4,-2.047,-2.686,-5.436
+K-Yb-8,"Ytterbium, 8 neighbors",4,-2.696,-3.145,-4.878
+K-Y-9,"Yttrium, 9 neighbors",4,-1.351,-3.732,-5.084
+K-Th-12,"Thorium, 12 neighbors",4,-1.971,-6.241,-0.854
+K-Ti-8,"Titanium, 8 neighbors",4,-4.929,-2.688,-3.072
+K-C-7,"Carbon, 7 neighbors",4,-2.344,-2.914,-5.132
 C-20513,Abellaite,6,2.0,-10.541,-6.759
 C-130,Abernathyite,6,-0.735,-0.829,12.632
 C-10584,Acanthite,6,-6.475,-9.249,-1.718
@@ -528,7 +528,6 @@ C-20634,Barlowite,6,-11.594,2.891,5.369
 C-16695,Barringerite,6,-1.763,-3.637,-10.681
 C-19463,Barylite,6,9.646,0.459,-7.553
 C-9300,Barysilite,6,-1.735,-7.723,-9.363
-C-17447,Baryte,6,-5.321,-5.044,-8.756
 C-13289,Barytocalcite,6,3.756,-6.367,-9.781
 C-17644,Bassanite,6,-4.243,-3.249,-10.565
 C-1553,Bastnasite-(Ce),6,8.339,-8.007,-4.082
@@ -671,7 +670,7 @@ C-18182,Catapleite,6,-8.663,-8.043,3.25
 C-9852,Cattierite,6,-1.039,7.317,8.706
 C-9473,Cavoite,6,0.384,-10.129,-6.118
 C-14834,Cechite,6,-3.197,10.084,-7.726
-C-17448,Celestine,6,-6.952,-4.559,-7.83
+C-5557,Celestine,6,-1.294,-10.079,6.077
 C-13523,Cementite,6,-1.891,-8.584,-7.291
 C-11686,Cerianite-(Ce),6,1.436,7.197,8.75
 C-11142,Cerium,6,-4.773,-9.793,-1.52
@@ -2767,18 +2766,18 @@ A-silver-tooth-filling,Silver tooth filling,6,-3.674,-9.756,-6.452
 A-zinc-casting-metal-zamak,Zinc casting metal (zamak),6,-3.756,-9.224,-5.588
 A-meteorite-iron,Meteorite iron,6,-9.439,-0.507,7.129
 A-five-metal-alloy-cantor,Five-metal alloy (Cantor),6,-5.38,-11.296,-2.058
-A-wood-s-metal,Wood’s metal,6,-10.72,3.752,-4.615
-A-field-s-metal,Field’s metal,6,-9.618,6.893,0.4
-A-liquid-metal-galinstan,Liquid metal (galinstan),6,0.729,10.155,6.044
-A-super-magnet-neodymium,Super magnet (neodymium),6,-7.995,8.09,-3.29
-A-air,Air,5,7.255,-5.441,2.064
-A-your-breath,Your breath,5,7.71,-3.327,3.997
-A-mars-air,Mars air,5,-0.706,-4.211,8.262
-A-venus-air,Venus air,5,-1.077,-3.202,8.665
-A-titan-air,Titan air,5,8.017,-1.293,4.533
-A-jupiter-s-air,Jupiter’s air,5,-5.134,2.829,-7.22
-A-the-sun,The Sun,5,-5.121,2.997,-7.161
-A-natural-gas,Natural gas,5,6.526,5.094,4.236
+A-wood-s-metal,Wood’s metal,6,-10.728,3.896,-4.477
+A-field-s-metal,Field’s metal,6,-9.627,6.882,0.38
+A-liquid-metal-galinstan,Liquid metal (galinstan),6,0.721,10.156,6.043
+A-super-magnet-neodymium,Super magnet (neodymium),6,-8.594,7.694,-2.671
+A-air,Air,5,7.241,-5.458,2.067
+A-your-breath,Your breath,5,7.699,-3.348,4.0
+A-mars-air,Mars air,5,-0.708,-4.214,8.26
+A-venus-air,Venus air,5,-1.079,-3.206,8.663
+A-titan-air,Titan air,5,8.009,-1.319,4.54
+A-jupiter-s-air,Jupiter’s air,5,-5.087,2.901,-7.225
+A-the-sun,The Sun,5,-5.074,3.067,-7.165
+A-natural-gas,Natural gas,5,6.527,5.093,4.237
 A-volcano-gas,Volcano gas,5,3.138,5.889,6.478
 A-smog,Smog,5,7.381,-5.25,2.108
 A-seawater,Seawater,5,1.525,8.777,2.669

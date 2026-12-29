@@ -161,7 +161,7 @@ The page opens with a 9-stop tour. Its words are in `STEPS` in `map/index.html`.
 - **Search:** names, symbols, formulas and the plain-word notes. If nothing matches, each unknown word is corrected to the closest word on the map (swapped letters, doubled letters and mixed-up vowels count less), then searched again.
 - **Heat & squeeze:** 36 heated and 42 squeezed crystals, one published series each, moved by one slider. Straight lines between measurements; where the space group changes, the jump is drawn halfway because the exact point was not measured. Twelve series are left out: the neighbor count changed without a symmetry change (our distance cut-off, or half-filled spots). 28 of the 78 turn less than 1 degree over their whole range. The "10 times bigger" switch changes only the view.
 - **Watch it move:** any one or two of 103 paths (36 heated, 42 squeezed, 25 calculated bonds). Two of the same kind share the real temperature or pressure; a dot waits, gray, where it was not measured. Dashed parts are changes of structure. "Degrees apart" is the angle between the two directions on the map.
-- **Info sheets:** every dot. Elements: bulk, electrons, corners, lab angles, core, where it shows up. Corners: angle range, bond lengths, partners. Crystals: weight mix, corners with bond lengths, shape family, box, density, conditions, paper. Molecules: weight mix, angles, weakest bond, source. Missing values are listed as missing.
+- **Info sheets:** every dot. Elements: bulk, electrons, corners, lab angles, core, where it shows up. Corners: angle range, bond lengths, partners. Crystals: weight mix, corners with bond lengths, shape family, box, density, conditions, paper. Molecules: 3D picture, weight mix, angles, weakest bond, source. Missing values are listed as missing.
 - **Mixes** (`data/blends.csv`): things made of several molecules, such as petrichor. They have no angles of their own, so the dot sits at the average direction of its parts and links to each one. Add a line to add a mix.
 - **3D pieces:** crystals show 30 to 46 atoms or fewer, walked outward along bonds from one atom at its measured positions (no hydrogen). Corners show one real example. Famous molecules show the calculated shape. The 525 lab molecules have angles only, so no model.
 - **Filters:** elements, number of neighbors, kind, and main angle (read from the 4 degree bars).
@@ -276,7 +276,7 @@ Ten stops in `STOPS` in `layers/index.html`: title, words, what the map does, li
 - **On paper** means balanced only. Products must be on the list, so real products can be missing.
 - **Slots for the Julia app:** the hump and any calculated energy. The card says "hump: not known yet". `data/reaction_things.csv` and `data/reactions_known.txt` are plain files that both can read.
 - Left out on purpose: explosives, chemical weapon ingredients, and most very toxic gases.
-- Noticed on the way: the Baryte and Celestine crystal cards have no oxygen in their recipe (BaS, SrS), which looks like a gap in the source files. Barite is fine.
+- Baryte and Celestine had no oxygen in their recipe (BaS, SrS). Both came from the same 1925 paper. Fixed 29 December: Baryte is just another spelling of Barite, so its dot is gone, and Celestine uses a 1998 measurement. A search for other minerals whose record lacks oxygen that a second record has found only these two.
 
 ## Alloys and mixes
 
@@ -306,7 +306,7 @@ To add one: put its CIF in `data/cod/`, add a line to `list.csv`, and rebuild. F
 Heat & squeeze opens on **Heat everything**: all elements, corners, molecules and crystals, or your own picks.
 
 - **Wobble:** `heat_all.py` reads the measured atom displacements in each crystal's own study (1,203 of 1,719 have them). It grows with the square root of temperature, and lighter things shake faster.
-- **Letting go:** `data/melting.csv`, written by `build_melting.py` from the open `chemicals` package (CRC Handbook, Bradley open melting point set, NIST WebBook and others; every row names its source). Crystals match by recipe, so forms of one recipe share a number. `data/crystal_heat.csv` holds the ones that break down first, plus a few typed melting points; those are rounded and from general knowledge. Elements use their own points. A molecule also comes apart when its weakest bond would snap (a rough upper guess).
+- **Letting go:** `data/melting.csv`, written by `build_melting.py` from the open `chemicals` package (CRC Handbook, Bradley open melting point set, NIST WebBook and others; every row names its source). Crystals match by recipe, so forms of one recipe share a number. `data/crystal_heat.csv` holds the ones that break down first, plus a few typed melting points; those are rounded and from general knowledge. Elements use their own points. Molecules no longer show a break-apart temperature: it was guessed from the weakest bond, and that is not a real decomposition point.
 - **Left out:** estimated values, boiling points from lists that mix in vacuum values, plastics (we only draw a short piece), and melting points that clash with the boiling point.
 - **Unknown:** crystals with no number stay gray and only shake.
 - **Tried and dropped:** the Lindemann rule (melts when wobble is about a tenth of the neighbor distance). On 57 crystals with known melting points it landed within 25% for 26% of them; guessing the middle value every time got 46%.
@@ -368,3 +368,25 @@ The **Sky** button puts you at the zero point looking out. Direction on the map 
 - Six more groups (metals, salt, diamond, fluorite) are pinned by symmetry, so scrambling cannot test them. They are drawn in yellow.
 - Names, words and which members the lines go through are picked by hand. The lines are the shortest web between those members as seen from the center.
 - Run order: `build_layers.py`, then `build_sky.py`. Members are in `data/constellations.csv`.
+
+## Pictures of the small molecules
+
+`build_small.py` draws the 525 molecules whose angles come from lab tables. Those tables give no positions, so the shape is calculated (GFN2-xTB) and then checked. The rule was set first: show it only if every measured angle that can be compared is within 8 degrees.
+
+- **491 of 525** have a picture. 75 three-atom ones are bent to the measured angle itself, so only their bond lengths are calculated. For the other 416 the biggest miss per molecule is 1.6 degrees for the middle one and under 4.2 for nine in ten.
+- "Compared" means the picture's closest angle of the same three elements, which is a forgiving check when a molecule has several.
+- The 34 left out are in `data/small_shapes.csv` with the reason.
+- The starting points were improved once after the first run, because bent things started out straight got stuck. The 8 degree rule did not change.
+- Which atoms join: the `chemicals` package by CAS number, or `data/small_smiles.txt`, typed by hand.
+
+## Buttons, map key and trips
+
+Three groups: Explore, Transform, Research (`tab` in `layers/index.html`). Trips use the tour engine: `TRIP.main`, `TRIP.water`, `TRIP.carbon`. Links ending in `#water` and `#carbon` start them.
+
+## Frozen places for elements and corners
+
+They are pushed apart a little so they can be seen, and one changed average used to ripple through all of them (fixing two crystals moved Neodymium by 1 unit). `data/seats.json` now holds their places. `build_layers.py --reseat` works them out again.
+
+## Frozen data for Julia
+
+`make_pack.py merged.db 1.0.0` writes `release/v1.0.0/` and a zip: every id, place, raw angle, fingerprint, the placing formula, all test results and checksums. `check.py` inside it rebuilds every place from the raw angles. A finished version is never edited; make a new number instead.

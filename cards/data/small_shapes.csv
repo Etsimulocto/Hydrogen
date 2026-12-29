@@ -1,0 +1,526 @@
+card_id,name,formula,bonds_smiles,bonds_from,picture,why_not,measured_angles,calculated_minus_measured_deg
+M-204,Methane selenol,CH3SeH,C[SeH],typed by hand,yes,,2,0.02;-0.16
+M-50000,Formaldehyde,H2CO,C=O,chemicals package,yes,,2,-1.76;0.91
+M-56235,Carbon tetrachloride,CCl4,C(Cl)(Cl)(Cl)Cl,chemicals package,yes,,1,-0.0
+M-56406,Glycine,H2NCH2COOH,C(C(=O)O)N,chemicals package,yes,,4,1.01;0.65;-0.33;0.19
+M-56417,Alanine,CH3CH(NH2)COOH,C[C@@H](C(=O)O)N,chemicals package,yes,,4,-1.65;0.23;2.13;-0.31
+M-57136,Urea,NH2CONH2,C(=O)(N)N,chemicals package,yes,,5,2.52;0.83;-2.3;-0.46;0.23
+M-57556,Propylene glycol,C3H8O2,CC(CO)O,chemicals package,yes,,4,-0.73;0.45;0.21;-1.13
+M-60297,Ethoxy ethane,C4H10O,CCOCC,chemicals package,yes,,9,0.74;1.04;-0.03;-0.03;-0.23;-0.02;0.3;0.36;-0.11
+M-60355,Acetamide,CH3CONH2,CC(=O)N,chemicals package,yes,,4,-0.41;0.57;-0.98;-0.16
+M-62533,aniline,C6H5NH2,C1=CC=C(C=C1)N,chemicals package,yes,,2,1.25;0.39
+M-62555,Ethanethioamide,CH3CSNH2,CC(=S)N,chemicals package,yes,,5,2.29;-0.7;-1.99;4.21;-1.75
+M-64175,Ethanol,CH3CH2OH,CCO,chemicals package,yes,,2,0.68;3.83
+M-64186,Formic acid,HCOOH,C(=O)O,chemicals package,yes,,3,0.72;4.62;0.63
+M-64197,Acetic acid,CH3COOH,CC(=O)O,chemicals package,yes,,3,1.06;-0.67;-0.6
+M-66228,Uracil,C4H4N2O2,C1=CNC(=O)NC1=O,chemicals package,yes,,5,1.34;-2.26;-0.61;1.21;-0.21
+M-66251,hexanal,C6H12O,CCCCCC=O,chemicals package,yes,,5,0.28;-0.33;-0.43;-2.99;1.9
+M-67561,Methyl alcohol,CH3OH,CO,chemicals package,yes,,2,-0.03;0.13
+M-67641,Acetone,CH3COCH3,CC(=O)C,chemicals package,yes,,4,-1.57;0.78;-0.43;-0.37
+M-67663,Chloroform,CHCl3,C(Cl)(Cl)Cl,chemicals package,yes,,2,-0.72;0.72
+M-67685,Dimethyl sulfoxide,CH3SOCH3,CS(=O)C,chemicals package,yes,,8,-2.14;-0.48;3.05;-0.44;-2.33;0.24;0.14;-0.05
+M-67710,Dimethyl sulfone,C2H6O2S,CS(=O)(=O)C,chemicals package,yes,,3,-0.51;0.94;-2.98
+M-68122,dimethylformamide,C3H7NO,CN(C)C=O,chemicals package,yes,,6,2.83;-0.56;0.72;0.14;-5.06;2.03
+M-71432,Benzene,C6H6,C1=CC=CC=C1,chemicals package,yes,,2,0.0;-0.0
+M-71556,Ethane; 1;1;1-trichloro-,CH3CCl3,CC(Cl)(Cl)Cl,chemicals package,yes,,4,2.2;-2.22;0.27;-0.28
+M-74828,Methane,CH4,C,chemicals package,yes,,1,-0.0
+M-74839,methyl bromide,CH3Br,CBr,chemicals package,yes,,2,0.31;-0.29
+M-74840,Ethane,C2H6,CC,chemicals package,yes,,2,-0.4;0.41
+M-74851,Ethylene,C2H4,C=C,chemicals package,yes,,2,0.81;-1.62
+M-74862,Acetylene,C2H2,C#C,chemicals package,yes,,1,-0.0
+M-74873,Methyl chloride,CH3Cl,CCl,chemicals package,yes,,2,0.1;-0.05
+M-74884,methyl iodide,CH3I,CI,chemicals package,yes,,2,-0.68;0.74
+M-74895,methyl amine,CH3NH2,CN,chemicals package,yes,,3,0.06;-0.84;1.89
+M-74908,Hydrogen cyanide,HCN,C#N,chemicals package,yes,,1,0.0
+M-74931,Methanethiol,CH3SH,CS,chemicals package,yes,,2,-0.27;-4.36
+M-74953,dibromomethane,CH2Br2,C(Br)Br,chemicals package,yes,,3,-0.62;-0.03;0.91
+M-74964,Ethyl bromide,C2H5Br,CCBr,chemicals package,yes,,6,-0.04;0.48;-0.39;-0.28;-0.33;0.04
+M-74975,Methane; bromochloro-,CH2BrCl,C(Cl)Br,chemicals package,yes,,2,-0.81;-1.92
+M-74986,Propane,C3H8,CCC,chemicals package,yes,,7,-0.43;-0.22;0.0;-1.2;1.38;0.18;0.14
+M-74997,propyne,CH3CCH,CC#C,chemicals package,yes,,2,-0.67;0.7
+M-75003,Ethyl chloride,CH3CH2Cl,CCCl,chemicals package,yes,,6,-0.48;-0.06;0.1;-0.17;0.33;-0.13
+M-75014,Ethene; chloro-,C2H3Cl,C=CCl,chemicals package,yes,,4,0.49;1.16;-0.34;0.18
+M-75025,Ethene; fluoro-,CH2CHF,C=CF,chemicals package,yes,,6,1.14;1.57;-0.33;-2.74;1.6;-1.93
+M-75036,Ethyl iodide,C2H5I,CCI,chemicals package,yes,,8,0.13;0.76;0.24;-0.8;0.44;0.18;-0.35;1.03
+M-75047,Ethylamine,CH3CH2NH2,CCN,chemicals package,yes,,3,-5.22;-2.7;-0.38
+M-75058,Acetonitrile,CH3CN,CC#N,chemicals package,yes,,2,0.07;-0.07
+M-75070,Acetaldehyde,CH3CHO,CC=O,chemicals package,yes,,3,1.72;-4.13;-0.67
+M-75081,ethanethiol,CH3CH2SH,CCS,chemicals package,yes,,21,-0.17;0.16;0.08;0.0;3.61;-1.41;0.22;0.13;0.18;1.83;1.83;1.49;0.31;-0.04;-0.04;-0.47;-0.32;-1.54;-1.67;-0.09;-0.29
+M-75092,Methylene chloride,CH2Cl2,C(Cl)Cl,chemicals package,yes,,3,-0.93;0.19;-0.02
+M-75105,Methane; difluoro-,CH2F2,C(F)F,chemicals package,yes,,3,-0.29;-0.02;0.46
+M-75116,Diiodomethane,CH2I2,C(I)I,chemicals package,yes,,2,-0.43;0.35
+M-75127,formamide,CHONH2,C(=O)N,chemicals package,yes,,6,-0.69;0.65;-0.01;-1.51;-2.73;0.15
+M-75138,Isocyanic acid,HNCO,C(=N)=O,chemicals package,no,off by 12.7 degrees,2,12.71;-3.12
+M-75150,Carbon disulfide,CS2,C(=S)=S,chemicals package,yes,,1,0.0
+M-75172,formaldoxime,CH2NOH,C=NO,chemicals package,yes,,4,5.8;0.89;2.55;1.95
+M-75183,Dimethyl sulfide,CH3SCH3,CSC,chemicals package,yes,,2,-0.33;0.41
+M-75194,Cyclopropane,C3H6,C1CC1,chemicals package,yes,,3,-0.0;0.33;-0.7
+M-75218,Ethylene oxide,C2H4O,C1CO1,chemicals package,yes,,5,-0.79;1.6;0.28;-1.19;1.1
+M-75252,bromoform,CHBr3,C(Br)(Br)Br,chemicals package,yes,,2,-0.91;0.89
+M-75285,Isobutane,CH3CH(CH3)CH3,CC(C)C,chemicals package,yes,,4,-0.54;1.07;0.51;-0.03
+M-75296,Propane; 2-chloro-,CH3CHClCH3,CC(C)Cl,chemicals package,yes,,5,-0.04;-0.54;-0.27;-0.47;-0.32
+M-75332,2-Propanethiol,CH3CHSHCH3,CC(C)S,chemicals package,yes,,3,-1.05;-1.03;-1.0
+M-75343,Ethane; 1;1-dichloro-,CH3CHCl2,CC(Cl)Cl,chemicals package,yes,,2,-0.42;-3.03
+M-75354,Ethene; 1;1-dichloro-,CH2CCl2,C=C(Cl)Cl,chemicals package,yes,,4,0.32;-0.65;0.92;-1.84
+M-75365,Acetyl Chloride,CH3COCl,CC(=O)Cl,chemicals package,yes,,3,-0.14;-0.79;-1.59
+M-75376,Ethane; 1;1-difluoro-,CH3CHF2,CC(F)F,chemicals package,yes,,5,0.09;-1.35;-1.52;-1.07;1.56
+M-75387,Ethene; 1;1-difluoro-,CH2CF2,C=C(F)F,chemicals package,yes,,4,0.67;-1.33;1.39;-2.78
+M-75445,Phosgene,CCl2O,C(=O)(Cl)Cl,chemicals package,yes,,2,-0.35;0.16
+M-75456,difluorochloromethane,CHF2Cl,C(F)(F)Cl,chemicals package,yes,,4,-0.26;0.49;-0.3;0.63
+M-75467,Methane; trifluoro-,CHF3,C(F)(F)F,chemicals package,yes,,2,-0.16;0.15
+M-75503,Trimethylamine,N(CH3)3,CN(C)C,chemicals package,yes,,5,0.4;0.38;0.04;-0.97;1.04
+M-75525,Methane; nitro-,CH3NO2,C[N+](=O)[O-],chemicals package,yes,,2,0.87;0.42
+M-75627,Methane; bromotrichloro-,CBrCl3,C(Cl)(Cl)(Cl)Br,chemicals package,yes,,2,-0.0;0.0
+M-75638,Bromotrifluoromethane,CF3Br,C(F)(F)(F)Br,chemicals package,yes,,2,-0.04;0.04
+M-75649,2-Propanamine; 2-methyl-,C(CH3)3NH2,CC(C)(C)N,chemicals package,yes,,3,-0.25;0.29;0.43
+M-75650,Ethanol; 1;1-dimethyl-,C4H10O,CC(C)(C)O,chemicals package,yes,,3,-0.61;0.0;0.67
+M-75694,Trichloromonofluoromethane,CFCl3,FC(Cl)(Cl)Cl,chemicals package,yes,,2,-0.1;0.09
+M-75718,difluorodichloromethane,CF2Cl2,C(F)(F)(Cl)Cl,chemicals package,yes,,3,-1.2;0.1;0.74
+M-75729,Methane; chlorotrifluoro-,CF3Cl,C(F)(F)(F)Cl,chemicals package,yes,,2,0.37;-0.35
+M-75730,Carbon tetrafluoride,CF4,C(F)(F)(F)F,chemicals package,yes,,1,-0.0
+M-75763,tetramethylsilane,Si(CH3)4,C[Si](C)(C)C,chemicals package,yes,,2,-2.37;2.24
+M-75796,methyltrichlorosilane,SiCl3CH3,C[Si](Cl)(Cl)Cl,chemicals package,yes,,2,0.07;-0.04
+M-76051,trifluoroacetic acid,CF3COOH,C(=O)(C(F)(F)F)O,chemicals package,yes,,4,0.85;-1.43;-3.48;-1.6
+M-76164,hexafluoroethane,C2F6,C(C(F)(F)F)(F)(F)F,chemicals package,yes,,1,0.99
+M-76197,perfluoropropane,C3F8,FC(F)(F)C(F)(F)C(F)(F)F,chemicals package,yes,,4,-2.85;-0.33;0.62;-1.04
+M-78795,1;3-Butadiene; 2-methyl-,C5H8,CC(=C)C=C,chemicals package,yes,,7,0.61;0.21;-1.34;1.22;-0.79;-1.69;-1.16
+M-78808,1-Buten-3-yne; 2-methyl-,C5H6,C#CC(=C)C,chemicals package,yes,,1,0.52
+M-78842,Propanal; 2-methyl-,CHOCH(CH3)CH3,CC(C)C=O,chemicals package,yes,,2,2.72;-0.1
+M-78864,Butane; 2-chloro-,CH3CHClCH2CH3,CCC(C)Cl,chemicals package,yes,,3,1.1;-3.02;0.01
+M-78875,Propane; 1;2-dichloro-,CH2ClCHClCH3,CC(CCl)Cl,chemicals package,yes,,8,-1.22;-1.55;-0.11;-1.16;0.32;-0.48;0.42;-1.56
+M-78933,2-Butanone,CH3COCH2CH3,CCC(=O)C,chemicals package,yes,,12,0.63;-1.87;0.14;0.23;0.23;-0.27;0.24;0.13;0.13;-0.25;1.75;0.35
+M-78999,1;1-dichloropropane,CHCl2CH2CH3,CCC(Cl)Cl,chemicals package,yes,,8,-0.1;0.49;-0.93;-0.93;0.03;-0.18;-1.05;-0.21
+M-79005,1;1;2-trichloroethane,CH2ClCHCl2,C(C(Cl)Cl)Cl,chemicals package,no,off by 9.2 degrees,3,2.31;0.81;9.2
+M-79016,Trichloroethylene,CHClCCl2,C(=C(Cl)Cl)Cl,chemicals package,yes,,4,0.76;-0.03;-0.64;1.31
+M-79141,Hydroxyacetic acid,HOCH2COOH,C(C(=O)O)O,chemicals package,yes,,7,-0.4;0.7;-1.58;0.38;-0.23;2.19;1.89
+M-79356,difluorodichloroethylene,CF2CCl2,C(=C(Cl)Cl)(F)F,chemicals package,yes,,4,0.81;0.56;-1.62;-1.22
+M-79378,Oxalyl chloride,ClCOClCO,C(=O)(C(=O)Cl)Cl,chemicals package,yes,,2,-1.21;1.77
+M-91203,naphthalene,C10H8,C1=CC=C2C=CC=CC2=C1,chemicals package,yes,,1,-0.46
+M-96184,Propane; 1;2;3-trichloro-,C3H5Cl3,C(C(CCl)Cl)Cl,chemicals package,yes,,5,-1.85;-0.67;0.73;2.01;-0.05
+M-98953,Nitrobenzene,C6H5NO2,C1=CC=C(C=C1)[N+](=O)[O-],chemicals package,yes,,6,1.32;-0.12;-0.05;-2.05;0.38;-0.67
+M-100414,Ethylbenzene,C6H5CH2CH3,CCC1=CC=CC=C1,chemicals package,yes,,1,-1.23
+M-100470,phenyl cyanide,C6H5CN,C1=CC=C(C=C1)C#N,chemicals package,yes,,6,0.52;0.17;0.16;-1.33;0.09;-0.26
+M-100663,Anisole,C6H5OCH3,COC1=CC=CC=C1,chemicals package,yes,,1,4.72
+M-106467,1;4-dichlorobenzene,C6H4Cl2,C1=CC(=CC=C1Cl)Cl,chemicals package,yes,,1,-0.86
+M-106898,Oxirane; (chloromethyl)-,C3H5ClO,C1C(O1)CCl,chemicals package,yes,,3,1.71;0.64;2.76
+M-106978,Butane,CH3CH2CH2CH3,CCCC,chemicals package,yes,,2,-1.8;-0.37
+M-106989,1-Butene,CH2CHCH2CH3,CCC=C,chemicals package,yes,,5,-0.84;-0.85;0.06;-1.96;2.37
+M-106990,1;3-Butadiene,CH2CHCHCH2,C=CC=C,chemicals package,yes,,1,1.04
+M-107006,1-Butyne,CHCCH2CH3,CCC#C,chemicals package,yes,,1,-0.14
+M-107028,Acrolein,CH2CHCHO,C=CC=O,chemicals package,yes,,18,1.86;0.76;1.16;0.76;-0.97;0.55;-1.25;-1.55;-2.45;1.55;0.35;0.19;-0.1;-0.3;-1.45;-3.45;1.01;-0.09
+M-107039,1-Propanethiol,C3H7SH,CCCS,chemicals package,yes,,10,3.71;1.12;0.1;0.1;0.01;0.25;-0.04;-1.49;-1.49;-0.24
+M-107062,Ethane; 1;2-dichloro-,CH2ClCH2Cl,C(CCl)Cl,chemicals package,yes,,2,0.1;-1.85
+M-107120,ethyl cyanide,C2H5CN,CCC#N,chemicals package,yes,,4,-0.44;-0.08;-0.19;-0.49
+M-107131,acrylonitrile,C3H3N,C=CC#N,chemicals package,yes,,2,0.03;-0.1
+M-107153,Ethylenediamine,C2H8N2,C(CN)N,chemicals package,no,off by 10.6 degrees,3,-0.7;-10.61;-4.6
+M-107186,2-Propen-1-ol,C3H6O,C=CCO,chemicals package,yes,,10,0.61;0.95;1.61;1.31;1.34;0.14;0.08;-2.35;-2.53;1.39
+M-107200,chloroacetaldehyde,CH2ClCHO,C(C=O)Cl,chemicals package,yes,,4,0.73;0.67;1.42;0.54
+M-107222,Ethanedial,C2H2O2,C(=O)C=O,chemicals package,yes,,2,1.94;1.43
+M-107313,methyl formate,CH3OCHO,COC=O,chemicals package,yes,,4,1.36;-0.05;-0.5;0.5
+M-108316,Maleic Anhydride,C4H2O3,C1=CC(=O)OC1=O,chemicals package,yes,,5,0.14;-1.12;0.28;2.07;0.84
+M-108861,bromobenzene,C6H5Br,C1=CC=C(C=C1)Br,chemicals package,yes,,1,1.59
+M-108883,toluene,C6H5CH3,CC1=CC=CC=C1,chemicals package,yes,,6,-0.39;0.18;-0.01;0.05;-0.05;-0.05
+M-108907,chlorobenzene,C6H5Cl,C1=CC=C(C=C1)Cl,chemicals package,yes,,8,-0.3;0.1;-0.04;-0.04;-0.29;0.22;-0.08;0.02
+M-108941,cyclohexanone,C6H10O,C1CCC(=O)CC1,chemicals package,yes,,4,-0.26;-0.42;-1.12;1.78
+M-108952,phenol,C6H5OH,C1=CC=C(C=C1)O,chemicals package,yes,,1,0.54
+M-109660,Pentane,C5H12,CCCCC,chemicals package,yes,,2,-0.88;0.11
+M-109693,Butane; 1-chloro-,CH2ClCH2CH2CH3,CCCCCl,chemicals package,yes,,3,-0.56;-0.11;-0.03
+M-109773,Malononitrile,C3H2N2,C(C#N)C#N,chemicals package,yes,,4,-2.48;1.32;0.04;2.48
+M-109875,Methane; dimethoxy-,C3H8O2,COCOC,chemicals package,yes,,3,-1.0;0.21;-0.22
+M-109933,Vinyl ether,CH2CHOCHCH2,C=COC=C,chemicals package,yes,,2,2.81;5.89
+M-109977,Pyrrole,C4H5N,C1=CNC=C1,chemicals package,yes,,8,2.47;0.47;-0.48;-0.66;-1.76;-0.38;-0.09;0.24
+M-110009,Furan,C4H4O,C1=COC=C1,chemicals package,yes,,7,-0.29;-0.01;0.4;0.98;-0.69;-1.4;1.42
+M-110010,Thiophene; tetrahydro-,C4H8S,C1CCSC1,chemicals package,yes,,3,1.14;0.04;0.32
+M-110021,Thiophene,C4H4S,C1=CSC=C1,chemicals package,yes,,7,0.02;0.65;-1.34;0.34;-0.36;-0.04;-0.62
+M-110543,Hexane,C6H14,CCCCCC,chemicals package,yes,,2,0.07;-0.13
+M-110598,Pentanenitrile,C5H9N,CCCCC#N,chemicals package,yes,,1,0.75
+M-110612,Succinonitrile,C4H4N2,C(CC#N)C#N,chemicals package,yes,,3,-0.17;-1.19;0.85
+M-110714,Ethane; 1;2-dimethoxy-,C4H10O2,COCCOC,chemicals package,yes,,2,-4.73;1.9
+M-110827,Cyclohexane,C6H12,C1CCCCC1,chemicals package,yes,,4,-0.8;0.44;-0.59;1.2
+M-110838,cyclohexene,C6H10,C1CCC=CC1,chemicals package,yes,,7,-0.48;-0.26;0.21;-0.07;0.94;1.49;0.09
+M-110861,Pyridine,C5H5N,C1=CC=NC=C1,chemicals package,yes,,5,0.15;0.03;-0.56;1.29;-0.01
+M-110883,1;3;5-Trioxane,C3H6O3,C1OCOCO1,chemicals package,yes,,2,0.54;0.06
+M-110894,Piperidine,C5H11N,C1CCNCC1,chemicals package,yes,,5,0.16;-2.85;-1.54;1.63;-3.62
+M-115071,Propene,CH2CHCH3,CC=C,chemicals package,yes,,1,0.1
+M-115082,thioformamide,CHSNH2,C(=S)N,chemicals package,yes,,6,-5.69;7.23;0.35;-2.15;-2.63;-1.56
+M-115106,Dimethyl ether,CH3OCH3,COC,chemicals package,yes,,5,1.6;0.7;0.21;-0.41;0.26
+M-115117,1-Propene; 2-methyl-,CH2C(CH3)CH3,CC(=C)C,chemicals package,yes,,6,0.07;-0.04;0.32;-1.88;1.19;-2.37
+M-116110,1-Propene; 2-methoxy-,CH2C(CH3)OCH3,CC(=C)OC,chemicals package,yes,,6,-0.43;0.38;1.77;-1.59;-1.44;1.6
+M-116143,Tetrafluoroethylene,C2F4,C(=C(F)F)(F)F,chemicals package,yes,,2,0.1;-0.19
+M-116154,hexafluoropropene,C3F6,C(=C(F)F)(C(F)(F)F)F,chemicals package,yes,,4,-1.83;0.94;0.39;0.26
+M-120923,Cyclopentanone,C5H8O,C1CCC(=O)C1,chemicals package,yes,,4,0.65;0.58;-2.38;-1.7
+M-121460,Norbornadiene,C7H8,C1C2C=CC1C=C2,chemicals package,yes,,7,0.5;0.49;0.04;-0.41;0.48;1.37;-2.18
+M-123386,Propanal,CH3CH2CHO,CCC=O,chemicals package,yes,,11,-1.12;1.46;0.81;-0.19;-0.68;-0.88;-2.0;1.64;-0.36;0.32;0.53
+M-123397,N-methylformamide,HCONHCH3,CNC=O,chemicals package,yes,,2,0.67;0.83
+M-123751,Pyrrolidine,C4H9N,C1CCNC1,chemicals package,yes,,4,-0.4;-1.49;0.25;2.31
+M-124389,Carbon dioxide,CO2,C(=O)=O,chemicals package,yes,,1,0.0
+M-124403,Dimethylamine,CH3NHCH3,CNC,chemicals package,yes,,8,0.27;0.92;-0.19;-0.19;0.29;-0.62;-0.15;0.61
+M-126998,1;3-Butadiene; 2-chloro-,CH2CClCHCH2,C=CC(=C)Cl,chemicals package,yes,,3,0.37;0.01;-0.3
+M-127184,Tetrachloroethylene,C2Cl4,C(=C(Cl)Cl)(Cl)Cl,chemicals package,yes,,2,-0.16;0.33
+M-141786,Ethyl acetate,C4H8O2,CCOC(=O)C,chemicals package,yes,,9,0.78;-0.75;1.23;0.59;1.68;1.28;0.02;0.45;-0.47
+M-142290,Cyclopentene,C5H8,C1CC=CC1,chemicals package,yes,,1,-0.94
+M-142687,2H-Pyran; tetrahydro-,C5H10O,C1CCOCC1,chemicals package,yes,,5,-0.34;-0.74;-0.03;-0.71;-0.53
+M-142825,heptane,C7H16,CCCCCCC,chemicals package,yes,,2,-0.54;-0.4
+M-144627,Oxalic Acid,C2H2O4,C(=O)(C(=O)O)O,chemicals package,yes,,3,1.13;6.8;0.01
+M-151519,diiminomethane,HNCNH,C(=N)=N,chemicals package,no,off by 17.1 degrees,2,17.12;9.37
+M-151564,Aziridine,C2H5N,C1CN1,chemicals package,yes,,7,1.26;1.18;-0.37;-1.39;0.38;1.58;4.85
+M-156592,Ethene; 1;2-dichloro-; (Z)-,CHClCHCl,Cl/C=C\Cl,chemicals package,yes,,3,-0.57;-1.48;2.1
+M-156605,Ethene; 1;2-dichloro-; (E)-,CHClCHCl,Cl/C=C/Cl,chemicals package,yes,,1,-2.25
+M-157222,diazirine,CH2N2,C1N=N1,chemicals package,yes,,1,0.4
+M-157266,Dioxirane,CH2O2,C1OO1,chemicals package,yes,,4,2.03;-1.41;1.2;-4.07
+M-157335,Bicyclo[1.1.0]butane,C4H6,C1C2C1C2,chemicals package,yes,,8,0.3;0.3;-2.03;0.79;-0.41;3.39;1.89;-2.04
+M-157404,Spiropentane,C5H8,C1CC12CC2,chemicals package,yes,,4,-1.78;-0.16;-0.01;-0.07
+M-259790,biphenylene,C12H8,C1=CC=C2C(=C1)C3=CC=CC=C23,chemicals package,yes,,3,0.3;-0.08;-0.08
+M-275514,Azulene,C10H8,C1=CC=C2C=CC=C2C=C1,chemicals package,yes,,12,-0.35;0.43;-0.11;-0.26;0.21;0.05;0.09;0.04;-0.06;-0.28;-0.01;0.03
+M-277101,cubane,C8H8,C12C3C4C1C5C2C3C45,chemicals package,yes,,2,0.0;0.0
+M-279232,Norbornane,C7H12,C1CC2CCC1C2,chemicals package,yes,,4,0.63;-0.41;0.37;-0.33
+M-285585,Bicyclo[3.1.0]hexane,C6H10,C1CC2CC2C1,chemicals package,yes,,5,4.08;0.4;0.2;-1.33;-2.54
+M-287230,cyclobutane,C4H8,C1CCC1,chemicals package,no,off by 15.0 degrees,2,-4.19;-15.0
+M-287274,Thietane,C3H6S,C1CSC1,chemicals package,yes,,3,0.75;1.77;0.06
+M-287923,Cyclopentane,C5H10,C1CCCC1,chemicals package,yes,,1,0.33
+M-288051,selenophene,C4H4Se,C1=C[Se]C=C1,chemicals package,yes,,5,-0.09;0.61;-1.21;0.05;-0.7
+M-288131,1H-Pyrazole,C3H4N2,C1=CNN=C1,chemicals package,yes,,9,0.03;-0.0;-0.9;1.51;-0.64;-0.1;0.99;0.78;1.39
+M-288142,Isoxazole,C3H3NO,C1=CON=C1,chemicals package,yes,,8,0.04;-1.48;-0.91;1.92;0.43;0.22;-0.29;1.86
+M-288324,1H-Imidazole,C3H4N2,C1=CN=CN1,chemicals package,yes,,5,0.15;-0.6;0.91;-0.29;-0.16
+M-288379,Furazan,C2H2N2O,C1=NON=C1,chemicals package,yes,,4,-1.32;1.12;-0.0;0.41
+M-288426,Oxazole,C3H3NO,C1=COC=N1,chemicals package,yes,,11,-0.63;-0.24;0.9;0.76;0.93;-1.14;-0.41;-1.45;1.38;1.18;-0.79
+M-288880,1H-1;2;4-Triazole,C2H3N3,C1=NC=NN1,chemicals package,no,off by 9.7 degrees,8,-2.18;0.78;0.34;3.7;-5.02;9.74;1.07;0.19
+M-289065,1;3;4-Thiadiazole,C2H2N2S,C1=NN=CS1,chemicals package,yes,,4,1.38;-1.48;-0.49;-0.64
+M-289805,Pyridazine,C4H4N2,C1=CC=NN=C1,chemicals package,yes,,7,-0.32;-0.78;1.09;1.01;-0.69;-2.59;3.81
+M-289952,1;3-Diazine,C4H4N2,C1=CN=CN=C1,chemicals package,yes,,5,-1.63;0.8;0.98;0.78;-1.21
+M-290379,Pyrazine,C4H4N2,C1=CN=CC=N1,chemicals package,yes,,4,-0.69;1.37;2.21;-1.53
+M-291214,1;3;5-Trithiane,C3H6S3,C1SCSCS1,chemicals package,yes,,4,-1.05;-1.07;-3.45;-1.89
+M-302012,Hydrazine,N2H4,NN,chemicals package,yes,,2,0.12;-3.23
+M-311751,Bicyclo[1.1.1]pentane,C5H8,C1C2CC1C2,chemicals package,yes,,1,-0.81
+M-334883,diazomethane,CH2NN,C=[N+]=[N-],chemicals package,yes,,1,-5.42
+M-353366,fluoroethane,C2H5F,CCF,chemicals package,yes,,8,0.6;-0.08;-0.26;-1.12;0.33;-0.02;-0.12;0.22
+M-353504,Carbonic difluoride,CF2O,C(=O)(F)F,chemicals package,yes,,2,-1.47;0.72
+M-353593,Methane; bromochlorodifluoro-,CBrClF2,C(F)(F)(Cl)Br,chemicals package,yes,,3,-0.38;-0.05;0.84
+M-353855,Acetonitrile; trifluoro-,CF3CN,C(#N)C(F)(F)F,chemicals package,yes,,2,1.46;-1.54
+M-354585,1;1;1-trifluoro-2;2;2-trichloroethane,CF3CCl3,C(C(Cl)(Cl)Cl)(F)(F)F,chemicals package,yes,,2,-0.13;1.15
+M-359115,Trifluoroethylene,C2HF3,C(=C(F)F)F,chemicals package,yes,,6,2.04;-1.06;-1.96;-1.06;-0.71;-1.33
+M-359353,1;1;2;2-tetrafluoroethane,CHF2CHF2,FC(F)C(F)F,chemicals package,yes,,7,0.82;0.22;-0.52;-0.23;-0.73;-0.3;-1.6
+M-373524,Methane; bromofluoro-,CH2BrF,C(F)Br,chemicals package,yes,,1,-0.93
+M-373535,fluoroiodomethane,CH2FI,C(F)I,chemicals package,yes,,4,0.55;-0.85;-0.61;0.91
+M-373911,Trifluoromethylhypofluorite,CF3OF,C(OF)(F)(F)F,chemicals package,yes,,2,5.05;-0.84
+M-392563,hexafluorobenzene,C6F6,C1(=C(C(=C(C(=C1F)F)F)F)F)F,chemicals package,yes,,2,-0.0;-0.0
+M-420042,cyanamide,NH2CN,C(#N)N,chemicals package,yes,,2,;2.78
+M-420122,Thiirane,C2H4S,C1CS1,chemicals package,yes,,4,-0.16;0.31;0.9;-1.42
+M-420268,2-Fluoropropane,CH3CHFCH3,CC(C)F,chemicals package,yes,,6,-0.55;0.44;0.21;0.08;-0.05;0.17
+M-420462,Ethane; 1;1;1-trifluoro-,CH3CF3,CC(F)(F)F,chemicals package,yes,,4,0.46;-0.49;-2.94;3.08
+M-431038,2;3-Butanedione,C4H6O2,CC(=O)C(=O)C,chemicals package,yes,,3,-2.24;0.6;1.08
+M-454502,tricyanomethane,CH(CN)3,N#CC(C#N)C#N,typed by hand,yes,,2,2.86;2.74
+M-460139,1-Fluoropropane,CH2FCH2CH3,CCCF,chemicals package,yes,,12,1.16;0.57;-0.37;-0.09;-0.27;0.06;-0.03;-0.67;1.02;0.62;0.01;-0.45
+M-460195,Cyanogen,C2N2,C(#N)C#N,chemicals package,yes,,1,-0.0
+M-461687,tetrafluoroallene,F2CCCF2,C(=C(F)F)=C(F)F,chemicals package,yes,,2,-0.61;1.23
+M-462066,Fluorobenzene,C6H5F,C1=CC=C(C=C1)F,chemicals package,yes,,6,0.69;0.32;-0.17;-1.35;-0.03;-0.06
+M-463490,allene,CH2CCH2,C=C=C,chemicals package,yes,,2,0.85;-1.71
+M-463514,Ketene,CH2CO,C=C=O,chemicals package,yes,,2,2.44;-4.88
+M-463581,Carbonyl sulfide,OCS,C(=O)=S,chemicals package,yes,,1,0.0
+M-463821,Propane; 2;2-dimethyl-,C5H12,CC(C)(C)C,chemicals package,yes,,2,-1.61;1.73
+M-497201,Fulvene,C6H6,C=C1C=CC=C1,chemicals package,yes,,6,-0.94;0.46;0.01;-0.73;0.68;-0.32
+M-497267,1;3-Dioxolane; 2-methyl-,C4H8O2,CC1OCCO1,chemicals package,yes,,2,-2.63;-1.22
+M-503173,2-Butyne,CH3CCCH3,CC#CC,chemicals package,yes,,2,-0.63;0.66
+M-503297,Azetidine,C3H7N,C1CNC1,chemicals package,yes,,1,0.37
+M-503300,Oxetane,C3H6O,C1COC1,chemicals package,yes,,6,0.07;-0.33;0.51;-0.15;-0.06;-0.86
+M-504632,1;3-Propanediol,C3H8O2,C(CO)CO,chemicals package,no,off by 10.2 degrees,6,-0.31;4.88;0.88;-0.03;10.22;-0.34
+M-504643,Carbon suboxide,C3O2,C(=C=O)=C=O,chemicals package,yes,,2,1.7;0.8
+M-505226,1;3-Dioxane,C4H8O2,C1COCOC1,chemicals package,yes,,4,0.03;1.2;0.32;-1.41
+M-506785,Cyanogen iodide,ICN,C(#N)I,chemicals package,yes,,1,0.0
+M-507200,Propane; 2-chloro-2-methyl-,CH3CCl(CH3)CH3,CC(C)(C)Cl,chemicals package,yes,,2,0.51;-0.55
+M-536743,phenylacetylene,C6H5CCH,C#CC1=CC=CC=C1,chemicals package,yes,,4,0.09;-0.01;-0.01;-0.48
+M-540545,Propane; 1-chloro-,CH2ClCH2CH3,CCCCl,chemicals package,yes,,4,0.88;-1.72;-0.28;-1.18
+M-540636,1;2-Ethanedithiol,CH2SHCH2SH,C(CS)S,chemicals package,yes,,3,0.71;0.95;4.56
+M-540670,Ethane; methoxy-,CH3OC2H5,CCOC,chemicals package,yes,,11,1.13;1.05;0.07;-0.05;-0.3;0.47;-0.11;-0.17;-0.64;-0.69;0.24
+M-541424,Isopropyl nitrite,CH3CH(CH3)ONO,CC(C)ON=O,chemicals package,yes,,3,-3.24;-0.45;2.55
+M-541731,1;3-dichlorobenzene,C6H4Cl2,C1=CC(=CC(=C1)Cl)Cl,chemicals package,yes,,6,0.47;0.47;0.08;-1.12;0.31;-0.49
+M-542927,1;3-Cyclopentadiene,C5H6,C1C=CC=C1,chemicals package,yes,,1,1.58
+M-544978,dimethyl zinc,Zn(CH3)2,C[Zn]C,typed by hand,yes,,1,-0.64
+M-557175,Methyl propyl ether,C4H10O,CCCOC,chemicals package,yes,,17,-0.28;0.2;0.9;-0.16;0.56;-0.05;-0.41;-0.41;0.54;0.54;0.04;-0.24;0.3;-0.26;-0.65;0.43;0.23
+M-557755,ethenol,CH2CHOH,C=CO,typed by hand,yes,,5,-0.38;1.88;-0.19;-5.98;1.29
+M-557993,Acetyl fluoride,CH3COF,CC(=O)F,chemicals package,yes,,4,-0.12;2.46;-0.13;-0.44
+M-558134,Carbon tetrabromide,CBr4,C(Br)(Br)(Br)Br,chemicals package,yes,,1,0.01
+M-563462,1-Butene; 2-methyl-,C5H10,CCC(=C)C,chemicals package,yes,,3,-0.03;-0.28;-2.98
+M-563520,1-Butene; 3-chloro-,CH2CHCHClCH3,CC(C=C)Cl,chemicals package,yes,,3,-0.09;1.18;-1.26
+M-563791,2;3-dimethyl-but-2-ene,C6H12,CC(=C(C)C)C,chemicals package,yes,,2,-1.08;0.75
+M-563804,2-Butanone; 3-methyl-,C5H10O,CC(C)C(=O)C,chemicals package,yes,,6,-0.05;-0.92;1.59;-3.01;1.58;0.02
+M-590181,2-Butene; (Z)-,CH3CHCHCH3,C/C=C\C,chemicals package,yes,,1,2.77
+M-590192,1;2-Butadiene,CH2CCHCH3,CC=C=C,chemicals package,yes,,2,0.74;0.27
+M-591935,1;4-Pentadiene,C5H8,C=CCC=C,chemicals package,yes,,4,1.63;-1.08;-2.26;-0.97
+M-591979,2-Butene; 1-chloro-,CH2ClCHCHCH3,CC=CCCl,chemicals package,no,structure does not say which side,4,
+M-592574,1;3-Cyclohexadiene,C6H8,C1CC=CC=C1,chemicals package,yes,,3,0.46;0.25;0.25
+M-593533,Methyl fluoride,CH3F,CF,chemicals package,yes,,2,-0.61;0.58
+M-593544,Methyl phosphine,CH3PH2,CP,chemicals package,yes,,1,-0.81
+M-593704,fluorochloromethane,CH2FCl,C(F)Cl,chemicals package,yes,,3,-0.15;-0.62;2.37
+M-593715,chloroiodomethane,CH2ClI,C(Cl)I,chemicals package,yes,,3,0.51;0.08;0.68
+M-593759,methyl isocyanide,CH3NC,C[N+]#[C-],chemicals package,yes,,2,0.11;-0.17
+M-593782,methyl hypochlorite,CH3OCl,COCl,chemicals package,yes,,3,0.48;1.22;-0.86
+M-593793,dimethylselenide,CH3SeCH3,C[Se]C,chemicals package,yes,,4,0.66;-0.14;0.85;-0.25
+M-593908,trimethylborane,B(CH3)3,B(C)(C)C,chemicals package,yes,,2,-0.22;-0.41
+M-593953,Carbonic dibromide,COBr2,C(=O)(Br)Br,chemicals package,yes,,2,-0.34;0.16
+M-593986,fluorochlorobromomethane,CHFClBr,C(F)(Cl)Br,chemicals package,yes,,3,-0.56;-0.61;-0.22
+M-594207,Propane; 2;2-dichloro-,CH3CCl2CH3,CC(C)(Cl)Cl,chemicals package,yes,,5,0.16;0.19;-1.18;-0.9;1.62
+M-598254,1;2-Butadiene; 3-methyl-,C5H8,CC(=C=C)C,chemicals package,yes,,2,-0.64;0.32
+M-598538,Propane; 2-methoxy-,C4H10O,CC(C)OC,chemicals package,yes,,4,-2.0;-1.15;-1.46;2.46
+M-598583,Methyl nitrate,CH3NO3,CO[N+](=O)[O-],chemicals package,yes,,6,2.72;1.62;0.44;1.17;-1.74;0.57
+M-616126,(E)-3-methylpent-2-ene,C6H12,C/C=C(\C)CC,chemicals package,yes,,3,0.38;0.4;0.02
+M-616444,Thiophene; 3-methyl-,C5H6S,CC1=CSC=C1,chemicals package,yes,,1,1.02
+M-624646,2-Butene; (E)-,CH3CHCHCH3,C/C=C/C,chemicals package,yes,,1,1.15
+M-624679,2-propynal,HCCCHO,C#CC=O,chemicals package,yes,,3,1.09;1.39;0.0
+M-624726,1;2-difluoroethane,C2H4F2,C(CF)F,chemicals package,yes,,10,3.48;0.28;2.12;-0.73;-0.83;-0.52;-0.92;-2.32;1.66;0.76
+M-624895,Ethane; (methylthio)-,CH3SCH2CH3,CCSC,chemicals package,yes,,12,3.5;0.94;0.14;0.04;0.04;-0.16;0.01;0.19;0.19;-0.03;0.57;-0.69
+M-624919,Methyl nitrite,CH3ONO,CON=O,chemicals package,yes,,6,-1.96;1.18;-3.45;3.93;0.95;-1.37
+M-624920,Disulfide; dimethyl,CH3SSCH3,CSSC,chemicals package,yes,,2,-0.76;0.65
+M-625581,Nitric acid; ethyl ester,C2H5NO3,CCO[N+](=O)[O-],chemicals package,yes,,3,5.22;2.64;-1.36
+M-627203,2-Pentene; (Z)-,C5H10,CC/C=C\C,typed by hand,yes,,4,-1.53;0.11;-0.24;-5.45
+M-627269,(E)-2-Butenenitrile,C4H5N,C/C=C/C#N,chemicals package,yes,,2,-0.47;0.35
+M-628284,Butane; 1-methoxy-,C5H12O,CCCCOC,chemicals package,yes,,4,0.65;-6.1;0.09;-0.25
+M-628411,1;4-Cyclohexadiene,C6H8,C1C=CCC=C1,chemicals package,yes,,1,0.74
+M-629209,cyclooctatetraene,C8H8,C1=C\C=C/C=C\C=C/1,chemicals package,yes,,3,-0.81;-1.01;1.82
+M-646048,2-Pentene; (E)-,C5H10,CC/C=C/C,chemicals package,no,off by 9.2 degrees,4,-3.81;-0.38;-1.58;-9.21
+M-646060,1;3-Dioxolane,C3H6O2,C1COCO1,chemicals package,yes,,2,1.41;-7.94
+M-659858,Benzvalene,C6H6,C1=CC2C3C1C23,chemicals package,yes,,7,-0.2;1.75;0.28;-0.92;1.12;1.7;0.1
+M-685632,perfluorobutadiene,C4F6,C(=C(F)F)(C(=C(F)F)F)F,chemicals package,yes,,3,0.01;2.73;0.43
+M-689974,1-Buten-3-yne,C2H3CCH,C=CC#C,chemicals package,yes,,6,0.18;1.36;2.71;-0.07;-0.17;-2.37
+M-693867,Ethenylcyclopropane,C5H8,C=CC1CC1,chemicals package,yes,,2,0.06;-2.15
+M-694019,Bicyclo[3.1.0]hex-2-ene,C6H8,C1C=CC2C1C2,chemicals package,yes,,4,-0.17;0.4;-0.11;-0.19
+M-753446,fluoromethylsilane,CH3SiFH2,C[SiH2]F,typed by hand,yes,,8,-1.43;0.49;-2.04;-0.75;-0.94;4.0;2.6;0.01
+M-765300,Cyclopropylamine,C3H7N,C1CC1N,chemicals package,yes,,2,-0.02;-1.83
+M-765435,Methyl cyclopropyl ketone,C5H8O,CC(=O)C1CC1,chemicals package,yes,,2,1.03;0.33
+M-818928,Allyl Fluoride,CH2CHCH2F,C=CCF,chemicals package,yes,,18,3.21;0.26;1.53;0.75;5.55;3.37;-0.3;2.36;2.31;0.61;0.03;-0.33;-0.6;-7.91;1.07;-2.19;-2.5;-3.17
+M-822355,Cyclobutene,C4H6,C1CC=C1,chemicals package,yes,,5,-0.04;0.04;0.29;0.86;0.2
+M-822413,Bicyclo[2.1.1]hex-2-ene,C6H8,C1C2CC1C=C2,chemicals package,yes,,1,-5.28
+M-865361,Thioformaldehyde,H2CS,C=S,chemicals package,yes,,2,0.32;-0.16
+M-865407,nitrosomethane,CH3NO,CN=O,chemicals package,yes,,4,3.91;1.85;-0.58;2.96
+M-872366,vinylene carbonate,C3H2O3,C1=COC(=O)O1,chemicals package,yes,,3,-0.15;0.32;-0.28
+M-927731,1-Butene; 4-chloro-,CH2CHCH2CH2Cl,C=CCCCl,chemicals package,yes,,10,-1.76;0.18;-1.02;0.19;-0.02;-0.05;1.54;-0.46;-0.0;0.33
+M-927753,1;3-dichloropropyne,CH2ClCCCl,ClCC#CCl,typed by hand,no,off by 11.5 degrees,5,-7.82;-1.76;-0.26;2.26;11.52
+M-930609,4-Cyclopentene-1;3-dione,C5H4O2,C1C(=O)C=CC1=O,chemicals package,yes,,4,0.67;1.67;2.84;-6.37
+M-992949,methyl silane,CH3SiH3,C[SiH3],chemicals package,yes,,4,-0.43;0.43;-1.04;1.07
+M-1005512,bullvalene,C10H10,C1=CC2C3C2C=CC1C=C3,chemicals package,yes,,2,-0.33;1.42
+M-1111746,dimethylsilane,SiH2(CH3)2,C[SiH2]C,chemicals package,yes,,7,-1.09;-0.11;-0.25;-0.55;0.26;0.04;1.6
+M-1120565,Cyclobutane; methylene-,C5H8,C=C1CCC1,chemicals package,yes,,2,0.54;2.48
+M-1191953,Cyclobutanone,C4H6O,C1CC(=O)C1,chemicals package,yes,,4,0.78;-0.69;-0.88;2.48
+M-1310583,Potassium hydroxide,KOH,[K]O,typed by hand,no,stopped: CalculationFailed SCF not converged in 250 cycles,1,
+M-1310663,lithium hydroxide,LiOH,[Li]O,typed by hand,yes,,1,0.0
+M-1396660,Silicon difluoride,SiF2,F[Si]F,typed by hand,yes,,1,-8.18
+M-1449656,methyl germane,GeH3CH3,C[GeH3],chemicals package,yes,,4,1.1;-0.25;0.83;-1.81
+M-1493023,formyl fluoride,HFCO,C(=O)F,chemicals package,yes,,3,-0.49;-1.17;1.67
+M-1588674,diformyl ether,CHOOCHO,O=COC=O,typed by hand,yes,,5,5.13;7.0;-1.95;-5.45;1.47
+M-1590870,disilane,Si2H6,[SiH3][SiH3],chemicals package,yes,,2,-3.24;3.12
+M-1603845,Carbonyl selenide,OCSe,C(=O)=[Se],chemicals package,yes,,1,0.0
+M-1605727,dichloromethylene,CCl2,[C](Cl)Cl,chemicals package,yes,,1,3.7
+M-1613510,2H-Thiopyran; tetrahydro-,C5H10S,C1CCSCC1,chemicals package,yes,,5,-0.37;-1.67;-1.57;-0.85;2.08
+M-1630779,Ethene; 1;2-difluoro-; (Z)-,C2H2F2,F/C=C\F,typed by hand,yes,,2,1.64;-0.95
+M-1630780,Ethene; 1;2-difluoro-; (E)-,C2H2F2,F/C=C/F,typed by hand,yes,,2,1.26;-3.41
+M-1630940,Cyclopropane; 1;1-dimethyl-,C5H10,CC1(CC1)C,chemicals package,yes,,1,-2.1
+M-1691889,chlorofluoromethylene,CFCl,F[C]Cl,typed by hand,yes,,1,1.88
+M-1708298,Furan; 2;5-dihydro-,C4H6O,C1C=CCO1,chemicals package,yes,,3,0.25;-6.39;0.92
+M-1708323,Thiophene; 2;5-dihydro-,C4H6S,C1C=CCS1,chemicals package,yes,,5,0.38;0.85;-2.44;2.69;-1.2
+M-1871245,Carbonyl fluoride,FCO,F[C]=O,typed by hand,yes,,1,0.16
+M-1981802,Allyl radical,C3H5,C=C[CH2],typed by hand,yes,,3,-0.11;0.01;-0.03
+M-2053294,Methanimine,CH2NH,C=N,chemicals package,yes,,4,-1.06;-2.07;3.13;5.11
+M-2108205,Chloromethylene,HCCl,[CH]Cl,typed by hand,yes,,1,7.06
+M-2122487,Ethynyl radical,C2H,[C]#C,typed by hand,yes,,1,0.0
+M-2143682,Methoxy radical,CH3O,C[O],typed by hand,no,bonds changed while it settled,2,
+M-2154509,Ethoxy radical,CH3CH2O,CC[O],chemicals package,yes,,4,3.35;0.07;1.34;-0.26
+M-2154598,Difluoromethylene,CF2,F[C]F,typed by hand,yes,,1,0.69
+M-2229074,Methyl radical,CH3,[CH3],chemicals package,yes,,1,-0.0
+M-2264213,Trifluoromethyl radical,CF3,[C](F)(F)F,chemicals package,yes,,1,1.39
+M-2314978,trifluoroiodomethane,CF3I,C(F)(F)(F)I,chemicals package,yes,,2,-0.04;0.04
+M-2317911,1-chloro-1-fluoroethylene,C2H2ClF,C=C(F)Cl,chemicals package,yes,,4,-0.44;0.39;0.95;0.88
+M-2465567,Methylene,CH2,[CH2],chemicals package,no,off by 77.6 degrees,2,77.63;44.5
+M-2551624,Sulfur Hexafluoride,SF6,FS(F)(F)(F)(F)F,chemicals package,yes,,2,0.0;-0.02
+M-2597446,Formyl radical,HCO,[CH]=O,typed by hand,yes,,1,7.8
+M-2612466,(Z)-hexa-1;3;5-triene,C6H8,C=C/C=C\C=C,typed by hand,yes,,2,1.02;-1.68
+M-2669898,vinyl,C2H3,C=[CH],typed by hand,no,off by 13.6 degrees,2,2.24;-13.56
+M-2696926,Nitrosyl chloride,ClNO,N(=O)Cl,chemicals package,yes,,1,2.23
+M-2699798,Sulfuryl fluoride,SO2F2,O=S(=O)(F)F,chemicals package,yes,,2,-2.9;0.96
+M-2713099,Fluoroacetylene,HCCF,C#CF,typed by hand,yes,,2,-0.0;0.0
+M-2781853,cyclopropene,C3H4,C1C=C1,chemicals package,yes,,6,0.37;-0.19;0.47;-1.06;1.25;-1.2
+M-2873509,Butatriene,H2CCCCH2,C=C=C=C,chemicals package,yes,,1,0.04
+M-2961800,cyclopropenone,C2H2CO,C1=CC1=O,chemicals package,yes,,2,-0.68;-0.18
+M-3100047,1-Methylcyclopropene,C4H6,CC1=CC1,chemicals package,yes,,1,0.22
+M-3129906,Isothiocyanic acid,HNCS,C(=N)=S,chemicals package,yes,,2,5.59;-4.2
+M-3170830,Hydroperoxy radical,HO2,[O]O,chemicals package,yes,,1,4.07
+M-3744078,Difluoroamino radical,NF2,[N](F)F,chemicals package,yes,,1,0.45
+M-4109960,dichlorosilane,SiH2Cl2,Cl[SiH2]Cl,chemicals package,yes,,3,-0.11;-0.22;1.16
+M-4164287,Dimethylnitroamine,C2H6N2O2,CN(C)[N+](=O)[O-],chemicals package,no,off by 8.8 degrees,5,-8.84;4.4;6.57;2.36;-4.72
+M-4170303,2-Butenal,CHOCHCHCH3,C/C=C/C=O,chemicals package,yes,,2,-0.93;0.14
+M-4426113,Cyclobutanecarbonitrile,C5H7N,C1CC(C1)C#N,chemicals package,yes,,3,0.48;0.49;0.02
+M-5009278,Cyclopropanone,C3H4O,C1CC1=O,chemicals package,yes,,4,0.56;-1.11;0.56;-0.6
+M-5500210,Cyclopropanecarbonitrile,C4H5N,C1CC1C#N,chemicals package,yes,,2,-0.55;-0.56
+M-6004440,Methylketene,C3H4O,CC=C=O,chemicals package,yes,,4,2.09;-0.45;-3.09;-1.07
+M-6142730,Methylenecyclopropane,C4H6,C=C1CC1,chemicals package,yes,,6,0.71;-1.43;0.71;-1.06;-0.14;-0.94
+M-6251269,Hydrogen methyl disulfide,CH3SSH,CSS,chemicals package,yes,,5,-0.1;-0.79;-0.65;-0.4;0.39
+M-6569513,borazine,B3N3H6,B1NBNBN1,typed by hand,yes,,4,1.95;0.3;-0.97;-0.74
+M-6596505,Selenoformaldehyde,H2CSe,C=[Se],chemicals package,yes,,2,-1.92;0.94
+M-6746947,Cyclopropylacetylene,C5H6,C#CC1CC1,chemicals package,yes,,3,0.05;4.08;-0.56
+M-6806866,chloromethyl radical,CH2Cl,[CH2]Cl,typed by hand,yes,,1,0.58
+M-6829523,Phosphaethyne,HCP,C#P,chemicals package,yes,,1,0.0
+M-6851930,Thioacetaldehyde,CH3CHS,CC=S,chemicals package,yes,,4,-0.59;-0.43;-0.14;-3.29
+M-6914074,hydrogen isocyanide,HNC,[C-]#[NH+],chemicals package,yes,,1,0.0
+M-7175759,thiomethoxy,CH3S,C[S],typed by hand,yes,,2,1.05;-1.06
+M-7446073,Tellurium Dioxide,TeO2,O=[Te]=O,chemicals package,yes,,1,-5.06
+M-7446084,Selenium dioxide,SeO2,O=[Se]=O,chemicals package,yes,,1,-4.41
+M-7446095,Sulfur dioxide,SO2,O=S=O,chemicals package,yes,,1,-3.14
+M-7446119,Sulfur trioxide,SO3,O=S(=O)=O,chemicals package,yes,,1,0.0
+M-7572294,dichloroacetylene,C2Cl2,C(#CCl)Cl,chemicals package,yes,,1,-0.0
+M-7601903,perchloric acid,HClO4,OCl(=O)(=O)=O,chemicals package,yes,,5,4.25;1.41;0.17;0.08;-0.32
+M-7616946,Perchloryl fluoride,ClFO3,O=Cl(=O)(=O)F,chemicals package,yes,,2,-1.49;1.02
+M-7637072,Borane; trifluoro-,BF3,B(F)(F)F,chemicals package,yes,,1,-0.01
+M-7647189,Antimony pentachloride,SbCl5,Cl[Sb](Cl)(Cl)(Cl)Cl,typed by hand,yes,,2,0.01;-0.03
+M-7664417,Ammonia,NH3,N,chemicals package,yes,,1,0.98
+M-7664939,Sulfuric acid,H2SO4,OS(=O)(=O)O,chemicals package,yes,,3,-1.69;-0.91;-1.37
+M-7697372,Nitric acid,HNO3,[N+](=O)(O)[O-],chemicals package,no,off by 8.9 degrees,4,8.9;0.45;0.17;0.17
+M-7719097,thionyl chloride,SOCl2,O=S(Cl)Cl,chemicals package,yes,,2,1.64;0.21
+M-7719122,Phosphorus trichloride,PCl3,P(Cl)(Cl)Cl,chemicals package,yes,,1,0.1
+M-7722841,Hydrogen peroxide,H2O2,OO,chemicals package,yes,,1,7.29
+M-7727153,Aluminum Bromide,AlBr3,[Al](Br)(Br)Br,chemicals package,yes,,1,-0.0
+M-7732185,Water,H2O,O,chemicals package,yes,,1,2.73
+M-7782776,Nitrous acid,HNO2,N(=O)O,chemicals package,no,off by 11.9 degrees,2,11.87;5.38
+M-7782798,hydrogen azide,HN3,N=[N+]=[N-],chemicals package,no,off by 8.2 degrees,1,8.2
+M-7782890,lithium amide,LiNH2,[Li]N,typed by hand,yes,,1,-4.06
+M-7783064,Hydrogen sulfide,H2S,S,chemicals package,yes,,1,0.24
+M-7783075,Hydrogen selenide,H2Se,[SeH2],chemicals package,yes,,1,0.51
+M-7783097,Hydrogen Telluride,H2Te,[TeH2],chemicals package,yes,,1,-2.43
+M-7783417,Difluorine monoxide,F2O,O(F)F,chemicals package,yes,,1,2.86
+M-7783428,Thionyl Fluoride,F2SO,O=S(F)F,chemicals package,yes,,2,-0.91;0.15
+M-7783542,Nitrogen trifluoride,NF3,N(F)(F)F,chemicals package,yes,,1,0.83
+M-7783553,Phosphorus trifluoride,PF3,FP(F)F,chemicals package,yes,,1,-3.74
+M-7783564,Antimony Trifluoride,SbF3,F[Sb](F)F,chemicals package,yes,,1,-6.76
+M-7783600,Sulfur tetrafluoride,SF4,FS(F)(F)F,chemicals package,yes,,3,0.93;-1.39;3.05
+M-7783611,Silicon tetrafluoride,SiF4,F[Si](F)(F)F,chemicals package,yes,,1,-0.01
+M-7784330,Arsenic tribromide,AsBr3,[As](Br)(Br)Br,chemicals package,yes,,1,0.05
+M-7784341,Arsenous trichloride,AsCl3,Cl[As](Cl)Cl,chemicals package,yes,,1,0.2
+M-7784352,Arsenic trifluoride,AsF3,F[As](F)F,chemicals package,yes,,1,-3.32
+M-7784363,Arsenic pentafluoride,AsF5,F[As](F)(F)(F)F,chemicals package,yes,,2,-0.0;-0.03
+M-7784421,Arsine,AsH3,[AsH3],chemicals package,yes,,1,-2.81
+M-7787522,beryllium dihydride,BeH2,[BeH2],typed by hand,yes,,1,0.0
+M-7787715,Bromine trifluoride,BrF3,FBr(F)F,chemicals package,yes,,1,-5.55
+M-7789255,Nitrosyl fluoride,FNO,N(=O)F,chemicals package,yes,,1,1.12
+M-7789266,Fluorine nitrate,FNO3,[N+](=O)([O-])OF,chemicals package,yes,,4,5.35;0.18;-1.25;1.07
+M-7789302,bromine pentafluoride,BrF5,FBr(F)(F)(F)F,chemicals package,yes,,2,-2.8;-0.65
+M-7789415,Calcium dibromide,CaBr2,Br[Ca]Br,typed by hand,yes,,1,0.0
+M-7789608,Phosphorus tribromide,PBr3,P(Br)(Br)Br,chemicals package,yes,,1,-0.11
+M-7790912,Chlorine trifluoride,ClF3,FCl(F)F,chemicals package,yes,,2,-3.72;-7.47
+M-7790923,hypochlorous acid,HOCl,OCl,chemicals package,yes,,1,4.06
+M-7791211,Dichlorine monoxide,Cl2O,O(Cl)Cl,chemicals package,yes,,1,3.96
+M-7791255,Sulfuryl chloride,SO2Cl2,O=S(=O)(Cl)Cl,chemicals package,no,off by 9.6 degrees,3,5.05;1.98;-9.63
+M-7803498,hydroxylamine,NH2OH,NO,chemicals package,yes,,3,4.23;-1.42;3.74
+M-7803512,Phosphine,PH3,P,chemicals package,yes,,1,-1.02
+M-7803523,Stibine,SbH3,[SbH3],typed by hand,yes,,1,-2.67
+M-7803625,Silane,SiH4,[SiH4],chemicals package,yes,,1,-0.0
+M-10022501,Nitryl fluoride,FNO2,O=[N+]([O-])F,chemicals package,yes,,2,-2.08;4.17
+M-10024972,Nitrous oxide,N2O,N#[N+][O-],chemicals package,yes,,1,0.0
+M-10025679,Disulfur dichloride,ClSSCl,ClSSCl,chemicals package,yes,,1,-0.64
+M-10025782,Trichlorosilane,SiHCl3,Cl[SiH](Cl)Cl,chemicals package,yes,,2,0.16;-0.13
+M-10025851,nitrogen trichloride,NCl3,N(Cl)(Cl)Cl,chemicals package,yes,,1,1.4
+M-10025873,Phosphoryl chloride,Cl3PO,O=P(Cl)(Cl)Cl,chemicals package,yes,,2,2.06;-1.81
+M-10025919,Antimony Trichloride,SbCl3,Cl[Sb](Cl)Cl,chemicals package,yes,,1,-2.3
+M-10026047,Silane; tetrachloro-,SiCl4,[Si](Cl)(Cl)(Cl)Cl,chemicals package,yes,,1,-0.0
+M-10028156,Ozone,O3,[O-][O+]=O,chemicals package,yes,,1,3.58
+M-10049044,Chlorine dioxide,OClO,O=Cl[O],chemicals package,yes,,1,-3.6
+M-10060114,Germanium dichloride,GeCl2,Cl[Ge]Cl,chemicals package,yes,,1,-0.83
+M-10102440,Nitrogen dioxide,NO2,[O]N=O,chemicals package,yes,,1,3.78
+M-10325390,Borane; dichloro-,BHCl2,ClBCl,typed by hand,yes,,2,0.45;-0.22
+M-10405273,difluoramine,NHF2,N(F)F,chemicals package,yes,,2,1.33;4.22
+M-10544500,Octasulfur,S8,S1SSSSSSS1,chemicals package,yes,,1,0.48
+M-10544726,Dinitrogen tetroxide,N2O4,O=[N+]([O-])[N+](=O)[O-],chemicals package,yes,,2,-0.59;1.19
+M-10544737,Dinitrogen trioxide,N2O3,N(=O)[N+](=O)[O-],chemicals package,yes,,4,3.0;-0.45;-3.53;3.98
+M-10545990,Sulfur dichloride,SCl2,S(Cl)Cl,chemicals package,yes,,1,0.44
+M-12033497,Nitrogen trioxide,NO3,[O][N+](=O)[O-],typed by hand,yes,,1,-0.0
+M-12057248,dilithium oxide,Li2O,[Li]O[Li],typed by hand,no,nothing measured to check it with,1,
+M-12071271,Silicon dicarbide,SiC2,[Si]1C#C1,typed by hand,no,no starting shape,1,
+M-12075353,carbon trimer,C3,[C]=C=[C],typed by hand,yes,,1,0.0
+M-12141116,magnesium hydroxide,MgOH,[Mg]O,typed by hand,yes,,1,0.0
+M-12164975,Phosphorus dioxide,PO2,O=P[O],chemicals package,yes,,1,-11.84
+M-12185103,Phosphorus tetramer,P4,P12P3P1P23,typed by hand,yes,,1,-0.0
+M-12258989,Disodium dichloride,Na2Cl2,[Na+].[Na+].[Cl-].[Cl-],chemicals package,no,stopped: InputError Too close interatomic distances found,1,
+M-12285642,Sodium Fluoride Dimer,Na2F2,,not in the list,no,no structure listed,2,
+M-12292238,Dichlorine dioxide,ClOOCl,ClOOCl,typed by hand,yes,,1,3.74
+M-12597034,Sulfur trimer,S3,S=S=S,chemicals package,yes,,1,-1.48
+M-13205442,Borane carbonyl,BH3CO,[BH3-][C+]=O,typed by hand,yes,,2,2.35;-1.81
+M-13444876,Nitrosyl bromide,BrNO,N(=O)Br,chemicals package,yes,,1,2.41
+M-13444901,Nitryl chloride,ClNO2,O=[N+]([O-])Cl,typed by hand,yes,,2,-1.92;3.85
+M-13445506,Diphosphine,P2H4,PP,chemicals package,yes,,3,-0.03;-0.47;-5.27
+M-13453526,Fluoromethylene,HCF,[CH]F,typed by hand,yes,,1,1.83
+M-13465071,Disulfane,H2S2,SS,chemicals package,yes,,1,0.28
+M-13465662,Selenium tetrafluoride,SeF4,F[Se](F)(F)F,chemicals package,no,off by 35.4 degrees,2,-19.39;-35.42
+M-13465719,trifluorosilane,SiHF3,F[SiH](F)F,typed by hand,yes,,2,-2.82;2.58
+M-13465731,bromosilane,SiH3Br,[SiH3]Br,typed by hand,yes,,1,-2.26
+M-13465786,chlorosilane,SiH3Cl,[SiH3]Cl,chemicals package,yes,,2,-0.12;0.1
+M-13478201,Phosphoryl fluoride,F3PO,O=P(F)(F)F,chemicals package,yes,,2,-2.45;1.95
+M-13517118,Hypobromous acid,HOBr,OBr,chemicals package,yes,,1,4.91
+M-13537309,monofluorogermane,GeH3F,F[GeH3],chemicals package,yes,,1,-2.61
+M-13537332,monofluorosilane,SiH3F,[SiH3]F,typed by hand,yes,,2,-3.13;2.78
+M-13569329,Dichlorosilylene,SiCl2,Cl[Si]Cl,typed by hand,yes,,1,-3.1
+M-13569454,monobromosilylene,HSiBr,[SiH]Br,typed by hand,yes,,1,1.06
+M-13637633,chlorinepentafluoride,ClF5,FCl(F)(F)(F)F,chemicals package,yes,,1,2.73
+M-13637655,monochlorogermane,GeH3Cl,Cl[GeH3],chemicals package,yes,,1,1.77
+M-13701672,Diboron tetrachloride,B2Cl4,B(B(Cl)Cl)(Cl)Cl,chemicals package,yes,,2,0.55;-1.96
+M-13709358,Difluorodisulfane,FSSF,FSSF,chemicals package,yes,,1,-2.26
+M-13709369,Xenon difluoride,XeF2,F[Xe]F,chemicals package,yes,,1,0.0
+M-13709541,Sulfur tetrafluoride oxide,SOF4,O=S(F)(F)(F)F,chemicals package,no,off by 28.8 degrees,4,-1.65;-28.75;11.1;-14.76
+M-13709610,Xenon tetrafluoride,XeF4,F[Xe](F)(F)F,chemicals package,yes,,2,-0.01;-0.05
+M-13709836,Difluoroborane,BHF2,B(F)F,chemicals package,yes,,2,-2.48;1.24
+M-13765430,Phosphino radical,PH2,[PH2],chemicals package,yes,,1,-0.41
+M-13765441,Silyl radical,SiH3,[SiH3],chemicals package,yes,,1,4.81
+M-13770406,Amino radical,NH2,[NH2],typed by hand,yes,,1,6.48
+M-13773814,Krypton difluoride,KrF2,F[Kr]F,chemicals package,yes,,1,0.0
+M-13774817,borane ammonia,BH3NH3,[BH3-][NH3+],typed by hand,yes,,2,0.54;-2.35
+M-13780579,sulfur chloropentafluoride,SF5Cl,FS(F)(F)(F)(F)Cl,chemicals package,yes,,2,-0.08;0.07
+M-13812436,(Z)-Difluorodiazene,N2F2,F/N=N\F,chemicals package,no,off by 8.8 degrees,1,8.84
+M-13814250,sulfur difluoride,SF2,FSF,chemicals package,yes,,1,-0.56
+M-13817066,Hydrogen phosphorus oxide,HPO,O=P,chemicals package,yes,,1,-0.89
+M-13824367,difluorosilane,SiH2F2,F[SiH2]F,chemicals package,yes,,2,-4.86;6.09
+M-13825906,silicon dihydride,SiH2,[SiH2],typed by hand,yes,,1,5.07
+M-13840885,Boron dioxide,BO2,[O]B=O,typed by hand,yes,,1,0.0
+M-13845120,Aluminum; di-μ-chlorotetrachlorodi-,Al2Cl6,Cl[Al]1(Cl)Cl[Al](Cl)(Cl)Cl1,typed by hand,no,"stopped: AtomValenceException Explicit valence for atom # 1 Al, 4, is greater than permitt",2,
+M-13845233,trisulfane,HSSSH,SSS,chemicals package,yes,,4,0.96;0.79;1.23;1.13
+M-13847659,Nitrogen trifluoride oxide,F3NO,[N+]([O-])(F)(F)F,chemicals package,yes,,2,-1.96;1.61
+M-13873524,Phosphorus difluoride,PF2,F[P]F,typed by hand,yes,,1,-4.85
+M-13931970,Chlorosilylene,HSiCl,[SiH]Cl,typed by hand,yes,,1,0.33
+M-13940631,Germanium difluoride,GeF2,F[Ge-]=[F+],chemicals package,yes,,1,-2.68
+M-13965736,Diboron tetrafluoride,B2F4,B(B(F)F)(F)F,chemicals package,yes,,2,2.28;-4.76
+M-14034798,Hypofluorous acid,HOF,OF,chemicals package,yes,,1,5.1
+M-14097008,Thiohydroxylamine,NH2SH,NS,typed by hand,yes,,6,-1.25;-2.65;-0.71;-2.81;-0.59;-6.29
+M-14332219,Hypoiodous acid,HOI,OI,chemicals package,yes,,1,3.36
+M-14332286,Nitrosyl hydride,HNO,N=O,chemicals package,yes,,1,4.27
+M-14452643,boron dihydride,BH2,[BH2],chemicals package,yes,,1,-2.67
+M-14457659,aluminum dihydride,AlH2,[AlH2],typed by hand,yes,,1,-3.24
+M-14457706,Selenium Dichloride,SeCl2,Cl[Se]Cl,chemicals package,yes,,1,0.35
+M-14457853,hydrogen boron sulfide,HBS,B=S,chemicals package,yes,,1,0.0
+M-14523989,Formic acid dimer,C2H4O4,,not in the list,no,no structure listed,2,
+M-14699991,Hydrogen trioxide,H2O3,OOO,typed by hand,yes,,2,5.06;3.23
+M-14720300,Chlorodifluoroborane,BClF2,B(F)(F)Cl,chemicals package,yes,,2,;-2.3
+M-14720355,Boranamine,BH2NH2,BN,typed by hand,yes,,2,-0.16;-1.94
+M-15499237,Dioxygen monofluoride radical,FOO,[O]OF,chemicals package,yes,,1,1.93
+M-15626434,(E)-diazene,N2H2,[H]/N=N/[H],typed by hand,yes,,1,2.66
+M-15861059,monofluoroamine,NH2F,NF,chemicals package,yes,,2,3.02;2.29
+M-16136848,1-chloro-1-propene(Z),C3H5Cl,C/C=C\Cl,typed by hand,yes,,1,-1.44
+M-16136859,1-chloro-1-propene(E),C3H5Cl,C/C=C/Cl,chemicals package,yes,,1,0.64
+M-16955354,Bicyclo[1.1.0]butane-1-carbonitrile,C5H5N,C1C2C1(C2)C#N,chemicals package,yes,,1,2.82
+M-18282774,Thioketene,CH2CS,C=C=S,chemicals package,yes,,1,-3.48
+M-18283937,Tetraborane(10),B4H10,,not in the list,no,no structure listed,9,
+M-18447535,diaminoborane,NH2BHNH2,NBN,typed by hand,yes,,3,2.25;-0.09;-1.81
+M-18820638,Thiazyl fluoride,FSN,N#SF,chemicals package,yes,,1,-4.98
+M-19121563,borane phosphine,BH3PH3,[BH3-][PH3+],typed by hand,yes,,4,-0.66;0.46;2.77;-4.87
+M-19269853,Sulfur tetramer,S4,S1SSS1,chemicals package,no,off by 17.4 degrees,1,-17.37
+M-19287457,Diborane,B2H6,[H]B1([H])[H]B([H])([H])[H]1,typed by hand,no,"stopped: AtomValenceException Explicit valence for atom # 1 B, 4, is greater than permitte",4,
+M-20901217,Disulfur monoxide,SSO,O=S=S,chemicals package,yes,,1,-3.33
+M-21295501,Phosphorus oxychloride,OPCl,O=PCl,typed by hand,yes,,1,-3.82
+M-24968556,germylene,GeH2,[GeH2],typed by hand,yes,,1,-4.61
+M-25474924,Disulfur dinitride,S2N2,N1=S=NS1,chemicals package,no,no starting shape,2,
+M-30664121,Hydrogen fluoride dimer,H2F2,,not in the list,no,no structure listed,1,
+M-30708806,Chlorine trifluoride oxide,ClOF3,O=Cl(F)(F)F,typed by hand,yes,,3,-5.42;1.56;1.7
+M-35634107,Propellane,C5H6,C1C23C1(C2)C3,chemicals package,yes,,4,0.91;-0.59;0.85;-2.61
+M-39594917,Sulfur chloride,ClS2,[S]SCl,typed by hand,yes,,1,-0.23
+M-50561303,fluorosilylene,HSiF,[SiH]F,typed by hand,yes,,1,-3.81
+M-54680523,Nitrosoethylene,C2H3NO,C=CN=O,chemicals package,yes,,3,0.65;4.16;-0.03
+M-56077920,Dioxymethyl radical,H2COO,C=[O+][O-],typed by hand,yes,,2,3.53;-2.43
+M-57932566,NO dimer,ONNO,,not in the list,no,no structure listed,1,
+M-61183537,Phosphaethene,CH2PH,C=P,typed by hand,yes,,4,-1.16;1.07;0.09;0.28
+M-61192709,Aluminum isocyanide,AlNC,[Al][N+]#[C-],typed by hand,yes,,1,-0.0
+M-62607447,hydrogen thioperoxide,HOSH,OS,typed by hand,yes,,2,2.58;-1.46
+M-64422260,Sulfur chloride fluoride,SFCl,FSCl,typed by hand,yes,,1,-0.11

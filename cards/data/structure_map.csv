@@ -125,7 +125,6 @@ C-20634,Barlowite,Cu3.99 Br.95 Cl.09 F O5.85 H5.85,-7.609,0.909,1.637
 C-16695,Barringerite,Fe2 P,-1.347,-1.497,-3.337
 C-19463,Barylite,Ba Be2 Si2 O7,2.27,-0.093,-1.577
 C-9300,Barysilite,Pb8 Mn Si6 O21,-1.377,-2.76,-2.914
-C-17447,Baryte,Ba S,-3.578,-2.239,-3.254
 C-13289,Barytocalcite,Ba Ca C2 O6,0.064,-0.957,-1.202
 C-17644,Bassanite,Ca4 S2 O9,-2.991,-1.466,-3.872
 C-1553,Bastnasite-(Ce),Ce C O3 F,3.459,-2.879,-1.433
@@ -268,7 +267,7 @@ C-18182,Catapleite,Zr Si3 Na2 O11.001,-4.334,-2.669,0.576
 C-9852,Cattierite,Co S2,-0.856,1.21,1.166
 C-9473,Cavoite,Ca V3 O7,-0.117,-6.16,-3.188
 C-14834,Cechite,Pb (Fe.8 Mn.2) V O5 H,-1.262,1.312,-1.214
-C-17448,Celestine,Sr S,-3.83,-1.695,-2.45
+C-5557,Celestine,Sr S O4,-0.82,-1.555,0.411
 C-13523,Cementite,Fe3 C,-1.846,-4.208,-3.138
 C-11686,Cerianite-(Ce),Ce O2,-0.212,0.976,0.937
 C-11142,Cerium,Ce,-2.175,-2.623,-0.574

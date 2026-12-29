@@ -32,7 +32,12 @@ for s in E.symbol:
     ks = [k for k in cb if k[0] == s]; one = [curve(q) for i in items for e, n, nb, q in i["sh"] if e == s and (e, n) not in cb]
     w = [(len(C[k]), cb[k]**2) for k in ks]+[(1, q) for q in one]
     if w: EB[s] = np.sqrt(sum(a*b for a, b in w)/sum(a for a, _ in w))
-eD = dict(zip(EB, spread(np.array([aim(b) for b in EB.values()]), .3))); cK = list(cb); cD = dict(zip(cK, spread(np.array([aim(cb[k]) for k in cK]), .085)))
+# Elements and corners are pushed apart a little, and one changed average can ripple through all of them. So their places are frozen in data/seats.json.
+# New ones get their own place and nobody moves. --reseat works them all out again.
+SEATS = os.path.join(HERE, "data", "seats.json"); cK = list(cb); old_ = json.load(open(SEATS)) if os.path.exists(SEATS) and "--reseat" not in sys.argv else {}
+def seats(kind, B, gap):
+    have = old_.get(kind, {}); return {k: unit(np.array(have[k])) if k in have else v for k, v in zip(B, spread(np.array([aim(b) for b in B.values()]), gap))}
+eD = seats("elements", EB, .3); cD = seats("corners", {f"{e}-{n}": cb[e, n] for e, n in cK}, .085); json.dump(dict(elements={k: rnd(v) for k, v in eD.items()}, corners={k: rnd(v) for k, v in cD.items()}), open(SEATS, "w", newline="\n"), separators=(",", ":")); cD = {k: cD[f"{k[0]}-{k[1]}"] for k in cK}
 O = np.zeros(3); none = [s for s in E.symbol if s not in EB]
 add("ZERO", "Zero point", "", 0, O, 0, None, note="Everything on this map grows out of here.")
 for k, (i, n) in enumerate((("u", "Up quark"), ("d", "Down quark"), ("e", "Electron"))): add(i, n, "", 1, unit([math.cos(k*2.094), .2, math.sin(k*2.094)]), LR[1], None, par=[0], note="No angles down here. Placed evenly, by hand.")
@@ -194,11 +199,14 @@ for k, i in enumerate(items):
             if (h[1], len(v)) in cb: u = v/np.linalg.norm(v, axis=1)[:, None]; a = np.degrees(np.arccos(np.clip(u@u.T, -1, 1)))[np.triu_indices(len(u), 1)]; vec[h[1], len(v)].append((float(np.linalg.norm(np.sqrt(curve(a))-cb[h[1], len(v)]))+(0 if i["note"] else .06), i["name"], [h[1]]+[str(e) for e in g["allE"][o]], np.vstack([[0, 0, 0], v]), float(d[o].min()), float(d[o].max())))
     c = cc.loc[i["id"]]; dn = q["crystal_density"]; tt = re.sub(r"\s+", " ", re.sub(r"_cod_database_code\s*\d+|_database_code\S*\s*\d*|<missing>", "", q["pub_title"] or "")).strip()
     INF[at[i["id"]]] = [system(q["hm_notation"]), c.space_group, [float(q[x]) for x in ("a", "b", "c", "alpha", "beta", "gamma")], None if dn in (None, "None", "") else float(dn), g["cell_atoms"], rows_, c.conditions, tt[:170], per[i["name"]]-1, ch, float(c.average_off_cube_deg)]
+SMALL = json.load(open(os.path.join(HERE, "data", "small_shapes.json")))      # pictures for the small molecules, made by build_small.py
 mol = rd("molecules.csv").set_index("card_id"); ag = rd("angles.csv"); ag = ag[ag.check == ""]
 for i in items:
     if i["kind"] == "m":
         a_ = ag[ag.casno.astype(str) == i["id"][2:]]; mm = mol.loc[i["id"]] if i["id"] in mol.index else None; num = lambda v: None if v in ("", None) else float(v)
-        INF[at[i["id"]]] = [[[f"{x.a}–{x.b}–{x.c}", round(float(x.angle_deg), 2)] for x in a_.itertuples()], num(mm.weakest_bond_kJ) if mm is not None else None, num(mm.comes_apart_K_rough) if mm is not None else None, a_.source.iloc[0] if len(a_) else "", num(mm.most_off_cube_deg) if mm is not None else None]
+        INF[at[i["id"]]] = [[[f"{x.a}–{x.b}–{x.c}", round(float(x.angle_deg), 2)] for x in a_.itertuples()], num(mm.weakest_bond_kJ) if mm is not None else None, None, a_.source.iloc[0] if len(a_) else "", num(mm.most_off_cube_deg) if mm is not None else None]
+        q = SMALL.get(i["id"])
+        if q: INF[at[i["id"]]] += [pack(q["elements"], np.array(q["xyz"]), [tuple(b) for b in q["bonds"]]), int(q["exact"]), q["off"], q["checked"]]
     if i["kind"] == "f":
         f_ = fs[i["name"]]; m = {}
         for e, n, nb, a in i["sh"]: m.setdefault((e, n, nb), []).append(a)
@@ -215,8 +223,8 @@ print("sheets:", len(INF), "| no 3D chunk:", fail, "| crystal families:", {k: su
 for b, t in BLD.items(): INF[at[b]] = [t]
 for b, t in MIX_.items(): INF[at[b]] = t
 # ---- heat everything: [wobble in Å, lets go at K, what happens, boils at K]
-from heat_all import wobble, LIMIT, snaps
-SMI = {q.split("|")[0]: q.split("|")[1] for q in open(os.path.join(HERE, "data", "famous_list.txt"), encoding="utf-8").read().splitlines() if q and q[0] != "#"}; HW = {}; MP = rd("melting.csv").set_index("card_id"); HS_ = {"OPEN_NTBKM": "Bradley open melting point set", "CRC_ORG": "CRC Handbook", "CRC_INORG": "CRC Handbook", "WEBBOOK": "NIST WebBook", "COMMON_CHEMISTRY": "CAS Common Chemistry", "WIKIDATA": "Wikidata", "HEOS": "CoolProp equations of state", "YAWS": "Yaws handbook"}
+from heat_all import wobble, LIMIT
+HW = {}; MP = rd("melting.csv").set_index("card_id"); HS_ = {"OPEN_NTBKM": "Bradley open melting point set", "CRC_ORG": "CRC Handbook", "CRC_INORG": "CRC Handbook", "WEBBOOK": "NIST WebBook", "COMMON_CHEMISTRY": "CAS Common Chemistry", "WIKIDATA": "Wikidata", "HEOS": "CoolProp equations of state", "YAWS": "Yaws handbook"}
 for i in items:
     j = at[i["id"]]; w = snap = None; src = ""; k, what, boil = None, "", None; mp = MP.loc[i["id"]] if i["id"] in MP.index else None
     if i["kind"] == "c":
@@ -225,11 +233,9 @@ for i in items:
         elif one and i["name"] != "Graphite nitrate": q = INF[at["E-"+one[1]]]; k, what, boil = q[11], "melts", q[12]; src = "element"
         if mp is not None and what in ("", "melts") and src != "element": k, what, src = float(mp.melts_K), "melts", HS_[mp.melt_source]; boil = float(mp.boils_K) if mp.boils_K not in ("", None) else None
     else:
-        snap = INF[j][2] if i["kind"] == "m" else snaps(SMI[i["name"]])
         if mp is not None:
             k = float(mp.melts_K) if mp.melts_K not in ("", None) else None; boil = float(mp.boils_K) if mp.boils_K not in ("", None) else None; src = " and ".join(dict.fromkeys(HS_[q] for q in (mp.melt_source, mp.boil_source) if q)); what = "melts"
             if k is None: k, boil, what = boil, None, "boils"
-        else: k, what = snap, "comes apart"
     HW[j] = [None if w is None else round(w, 3), k, what, boil, None if snap is None else round(snap), src]
 for x in E.itertuples(): q = INF[at["E-"+x.symbol]]; HW[at["E-"+x.symbol]] = [None, q[11], "melts", q[12], None, "element"]
 print("heat everything:", {l: (sum(N_[j]["layer"] == l for j in HW), sum(N_[j]["layer"] == l and v[1] is not None for j, v in HW.items())) for l in (3, 5, 6)}, "(all, limit known) | measured wobble:", sum(v[0] is not None for v in HW.values()))

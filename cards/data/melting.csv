@@ -475,7 +475,6 @@ C-9363,Avogadrite,843.15,,CRC_INORG,,recipe: Potassium fluoroborate
 C-15497,Baddeleyite,2185.15,,CRC_INORG,,recipe: Titanium(IV) oxide (rutile)
 C-5559,Barite,1853.15,,CRC_INORG,,recipe: Barium sulfate
 C-16695,Barringerite,1643.15,,CRC_INORG,,recipe: Iron phosphide (Fe2P)
-C-17447,Baryte,2500.15,,CRC_INORG,,recipe: Barium sulfide
 C-19147,Berzelianite,1386.15,,CRC_INORG,,recipe: Copper(I) selenide
 C-9493,Biphosphammite,463.15,,CRC_INORG,,recipe: Ammonium dihydrogen phosphate
 C-19017,Bonazziite,580.15,,CRC_INORG,,recipe: Arsenic sulfide
@@ -490,7 +489,7 @@ C-15178,Cadmoselite,1513.15,,CRC_INORG,,recipe: Cadmium selenide
 C-18895,Calcite,1073.15,,CRC_INORG,,recipe: Calcium carbonate (calcite)
 C-11330,Carobbiite,1131.15,,CRC_INORG,,recipe: Potassium fluoride
 C-19242,Cassiterite,1903.15,,CRC_INORG,,recipe: Tin(IV) oxide
-C-17448,Celestine,2499.15,,CRC_INORG,,recipe: Strontium sulfide
+C-5557,Celestine,1879.15,,CRC_INORG,,recipe: Strontium sulfate
 C-11686,Cerianite-(Ce),2753.15,,CRC_INORG,,recipe: Cerium(IV) oxide
 C-18892,Changbaiite,1616.15,,CRC_INORG,,recipe: Lead(II) niobate
 C-11275,Chlorargyrite,728.15,,CRC_INORG,,recipe: Silver(I) chloride
