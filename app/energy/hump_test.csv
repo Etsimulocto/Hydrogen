@@ -1,0 +1,16 @@
+reaction,published_kJ,found_kJ,miss_kJ,way_down_cm-1,seconds,why_not
+Formimidic acid becomes formamide,151.5,151.9,0.4,-1930.9,148,
+Vinyl alcohol becomes acetaldehyde,255.0,253.0,-2.0,-2206.4,270,
+Hydrogen cyanide becomes hydrogen isocyanide,201.4,193.8,-7.6,-1159.1,183,
+Acetonitrile becomes methyl isocyanide,271.7,,,,98,2 ways down [-582. -295.]
+Cyclobutene opens into butadiene,146.5,,,,402,0 ways down [142. 279.]
+Hexatriene closes into cyclohexadiene,129.7,,,,2205,the climb didn't settle; the climb didn't settle; the climb didn't settle
+Butadiene + ethylene make cyclohexene,93.9,161.5,67.6,-640.4,1881,
+Laughing gas + ethylene make a ring,115.5,,,,262,the climb didn't settle
+Hydrogen azide + ethylene make a ring,83.7,,,,1115,the climb didn't settle; 0 ways down [175. 330.]; the climb didn't settle
+Diazomethane + ethylene make a ring,57.7,,,,899,the climb didn't settle; the climb didn't settle
+Hydrogen atom + ethylene,7.7,,,,455,leads somewhere else; leads somewhere else
+Methyl + ethylene,26.8,25.3,-1.5,-587.9,458,
+Hydroxyl + methane,25.6,25.1,-0.5,-1232.9,339,
+Methyl + hydrogen,49.8,49.8,0.0,-1431.6,168,
+Hydrogen atom + laughing gas,71.9,,,,804,the climb didn't settle; the climb didn't settle

@@ -46,6 +46,11 @@ def strong(sym, x, q, u, basis="def2-tzvp"):
 if __name__ == "__main__":
     J = json.load(open(sys.argv[1], encoding="utf-8")); say(kind="start", molecules=len(J["molecules"]), threads=int(TH), python=sys.version.split()[0], system=sys.platform)
     for k, m in enumerate(J["molecules"]):
+        if "hump" in m:
+            t = time.time()
+            try: sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import hump; r = hump.whole(m["hump"]["in"], m["hump"]["out"], lambda **a: say(kind="step", id=m["id"], step=a["step"])); say(kind="done", id=m["id"], ok=r["ok"], hump=r.get("hump"), X=r.get("X"), sym=r["sym"], problem=r.get("why") or "", seconds=round(time.time()-t, 1))
+            except Exception as err: say(kind="done", id=m["id"], ok=False, problem=f"{type(err).__name__}: {err}"[:300], seconds=round(time.time()-t, 1))
+            continue
         t = time.time(); q, u = m.get("charge", 0), m.get("unpaired", 0)
         try:
             Z = np.array([gto.charge(s) for s in m["sym"]]); x = np.array(m["X"], float).ravel()/A

@@ -34,3 +34,13 @@ On any reaction card in the app (not on the site). It takes the molecules by nam
 - **Test, rules locked first** (`energy/known_locked.json`, commit f8123e4; results in `energy/known_test.csv`): 29 known reactions against measured gas values. Direction right in 29 of 29, middle miss 13.2 kJ/mol for one of the first ingredient (pass mark 90% and 20). **Pass.** Nine in ten are under 58.
 - **Weak spot, seen afterwards:** oxygen reactions that make water came out low all 10 times, by 2 to 9%. Oxygen to ozone missed by 51 kJ per oxygen. No correction is applied.
 - Sulfur and phosphorus are barely tested. How fast a reaction goes is still not known.
+
+## The hump (failed its test, switched off)
+
+The hump is the top of the energy hill between start and finish. `energy/hump.py` tries to find it with nothing but the start shapes and what is bonded at the end.
+
+- **Test, rules locked first** (`energy/hump_locked.json`, commit d6cf40f; results in `energy/hump_test.csv`): 15 reactions with published humps. It needed 12 found and a middle miss of 10 kJ/mol or less. **Fail: 7 of 15 found.**
+- **Where it works:** three of four atom-hopping reactions inside one small molecule, and three of five with a loose atom or fragment. Those six are all within 8 kJ/mol.
+- **Where it breaks:** rings opening or closing, and two whole molecules joining. None of those six came out right.
+- **The worst one:** butadiene + ethylene passed all of its own checks and gave 161.5. The published number is 93.9. It found a real top, but not the lowest one. So "it checked out" does not yet mean "it's right".
+- The card and work list parts are written but off (`HUMP` in `extra.js`). They stay off until a new version passes a new locked test on reactions it has not seen. These 15 are practice from now on.

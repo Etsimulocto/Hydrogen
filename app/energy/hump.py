@@ -14,6 +14,7 @@ import worker as W
 from worker import A, KJ, xtb, strong
 from scipy.optimize import minimize
 from pyscf import dft, gto; from pyscf.data import elements
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pure.zip"))       # geomeTRIC, networkx and six, plain Python, so nothing to install
 import geometric.optimize, geometric.engine, geometric.molecule, geometric.errors
 RAD = dict(H=.31, C=.76, N=.71, O=.66, F=.57, Cl=1.02, S=1.05, P=1.07)
 norm = np.linalg.norm
@@ -102,7 +103,7 @@ class Eng(geometric.engine.Engine):
     def calc_new(s, c, d): e, g = s.f(c); return dict(energy=e, gradient=g)
 def geo(sym, X, f, hess=None, top=False, steps=60, loose=False):
     with tempfile.TemporaryDirectory() as t, contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
-        logging.disable(logging.CRITICAL); k = dict(customengine=Eng(sym, X, f), input=os.path.join(t, "x"), maxiter=steps, check=0, qccnv=False, verbose=0)
+        logging.disable(logging.CRITICAL); k = dict(customengine=Eng(sym, X, f), input=os.path.join(t, "x"), maxiter=steps, check=0, qccnv=False, verbose=0, logIni=os.path.join(os.path.dirname(os.path.abspath(__file__)), "quiet.ini"))
         if hess is not None: h = os.path.join(t, "h.txt"); np.savetxt(h, hess); k["hessian"] = "file:"+h
         if top: k["transition"] = True; k["trust"] = .05; k["tmax"] = .15
         k.update(convergence_energy=5e-6, convergence_grms=6e-4, convergence_gmax=1e-3, convergence_drms=4e-3, convergence_dmax=7e-3)
@@ -185,6 +186,23 @@ def find(rx, say=lambda **k: None, seeds=8, tries=3):
             log.append("found")
         except Exception as err: log.append(f"{type(err).__name__}: {err}"[:120])
     out = best or dict(ok=False, why="; ".join(log)); out["log"] = log; out["seconds"] = round(time.time()-t0); return out
+def start(mols):
+    """Energy of what goes in: each molecule settled with the climbing method, then the big-basis energy."""
+    e = 0
+    for m in mols:
+        s, x = m["sym"], np.array(m["X"], float); f = Good(s, m.get("charge", 0), m.get("unpaired", 0))
+        if len(s) > 1: y, ok = geo(s, x, f); x = y if ok else x
+        e += strong(s, x.ravel()/A, m.get("charge", 0), m.get("unpaired", 0))[0]
+    return e
+def whole(ins, outs, say):
+    """What the app asks for: lists of molecules in and out -> the hump in kJ/mol."""
+    def join(ms):
+        S, X, P, B, o = [], [], [], [], 0
+        for m in ms: x = np.array(m["X"], float); B += [(i+o, j+o) for i, j in bonds(m["sym"], x)]; P.append(list(range(o, o+len(x)))); S += m["sym"]; X.append(x-x.mean(0)+[8.*len(P), 0, 0]); o += len(x)
+        return S, np.vstack(X), P, B
+    S, X, P, B = join(ins); So, _, _, Bo = join(outs); r = find(dict(sym=S, X=X, pieces=P, in_bonds=B, out_sym=So, out_bonds=Bo), say)
+    if r["ok"]: r["hump"] = r["energy"]-start(ins)
+    r["sym"] = S; return r
 def walk(sym, x, f, there, steps=45):
     """Go downhill until the bonds match one of the two ends."""
     h = .0; e, g = f(x); step = .12
