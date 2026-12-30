@@ -1,0 +1,211 @@
+{
+ "written": "29 December 2026, before any of these was run",
+ "question": "Can the app find the top of the hump by itself, given only what goes in and what comes out?",
+ "published": "GMTKN55 (sets BH76, BHPERI, BHDIV10, WCPT18), github.com/grimme-lab/GMTKN55 branch v2. Electronic humps, no zero-point energy.",
+ "chosen": "One-step reactions from those sets with at most 6 heavy atoms, H C N O only, whose start and finish differ. Ten between whole molecules, five with a loose atom or fragment.",
+ "told": "Start: the published starting shapes. Finish: only which atoms are joined. The published top is never read.",
+ "practice": "H + CH4, thioacetaldehyde from vinyl thiol, nitrile imine + ethylene. Not counted.",
+ "method": "app/energy/hump.py, seeds 8, tries 3",
+ "passes_if": "Found and confirmed in at least 12 of 15, and the middle miss among those is 10 kJ/mol or less",
+ "for_scale": "With the published tops handed over, the same energy method had a middle miss of 4.2 kJ/mol",
+ "reactions": [
+  {
+   "name": "Formimidic acid becomes formamide",
+   "into": [
+    "WCPT18/reac2"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "O=CN",
+   "published_kJ": 151.5
+  },
+  {
+   "name": "Vinyl alcohol becomes acetaldehyde",
+   "into": [
+    "WCPT18/reac3"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "CC=O",
+   "published_kJ": 255.0
+  },
+  {
+   "name": "Hydrogen cyanide becomes hydrogen isocyanide",
+   "into": [
+    "BH76/hcn"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "[C-]#[NH+]",
+   "published_kJ": 201.4
+  },
+  {
+   "name": "Acetonitrile becomes methyl isocyanide",
+   "into": [
+    "BHDIV10/ed10"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "C[N+]#[C-]",
+   "published_kJ": 271.7
+  },
+  {
+   "name": "Cyclobutene opens into butadiene",
+   "into": [
+    "BHPERI/Cyclobutene"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "C=CC=C",
+   "published_kJ": 146.5
+  },
+  {
+   "name": "Hexatriene closes into cyclohexadiene",
+   "into": [
+    "BHPERI/cis-135-Hexatriene"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1=CC=CCC1",
+   "published_kJ": 129.7
+  },
+  {
+   "name": "Butadiene + ethylene make cyclohexene",
+   "into": [
+    "BHPERI/13-Butadiene",
+    "BHPERI/Ethylene"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1=CCCCC1",
+   "published_kJ": 93.9
+  },
+  {
+   "name": "Laughing gas + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_1",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CON=N1",
+   "published_kJ": 115.5
+  },
+  {
+   "name": "Hydrogen azide + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_2",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CN=NN1",
+   "published_kJ": 83.7
+  },
+  {
+   "name": "Diazomethane + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_3",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CN=NC1",
+   "published_kJ": 57.7
+  },
+  {
+   "name": "Hydrogen atom + ethylene",
+   "into": [
+    "BH76/h",
+    "BH76/c2h4"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "C[CH2]",
+   "published_kJ": 7.7
+  },
+  {
+   "name": "Methyl + ethylene",
+   "into": [
+    "BH76/ch3",
+    "BH76/c2h4"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "CC[CH2]",
+   "published_kJ": 26.8
+  },
+  {
+   "name": "Hydroxyl + methane",
+   "into": [
+    "BH76/oh",
+    "BH76/CH4"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "O.[CH3]",
+   "published_kJ": 25.6
+  },
+  {
+   "name": "Methyl + hydrogen",
+   "into": [
+    "BH76/ch3",
+    "BH76/H2"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "C.[H]",
+   "published_kJ": 49.8
+  },
+  {
+   "name": "Hydrogen atom + laughing gas",
+   "into": [
+    "BH76/h",
+    "BH76/n2o"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "N#N.[OH]",
+   "published_kJ": 71.9
+  }
+ ]
+}

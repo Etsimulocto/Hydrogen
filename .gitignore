@@ -15,3 +15,4 @@ spiral/palette_dimension_scores.csv
 spiral/exports/
 app/log.txt
 app/energy/last-check.txt
+app/energy/.hump_done.json
