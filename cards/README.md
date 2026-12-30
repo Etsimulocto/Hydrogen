@@ -219,7 +219,12 @@ Five rules were fitted on the first 39 magnets. The one with the lowest leave-on
 - **The 90% is a lead, not a result:** it was one of several rules looked at. It needs its own fresh sample.
 - After the test the reader was taught deuterium, which adds 2 magnets: 75, 77, 70 and 91%. Same conclusion.
 - **All 65 magnets together** (not a prediction): bends under 125 degrees are opposite 81% of the time when both metals are half full (13 magnets, range 70 to 91) and 30% when both have 6 to 9 (23 magnets, 15 to 46). Bends of 125 and up: 92% (34 magnets, 85 to 98).
-- About 100 single entries of MAGNDATA have been used. Going much further should wait for their permission.
+- About 100 single entries of MAGNDATA have been used so far.
+- **Permission:** on 30 December 2026 the Bilbao Crystallographic Server team (Emre S. Tasci) cleared the whole database for this project by email, with rules:
+  - Non-commercial use only.
+  - Share only what we work out. Never the .mcif files, or enough to rebuild a crystal (space group number, symmetries, positions and cell sizes together).
+  - Say plainly that the work depends on MAGNDATA, and cite the site and both articles: Gallego et al. 2016, J. Appl. Cryst. 49, 1750 and 49, 1941.
+  - Register and take the one compressed file, not entry by entry.
 
 ## Tour (layered map)
 

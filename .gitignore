@@ -16,3 +16,8 @@ spiral/exports/
 app/log.txt
 app/energy/last-check.txt
 app/energy/.hump_done.json
+# MAGNDATA files may not be shared
+*.mcif
+*mcif*.zip
+*mcif*.tar*
+*mcif*.tgz
