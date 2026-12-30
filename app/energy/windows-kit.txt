@@ -1,4 +1,4 @@
-# God's Palette energy kit for Windows, 29 December 2026. Every package with its checksum.
+# God's Palette energy kit for Windows, 29 December 2026, second try: with the MKL math library that PySCF needs. Every package with its checksum.
 @EXPLICIT
 https://conda.anaconda.org/conda-forge/win-64/_openmp_mutex-4.5-20_gnu.conda#1626967b574d1784b578b52eaeb071e7
 https://conda.anaconda.org/conda-forge/win-64/aws-c-auth-1.2.1-h3e8df94_0.conda#c16979b4ea4cecf47fa573afb7bcac29
@@ -22,8 +22,8 @@ https://conda.anaconda.org/conda-forge/win-64/icu-79.1-h5112557_0.conda#43d97d03
 https://conda.anaconda.org/conda-forge/win-64/jonquil-0.3.2-gfortran_hee28707_0.conda#ed0fbb73e9751d74b67a70b9928900d8
 https://conda.anaconda.org/conda-forge/win-64/krb5-1.22.5-pl5321hc8d586f_2.conda#802a792ba29bb4375251ec194037de0f
 https://conda.anaconda.org/conda-forge/win-64/libaec-1.1.8-h78347af_1.conda#3ecabab30bc3d0d17364de737f39074a
-https://conda.anaconda.org/conda-forge/win-64/libblas-3.11.0-12_h0adab6e_openblas.conda#26b02be14ab3f44505a984277d8cf787
-https://conda.anaconda.org/conda-forge/win-64/libcblas-3.11.0-12_h2a8eebe_openblas.conda#5cbcc59c610bcf53e84cfc5291080651
+https://conda.anaconda.org/conda-forge/win-64/libblas-3.11.0-12_h8455456_mkl.conda#6f197e5d13911bed4d3f441baee498cb
+https://conda.anaconda.org/conda-forge/win-64/libcblas-3.11.0-12_h2a3cdd5_mkl.conda#67a23d03967bdd9c470be8c231012890
 https://conda.anaconda.org/conda-forge/win-64/libcint-6.2.1-h824ab4c_1.conda#7382c30f51f404787774eea4ecea4bba
 https://conda.anaconda.org/conda-forge/win-64/libcurl-8.24.0-hbbc124c_0.conda#f363f0a7c5c4f9f0255801e207e61c3f
 https://conda.anaconda.org/conda-forge/win-64/libexpat-2.11.0-h5461014_0.conda#43d708327c448e8cf7299a92c7fbe96e
@@ -32,9 +32,10 @@ https://conda.anaconda.org/conda-forge/win-64/libgcc-16.2.0-h110b43a_10.conda#9c
 https://conda.anaconda.org/conda-forge/win-64/libgfortran-16.2.0-h719f0c7_10.conda#c6cf21cfd68af7dadfe611f5292144de
 https://conda.anaconda.org/conda-forge/win-64/libgfortran5-16.2.0-h7c9de5e_10.conda#31fdc69e1b3d0012c716f31d763caa6f
 https://conda.anaconda.org/conda-forge/win-64/libgomp-16.2.0-h8ee18e1_10.conda#e67e90812bebb2298f3364855ce30126
-https://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hd232482_openblas.conda#2234ec57873247c042154aff3e431103
+https://conda.anaconda.org/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda#b679b0f76b152d40294fa4e43cabfd4a
+https://conda.anaconda.org/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda#a8a2abdf0f901bc4779d9b7be0845921
+https://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hf9ab0e9_mkl.conda#925341f86ad64c94f5dcefefae52e4a8
 https://conda.anaconda.org/conda-forge/win-64/liblzma-5.8.5-h6590445_0.conda#6aa73ade8279a17e3dd962f45da03bc5
-https://conda.anaconda.org/conda-forge/win-64/libopenblas-0.3.34-pthreads_h952cde7_2.conda#0a5ac276fca5648d0a7e1e70f34a8d7f
 https://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.3-h6a2ebfe_0.conda#a51fa708435025bde79b75d89f21011f
 https://conda.anaconda.org/conda-forge/win-64/libpython-3.12.16-hfb4101e_0_cpython.conda#134d0d3f298ff8dde24757d46acfd71e
 https://conda.anaconda.org/conda-forge/win-64/libsqlite-3.55.0-h6990d8e_100.conda#b3069ab4e21032ce9107313cba4f6197
@@ -42,8 +43,12 @@ https://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h7d29b90_3.conda#78
 https://conda.anaconda.org/conda-forge/win-64/libstdcxx-16.2.0-hae5796f_10.conda#57c5e26e2e52ec646fcf325ac40891ab
 https://conda.anaconda.org/conda-forge/win-64/libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.conda#a1b8ebbb78e979c42b2bdd97ad7756e0
 https://conda.anaconda.org/conda-forge/win-64/libxc-c-7.2.2-cpu_h7159f00_0.conda#335d34e6566501cbd098285134d0b68f
+https://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-hff74698_2.conda#a461fbcddf1402c4329c068c92fd5c1b
+https://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-hf08daa0_2.conda#63e10a4ca6a450da947027c5381f9c61
 https://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-h6590445_4.conda#8ac6533c1bc11ffeb68c4d821b2ff8c9
+https://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.7-ha52be66_0.conda#d6647de1c0afa19395ebd5b1bb2170b3
 https://conda.anaconda.org/conda-forge/win-64/mctc-lib-0.7.0-gfortran_h888ad9d_0.conda#47138378f0d861872c035c9e47492306
+https://conda.anaconda.org/conda-forge/win-64/mkl-2026.3.0-h5461014_544.conda#71723ca99d059a8157e7f45e9f198f80
 https://conda.anaconda.org/conda-forge/win-64/multicharge-0.6.0-gfortran_hd04652a_0.conda#e2c897414935913b1c714fef9ea8a43a
 https://conda.anaconda.org/conda-forge/win-64/numpy-2.5.5-py312ha3f287d_1.conda#3508097f3b7f7aea26abbe6fc35f7240
 https://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda#f002ec2237836867bfd3d1299a6005da
@@ -57,8 +62,10 @@ https://conda.anaconda.org/conda-forge/noarch/python_abi-3.12-9_cp312.conda#4c32
 https://conda.anaconda.org/conda-forge/win-64/scipy-1.18.1-py312h733f07b_5.conda#ba1c0a1227df71ed865386d98fd2dfc7
 https://conda.anaconda.org/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda#d41f95b8f1553165b2cc2f37162dac9c
 https://conda.anaconda.org/conda-forge/win-64/simple-dftd3-1.7.0-gfortran_h888ad9d_0.conda#b5581e32cf5c2593e1e15e1e7d8501fe
+https://conda.anaconda.org/conda-forge/win-64/tbb-2023.2.0-hdd624b6_0.conda#5cfb003378f08df9cb7fe5b6372af11e
 https://conda.anaconda.org/conda-forge/win-64/tblite-0.8.0-gfortran_hd04652a_0.conda#710015b8e7f64e088d09bce8c46855e1
 https://conda.anaconda.org/conda-forge/win-64/tblite-python-0.8.0-py312h53b0f66_1.conda#a5accc7fcf61b2936fd11f0727a51617
+https://conda.anaconda.org/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda#ca64cdb067b5845d0768b2fbc82e9561
 https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda#dd9eb33c99d352b6356f86964d6040f7
 https://conda.anaconda.org/conda-forge/win-64/toml-f-0.5.2-gfortran_hee28707_0.conda#a09133461006f534d637a58b1dc45238
 https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda#abccc3810d2b97e570dee487f2b46e38

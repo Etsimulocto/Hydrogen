@@ -10,6 +10,7 @@ import json, os, sys, time
 TH = sys.argv[2] if len(sys.argv) > 2 else str(max(1, (os.cpu_count() or 2)//2))
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[k] = TH
 if sys.platform == "win32":       # tell Windows where the kit keeps its libraries
+    os.environ["MKL_THREADING_LAYER"] = "SEQUENTIAL"        # PySCF already spreads the work over the cores; two layers of that would fight
     for d in (("Library", "bin"), ("Library", "mingw-w64", "bin"), ("Lib", "site-packages", "pyscf", "lib")):
         d = os.path.join(sys.prefix, *d); os.path.isdir(d) and os.add_dll_directory(d)
 import numpy as np

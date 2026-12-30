@@ -19,8 +19,8 @@ First run, 29 December 2026, Julia 1.13.4 on Linux: 2,335 of 2,335 match. The la
 
 ## Energies
 
-**One time:** double-click `palette-energy-setup.bat`. It downloads about 175 MB into `%LOCALAPPDATA%\GodsPalette\energy-kit` (about 700 MB installed, 4 GB free needed while it works), then repeats six reactions we already checked and says PASS or FAIL. Delete that folder to remove it. Run it again any time to repeat the check. A copy of the result is in `app/energy/last-check.txt`.
+**One time:** double-click `palette-energy-setup.bat`. It downloads about 290 MB into `%LOCALAPPDATA%\GodsPalette\energy-kit` (about 1.3 GB installed, 4 GB free needed while it works), then repeats six reactions we already checked and says PASS or FAIL. Delete that folder to remove it. Run it again any time to repeat the check. A copy of the result is in `app/energy/last-check.txt`.
 
 Julia runs the show (`energy.jl`). The quantum chemistry is done by open programs it calls: PySCF 2.15.1 and tblite 0.8.0. `energy/worker.py` uses the same recipe that passed on 60 measured reactions: shape and zero-point energy from GFN2-xTB, energy from M06-2X/def2-TZVP. `energy/windows-kit.txt` lists every package with a checksum.
 
-First run, 29 December 2026, Linux: all six reactions within 0.1 kJ/mol of our earlier answers, with every atom moved a little first so the shape really had to be found again. "Same" means same as our earlier calculation, not the same as measured: in the 60-reaction test the middle miss from measured was 11 kJ/mol. Not yet run on Windows.
+First run, 29 December 2026, Linux: all six reactions within 0.1 kJ/mol of our earlier answers, with every atom moved a little first so the shape really had to be found again. "Same" means same as our earlier calculation, not the same as measured: in the 60-reaction test the middle miss from measured was 11 kJ/mol. The first Windows try installed fine but could not load PySCF: its Windows build needs the MKL math library and I had swapped in a smaller one. Fixed the same day.

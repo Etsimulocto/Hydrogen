@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
 $base = Join-Path $env:LOCALAPPDATA 'GodsPalette'; $kit = Join-Path $base 'energy-kit'; $tmp = Join-Path $base 'setup'; $py = Join-Path $kit 'python.exe'; $list = Join-Path $PSScriptRoot 'windows-kit.txt'; $mark = Join-Path $kit 'kit-ready.txt'
 $want = (Get-FileHash $list -Algorithm SHA256).Hash
 if ((Test-Path $mark) -and ((Get-Content $mark -TotalCount 1) -eq $want)) { Write-Host 'The energy kit is already installed.'; exit 0 }
-$free = [math]::Round((Get-PSDrive ($base.Substring(0, 1))).Free / 1GB, 1); if ($free -lt 4) { Write-Host "Only $free GB is free. The setup needs about 4 GB while it works (about 1 GB after). Free up some space and try again."; exit 1 }
+$free = [math]::Round((Get-PSDrive ($base.Substring(0, 1))).Free / 1GB, 1); if ($free -lt 4) { Write-Host "Only $free GB is free. The setup needs about 4 GB while it works (about 1.3 GB after). Free up some space and try again."; exit 1 }
 try {
     foreach ($d in $tmp, $kit) { if (Test-Path $d) { Remove-Item $d -Recurse -Force } }
     [void](New-Item -ItemType Directory -Force $tmp); [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
