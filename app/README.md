@@ -24,3 +24,13 @@ First run, 29 December 2026, Julia 1.13.4 on Linux: 2,335 of 2,335 match. The la
 Julia runs the show (`energy.jl`). The quantum chemistry is done by open programs it calls: PySCF 2.15.1 and tblite 0.8.0. `energy/worker.py` uses the same recipe that passed on 60 measured reactions: shape and zero-point energy from GFN2-xTB, energy from M06-2X/def2-TZVP. `energy/windows-kit.txt` lists every package with a checksum.
 
 First run, 29 December 2026, Linux: all six reactions within 0.1 kJ/mol of our earlier answers, with every atom moved a little first so the shape really had to be found again. "Same" means same as our earlier calculation, not the same as measured: in the 60-reaction test the middle miss from measured was 11 kJ/mol. The first Windows try installed fine but could not load PySCF: its Windows build needs the MKL math library and I had swapped in a smaller one. Fixed the same day.
+
+## The Work it out button
+
+On any reaction card in the app (not on the site). It takes the molecules by name from `energy/molecules.json`, works each one out, and keeps the answer in `%LOCALAPPDATA%\GodsPalette\energies.jsonl`, so nothing is done twice. Closing the window doesn't stop it. Files: `work.jl` (work list and answer book), `extra.js` (the card), `energy/build_molecules.py` (which things can be worked out, and why not).
+
+- **What it can do:** 176 of the 369 things: single molecules made only of H, C, N, O, F, Cl, S and P. 37 of the 76 known reactions. Salts, metals and other elements are turned away with the reason.
+- **What the number means:** heat at 25 C with every molecule alone, as a gas. The number at the top of the card uses everyday forms (liquid water), so the two differ.
+- **Test, rules locked first** (`energy/known_locked.json`, commit f8123e4; results in `energy/known_test.csv`): 29 known reactions against measured gas values. Direction right in 29 of 29, middle miss 13.2 kJ/mol for one of the first ingredient (pass mark 90% and 20). **Pass.** Nine in ten are under 58.
+- **Weak spot, seen afterwards:** oxygen reactions that make water came out low all 10 times, by 2 to 9%. Oxygen to ozone missed by 51 kJ per oxygen. No correction is applied.
+- Sulfur and phosphorus are barely tested. How fast a reaction goes is still not known.

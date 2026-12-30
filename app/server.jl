@@ -1,5 +1,5 @@
 # God's Palette app: Julia does the math and serves the window, on this computer only.
-include("palette.jl")
+include("palette.jl"); include("energy.jl"); include("work.jl")
 using Sockets
 const ROOT = normpath(joinpath(@__DIR__, "..")); const PORT = parse(Int, get(ENV, "PALETTE_PORT", "8770")); const STARTED = time()
 const HOSTS = ("127.0.0.1:$PORT", "localhost:$PORT"); const OPEN = Ref(0); const SEEN = Ref(false); const LEFT = Ref(time()); const PROBLEM = Ref("")
@@ -13,8 +13,8 @@ function mappage(p)
     mark = "/*ENDMAP*/;"; occursin(mark, h) || error("The map page has changed shape: can't find where its data ends")
     h = replace(h, mark => mark * "{const J=" * at * ";let k=0;D.L.forEach(n=>{if(J[n[0]]){n[5]=J[n[0]];k++}});window.JULIA=k}"; count=1)
     ok = Palette.passed(p); io = IOBuffer(); Palette.report(p, io); txt = replace(String(take!(io)), "&" => "&amp;", "<" => "&lt;")
-    pill = """<style>#jl{position:absolute;left:16px;bottom:128px;z-index:1;font-size:14px;color:var(--dim)}#jl summary{cursor:pointer;list-style:none;border:1px solid $(ok ? "var(--teal)" : "#FF4BCB");border-radius:99px;padding:4px 12px;background:#101014e8;color:$(ok ? "var(--teal)" : "#FF4BCB")}#jl summary::-webkit-details-marker{display:none}#jl pre{position:absolute;left:0;bottom:36px;margin:0;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:13px/1.5 Consolas,monospace;max-width:92vw;overflow:auto}@media(max-width:640px){#jl{bottom:176px}}</style>
-<details id="jl"><summary>$(ok ? "Rebuilt by Julia: $(p.done) of $(p.total) match" : "Julia check: FAIL, $(p.done-length(p.missed)) of $(p.total) match")</summary><pre>$txt</pre></details><script>new EventSource('/alive')</script>"""
+    pill = """<style>#jl{position:absolute;left:16px;bottom:128px;z-index:1;font-size:14px;color:var(--dim)}#jl summary{cursor:pointer;list-style:none;border:1px solid $(ok ? "var(--teal)" : "#FF4BCB");border-radius:99px;padding:4px 12px;background:#101014e8;color:$(ok ? "var(--teal)" : "#FF4BCB")}#jl summary::-webkit-details-marker{display:none}#jl pre{position:absolute;left:0;bottom:36px;margin:0;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:13px/1.5 Consolas,monospace;max-width:92vw;overflow:auto}@media(max-width:640px){#jl{bottom:176px}body:has(#panel:not([hidden])) #jl,body.touring #jl{display:none}}</style>
+<details id="jl"><summary>$(ok ? "Rebuilt by Julia: $(p.done) of $(p.total) match" : "Julia check: FAIL, $(p.done-length(p.missed)) of $(p.total) match")</summary><pre>$txt</pre></details><script>new EventSource('/alive')</script><script src="/extra.js"></script>"""
     h = replace(h, "</body>" => pill * "</body>"; count=1); occursin("id=\"jl\"", h) || (h *= pill)
     Vector{UInt8}(replace(h, r"<title>.*?</title>" => "<link rel=\"icon\" href=\"/icon.png\"><title>God's Palette</title>"; count=1))
 end
@@ -30,17 +30,27 @@ function alive(s)
 end
 function answer(s)
     try
-        l = split(readline(s)); host = ""; n = 0
-        while true; h = readline(s); (isempty(h) || (n += 1) > 100) && break; startswith(lowercase(h), "host:") && (host = strip(h[6:end])); end
+        l = split(readline(s)); host = ""; origin = ""; size = 0; n = 0
+        while true; h = readline(s); (isempty(h) || (n += 1) > 100) && break; k = lowercase(h); startswith(k, "host:") && (host = strip(h[6:end])); startswith(k, "origin:") && (origin = strip(h[8:end])); startswith(k, "content-length:") && (size = something(tryparse(Int, strip(h[16:end])), -1)); end
         length(l) < 2 && return
         host in HOSTS || return reply(s, "403 Forbidden", "text/plain", "Local window only")        # a website can't reach in through a borrowed name
-        l[1] == "GET" || return reply(s, "405 Method Not Allowed", "text/plain", "Read only")
         path = first(split(l[2], '?'))
+        if l[1] == "POST"                                    # only the app's own window may ask for work
+            origin in map(h -> "http://" * h, HOSTS) || return reply(s, "403 Forbidden", "text/plain", "Local window only")
+            0 <= size <= 8192 || return reply(s, "413 Content Too Large", "text/plain", "Too much"); body = String(read(s, size))
+            if path == "/work"; Work.ask([string(x) for x in Palette.json(body)]); return reply(s, "200 OK", "application/json", Work.status())
+            elseif path == "/stop"; Work.stop(); return reply(s, "200 OK", "application/json", Work.status()); end
+            return reply(s, "404 Not Found", "text/plain", "Not found")
+        end
+        l[1] == "GET" || return reply(s, "405 Method Not Allowed", "text/plain", "Not allowed")
         if path == "/"; reply(s, "200 OK", "text/html; charset=utf-8", isempty(PAGE[]) ? WAIT : PAGE[])
         elseif path == "/status"; reply(s, "200 OK", "application/json", status())
         elseif path == "/alive"; alive(s)
         elseif path == "/three.min.js"; reply(s, "200 OK", "text/javascript", read(joinpath(@__DIR__, "vendor", "three.min.js")))
         elseif path in ("/icon.png", "/favicon.ico"); reply(s, "200 OK", "image/png", read(joinpath(@__DIR__, "icon.png")))
+        elseif path == "/extra.js"; reply(s, "200 OK", "text/javascript; charset=utf-8", read(joinpath(@__DIR__, "extra.js")))
+        elseif path == "/work"; reply(s, "200 OK", "application/json", Work.status())
+        elseif path == "/molecules"; reply(s, "200 OK", "application/json", Work.about())
         elseif path == "/hello"; reply(s, "200 OK", "text/plain", "gods-palette")
         else reply(s, "404 Not Found", "text/plain", "Not found"); end
     catch e; e isa Union{Base.IOError,EOFError,ArgumentError} || println("window: ", sprint(showerror, e))
@@ -58,10 +68,10 @@ function main()
     println("God's Palette is on http://127.0.0.1:$PORT with Julia $VERSION"); flush(stdout)
     @async while true; s = accept(door); @async answer(s); end
     @async work()
-    while true                                              # quit 15 seconds after the last window closes, or after 3 minutes if none ever opened
-        sleep(1); OPEN[] == 0 && time()-LEFT[] > (SEEN[] ? 15 : 180) && break
+    while true                                              # quit 15 seconds after the last window closes, or after 3 minutes if none ever opened. Unfinished energy work keeps it going.
+        sleep(1); !Work.busy() && OPEN[] == 0 && time()-LEFT[] > (SEEN[] ? 15 : 180) && break
     end
-    println("The window is closed. Goodbye."); flush(stdout); exit(0)
+    Work.stop(); println("The window is closed. Goodbye."); flush(stdout); exit(0)
 end
 # opened from the icon there is no black window, so what Julia says goes to log.txt
 if "--log" in ARGS; const LOG = open(joinpath(@__DIR__, "log.txt"), "w"); redirect_stdout(LOG); redirect_stderr(LOG); @async while true; sleep(1); flush(LOG); end; end

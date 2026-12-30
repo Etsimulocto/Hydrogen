@@ -5,12 +5,12 @@ import ..Palette: json
 const KIT = get(ENV, "PALETTE_KIT", Sys.iswindows() ? joinpath(get(ENV, "LOCALAPPDATA", homedir()), "GodsPalette", "energy-kit") : joinpath(homedir(), ".gods-palette", "energy-kit"))
 python() = Sys.iswindows() ? joinpath(KIT, "python.exe") : joinpath(KIT, "bin", "python")
 installed() = isfile(python())
-"Run a job file. `each` is called with every line the worker prints."
-function run_job(each, job; threads=max(1, Sys.CPU_THREADS ÷ 2))
+"Run a job file. `each` is called with every line the worker prints, `started` once with the running program, so it can be stopped."
+function run_job(each, job; threads=max(1, Sys.CPU_THREADS ÷ 2), started=p -> nothing)
     installed() || error("The energy kit isn't installed yet. Double-click palette-energy-setup.bat first.")
     path = Sys.iswindows() ? join([KIT, joinpath(KIT, "Library", "mingw-w64", "bin"), joinpath(KIT, "Library", "bin"), joinpath(KIT, "Scripts"), get(ENV, "PATH", "")], ';') : ENV["PATH"]
     cmd = addenv(Cmd(`$(python()) -I $(joinpath(@__DIR__, "energy", "worker.py")) $job $threads`; windows_hide=true), "PATH" => path); err = IOBuffer(); other = String[]; done = false
-    p = open(pipeline(ignorestatus(cmd); stderr=err)); for l in eachline(p); startswith(l, "{") || (push!(other, l); continue); q = json(l); q["kind"] == "end" && (done = true); each(q); end; wait(p)
+    p = open(pipeline(ignorestatus(cmd); stderr=err)); started(p); for l in eachline(p); startswith(l, "{") || (push!(other, l); continue); q = json(l); q["kind"] == "end" && (done = true); each(q); end; wait(p)
     done || error("The energy worker stopped early.\n" * last(join(other, "\n") * String(take!(err)), 1500)); nothing
 end
 function check(io=stdout)
