@@ -1,0 +1,661 @@
+{
+ "written": "29 December 2026, before any of these reactions was calculated",
+ "question": "Do the app's own known reactions come out right, as gases at 25 C?",
+ "which": "Every known reaction in cards/data/reactions_known.txt whose things all have a shape, a measured gas value and at most 356 basis functions. A reaction and its reverse count once.",
+ "method": "app/energy/worker.py: GFN2-xTB shape, zero-point energy and heat content to 25 C; M06-2X/def2-TZVP energy",
+ "measured": "Heats of formation as gases, Active Thermochemical Tables 1.112 or CRC Handbook",
+ "error": "Difference divided by the number in front of the first ingredient",
+ "passes_if": "Direction right in at least 90%, and the middle error is 20 kJ/mol or less",
+ "known_beforehand": "Ozone, sulfur oxides and nitrogen oxides are hard for this kind of method, so those may miss by more.",
+ "reactions": [
+  {
+   "text": "2 Hydrogen + 1 Oxygen = 2 Water",
+   "left": [
+    [
+     2,
+     "Hydrogen"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -483.6
+  },
+  {
+   "text": "1 Methane + 2 Oxygen = 1 Carbon dioxide + 2 Water",
+   "left": [
+    [
+     1,
+     "Methane"
+    ],
+    [
+     2,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Carbon dioxide"
+    ],
+    [
+     2,
+     "Water"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -802.6
+  },
+  {
+   "text": "1 Propane + 5 Oxygen = 3 Carbon dioxide + 4 Water",
+   "left": [
+    [
+     1,
+     "Propane"
+    ],
+    [
+     5,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     3,
+     "Carbon dioxide"
+    ],
+    [
+     4,
+     "Water"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -2043.3
+  },
+  {
+   "text": "2 Butane + 13 Oxygen = 8 Carbon dioxide + 10 Water",
+   "left": [
+    [
+     2,
+     "Butane"
+    ],
+    [
+     13,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     8,
+     "Carbon dioxide"
+    ],
+    [
+     10,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -5314.4
+  },
+  {
+   "text": "2 Gasoline (isooctane) + 25 Oxygen = 16 Carbon dioxide + 18 Water",
+   "left": [
+    [
+     2,
+     "Gasoline (isooctane)"
+    ],
+    [
+     25,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     16,
+     "Carbon dioxide"
+    ],
+    [
+     18,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -10201.0
+  },
+  {
+   "text": "1 Ethanol + 3 Oxygen = 2 Carbon dioxide + 3 Water",
+   "left": [
+    [
+     1,
+     "Ethanol"
+    ],
+    [
+     3,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Carbon dioxide"
+    ],
+    [
+     3,
+     "Water"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -1277.8
+  },
+  {
+   "text": "2 Methanol + 3 Oxygen = 2 Carbon dioxide + 4 Water",
+   "left": [
+    [
+     2,
+     "Methanol"
+    ],
+    [
+     3,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Carbon dioxide"
+    ],
+    [
+     4,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -1352.8
+  },
+  {
+   "text": "2 Acetylene + 5 Oxygen = 4 Carbon dioxide + 2 Water",
+   "left": [
+    [
+     2,
+     "Acetylene"
+    ],
+    [
+     5,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     4,
+     "Carbon dioxide"
+    ],
+    [
+     2,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -2514.2
+  },
+  {
+   "text": "2 Carbon monoxide + 1 Oxygen = 2 Carbon dioxide",
+   "left": [
+    [
+     2,
+     "Carbon monoxide"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Carbon dioxide"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -566.0
+  },
+  {
+   "text": "1 Ethanol + 1 Oxygen = 1 Acetic acid + 1 Water",
+   "left": [
+    [
+     1,
+     "Ethanol"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Acetic acid"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -439.4
+  },
+  {
+   "text": "2 Sulfur dioxide + 1 Oxygen = 2 Sulfur trioxide",
+   "left": [
+    [
+     2,
+     "Sulfur dioxide"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Sulfur trioxide"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -197.8
+  },
+  {
+   "text": "1 Nitrogen + 3 Hydrogen = 2 Ammonia",
+   "left": [
+    [
+     1,
+     "Nitrogen"
+    ],
+    [
+     3,
+     "Hydrogen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Ammonia"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -91.2
+  },
+  {
+   "text": "1 Nitrogen + 1 Oxygen = 2 Nitric oxide",
+   "left": [
+    [
+     1,
+     "Nitrogen"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Nitric oxide"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": 182.2
+  },
+  {
+   "text": "2 Nitric oxide + 1 Oxygen = 2 Nitrogen dioxide",
+   "left": [
+    [
+     2,
+     "Nitric oxide"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Nitrogen dioxide"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -114.2
+  },
+  {
+   "text": "2 Nitrogen dioxide = 1 Dinitrogen tetroxide",
+   "left": [
+    [
+     2,
+     "Nitrogen dioxide"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Dinitrogen tetroxide"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -57.2
+  },
+  {
+   "text": "4 Ammonia + 5 Oxygen = 4 Nitric oxide + 6 Water",
+   "left": [
+    [
+     4,
+     "Ammonia"
+    ],
+    [
+     5,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     4,
+     "Nitric oxide"
+    ],
+    [
+     6,
+     "Water"
+    ]
+   ],
+   "per": 4,
+   "measured_gas_kJ": -904.0
+  },
+  {
+   "text": "3 Oxygen = 2 Ozone",
+   "left": [
+    [
+     3,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Ozone"
+    ]
+   ],
+   "per": 3,
+   "measured_gas_kJ": 283.4
+  },
+  {
+   "text": "2 Hydrogen peroxide = 2 Water + 1 Oxygen",
+   "left": [
+    [
+     2,
+     "Hydrogen peroxide"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Water"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -212.8
+  },
+  {
+   "text": "1 Hydrogen + 1 Chlorine = 2 Hydrogen chloride",
+   "left": [
+    [
+     1,
+     "Hydrogen"
+    ],
+    [
+     1,
+     "Chlorine"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Hydrogen chloride"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -184.4
+  },
+  {
+   "text": "1 Hydrogen + 1 Fluorine = 2 Hydrogen fluoride",
+   "left": [
+    [
+     1,
+     "Hydrogen"
+    ],
+    [
+     1,
+     "Fluorine"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Hydrogen fluoride"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -545.4
+  },
+  {
+   "text": "1 Methane + 1 Water = 1 Carbon monoxide + 3 Hydrogen",
+   "left": [
+    [
+     1,
+     "Methane"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Carbon monoxide"
+    ],
+    [
+     3,
+     "Hydrogen"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": 205.8
+  },
+  {
+   "text": "1 Carbon monoxide + 1 Water = 1 Carbon dioxide + 1 Hydrogen",
+   "left": [
+    [
+     1,
+     "Carbon monoxide"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Carbon dioxide"
+    ],
+    [
+     1,
+     "Hydrogen"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -41.2
+  },
+  {
+   "text": "1 Carbon monoxide + 2 Hydrogen = 1 Methanol",
+   "left": [
+    [
+     1,
+     "Carbon monoxide"
+    ],
+    [
+     2,
+     "Hydrogen"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Methanol"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -90.2
+  },
+  {
+   "text": "1 Ethylene + 1 Water = 1 Ethanol",
+   "left": [
+    [
+     1,
+     "Ethylene"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Ethanol"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -45.4
+  },
+  {
+   "text": "1 Ethylene + 1 Hydrogen = 1 Ethane",
+   "left": [
+    [
+     1,
+     "Ethylene"
+    ],
+    [
+     1,
+     "Hydrogen"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Ethane"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -136.4
+  },
+  {
+   "text": "2 Ethylene + 1 Oxygen = 2 Ethylene oxide",
+   "left": [
+    [
+     2,
+     "Ethylene"
+    ],
+    [
+     1,
+     "Oxygen"
+    ]
+   ],
+   "right": [
+    [
+     2,
+     "Ethylene oxide"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -210.6
+  },
+  {
+   "text": "1 Ethylene oxide + 1 Water = 1 Antifreeze",
+   "left": [
+    [
+     1,
+     "Ethylene oxide"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Antifreeze"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -94.9
+  },
+  {
+   "text": "1 Benzene + 3 Hydrogen = 1 Cyclohexane",
+   "left": [
+    [
+     1,
+     "Benzene"
+    ],
+    [
+     3,
+     "Hydrogen"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Cyclohexane"
+    ]
+   ],
+   "per": 1,
+   "measured_gas_kJ": -205.3
+  },
+  {
+   "text": "2 Ammonia + 1 Carbon dioxide = 1 Urea + 1 Water",
+   "left": [
+    [
+     2,
+     "Ammonia"
+    ],
+    [
+     1,
+     "Carbon dioxide"
+    ]
+   ],
+   "right": [
+    [
+     1,
+     "Urea"
+    ],
+    [
+     1,
+     "Water"
+    ]
+   ],
+   "per": 2,
+   "measured_gas_kJ": -2.9
+  }
+ ]
+}

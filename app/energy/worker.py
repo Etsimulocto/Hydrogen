@@ -29,14 +29,16 @@ def relax(Z, x, q, u):
         if g < 9.7e-5: return x, True        # 0.005 eV per angstrom
     return x, False
 def zero_point(Z, x, q, u):
-    """Zero-point energy, and how many ways the shape could still slide downhill (0 for a settled molecule, 1 for the top of a hump)."""
+    """Zero-point energy, how many ways the shape could still slide downhill (0 for a settled molecule, 1 for the top of a hump), and the heat it holds at 25 C on top of that."""
+    RT = .0083144626*298.15
     n = len(Z)
-    if n == 1: return 0., 0
+    if n == 1: return 0., 0, 2.5*RT
     h = .005/A; H = np.zeros((3*n, 3*n))
     for i in range(3*n):
         p, m = x.copy(), x.copy(); p[i] += h; m[i] -= h; H[i] = (xtb(Z, p, q, u)[1]-xtb(Z, m, q, u)[1])/(2*h)
     m = np.repeat([elements.MASSES[z] for z in Z], 3)*1822.888486; w = np.linalg.eigvalsh((H+H.T)/2/np.sqrt(np.outer(m, m))); X = x.reshape(-1, 3)
-    w = w[np.argsort(abs(w))][5 if np.linalg.matrix_rank(X-X.mean(0), tol=.04) == 1 else 6:]; f = np.sqrt(abs(w)); return float(f[w > 0].sum()/2*KJ), int((w < 0).sum() and (f[w < 0]*219474.63 > 30).sum())
+    line = np.linalg.matrix_rank(X-X.mean(0), tol=.04) == 1; w = w[np.argsort(abs(w))][5 if line else 6:]; f = np.sqrt(abs(w)); v = f[w > 0]*KJ
+    return float(v.sum()/2), int((f[w < 0]*219474.63 > 30).sum()), float((v/np.expm1(np.minimum(v/RT, 500))).sum()+(3.5 if line else 4)*RT)
 def strong(sym, x, q, u, basis="def2-tzvp"):
     mol = gto.M(atom=list(zip(sym, x.reshape(-1, 3)*A)), basis=basis, charge=q, spin=u, verbose=0); mf = (dft.UKS if u else dft.RKS)(mol).density_fit(); mf.xc = "m062x"; mf.grids.level = 3; mf.conv_tol = 1e-8; mf.max_cycle = 100; e = mf.kernel()
     if not mf.converged: mf = mf.newton(); e = mf.kernel()
@@ -48,7 +50,7 @@ if __name__ == "__main__":
         try:
             Z = np.array([gto.charge(s) for s in m["sym"]]); x = np.array(m["X"], float).ravel()/A
             if J.get("shake"): x = x+np.random.default_rng(k).normal(size=x.shape)*J["shake"]/A
-            say(kind="step", id=m["id"], step="shape"); x, ok = relax(Z, x, q, u); say(kind="step", id=m["id"], step="wiggle"); z, down = zero_point(Z, x, q, u); say(kind="step", id=m["id"], step="energy"); e, n = strong(m["sym"], x, q, u)
-            say(kind="done", id=m["id"], ok=bool(ok and down == 0 and e is not None), settled=bool(ok), downhill=down, energy=e, zero_point=z, functions=int(n), X=np.round(x.reshape(-1, 3)*A, 5).tolist(), seconds=round(time.time()-t, 1))
+            say(kind="step", id=m["id"], step="shape"); x, ok = relax(Z, x, q, u); say(kind="step", id=m["id"], step="wiggle"); z, down, warm = zero_point(Z, x, q, u); say(kind="step", id=m["id"], step="energy"); e, n = strong(m["sym"], x, q, u)
+            say(kind="done", id=m["id"], ok=bool(ok and down == 0 and e is not None), settled=bool(ok), downhill=down, energy=e, zero_point=z, warm=warm, functions=int(n), X=np.round(x.reshape(-1, 3)*A, 5).tolist(), seconds=round(time.time()-t, 1))
         except Exception as err: say(kind="done", id=m["id"], ok=False, problem=f"{type(err).__name__}: {err}"[:300], seconds=round(time.time()-t, 1))
     say(kind="end")
