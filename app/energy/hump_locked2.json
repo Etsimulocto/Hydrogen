@@ -1,0 +1,275 @@
+{
+ "written": "30 December 2026, before any of these was run",
+ "question": "Can the string version find the top of the hump by itself, given only what goes in and what comes out?",
+ "published": "GMTKN55 (sets BH76, BHPERI, BHDIV10, WCPT18), github.com/grimme-lab/GMTKN55 branch v2. Electronic humps, no zero-point energy.",
+ "chosen": "Every reaction left in those sets with whole molecules, H C N O S only, at most 7 heavy atoms, one or two pieces going in, whose start and finish differ, and that is not in the first test or in practice. Left out: the ones with a water molecule that comes back unchanged, because start and finish cannot tell the water helped. Six with a loose atom or fragment are run too but do not count, because the app turns those away.",
+ "told": "Start: the published starting shapes. Finish: only which atoms are joined. The published top is never read.",
+ "practice": "All 15 of the first test, H + CH4, thioacetaldehyde from vinyl thiol, nitrile imine + ethylene. Not counted.",
+ "method": "app/energy/hump.py at the commit that adds this file, seeds 60, judge 5, tries 3",
+ "right": "Found, confirmed, and within 20 kJ/mol of published",
+ "wrong": "Found and confirmed by its own checks, but more than 20 kJ/mol off",
+ "passes_if": "Of the 12 that count: at least 10 right, at most 1 wrong, and the middle miss among those found is 10 kJ/mol or less",
+ "for_scale": "The first version, on the first test: 6 of 15 right, 1 wrong, 8 not found",
+ "reactions": [
+  {
+   "name": "Vinylamine becomes ethanimine",
+   "into": [
+    "WCPT18/reac5"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "CC=N",
+   "published_kJ": 274.8,
+   "counts": true
+  },
+  {
+   "name": "Thioformic acid: hydrogen hops from sulfur to oxygen",
+   "into": [
+    "WCPT18/reac7"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "OC=S",
+   "published_kJ": 133.9,
+   "counts": true
+  },
+  {
+   "name": "Thioformimidic acid becomes thioformamide",
+   "into": [
+    "WCPT18/reac8"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "NC=S",
+   "published_kJ": 121.2,
+   "counts": true
+  },
+  {
+   "name": "Methane + ethylene make propane",
+   "into": [
+    "BHDIV10/ed4"
+   ],
+   "unpaired_each": [
+    0
+   ],
+   "unpaired": 0,
+   "out": "CCC",
+   "published_kJ": 402.4,
+   "counts": true
+  },
+  {
+   "name": "Fulminic acid + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_4",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC=NO1",
+   "published_kJ": 49.4,
+   "counts": true
+  },
+  {
+   "name": "Nitrile ylide + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_6",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC=NC1",
+   "published_kJ": 19.7,
+   "counts": true
+  },
+  {
+   "name": "Nitrone + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_7",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CNOC1",
+   "published_kJ": 54.8,
+   "counts": true
+  },
+  {
+   "name": "Azomethine imine + ethylene make a ring",
+   "into": [
+    "BHPERI/13r_8",
+    "BHPERI/13_c2h4"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CNNC1",
+   "published_kJ": 24.7,
+   "counts": true
+  },
+  {
+   "name": "Cyclopentadiene + ethylene make norbornene",
+   "into": [
+    "BHPERI/02r",
+    "BHPERI/00r"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC2CC1C=C2",
+   "published_kJ": 75.7,
+   "counts": true
+  },
+  {
+   "name": "Furan + ethylene",
+   "into": [
+    "BHPERI/04r",
+    "BHPERI/00r"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC2C=CC1O2",
+   "published_kJ": 95.8,
+   "counts": true
+  },
+  {
+   "name": "Pyrrole + ethylene",
+   "into": [
+    "BHPERI/05r",
+    "BHPERI/00r"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC2C=CC1N2",
+   "published_kJ": 116.3,
+   "counts": true
+  },
+  {
+   "name": "Thiophene + ethylene",
+   "into": [
+    "BHPERI/09r",
+    "BHPERI/00r"
+   ],
+   "unpaired_each": [
+    0,
+    0
+   ],
+   "unpaired": 0,
+   "out": "C1CC2C=CC1S2",
+   "published_kJ": 131.0,
+   "counts": true
+  },
+  {
+   "name": "Hydroxyl + ammonia",
+   "into": [
+    "BH76/oh",
+    "BH76/NH3"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "O.[NH2]",
+   "published_kJ": 14.2,
+   "counts": false
+  },
+  {
+   "name": "Hydroxyl + hydrogen",
+   "into": [
+    "BH76/oh",
+    "BH76/H2"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "O.[H]",
+   "published_kJ": 21.8,
+   "counts": false
+  },
+  {
+   "name": "Amidogen + methane",
+   "into": [
+    "BH76/NH2",
+    "BH76/CH4"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "N.[CH3]",
+   "published_kJ": 58.2,
+   "counts": false
+  },
+  {
+   "name": "Hydrogen atom + hydrogen sulfide",
+   "into": [
+    "BH76/h",
+    "BH76/H2S"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "[H][H].[SH]",
+   "published_kJ": 15.8,
+   "counts": false
+  },
+  {
+   "name": "Amidogen + ethane",
+   "into": [
+    "BH76/NH2",
+    "BH76/C2H6"
+   ],
+   "unpaired_each": [
+    1,
+    0
+   ],
+   "unpaired": 1,
+   "out": "N.[CH2]C",
+   "published_kJ": 47.3,
+   "counts": false
+  },
+  {
+   "name": "Formyl splits into hydrogen and carbon monoxide",
+   "into": [
+    "BH76/hco"
+   ],
+   "unpaired_each": [
+    1
+   ],
+   "unpaired": 1,
+   "out": "[H].[C-]#[O+]",
+   "published_kJ": 95.4,
+   "counts": false
+  }
+ ]
+}

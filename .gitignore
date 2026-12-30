@@ -15,7 +15,7 @@ spiral/palette_dimension_scores.csv
 spiral/exports/
 app/log.txt
 app/energy/last-check.txt
-app/energy/.hump_done.json
+app/energy/.hump_done*.json
 # MAGNDATA files may not be shared
 *.mcif
 *mcif*.zip
