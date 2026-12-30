@@ -35,12 +35,15 @@ On any reaction card in the app (not on the site). It takes the molecules by nam
 - **Weak spot, seen afterwards:** oxygen reactions that make water came out low all 10 times, by 2 to 9%. Oxygen to ozone missed by 51 kJ per oxygen. No correction is applied.
 - Sulfur and phosphorus are barely tested. How fast a reaction goes is still not known.
 
-## The hump (failed its test, switched off)
+## The hump
 
-The hump is the top of the energy hill between start and finish. `energy/hump.py` tries to find it with nothing but the start shapes and what is bonded at the end.
+The hump is the top of the energy hill between start and finish. `energy/hump.py` finds it with nothing but the start shapes and what is bonded at the end. It lays a string of shapes from start to finish, lets it sag into the valley, steps to the exact top, and checks that both sides lead where they should.
 
-- **Test, rules locked first** (`energy/hump_locked.json`, commit d6cf40f; results in `energy/hump_test.csv`): 15 reactions with published humps. It needed 12 found and a middle miss of 10 kJ/mol or less. **Fail: 7 of 15 found.**
-- **Where it works:** three of four atom-hopping reactions inside one small molecule, and three of five with a loose atom or fragment. Those six are all within 8 kJ/mol.
-- **Where it breaks:** rings opening or closing, and two whole molecules joining. None of those six came out right.
-- **The worst one:** butadiene + ethylene passed all of its own checks and gave 161.5. The published number is 93.9. It found a real top, but not the lowest one. So "it checked out" does not yet mean "it's right".
-- The card and work list parts are written but off (`HUMP` in `extra.js`). They stay off until a new version passes a new locked test on reactions it has not seen. These 15 are practice from now on.
+- **On the cards:** the **Find the hump** button on reaction cards, usually 2 to 10 minutes. It works for 5 of the 76 known reactions. The rest need three or more molecules to meet at once, or have loose electrons, metals, salts or untested elements. Limits: one or two molecules in, 7 atoms besides hydrogen, only H, C, N, O and S.
+- **Test, rules locked first** (`energy/hump_locked2.json`, commit 08d76bf; results in `energy/hump_test2.csv`): 12 fresh reactions with published humps. It needed 10 right (within 20 kJ/mol), at most 1 wrong, and a middle miss of 10 or less. **Pass: 11 right, 1 wrong, none not found, middle miss 4.0.**
+- **The wrong one:** methane + ethylene, 361.7 against 402.4 published. Our top has a different shape from the published one, and with the same energy method it sits 33 lower. It could be an easier way over that the published set doesn't use, or a mistake in the method. It counts as wrong.
+- **Loose atoms, not counted:** 4 of 6 found, all four within 6. The app turns these away.
+- **Tried through the app:** ethylene + water 224, ethylene oxide + water 234. The other three (carbon monoxide + water, ethylene + hydrogen, sulfur trioxide + water) were not found. Those may really go in smaller steps, or the search missed. There is no published number for any of the five here to check against.
+- Heights leave out the zero-point wiggle.
+
+**The first version failed** (`energy/hump_locked.json`, commit d6cf40f; `energy/hump_test.csv`): 7 of 15 found, one of them a wrong top. What was wrong with it: its slopes were too rough to settle on, it climbed from a single guess, and its downhill check could stop too early. Those 15 became practice for the string version, which finds 14 of them.

@@ -3,7 +3,7 @@ module Work
 using SHA
 import ..Palette: json
 import ..Energy
-const RECIPE = "GFN2-xTB shape + M06-2X/def2-TZVP, v1"; const CLIMB = "top found with M06-2X/def2-SVP, energy M06-2X/def2-TZVP, v1"
+const RECIPE = "GFN2-xTB shape + M06-2X/def2-TZVP, v1"; const CLIMB = "string and top with PBE0/def2-SVP, energy M06-2X/def2-TZVP, v2"
 const MOL = json(read(joinpath(@__DIR__, "energy", "molecules.json"), String)); const FILE = get(ENV, "PALETTE_BOOK", joinpath(dirname(Energy.KIT), "energies.jsonl"))
 const BOOK = Dict{String,Any}(); const FAILED = Dict{String,String}(); const LINE = String[]; const NOW = Ref(""); const STEP = Ref(""); const SINCE = Ref(0.0); const PROC = Ref{Any}(nothing); const RUNNING = Ref(false); const HALT = Ref(false)
 # Julia -> JSON text
@@ -13,10 +13,11 @@ jot(x::AbstractVector) = "[" * join(jot.(x), ",") * "]"; jot(x::AbstractDict) = 
 # a hump is asked for as "hump:in+in>out+out", with the names from the list
 ishump(n) = startswith(n, "hump:")
 sides(n) = (s = split(n[6:end], '>'); length(s) == 2 ? [String.(split(x, '+')) for x in s] : [String[], String[]])
+untried(n) = any(!in(("H", "C", "N", "O", "S")), MOL[n]["sym"])       # humps were only tested with these
 heavy(n) = count(!=("H"), MOL[n]["sym"]); atoms(ns) = sort(reduce(vcat, [MOL[n]["sym"] for n in ns]; init=String[]))
 function can(n)
     ishump(n) || return haskey(MOL, n) && haskey(MOL[n], "sym")
-    a, b = sides(n); 1 <= length(a) <= 2 && 1 <= length(b) <= 3 && all(can, a) && all(can, b) && all(x -> MOL[x]["unpaired"] == 0, [a; b]) && sum(heavy, a) <= 6 && atoms(a) == atoms(b)
+    a, b = sides(n); 1 <= length(a) <= 2 && 1 <= length(b) <= 3 && all(can, a) && all(can, b) && all(x -> MOL[x]["unpaired"] == 0, [a; b]) && sum(heavy, a) <= 7 && !any(untried, [a; b]) && atoms(a) == atoms(b)
 end
 size_(n) = ishump(n) ? 1000+sum(MOL[x]["functions"] for x in sides(n)[1]) : MOL[n]["functions"]
 job(n) = ishump(n) ? Dict("id" => n, "hump" => Dict("in" => [job(x) for x in sides(n)[1]], "out" => [job(x) for x in sides(n)[2]])) : Dict("id" => n, (k => MOL[n][k] for k in ("sym", "X", "charge", "unpaired"))...)
@@ -56,6 +57,6 @@ function go()
     finally; RUNNING[] = false; end
 end
 status() = jot(Dict("kit" => Energy.installed(), "busy" => busy(), "now" => NOW[], "step" => STEP[], "for" => NOW[] == "" ? 0 : round(time()-SINCE[]; digits=1), "line" => LINE, "failed" => FAILED, "done" => Dict(n => Dict("kJ" => b["energy"]+b["zero_point"]+b["warm"], "seconds" => b["seconds"]) for (n, b) in BOOK if !ishump(n)), "humps" => Dict(n => Dict("kJ" => b["hump"], "seconds" => b["seconds"]) for (n, b) in BOOK if ishump(n))))
-about() = jot(Dict(n => haskey(m, "why") ? Dict("why" => m["why"]) : Dict("n" => m["functions"], "gas" => m["gas_kJ"], "from" => m["gas_from"], "little" => m["little_tested"], "heavy" => heavy(n), "loose" => m["unpaired"]) for (n, m) in MOL))
+about() = jot(Dict(n => haskey(m, "why") ? Dict("why" => m["why"]) : Dict("n" => m["functions"], "gas" => m["gas_kJ"], "from" => m["gas_from"], "little" => m["little_tested"], "heavy" => heavy(n), "loose" => m["unpaired"], "untried" => untried(n)) for (n, m) in MOL))
 atexit(stop); open_book()
 end

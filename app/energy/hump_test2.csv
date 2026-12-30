@@ -1,0 +1,19 @@
+reaction,counts,published_kJ,found_kJ,miss_kJ,way_down_cm-1,seconds,why_not
+Vinylamine becomes ethanimine,yes,274.8,273.8,-1.0,-1974.0,154,
+Thioformic acid: hydrogen hops from sulfur to oxygen,yes,133.9,137.9,4.0,-1700.7,116,
+Thioformimidic acid becomes thioformamide,yes,121.2,122.6,1.4,-1637.7,128,
+Methane + ethylene make propane,yes,402.4,361.7,-40.7,-944.7,337,
+Fulminic acid + ethylene make a ring,yes,49.4,65.1,15.7,-438.1,305,
+Nitrile ylide + ethylene make a ring,yes,19.7,25.1,5.4,-363.6,338,
+Nitrone + ethylene make a ring,yes,54.8,50.4,-4.4,-431.5,312,
+Azomethine imine + ethylene make a ring,yes,24.7,17.5,-7.2,-381.8,490,
+Cyclopentadiene + ethylene make norbornene,yes,75.7,71.8,-3.9,-472.1,512,
+Furan + ethylene,yes,95.8,93.7,-2.1,-547.3,474,
+Pyrrole + ethylene,yes,116.3,119.5,3.2,-564.1,452,
+Thiophene + ethylene,yes,131.0,132.8,1.8,-581.5,460,
+Hydroxyl + ammonia,no,14.2,,,,70,the climb didn't settle
+Hydroxyl + hydrogen,no,21.8,21.8,0.0,-591.8,156,
+Amidogen + methane,no,58.2,53.0,-5.2,-1554.1,168,
+Hydrogen atom + hydrogen sulfide,no,15.8,,,,35,the climb didn't settle
+Amidogen + ethane,no,47.3,42.7,-4.6,-1477.9,441,
+Formyl splits into hydrogen and carbon monoxide,no,95.4,93.5,-1.9,-495.1,174,
